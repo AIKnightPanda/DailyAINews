@@ -1,0 +1,1785 @@
+{
+  "issue": "2026-11-29",
+  "builtAt": "2026-11-28T22:39:09.973Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 104,
+    "added": 43,
+    "kept": 43,
+    "dropped": 61,
+    "pool": 43,
+    "screened": 40,
+    "candidates": 22,
+    "demandCandidates": 8,
+    "supplyCandidates": 14
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-11-28T22:28:22Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-11-28T22:29:07Z https://rs）；is there a tool that（HTTP 404：2026-11-28T22:30:18Z https://rs）；someone should build（HTTP 404：2026-11-28T22:31:03Z https://rs）；we still use spreadsheets（HTTP 404：2026-11-28T22:32:13Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 24,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 6,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-11-28T22:33:23Z https://rs）；we are paying for（HTTP 404：2026-11-28T22:34:08Z https://rs）；quoted us（HTTP 404：2026-11-28T22:35:18Z https://rs）；per seat per month（HTTP 404：2026-11-28T22:36:03Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-11-28T22:37:14Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-11-28T22:38:24Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-11-28T22:39:09Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 0,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 3,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 16,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 9,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "2070911af8",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/356/offline-vector-map-for-windows-mobile",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Offline Vector Map for Windows Mobile",
+      "url": "https://softwarerecs.stackexchange.com/questions/356/offline-vector-map-for-windows-mobile",
+      "summary": "I’d like to use an offline vector map (not bitmap) with more or less up-to-date map data on my Windows Mobile 6 Professional (Windows CE-based, not related to Windows Phone) device. (These devices typically have only 64 MiB RAM, which constraints them quite a bit.) OpenStreetMap would be nice, but I’d not say no to commercial solutions. My requirement is that I’d be able to add countries or even parts of countries (regions) to my Micro-SD card, which would then allow me to fully use the offline vector map, with and without(!) GPS reception.",
+      "deepenKey": "356",
+      "signal": {
+        "score": 14,
+        "views": 654,
+        "answers": 3,
+        "unanswered": true
+      },
+      "publishedAt": "2014-02-05T14:02:24.000Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": 0,
+        "hits": [
+          "要做硬件"
+        ],
+        "detail": {
+          "signal": -8,
+          "engagement": 5,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "041b8197c0",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/73828/gui-sftp-client-which-uses-ssh-config-settings",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "GUI sftp client which uses .ssh/config settings",
+      "url": "https://softwarerecs.stackexchange.com/questions/73828/gui-sftp-client-which-uses-ssh-config-settings",
+      "summary": "I am used to making SSH settings via a standard ~/.ssh/config file; but in Linux/Unix we generally don't have that. Now, I can use Cygwin's command-line SFTP client, but I'd like one that has a GUI. Requirements: Gratis Uses either a Cygwin user's .ssh/config file, or an ssh client config file at an arbitrary location Nice to have: Libre license Open source Behaves like WinScp... Not too \"heavy\"",
+      "deepenKey": "73828",
+      "signal": {
+        "score": 0,
+        "views": 90,
+        "answers": 0,
+        "unanswered": true
+      },
+      "publishedAt": "2020-04-05T10:33:43.000Z",
+      "ref": "I2",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I am used to making SSH settings via a standard ~/.ssh/config file; but in Linux/Unix we generally don't have that. Now, I can use Cygwin's command-line SFTP client, but I'd like one that has a GUI. Requirements: Gratis Uses either a Cygwin user's .ssh/config file, or an ssh client config file at an arbitrary location Nice to have: Libre license Open source Behaves like WinScp... Not too \"heavy\"",
+        "comments": [],
+        "source": "stackexchange",
+        "priorArt": [
+          {
+            "title": "Ask HN: What's your Mac/OSX web development software set-up?",
+            "points": 26,
+            "url": "https://news.ycombinator.com/item?id=1618817"
+          }
+        ],
+        "fetchedAt": "2026-11-28T22:39:13.027Z"
+      }
+    },
+    {
+      "id": "9abf837e60",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/95408/linux-gui-to-download-from-webdav-and-delete-afterwards",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Linux GUI to download from WebDAV and delete afterwards",
+      "url": "https://softwarerecs.stackexchange.com/questions/95408/linux-gui-to-download-from-webdav-and-delete-afterwards",
+      "summary": "I'm using the Nextcloud Android app to automatically upload new photos and videos to my Nextcloud server. On my desktop, I'd like to have a GUI tool that downloads those files from Nextcloud's WebDAV server and deletes them afterwards - so that the files are not on the server anymore. Which software can be used for this? (GUI mainly so that end users see that sync is in progress, and can manually trigger it when they think it should sync.",
+      "deepenKey": "95408",
+      "signal": {
+        "score": 1,
+        "views": 67,
+        "answers": 1,
+        "unanswered": true
+      },
+      "publishedAt": "2026-05-23T14:48:49.000Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": 10,
+        "hits": [
+          "在用笨办法凑合"
+        ],
+        "detail": {
+          "signal": 4,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I'm using the Nextcloud Android app to automatically upload new photos and videos to my Nextcloud server. On my desktop, I'd like to have a GUI tool that downloads those files from Nextcloud's WebDAV server and deletes them afterwards - so that the files are not on the server anymore. Which software can be used for this? (GUI mainly so that end users see that sync is in progress, and can manually trigger it when they think it should sync. Cronjob is not sufficient.) Nextcloud desktop doesn't even have one-way sync , let alone delete-after-sync Syncthing does not support that either ( forum post 2024 , reddit post 2022 )",
+        "comments": [
+          {
+            "text": "Suggested and untested workaround until you find a suitable software: Synchronize the files using Nextcloud Desktop (two-way-sync) Use a script to move the files from the local synchronized directory to a purely local, unsynchronized directory Example script to move the files: #!/bin/bash # create empty file to show that a 'sync' is in progress. # Maybe show a popup dialog instead https://stackoverflow.com/questions/7035/how-can-i-show-a-gui-message-box-from-a-bash-script-in-linux touch synced_folder/sync_in_progress # move the files from the synced to the unsynced folder mv synced_folder/* notsynced_folder # delete the empty file to show that the 'sync' is done rm synced_folder/sync_in_progress I assume that Nextcloud Desktop will then delete all files from the cloud storage because they are no longer in the synchronized local folder.",
+            "score": 0
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [],
+        "fetchedAt": "2026-11-28T22:39:10.441Z"
+      }
+    },
+    {
+      "id": "14aae4b852",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/81650/minimally-invasive-low-level-pdf-editor-gui",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Minimally invasive low level PDF editor GUI",
+      "url": "https://softwarerecs.stackexchange.com/questions/81650/minimally-invasive-low-level-pdf-editor-gui",
+      "summary": "I'm looking for a GUI to edit the low level PDF file structure without incremental updates and with the minimal changes possible to the PDF structure. For example, I would like the capability to perform a minimal edit like the following where only the /Producer is modified: It is worth noting that I've already tested iText Rups but it would produce a bigger change like this (or even worst for other PDFs):",
+      "deepenKey": "81650",
+      "signal": {
+        "score": 2,
+        "views": 240,
+        "answers": 0,
+        "unanswered": true
+      },
+      "publishedAt": "2021-12-25T17:26:25.000Z",
+      "ref": "I4",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 4,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I'm looking for a GUI to edit the low level PDF file structure without incremental updates and with the minimal changes possible to the PDF structure. For example, I would like the capability to perform a minimal edit like the following where only the /Producer is modified: It is worth noting that I've already tested iText Rups but it would produce a bigger change like this (or even worst for other PDFs):",
+        "comments": [],
+        "source": "stackexchange",
+        "priorArt": [],
+        "fetchedAt": "2026-11-28T22:39:11.658Z"
+      }
+    },
+    {
+      "id": "756e65d7cb",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/63368/gui-based-forms-creation-and-data-management",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "GUI-based Forms creation and data management",
+      "url": "https://softwarerecs.stackexchange.com/questions/63368/gui-based-forms-creation-and-data-management",
+      "summary": "I am looking for an open source project or solution (preferably Java based) which basically allows me to create forms & persist the data into a back end data store (SQL, NO-SQL doesn't matter but preferable if it is customizable). The GUI should allow me to define table structure, create forms using GUI and map them to columns, relationship management etc and the UI should be customizable. Basically, I have a friend who requires an application which is 95% form based and with basic form fields. They have 1 java backend developer and 1 UI designer who can do UI customization.",
+      "deepenKey": "63368",
+      "signal": {
+        "score": 3,
+        "views": 483,
+        "answers": 1,
+        "unanswered": true
+      },
+      "publishedAt": "2019-06-23T09:20:11.000Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": 8,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I am looking for an open source project or solution (preferably Java based) which basically allows me to create forms & persist the data into a back end data store (SQL, NO-SQL doesn't matter but preferable if it is customizable). The GUI should allow me to define table structure, create forms using GUI and map them to columns, relationship management etc and the UI should be customizable. Basically, I have a friend who requires an application which is 95% form based and with basic form fields. They have 1 java backend developer and 1 UI designer who can do UI customization. I should basically be able to define the data model, relationships, business logic etc using a GUI and generate the forms as needed. Role-based access is necessary (i.e. users may be admin, approver, submitter etc for eg.) Forms should be accessible based on roles and some business logic may change based on roles as well. Is there anything that you guys know of which could satisfy my requirement? Happy to clarify any questions.",
+        "comments": [
+          {
+            "text": "Pimcore (an open source digital experience platform) with its data objects would fit your requirements very well. It is PHP / Symfony though.",
+            "score": 0
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [],
+        "fetchedAt": "2026-11-28T22:39:11.382Z"
+      }
+    },
+    {
+      "id": "ba72e9331b",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/82073/which-ides-with-gui-builder-would-you-recommend-for-programming-desktop-applicat",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Which IDEs with GUI builder would you recommend for programming desktop applications with GUI?",
+      "url": "https://softwarerecs.stackexchange.com/questions/82073/which-ides-with-gui-builder-would-you-recommend-for-programming-desktop-applicat",
+      "summary": "I'm looking for IDEs for macOS and/or Windows with a GUI builder for desktop applications. Which ones would you recommend? Especially for macOS desktop applications with GUI. I don't care about the programming language as long as the compiled application runs on macOS, and it has a GUI. So far, I know Xcode, Xojo, Netbeans, Eclipse, MS Visual Studio, Jetbrain and more.",
+      "deepenKey": "82073",
+      "signal": {
+        "score": 2,
+        "views": 1262,
+        "answers": 2,
+        "unanswered": true
+      },
+      "publishedAt": "2022-02-01T16:14:37.000Z",
+      "ref": "I6",
+      "screen": {
+        "keep": true,
+        "score": 10,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 7,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I'm looking for IDEs for macOS and/or Windows with a GUI builder for desktop applications. Which ones would you recommend? Especially for macOS desktop applications with GUI. I don't care about the programming language as long as the compiled application runs on macOS, and it has a GUI. So far, I know Xcode, Xojo, Netbeans, Eclipse, MS Visual Studio, Jetbrain and more.",
+        "comments": [
+          {
+            "text": "I would recomend Code::Blocks , using it myself for creating desktop applications with GUI and as programming language C++. The IDE is cros platform, so should work with macOS. Also if you prefer Python over C++, should work as well.",
+            "score": 0
+          },
+          {
+            "text": "I don't know about developing on MAOS, but, if you ware willing to develop on Windows, then you can develop a single app and run it on Windows, macOS, iOS, and Android. A 3rd party library, FMX Linux, enables the building of FireMonkey applications on Linux. You have two choices of programming languages: C++, or object oriented Pascal, which is simpler. The great thing is that you can drag and drop GUI components, such as buttons, list boxes, check boxes, memos, meus, etc, etc, etc, almost like a paint program, then add code to handle user interactions with them. It's not cheap, at just over $1k. But, the community edition is free, making it ideal for hobbyists. In addition to GUI components, there are also internet & database components, etc, plus thousands of 3rd party components, many of them free. Check out the full feature list here .",
+            "score": 0
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [],
+        "fetchedAt": "2026-11-28T22:39:10.740Z"
+      }
+    },
+    {
+      "id": "8abfd1385f",
+      "normUrl": "https://news.ycombinator.com/item?id=50680919",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why haven't LLMs made any CS breakthroughs?",
+      "url": "https://news.ycombinator.com/item?id=50680919",
+      "externalUrl": null,
+      "summary": "We keep seeing stories about SOTA models making mathematical breakthroughs. However there doesn't seem to be the same sort of advancements being made for practical computer science data structures. Perhaps I'm not noticing it on HN or it's just not as glamorous and not making headlines as much. Still I've using Claude and Codex to implement structures based on radix-balanced trees following Immer, a library for persistent immutable collections in C++. Even working with Astra 6.2 on MAX it really doesn't appear to suggest any novel sort of arrangements on its own.",
+      "deepenKey": "50680919",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-11-28T19:03:21Z",
+      "ref": "I7",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [
+          "要的是库不是产品"
+        ],
+        "detail": {
+          "signal": -5,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d3fa2758ab",
+      "normUrl": "https://news.ycombinator.com/item?id=50680076",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What are you doing while your agents are working?",
+      "url": "https://news.ycombinator.com/item?id=50680076",
+      "externalUrl": null,
+      "summary": "I have tried many things: • Writing notes to keep thinking about the project I am working on while I wait for my agent’s output which was sometimes useful when I kept it for me like physical notes but was otherwise confusing a lot the agents as they take what humans write into a lot of considerations even when it is unstructured draft of ideas (also known as gigantic mess). • Managing multiple agents at the same time which I have never find that much satisfying as I become shallow in my thinking and less critique to what the AI think and produce.",
+      "deepenKey": "50680076",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-11-28T17:44:08Z",
+      "ref": "I8",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "3d07f4dd81",
+      "normUrl": "https://news.ycombinator.com/item?id=50680059",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Dev Communication Problem with Team",
+      "url": "https://news.ycombinator.com/item?id=50680059",
+      "externalUrl": null,
+      "summary": "i work as a dev in a startup where i always face a problem to communicate with other member with Slack then i got a solution. which is to make phone calls rather than waiting in Slack. but still it fells a little off to me so i am tinking that what if there could something for communication with out leaving the laptop... this could make me more productive. just wondering if it only me or there is anybody else who face this type of pain too. i usually face it to often if you faced it before when that was? would you pay for this type of thing? if you ask it to me i would say mostly yes",
+      "deepenKey": "50680059",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-11-28T17:43:06Z",
+      "ref": "I9",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "b948ec3eba",
+      "normUrl": "https://news.ycombinator.com/item?id=50678283",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Who is still worried about copyright issues with AI generated code?",
+      "url": "https://news.ycombinator.com/item?id=50678283",
+      "externalUrl": null,
+      "summary": "At Thanksgiving, the topic of AI-generated code briefly came up. I was surprised to hear about corporate resistance to generated code being a significant legal risk. I almost heard someone say stochastic parrot. I was shocked because I hadn’t considered that argument in what felt like years. Perhaps I was taken aback because the most code I’ve written in the last 6 months was two lines of JSON and a bash function. It seems my clients have less money but bigger demands and zero concerns about the code being generated from a copyright perspective. I work primarily on web-facing technologies.",
+      "deepenKey": "50678283",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 4
+      },
+      "publishedAt": "2026-11-28T14:53:41Z",
+      "ref": "I10",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "有具体人群"
+        ],
+        "detail": {
+          "signal": 3,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "At Thanksgiving, the topic of AI-generated code briefly came up. I was surprised to hear about corporate resistance to generated code being a significant legal risk. I almost heard someone say stochastic parrot. I was shocked because I hadn’t considered that argument in what felt like years. Perhaps I was taken aback because the most code I’ve written in the last 6 months was two lines of JSON and a bash function. It seems my clients have less money but bigger demands and zero concerns about the code being generated from a copyright perspective. I work primarily on web-facing technologies. I am confidently delivering the highest quality software I’ve made, faster, with more features, and better automated validation. My clients are happy. I wanna know - are you worried about copyright and legal challenges with generated code at the end of 2026?",
+        "comments": [
+          {
+            "text": "I believe most orgs concerned about this will use a managed service that offers legal indemnification for copyrighted code."
+          },
+          {
+            "text": "Personal opinion but I think for now there's nothing to worry about. So many people and corporations are generating code, that any legal precedent would have an almost blanket impact. There may come a time when some laws apply, but I don't see that happening short term. Also having been involved in a software copyright dispute pre-AI, it's pretty difficult as-is with existing laws. If your code does the same thing but looks different then you're basically in the clear. It's quite a bit different from art where a derivative work is still considered a copy or sorts."
+          },
+          {
+            "text": "Copyright feels like the wrong thing to focus on. It doesn’t sound like you’re producing code for publication as open source, so who is going to catch any violation and sue you? IMO you do still need to worry about patents and trade secrets when using LLM- designed code. Patent descriptions are probably in most models’ training data, and you don’t need the code to be identical to infringe on a patent, as they tend to cover the how rather than the what ."
+          },
+          {
+            "text": "Corporate lawyers worry about things because that's their job. Real people don't care about this issue."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: Ask to be acquired?",
+            "points": 47,
+            "url": "https://news.ycombinator.com/item?id=979696"
+          }
+        ],
+        "fetchedAt": "2026-11-28T22:39:12.090Z"
+      }
+    },
+    {
+      "id": "6d229f3713",
+      "normUrl": "https://news.ycombinator.com/item?id=50677833",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "0 Purchases This Thanks Giving",
+      "url": "https://news.ycombinator.com/item?id=50677833",
+      "externalUrl": null,
+      "summary": "This thanks giving I refrained my self from buying anything. Never felt this rich. I always buy a thing I “want” than the thing I “need”, especially this holiday .",
+      "deepenKey": "50677833",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 3
+      },
+      "publishedAt": "2026-11-28T14:07:15Z",
+      "ref": "I11",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "7a7c825e1c",
+      "normUrl": "https://news.ycombinator.com/item?id=50677564",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Which city do you live in?",
+      "url": "https://news.ycombinator.com/item?id=50677564",
+      "externalUrl": null,
+      "summary": "I wondered which city you live in; anyone can write",
+      "deepenKey": "50677564",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-11-28T13:41:45Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "8c22a6a68c",
+      "normUrl": "https://news.ycombinator.com/item?id=50677377",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Is anyone using Gemini Live (3.8) in scaled production",
+      "url": "https://news.ycombinator.com/item?id=50677377",
+      "externalUrl": null,
+      "summary": "I am considering moving our voice stack from a cascaded model to voice-to-voice. I have been burned by the first versions of Gemini Live a year ago, and I was wondering how is it to run the current model, 3.8, in real production these days. Our voice workloads average at around 100 conversations in parallel, spiking to less than 1k every now and then. The main reason for moving to voice-to-voice is refactoring of an old codebase; the current engine requires a do-over anyway, so I am debating whether staying at STT/LLM/TTS cascade still is the best choice.",
+      "deepenKey": "50677377",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-28T13:25:08Z",
+      "ref": "I13",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "f05031cfd4",
+      "normUrl": "https://news.ycombinator.com/item?id=50676819",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "iPhone users are getting hacked",
+      "url": "https://news.ycombinator.com/item?id=50676819",
+      "externalUrl": null,
+      "summary": "I literally received the msg from telegram…",
+      "deepenKey": "50676819",
+      "via": null,
+      "signal": {
+        "points": 6,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-28T12:07:02Z",
+      "ref": "I14",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "006c6e45bb",
+      "normUrl": "https://news.ycombinator.com/item?id=50675580",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Has AI started impacting hiring in your org?",
+      "url": "https://news.ycombinator.com/item?id=50675580",
+      "externalUrl": null,
+      "summary": "Hey all, we've seen a big leap in AI capabilities in the last year. Especially in verifiable domains. Business productivity shows hardly any improvement, but this might lag until orgs reorg. Are you seeing any signs or restructuring, reducing head count that are actually because of AI productivity?",
+      "deepenKey": "50675580",
+      "via": null,
+      "signal": {
+        "points": 6,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-28T07:40:34Z",
+      "ref": "I15",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "招聘找人",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "2665ace41e",
+      "normUrl": "https://news.ycombinator.com/item?id=50674717",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "The Riemann Hypothesis proof written out as readable papers",
+      "url": "https://news.ycombinator.com/item?id=50674717",
+      "externalUrl": null,
+      "summary": "Levent Alpoge's formal proof gives a route to GRH for Dirichlet L-functions, and with it the Riemann hypothesis. I wrote that proof out as mathematics papers a person can read, and placed it as the last row of a series that follows Weil's proof for curves, carried over to Spec ℤ. The chain is: three theorems on integral modular forms on unitary groups ⇒ a main inequality ⇒ a one-sided bound ⇒ a Landau-type criterion ⇒ GRH ⇒ RH.",
+      "deepenKey": "50674717",
+      "via": null,
+      "signal": {
+        "points": 13,
+        "comments": 1
+      },
+      "publishedAt": "2026-11-28T04:34:44Z",
+      "ref": "I16",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "64fb78fdee",
+      "normUrl": "https://news.ycombinator.com/item?id=50674351",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "If you're doing Monte Carlo try Knuth LGC",
+      "url": "https://news.ycombinator.com/item?id=50674351",
+      "externalUrl": null,
+      "summary": "I was doing a monte carlo simulation involving a few million iterations and that didn't really need anything all that random. I remembered reading about a fast algorithm for very fast values (just a couple of ops), so I asked about this and was surprised that there is one. I just inserted it into my c code and it became ten times faster. If you're doing some monte carlo simulations where you don't need anything very random, give it a try. before: 3.5 seconds. after: 0.42 seconds.",
+      "deepenKey": "50674351",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-28T03:35:04Z",
+      "ref": "I17",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d0bcb796fe",
+      "normUrl": "https://news.ycombinator.com/item?id=50673800",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "YC startup not paying for a take-home. What to do?",
+      "url": "https://news.ycombinator.com/item?id=50673800",
+      "externalUrl": null,
+      "summary": "First of all, using a throwaway as I am not comfortable going fully public yet, but this post has enough information that the involved parties will know who I am and how to reach out. Earlier in the year I was approached by a prominent YC startup of a recent batch for an interview process, which included a fairly lengthy take home, took me 14 hours of work. After submitting the project and going through a debrief interview, communication with the company became increasingly difficult. Eventually, I decided to withdraw from the process and requested payment for the take-home assignment.",
+      "deepenKey": "50673800",
+      "via": null,
+      "signal": {
+        "points": 12,
+        "comments": 11
+      },
+      "publishedAt": "2026-11-28T02:23:08Z",
+      "ref": "I18",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 4,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "First of all, using a throwaway as I am not comfortable going fully public yet, but this post has enough information that the involved parties will know who I am and how to reach out. Earlier in the year I was approached by a prominent YC startup of a recent batch for an interview process, which included a fairly lengthy take home, took me 14 hours of work. After submitting the project and going through a debrief interview, communication with the company became increasingly difficult. Eventually, I decided to withdraw from the process and requested payment for the take-home assignment. What followed was months of back and forth trying to get paid, without any resolution. Among other things, they requested a specific payment method that had never been disclosed beforehand, which I couldn't provide. There was also a disagreement about the amount I was supposed to receive. Eventually, I gave up. The whole experience was taking a toll on my mental health. I've never felt so poorly treated by a company throughout a hiring process. As a last attempt, I reached out to Y Combinator directly via info@ycombinator.com and to their batch GP, who turned out to be Garry Tan himself. I didn't particularly expect a response, but I tried anyway. Funny enough, earlier this week I received another recruiting email from one of the company's co-founders. I then replied asking that I get paid for the previous take home... no response :) So I decided to not give up anymore as this is a pretty fucked up thing to do with people out there, I just don't know what to do. What can I do in this situation? Has anyone dealt with something similar, particularly with a YC company? Is there a reasonable way to escalate this, or get Y Combinator to help hold one of its companies accountable? I'd just like to get paid for the work I did and hopefully prevent other candidates from going through the same experience.",
+        "comments": [
+          {
+            "text": "> What can I do in this situation? Has anyone dealt with something similar, particularly with a YC company? Is there a reasonable way to escalate this, or get Y Combinator to help hold one of its companies accountable? Was there any understanding that this would be paid work? 14 hours of work for a take-home is just silly, but even acknowledging a rough job market, so is not withdrawing at that point and accepting a nonsensical interview process. People engaging with companies like this is in part why companies like this exist (and why they believe that their processes help them select the right people)."
+          },
+          {
+            "text": "Firstly, thank you for speaking out about this. It's brave of you to do this in a public forum. I'd say name and shame but I understand that it's not the best move at the moment. You'd think that a YC company would be able to use AI to streamline the hiring process but it seems like it's as bad as before or even worse. Agreed with the prior commenter 14 hours of take-home work is just unpaid labor. Edit - Just saw the comment from you that pay was agreed to beforehand. This makes the situation worse."
+          },
+          {
+            "text": "The whole idea of paid take-homes sounds very strange to me, especially for the candidates who got rejected. If they got rejected after take-home, this means their code was not good enough... so why would company care to keep that code? It likely went right to the garbage bin. Also, do I understand correctly that despite your code being bad, they are offering you $50/hour * 20 hours = $1000, and you are rejecting this as an amount which is too small? That's also seems pretty wild to me. Also agree with other posters, 14 hour take-home seems very log - although I don't know what your financial situation is and how important is that particular job to you."
+          },
+          {
+            "text": "Did you have a contract in place to get paid for the work? Any type of contract, even a verbal/handshake agreement? If so, hire an attorney. If not... then this is a painful lesson that trusting a corporation often does not go well. They invariably will do what they are contractually obligated to, and no more. Take-home projects with a contract are a consulting job. Without a contract, they are a gift you have given, with hope that they will reciprocate with a gift of cash."
+          },
+          {
+            "text": "Not getting paid sucks…ask me how I know. Let it go is my best advice. I received another recruiting email from one of the company's co-founders. I then replied asking that I get paid for the previous take home... no response :) Your response didn’t get you anything. I doubt it will benefit your career. Same for this post. Again, not getting paid sucks. But it happens and is not the worst thing that can happen. Good luck."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: YC startup not paying for a take-home. What to do?",
+            "points": 12,
+            "url": "https://news.ycombinator.com/item?id=50673800"
+          },
+          {
+            "title": "Ask HN: Techniques for surviving a job you loathe?",
+            "points": 128,
+            "url": "https://news.ycombinator.com/item?id=8871672"
+          },
+          {
+            "title": "Launch HN: MovingLake (YC S22) – Real-time data connectors for almost anything",
+            "points": 132,
+            "url": "https://news.ycombinator.com/item?id=33359870"
+          }
+        ],
+        "fetchedAt": "2026-11-28T22:39:12.511Z"
+      }
+    },
+    {
+      "id": "2ac8040656",
+      "normUrl": "https://news.ycombinator.com/item?id=50668622",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What are your holiday decorating plans this year?",
+      "url": "https://news.ycombinator.com/item?id=50668622",
+      "externalUrl": null,
+      "summary": "The day after Thanksgiving means it's time to hang up the holiday lights! What are your best plans for brilliant glow? I would like to figure out how to hang two big led matrix and have a fun little multi player Christmas pac-man on the side of the house. With DDR type controller pads.",
+      "deepenKey": "50668622",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-27T16:24:46Z",
+      "ref": "I19",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "76bada7151",
+      "normUrl": "https://news.ycombinator.com/item?id=50663566",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Would you care for more than 2FA for any of your accounts?",
+      "url": "https://news.ycombinator.com/item?id=50663566",
+      "externalUrl": null,
+      "summary": "Infrastructure has been hacked way too many times and some how the Uno Reverse solution was to put onus on users to choose a more complex password that the user would not have used anywhere else in the past (hence password managers came to existence). Then some services added/mandated the support for requiring one additional authentication method, hence the term 2FA. As a user do you feel comfortable with that level of security or would you rather want to choose the number of authentication methods for your account based on the sensitivity of the service?",
+      "deepenKey": "50663566",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 8
+      },
+      "publishedAt": "2026-11-27T06:39:31Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "a7a0c26ff4",
+      "normUrl": "https://github.com/dsmurrell/onkey/issues/1",
+      "sourceId": "gh-requests",
+      "source": "GitHub 高赞功能请求",
+      "sourceHome": "https://github.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Want OnKey on Windows or Linux? Vote here",
+      "url": "https://github.com/dsmurrell/onkey/issues/1",
+      "summary": "OnKey is Mac-only for now. If you'd use it on Windows or Linux, add a thumbs-up reaction to this issue (please don't comment just \"+1\": reactions are what get counted, and comments notify everyone watching). If you'd like to say more, a comment is welcome on: - which OS (Windows 10/11, which Linux distro and desktop), - which music app you'd sing along to (Spotify desktop, a browser, something else), - whether you'd help test or build it.",
+      "signal": {
+        "thumbsUp": 50,
+        "comments": 28,
+        "repo": "dsmurrell/onkey"
+      },
+      "publishedAt": "2026-10-22T13:36:37Z",
+      "ref": "I21",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 6,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "OnKey is Mac-only for now. If you'd use it on Windows or Linux, add a thumbs-up reaction to this issue (please don't comment just \"+1\": reactions are what get counted, and comments notify everyone watching). If you'd like to say more, a comment is welcome on: - which OS (Windows 10/11, which Linux distro and desktop), - which music app you'd sing along to (Spotify desktop, a browser, something else), - whether you'd help test or build it.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-11-28T22:39:11.075Z"
+      }
+    },
+    {
+      "id": "f01d6d4fe3",
+      "normUrl": "https://producthunt.com/products/nova-26",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "NOVA",
+      "url": "https://www.producthunt.com/products/nova-26",
+      "summary": "Development to deployment, and everything after.",
+      "publishedAt": "2026-11-27T13:04:35.000Z",
+      "ref": "I22",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Development to deployment, and everything after.",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-11-28T22:39:13.800Z"
+      }
+    },
+    {
+      "id": "3a85b926a7",
+      "normUrl": "https://producthunt.com/products/superrelay",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Superrelay",
+      "url": "https://www.producthunt.com/products/superrelay",
+      "summary": "One inbox for every app you ship, never priced per ticket",
+      "publishedAt": "2026-11-25T09:36:17.000Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "One inbox for every app you ship, never priced per ticket",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-11-28T22:39:33.771Z"
+      }
+    },
+    {
+      "id": "f2ad5924dc",
+      "normUrl": "https://producthunt.com/products/deardarling",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "DearDarling",
+      "url": "https://www.producthunt.com/products/deardarling",
+      "summary": "A couples messenger with a mutual friend, Pip",
+      "publishedAt": "2026-11-08T05:39:19.000Z",
+      "ref": "I24",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A couples messenger with a mutual friend, Pip",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-11-28T22:39:53.787Z"
+      }
+    },
+    {
+      "id": "63dbbff797",
+      "normUrl": "https://producthunt.com/products/microsoft-decision-1-1",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Microsoft-Decision-1.1",
+      "url": "https://www.producthunt.com/products/microsoft-decision-1-1",
+      "summary": "Microsoft's decision model: calibrated, 2x faster, now GA",
+      "publishedAt": "2026-11-17T18:45:46.000Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Microsoft's decision model: calibrated, 2x faster, now GA",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Microsoft-Decision-1, our model for fast decision-making",
+            "points": 201,
+            "url": "https://news.ycombinator.com/item?id=50024913"
+          },
+          {
+            "title": "Microsoft Decision-1: 9B Qwen Model Launch Explained",
+            "points": 72,
+            "url": "https://news.ycombinator.com/item?id=50238620"
+          },
+          {
+            "title": "Microsoft reverts decision to discontinue Skype 7 (Skype Classic) after backlash",
+            "points": 36,
+            "url": "https://news.ycombinator.com/item?id=17702873"
+          }
+        ],
+        "fetchedAt": "2026-11-28T22:40:14.083Z"
+      }
+    },
+    {
+      "id": "f19ac4be54",
+      "normUrl": "https://producthunt.com/products/bento-11",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Bento",
+      "url": "https://www.producthunt.com/products/bento-11",
+      "summary": "Runnable lessons and interactive maps of GitHub repos",
+      "publishedAt": "2026-11-25T18:11:07.000Z",
+      "ref": "I26",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Runnable lessons and interactive maps of GitHub repos",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-11-28T22:40:33.813Z"
+      }
+    },
+    {
+      "id": "8b4947fe29",
+      "normUrl": "https://producthunt.com/products/cognition-swe-2-1",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Cognition SWE-2.1",
+      "url": "https://www.producthunt.com/products/cognition-swe-2-1",
+      "summary": "A long-horizon coding model with a 10x faster Ultrafast mode",
+      "publishedAt": "2026-11-24T19:15:49.000Z",
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A long-horizon coding model with a 10x faster Ultrafast mode",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-11-28T22:40:53.832Z"
+      }
+    },
+    {
+      "id": "493136bb73",
+      "normUrl": "https://producthunt.com/products/gutcheck-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "gutcheck",
+      "url": "https://www.producthunt.com/products/gutcheck-2",
+      "summary": "Check your gut against the internet, inside Claude Code",
+      "publishedAt": "2026-11-24T09:46:30.000Z",
+      "ref": "I28",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Check your gut against the internet, inside Claude Code",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-11-28T22:41:13.854Z"
+      }
+    },
+    {
+      "id": "16a43c8924",
+      "normUrl": "https://producthunt.com/products/overads-io",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "overads.io",
+      "url": "https://www.producthunt.com/products/overads-io",
+      "summary": "Marketing and GTM that run while you sleep",
+      "publishedAt": "2026-10-20T07:29:52.000Z",
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Marketing and GTM that run while you sleep",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-11-28T22:41:33.862Z"
+      }
+    },
+    {
+      "id": "edb0743f7c",
+      "normUrl": "https://producthunt.com/products/graypass",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "GrayPass",
+      "url": "https://www.producthunt.com/products/graypass",
+      "summary": "Verify who’s in control before agents make sensitive actions",
+      "publishedAt": "2026-11-11T16:07:09.000Z",
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Verify who’s in control before agents make sensitive actions",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-11-28T22:41:53.882Z"
+      }
+    },
+    {
+      "id": "021aac5f7b",
+      "normUrl": "https://producthunt.com/products/ro",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "ro",
+      "url": "https://www.producthunt.com/products/ro",
+      "summary": "I won't bother you",
+      "publishedAt": "2026-11-22T17:21:43.000Z",
+      "ref": "I31",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "9689726ba2",
+      "normUrl": "https://producthunt.com/products/airoom",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "airoom",
+      "url": "https://www.producthunt.com/products/airoom",
+      "summary": "An open-source control room for your Claude Code agents",
+      "publishedAt": "2026-11-25T01:21:56.000Z",
+      "ref": "I32",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "An open-source control room for your Claude Code agents",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-11-28T22:42:13.893Z"
+      }
+    },
+    {
+      "id": "a6c864d81c",
+      "normUrl": "https://producthunt.com/products/slopie",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Slopie",
+      "url": "https://www.producthunt.com/products/slopie",
+      "summary": "A free 3D map of every ski resort, in your browser",
+      "publishedAt": "2026-11-17T02:25:31.000Z",
+      "ref": "I33",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A free 3D map of every ski resort, in your browser",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-11-28T22:42:33.920Z"
+      }
+    },
+    {
+      "id": "0a2e271368",
+      "normUrl": "https://producthunt.com/products/rankthesearch",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "RankTheSearch",
+      "url": "https://www.producthunt.com/products/rankthesearch",
+      "summary": "Make the TikTok posts your buyers are already searching for",
+      "publishedAt": "2026-11-27T21:53:53.000Z",
+      "ref": "I34",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Make the TikTok posts your buyers are already searching for",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-11-28T22:42:53.938Z"
+      }
+    },
+    {
+      "id": "dd5539d774",
+      "normUrl": "https://producthunt.com/products/retainiq-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "RetainIQ",
+      "url": "https://www.producthunt.com/products/retainiq-2",
+      "summary": "Know which customers need attention, why & what to do next",
+      "publishedAt": "2026-11-14T10:10:18.000Z",
+      "ref": "I35",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "fed13fe1e4",
+      "normUrl": "https://producthunt.com/products/tano",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Tano",
+      "url": "https://www.producthunt.com/products/tano",
+      "summary": "Korean vocabulary app that skips the words you know",
+      "publishedAt": "2026-11-22T18:47:43.000Z",
+      "ref": "I36",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "01faf6fe40",
+      "normUrl": "https://producthunt.com/products/tallhorn",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Tallhorn",
+      "url": "https://www.producthunt.com/products/tallhorn",
+      "summary": "A native MongoDB® client where AI agents ask before writing",
+      "publishedAt": "2026-11-22T13:31:17.000Z",
+      "ref": "I37",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "b03db64d23",
+      "normUrl": "https://producthunt.com/products/stacktrace",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Stacktrace",
+      "url": "https://www.producthunt.com/products/stacktrace",
+      "summary": "Real-time steering and guardrails for AI agents",
+      "publishedAt": "2026-11-27T22:38:05.000Z",
+      "ref": "I38",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "6b2cd4b9a0",
+      "normUrl": "https://producthunt.com/products/wender",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Wender Desktop",
+      "url": "https://www.producthunt.com/products/wender",
+      "summary": "A 100% free Paper alternative",
+      "publishedAt": "2026-11-27T17:15:03.000Z",
+      "ref": "I39",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "aa450d5ce6",
+      "normUrl": "https://producthunt.com/products/opencrawl",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "OpenCrawl",
+      "url": "https://www.producthunt.com/products/opencrawl",
+      "summary": "Multiplayer for your coding agents",
+      "publishedAt": "2026-11-27T22:38:08.000Z",
+      "ref": "I40",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "6bbf398f2b",
+      "normUrl": "https://news.ycombinator.com/item?id=50682432",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Venndetta, daily Venn diagram puzzles about real-world data",
+      "url": "https://news.ycombinator.com/item?id=50682432",
+      "externalUrl": "https://trost.co/venndetta/",
+      "summary": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out: https://trost.co/venndetta/ Every puzzle comes from a published source (Pew, Gallup, CDC, TRAC, etc.) with the link shown after you answer. The overlaps have to come from real cross-tabs or counts. Scoring is 40 pts for structure (which circles overlap, sit inside each other, or stay apart), 20 for circle sizes and 40 for region sizes.",
+      "deepenKey": "50682432",
+      "via": null,
+      "signal": {
+        "points": 11,
+        "comments": 5
+      },
+      "publishedAt": "2026-11-28T21:47:13Z",
+      "ref": "I41",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out: https://trost.co/venndetta/ Every puzzle comes from a published source (Pew, Gallup, CDC, TRAC, etc.) with the link shown after you answer. The overlaps have to come from real cross-tabs or counts. Scoring is 40 pts for structure (which circles overlap, sit inside each other, or stay apart), 20 for circle sizes and 40 for region sizes. There are 4 new puzzles launched every day, and after the day's set you can play past puzzles in the archive. Progress stays in your browser. Candidate puzzles are researched by Claude agents, then each one is checked against its source by a separate agent. Feedback welcome!",
+        "comments": [
+          {
+            "text": "A subset shouldn't be bigger than the set containing it Humans are notoriously bad at estimating circle areas"
+          },
+          {
+            "text": "One thing that is confusing is whether the overall circle sizes matter or just their relative proportions? The game rules seem to imply that the overall sizes matter but I'm unclear on how for example you'd make a circle cover exactly 100% of the game area."
+          },
+          {
+            "text": "I didn't get at first it was a game ! I just thought it was a presentation of interesting fact. It's just at the end when a score was presented that I realized I had to move the venn diagrams. ( note: I just woke up, i just had one sip of my coffee, brain is not activated )"
+          },
+          {
+            "text": "Hey! Some feedback from someone who plays daily games a lot (and built a tracker of my favorites here: https://daily.gkoberger.com ) 1. Don't add the image to the Share Score, it spoils it 2. The dotted circles should expand to the same scale as the answers, otherwise it's impossible to see the difference. 3. I really don't think the scoring for the allergy one made any sense 4. Move the results up higher; hard to see on mobile 5. The grid at the bottom explaining my score was clearly built by AI; it doesn't make sense to humans. Since I didn't give a percentage, how can I be wrong? I can only be wrong relative to the largest circle. Reword that for humans; it's clear it's AI. 6. The results somehow weren't fulfilling to me. Try to ground it in something that makes me understand. 7. I'd add a quick forced tutorial for new users; it took me a bit to understand what was happening. 8."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+            "points": 14,
+            "url": "https://news.ycombinator.com/item?id=50682432"
+          }
+        ],
+        "fetchedAt": "2026-11-28T22:42:54.490Z"
+      }
+    },
+    {
+      "id": "ddd811c71a",
+      "normUrl": "https://news.ycombinator.com/item?id=50681616",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "I made a tiny live replica of SFO",
+      "url": "https://news.ycombinator.com/item?id=50681616",
+      "externalUrl": "https://tinysfo.com/",
+      "summary": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun exploring!!",
+      "deepenKey": "50681616",
+      "via": null,
+      "signal": {
+        "points": 109,
+        "comments": 43
+      },
+      "publishedAt": "2026-11-28T20:19:37Z",
+      "ref": "I42",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun exploring!!",
+        "comments": [
+          {
+            "text": "Can you share the prompts?"
+          },
+          {
+            "text": "This is really cool. I understand the criticism that it's built with AI, but... without AI, this likely wouldn't exist. It's not something anyone would be able to spend this amount of time on without a way to monetize it, and it's cool to watch for a few minutes."
+          },
+          {
+            "text": "Wow! The clouds parting makes for a nice landing (heh). You got the terminals and stuff. So cool!"
+          },
+          {
+            "text": "Wow really nice. What's the tech behind it?"
+          },
+          {
+            "text": "Very cool - you're gonna need some art for the helicopter. We just watched N76PC land and it did so like a harrier jet."
+          },
+          {
+            "text": "Looks cool but keeps reloading when I try to interact. iPhone 13…"
+          },
+          {
+            "text": "Oh man, so cool. Can I please search flight numbers? I'm at SFO often and would love to search this up."
+          },
+          {
+            "text": "Live ATC audio would be cool"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Show HN: I made a tiny live replica of SFO",
+            "points": 132,
+            "url": "https://news.ycombinator.com/item?id=50681616"
+          },
+          {
+            "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
+            "points": 413,
+            "url": "https://news.ycombinator.com/item?id=50667726"
+          },
+          {
+            "title": "Shoestring Budget?  Starting to feel growth issues on your back-end?  Embrace unix and C",
+            "points": 140,
+            "url": "https://news.ycombinator.com/item?id=299451"
+          }
+        ],
+        "fetchedAt": "2026-11-28T22:39:13.731Z"
+      }
+    },
+    {
+      "id": "d2650076c6",
+      "normUrl": "https://news.ycombinator.com/item?id=50681407",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "I spent $715 on Fable 5.2 tokens to make this painting from code",
+      "url": "https://news.ycombinator.com/item?id=50681407",
+      "externalUrl": "https://elliotbonneville.com/a-715-painting/",
+      "summary": null,
+      "deepenKey": "50681407",
+      "via": null,
+      "signal": {
+        "points": 27,
+        "comments": 23
+      },
+      "publishedAt": "2026-11-28T19:55:00Z",
+      "ref": "I43",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 6,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    }
+  ],
+  "deepenedAt": "2026-11-28T22:42:54.490Z"
+}

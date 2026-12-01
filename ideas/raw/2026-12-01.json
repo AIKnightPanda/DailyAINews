@@ -1,0 +1,1638 @@
+{
+  "issue": "2026-12-01",
+  "builtAt": "2026-12-01T06:55:13.980Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 102,
+    "added": 42,
+    "kept": 42,
+    "dropped": 60,
+    "pool": 42,
+    "screened": 41,
+    "candidates": 16,
+    "demandCandidates": 3,
+    "supplyCandidates": 13
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-01T06:44:47Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-01T06:45:12Z https://rs）；is there a tool that（HTTP 404：2026-12-01T06:46:22Z https://rs）；someone should build（HTTP 404：2026-12-01T06:47:07Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-01T06:48:17Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 5,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-01T06:49:02Z https://rs）；we are paying for（HTTP 404：2026-12-01T06:50:12Z https://rs）；quoted us（HTTP 404：2026-12-01T06:51:23Z https://rs）；per seat per month（HTTP 404：2026-12-01T06:52:08Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-01T06:53:18Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-01T06:54:03Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-01T06:55:13Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 0,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 1,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 16,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 9,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "e364752ce0",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/95225/download-embedded-videos-browser-extension",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Download embedded videos (browser extension)",
+      "url": "https://softwarerecs.stackexchange.com/questions/95225/download-embedded-videos-browser-extension",
+      "summary": "Is there some browser extension that I can use to right click on embedded videos and download them? I have really bad internet. When I try to watch a video, it can't buffer fast enough. As a result, the video stops for about 0.5 seconds every few seconds. It's infuriating, and I can't follow what I'm watching. If I pause the video, it only buffers for a bit. For some reason the browser does not buffer the entire video, so -- even if I leave it for an hour -- it will have the same stuttering issue when I press play.",
+      "deepenKey": "95225",
+      "signal": {
+        "score": 2,
+        "views": 78,
+        "answers": 2,
+        "unanswered": true
+      },
+      "publishedAt": "2026-03-01T14:58:14.000Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Is there some browser extension that I can use to right click on embedded videos and download them? I have really bad internet. When I try to watch a video, it can't buffer fast enough. As a result, the video stops for about 0.5 seconds every few seconds. It's infuriating, and I can't follow what I'm watching. If I pause the video, it only buffers for a bit. For some reason the browser does not buffer the entire video, so -- even if I leave it for an hour -- it will have the same stuttering issue when I press play. I want to download the video, so I can start watching it after it's 100% downloaded, so I can watch the video without playback issues. Note: I'm not asking about YouTube or any other specific website. I'm looking for something that works on the html <video> tag Is there some browser plugin that will let me just right-click on a video and click Download to download the video to my computer?",
+        "comments": [
+          {
+            "text": "For HTML <video> tags, you actually do not even need a browser extension. Firefox, by default, shows Save Video As... when you right-click the video:",
+            "score": 0
+          },
+          {
+            "text": "Disclosure: I built this one. StreamGrab (Chrome, Edge, Firefox) detects the video stream a page loads (HLS/m3u8, DASH or plain MP4) and saves it as one MP4 file with sound. It joins the segments inside the browser, so you don't need a helper app or ffmpeg. It also records live FLV streams. Limits, so you know before you install: it refuses YouTube and anything DRM-protected (Netflix and the like). The free version allows 5 saves a day, and there's a one-time Pro for unlimited. How to use it: open the page, start the video, click the toolbar icon, pick the stream and press save. streamgrab.exotools.dev",
+            "score": -1
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [
+          {
+            "title": "Launch HN: Kino AI (YC S23) – AI media manager and video editor",
+            "points": 112,
+            "url": "https://news.ycombinator.com/item?id=50368804"
+          }
+        ],
+        "fetchedAt": "2026-12-01T06:55:14.909Z"
+      }
+    },
+    {
+      "id": "880d91faf4",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/90411/seeking-insights-on-pyflink-vs-java-api-for-apache-flink",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Seeking Insights on PyFlink vs Java API for Apache Flink",
+      "url": "https://softwarerecs.stackexchange.com/questions/90411/seeking-insights-on-pyflink-vs-java-api-for-apache-flink",
+      "summary": "I'm currently exploring different options for stream processing and am particularly interested in Apache Flink. I've noticed that Flink supports both PyFlink (Python API) and the Java API, and I'm trying to decide which to use for my upcoming projects. Could anyone who has used these APIs share their experiences? I'm particularly interested in: Performance: How do PyFlink and Java API compare in terms of speed and resource management? API Availability: Is there a significant difference in what both APIs provide?",
+      "deepenKey": "90411",
+      "signal": {
+        "score": 0,
+        "views": 1229,
+        "answers": 1,
+        "unanswered": true
+      },
+      "publishedAt": "2024-04-30T07:42:48.000Z",
+      "ref": "I2",
+      "screen": {
+        "keep": true,
+        "score": 10,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 7,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I'm currently exploring different options for stream processing and am particularly interested in Apache Flink. I've noticed that Flink supports both PyFlink (Python API) and the Java API, and I'm trying to decide which to use for my upcoming projects. Could anyone who has used these APIs share their experiences? I'm particularly interested in: Performance: How do PyFlink and Java API compare in terms of speed and resource management? API Availability: Is there a significant difference in what both APIs provide? Ecosystem Integration: How well does each API integrate with other data tools and systems? Are there any limitations? Use Case Suitability: Are there specific use cases where one API clearly outshines the other? Community and Support: Which API has better community support and resources for troubleshooting? Any detailed comparisons, pros, cons, or even specific anecdotes from your projects would be greatly appreciated. Your insights will help me make a more informed decision.",
+        "comments": [
+          {
+            "text": "For the past month, I have been attempting to use Pyflink in hopes of creating an ETL application with Flink. What an absolute nightmare it has been. For starters, Pyflink is simply a wrapper for the Flink Java API, and wow is it limited. You are unable to extend classes through Pyflink, as the implementation is written in Java, and you would need to create a custom jar file in order to implement a custom extended function (such as a FileSource/FileSink). The community support for Pyflink is pretty much non existent. I have seen several posts on stackoverflow from years ago with no responses. So, if you are planning on creating an application where you can COMPLETELY use Java, go with the Java API, as I am sure it would be much easier to work with and the community support is abundant.",
+            "score": 0
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [],
+        "fetchedAt": "2026-12-01T06:55:14.539Z"
+      }
+    },
+    {
+      "id": "4fbbb35a18",
+      "normUrl": "https://news.ycombinator.com/item?id=50709117",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What's your favorite sci-fi book about life after the singularity?",
+      "url": "https://news.ycombinator.com/item?id=50709117",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50709117",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-01T00:41:28Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "4a0afb8156",
+      "normUrl": "https://news.ycombinator.com/item?id=50708743",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Advice buying local AI machine",
+      "url": "https://news.ycombinator.com/item?id=50708743",
+      "externalUrl": null,
+      "summary": "Does anybody know of a community I can join and learn about local AI hardware? I'm considering spending 10 - 15k on a box that can run local models. I'd like to know what you can get in that price range. Before I get to deep, I'd also love to see video of how fast this hardware actually runs. What does a conversation with an AI on this hardware look like? Is it real-time, or minuets, or hours between responses? I'm having difficulty finding this on YouTube. Who should I follow? Long boring story about why I'm considering spending this money.",
+      "deepenKey": "50708743",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 8
+      },
+      "publishedAt": "2026-12-01T00:09:02Z",
+      "ref": "I4",
+      "screen": {
+        "keep": true,
+        "score": -3,
+        "hits": [
+          "要做硬件"
+        ],
+        "detail": {
+          "signal": -8,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "8bf9674aa5",
+      "normUrl": "https://news.ycombinator.com/item?id=50707370",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What cool smart home integrations do you have?",
+      "url": "https://news.ycombinator.com/item?id=50707370",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50707370",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 4
+      },
+      "publishedAt": "2026-11-30T22:19:07Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "3bbc2efb28",
+      "normUrl": "https://news.ycombinator.com/item?id=50706920",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Update: Google Antigravity ACP \"custom-agent\" reverts 4x price increase",
+      "url": "https://news.ycombinator.com/item?id=50706920",
+      "externalUrl": null,
+      "summary": "https://github.com/google-antigravity/antigravity-cli/issues/1890#issuecomment-7270213103 Thank you for the detailed reports and measurements on custom agent quota usage. As context, we initially made this change to combat abuse and the analytics suggested this would not have a meaningful impact to what our users could get done, but analytics don't replace user feedback. We have reverted this change, no update required on your end. We will look into additional ways to curtail abuse, and continue to invite feedback.",
+      "deepenKey": "50706920",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 1
+      },
+      "publishedAt": "2026-11-30T21:45:55Z",
+      "ref": "I6",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9bcd8355a3",
+      "normUrl": "https://news.ycombinator.com/item?id=50706346",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Feelings on doing Advent of Code for the last time",
+      "url": "https://news.ycombinator.com/item?id=50706346",
+      "externalUrl": null,
+      "summary": "I started programming when I was 16. As a kid who was always fascinated by technology, software was the most accessible form of engineering available. I owe a lot of how my life has shaped up to being good at this skill. Software has traditionally been hard and rapidly changing, which made it an economically lucrative skill to have. It is quite apparent now that AI is commoditising this skill. A good comparison is tailoring in the early 20th century, which shifted from a high-skilled craft to a mass-produced, low-margin commodity due to rapid industrialisation.",
+      "deepenKey": "50706346",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-11-30T21:06:22Z",
+      "ref": "I7",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d11f420f89",
+      "normUrl": "https://news.ycombinator.com/item?id=50704008",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "When do you find it sane to delegate to AI?",
+      "url": "https://news.ycombinator.com/item?id=50704008",
+      "externalUrl": null,
+      "summary": "what task do you feel delegating that is something you do not care about going through the hardship of achieving yourself ?",
+      "deepenKey": "50704008",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 10
+      },
+      "publishedAt": "2026-11-30T18:44:19Z",
+      "ref": "I8",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "75b3ed2793",
+      "normUrl": "https://news.ycombinator.com/item?id=50702010",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What would make ads on a web site more tolerable?",
+      "url": "https://news.ycombinator.com/item?id=50702010",
+      "externalUrl": null,
+      "summary": "I want to know what it would take for people to want to click on an ad, where they don't mind seeing ads, and what kinds of ads should be on a site.",
+      "deepenKey": "50702010",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 14
+      },
+      "publishedAt": "2026-11-30T16:33:48Z",
+      "ref": "I9",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "cd2ff58919",
+      "normUrl": "https://news.ycombinator.com/item?id=50701266",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How Are You Doing?",
+      "url": "https://news.ycombinator.com/item?id=50701266",
+      "externalUrl": null,
+      "summary": "We're in the thick of a massive technological revolution that affects everyone who uses a computer. It's pretty intense stuff. So, in light of that, and without making things political, how are you holding up? Do you feel safe where you're at, or is your career in jeopardy? What do you hope for or fear about these upcoming changes and uncertainties?",
+      "deepenKey": "50701266",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 5
+      },
+      "publishedAt": "2026-11-30T15:42:24Z",
+      "ref": "I10",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "29d7f9f308",
+      "normUrl": "https://news.ycombinator.com/item?id=50700060",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Where to find verifiable info about latest in AI and cryptography",
+      "url": "https://news.ycombinator.com/item?id=50700060",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50700060",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-30T14:08:14Z",
+      "ref": "I11",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "fd16070fc8",
+      "normUrl": "https://news.ycombinator.com/item?id=50699520",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "TLS certificate for pkgs.k8s.io expires in 9 hours",
+      "url": "https://news.ycombinator.com/item?id=50699520",
+      "externalUrl": null,
+      "summary": "The TLS certificate for pkgs.k8s.io expires in 9 hours. Can anyone reach the domain admin?",
+      "deepenKey": "50699520",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 2
+      },
+      "publishedAt": "2026-11-30T13:27:23Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "5f23639d7d",
+      "normUrl": "https://news.ycombinator.com/item?id=50699399",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How can you prepare for the coming security apocalypse?",
+      "url": "https://news.ycombinator.com/item?id=50699399",
+      "externalUrl": null,
+      "summary": "It's pretty clear that data breaches and systems getting hacked are only going to get Wilder as more time passes. How can you prepare yourself and protect your data and payment info from hacks and data breaches?",
+      "deepenKey": "50699399",
+      "via": null,
+      "signal": {
+        "points": 12,
+        "comments": 20
+      },
+      "publishedAt": "2026-11-30T13:16:25Z",
+      "ref": "I13",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "It's pretty clear that data breaches and systems getting hacked are only going to get Wilder as more time passes. How can you prepare yourself and protect your data and payment info from hacks and data breaches?",
+        "comments": [
+          {
+            "text": "You can use a series of tubes...with two locks"
+          },
+          {
+            "text": "You already couldn't, you can't even further today. Use throwaway email addresses and prepaid credit cards. It'd be nice to have a neobank with the ability to create credit cards the way we can create email aliases."
+          },
+          {
+            "text": "With caution - This may be real, or it may be complete hype, or something in between. Likely something in between: some proof or technique to shorten the time, but not \"trivial breakage\". It may move up the date to transition to PQC or other algorithms not vulnerable to the new attack. Given that the people claiming this have a track record of making big claims (AGI is forever just on the horizon), I think the best path is caution: it isn't the end of the world, but it may mean there needs to be serious changes."
+          },
+          {
+            "text": "Stop shopping online, use only cash in offline shops."
+          },
+          {
+            "text": "Assuming a certain level of wealth that all other ideas of resilience also presuppose, you can purchase unlimited contractual usage of non-public Claude models for boosting your cybersecurity. You must not communicate any analogy to a protection racket, of course, that's the kind of faux pas that gets you drummed out of whatever org is paying for the resilience. If you aren't of the means to afford the modern standard of resilience, don't worry about the implications for your status, 95% of the human race has never been able to afford to meet standards of resilience. Just lie and deflect and you'll be indistinguishable from your peers."
+          },
+          {
+            "text": "Action items I want to take: Move funds from Checking to Saving when not in use. Have a second bank account for alternative RX/TX. Don't let a bank account balance exceed FDIC. Have a router from a manufacture that quickly patches issues. Would love some more input."
+          },
+          {
+            "text": "I would like to delete a lot of accounts I have to reduce exposure. The problem is a lot of sites make it difficult or impossible to actually delete an account. Even if it’s allowed, I have no way of knowing if my data was deleted, or if my account was simply marked deleted, with the data retained. Sony, for example, has been hacked several times before AI was around to help. I have 2 accounts. I tried to delete one. There was no option online, it said to call them. I called, waited on hold for 45 minutes, then they hung up on me when I said I wanted to delete my account. In another case, I ordered some tea from an online store back in 2005, once. It’s been over 20 years. When I look at their FAQ to delete my account, it says they don’t delete accounts, because it’s tied to their order records. Why they need 20 years of order records, I don’t know."
+          },
+          {
+            "text": "> It's pretty clear that data breaches and systems getting hacked are only going to get Wilder as more time passes. Is it though? A lot of tech debt is getting cleaned up rapidly, and going forward the same models that can find zero-days will be used to review code before it goes live. I know that's the optimistic view, but I don't think it's a foregone conclusion that it's \"only going to get wilder\"."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: How can you prepare for the coming security apocalypse?",
+            "points": 12,
+            "url": "https://news.ycombinator.com/item?id=50699399"
+          }
+        ],
+        "fetchedAt": "2026-12-01T06:55:15.775Z"
+      }
+    },
+    {
+      "id": "2dbd708d31",
+      "normUrl": "https://news.ycombinator.com/item?id=50697631",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Apple suspended my dev account 69 days ago and no human will respond",
+      "url": "https://news.ycombinator.com/item?id=50697631",
+      "externalUrl": null,
+      "summary": "I'm an independent iOS developer. On September 22, 2026, 44 minutes after an update of my app finished processing, Apple suspended my Apple Developer Program membership. The email said my business \"might involve dealing with or transacting with digital assets\" because I'm \"located in the Russian Federation or the Republic of Belarus\". Both points are wrong: - My app shows public exchange rates (including USDT) for exchange points in Argentina. It does not hold, trade, exchange or advise on any digital assets. - I'm an Argentine citizen with residence in Argentina.",
+      "deepenKey": "50697631",
+      "via": null,
+      "signal": {
+        "points": 684,
+        "comments": 222
+      },
+      "publishedAt": "2026-11-30T09:28:41Z",
+      "ref": "I14",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "自推",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "db49112ab6",
+      "normUrl": "https://news.ycombinator.com/item?id=50695969",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What would you do at your company if RSA rumor comes out true?",
+      "url": "https://news.ycombinator.com/item?id=50695969",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50695969",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 2
+      },
+      "publishedAt": "2026-11-30T05:12:15Z",
+      "ref": "I15",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "c13346ae71",
+      "normUrl": "https://news.ycombinator.com/item?id=50695664",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What software and hardware are you sing for self hosted LLM rigs?",
+      "url": "https://news.ycombinator.com/item?id=50695664",
+      "externalUrl": null,
+      "summary": "Want to buy some used server hardware and do MOE for myself at home.",
+      "deepenKey": "50695664",
+      "via": null,
+      "signal": {
+        "points": 35,
+        "comments": 14
+      },
+      "publishedAt": "2026-11-30T04:12:57Z",
+      "ref": "I16",
+      "screen": {
+        "keep": true,
+        "score": -2,
+        "hits": [
+          "要做硬件"
+        ],
+        "detail": {
+          "signal": -8,
+          "engagement": 8,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "a0bc2f40d2",
+      "normUrl": "https://news.ycombinator.com/item?id=50695640",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What does the future of AI look like?",
+      "url": "https://news.ycombinator.com/item?id=50695640",
+      "externalUrl": null,
+      "summary": "tl;dr Will AI destroy the job market, destroy humanity, or destroy the economy (The bubble pops). With all the \"doom hype\" and constant looming threat that LLMs appear to pose, I'm wondering what you guys think? I consider myself pretty well versed in programming and AI (though not nearly as well as some of you guys) and I don't know what to think. On the one side every week it seems a new CVE appears, the rate has nearly triples withing the last several months. If companies could achieve RSI I think AI's might get too smart.",
+      "deepenKey": "50695640",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 2
+      },
+      "publishedAt": "2026-11-30T04:08:09Z",
+      "ref": "I17",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "76c2dfa8e6",
+      "normUrl": "https://news.ycombinator.com/item?id=50695592",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Is AI making you gain weight?",
+      "url": "https://news.ycombinator.com/item?id=50695592",
+      "externalUrl": null,
+      "summary": "I've put on about 35 lbs since the beginning of the year. I oscillate a bit anyway so can't definitively say it's a result of AI, but. 1: ever since it's been able to code and do math better than I ever could, I feel less ambition to work on improving or even maintaining my own abilities, and that seems to have carried over into the physical aspect too. And 2: formerly a workout would be my break to think about something deeply or to just take a break so I could look at the problem with fresh eyes later.",
+      "deepenKey": "50695592",
+      "via": null,
+      "signal": {
+        "points": 6,
+        "comments": 5
+      },
+      "publishedAt": "2026-11-30T03:59:57Z",
+      "ref": "I18",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "ef4d11afd8",
+      "normUrl": "https://news.ycombinator.com/item?id=50695529",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "I can't come to a conclusion about AI. What should I do?",
+      "url": "https://news.ycombinator.com/item?id=50695529",
+      "externalUrl": null,
+      "summary": "I mostly dislike and criticize using generated AI in art and creative things, but programming is not always things like web front-end and game development. It can be mathematical and problem solvational. So recently Gen AI in many cases is doing a decent job and most people are using it. Still, I want to avoid using it, because I really love coding, but whenever I want to learn something new, thoughts like \"It's a waste of time\", \"it won't be useful\" and \"I'll fall behind\" stop me.",
+      "deepenKey": "50695529",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 2
+      },
+      "publishedAt": "2026-11-30T03:47:59Z",
+      "ref": "I19",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "40799056c5",
+      "normUrl": "https://news.ycombinator.com/item?id=50695351",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Founders who shut down a company, what did you do with the code?",
+      "url": "https://news.ycombinator.com/item?id=50695351",
+      "externalUrl": null,
+      "summary": "Deleted it, left it in a private repo, sold it, licenced it, open-sourced it, handed it to investors? Curious what people actually do, and whether anyone regretted it.",
+      "deepenKey": "50695351",
+      "via": null,
+      "signal": {
+        "points": 8,
+        "comments": 6
+      },
+      "publishedAt": "2026-11-30T03:16:59Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "6a942cfccd",
+      "normUrl": "https://news.ycombinator.com/item?id=50691784",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "DNS Made Easy: Reset Your Password and Generate New API Keys",
+      "url": "https://news.ycombinator.com/item?id=50691784",
+      "externalUrl": null,
+      "summary": "Received the following message today after the API has been refusing connections most of the weekend, it was unreachable a few hours ago, and [downforeveryoneorjustme](https://downforeveryoneorjustme.com/api.dnsmadeeasy.com) still reports it as down, though I'm now getting TLS negotiation instead of a refused connection from multiple locations. I have no record of a notification for maintenance recently. Has there been a compromise? --- Dear DNS Made Easy Customer, Following maintenance completed on November 28, 2026, all users are required to reset their account passwords.",
+      "deepenKey": "50691784",
+      "via": null,
+      "signal": {
+        "points": 8,
+        "comments": 3
+      },
+      "publishedAt": "2026-11-29T20:29:26Z",
+      "ref": "I21",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "53cc3eb20a",
+      "normUrl": "https://news.ycombinator.com/item?id=50687875",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Do Japanese entrepreneurs have a chance to succeed in US market?",
+      "url": "https://news.ycombinator.com/item?id=50687875",
+      "externalUrl": null,
+      "summary": "I'm a second-time entrepreneur in Japan. My first startup wasn't a huge success, but I managed to get bought by a public company. In my next startup, I want to build products for US market. There are almost no software product which truly succeeded globally from Japan. Most are copy-cats from somewhere else and dominates Japanese market only. That is enough for most founders and VCs because the economy is still large enough to go public. Now that I've got some capital from the exit, I don't like to just copy something which succeeded in the US. I want to build something original.",
+      "deepenKey": "50687875",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 2
+      },
+      "publishedAt": "2026-11-29T13:49:40Z",
+      "ref": "I22",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "ba02b48c3d",
+      "normUrl": "https://producthunt.com/products/trophy-1-0",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Trophy 2.0",
+      "url": "https://www.producthunt.com/products/trophy-1-0",
+      "summary": "AI lifecycle marketing agents for consumer apps",
+      "publishedAt": "2026-11-27T13:32:35.000Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "AI lifecycle marketing agents for consumer apps",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-01T06:55:15.820Z"
+      }
+    },
+    {
+      "id": "3759254c1c",
+      "normUrl": "https://producthunt.com/products/velocity-cms",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Velocity CMS",
+      "url": "https://www.producthunt.com/products/velocity-cms",
+      "summary": "Open source CMS for Astro with on-page editing and a CRM",
+      "publishedAt": "2026-11-29T17:22:35.000Z",
+      "ref": "I24",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Open source CMS for Astro with on-page editing and a CRM",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-01T06:55:35.811Z"
+      }
+    },
+    {
+      "id": "350fd3ac74",
+      "normUrl": "https://producthunt.com/products/stackpulse-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Stackpulse",
+      "url": "https://www.producthunt.com/products/stackpulse-2",
+      "summary": "Status of GitHub, AWS, Stripe and 9,700 more in one place",
+      "publishedAt": "2026-11-26T13:40:59.000Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Status of GitHub, AWS, Stripe and 9,700 more in one place",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-01T06:55:55.824Z"
+      }
+    },
+    {
+      "id": "645f8cb072",
+      "normUrl": "https://producthunt.com/products/parallel-4",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Parallel AI for Google Ads",
+      "url": "https://www.producthunt.com/products/parallel-4",
+      "summary": "Stop burning ad spend. Audit, build & run campaigns safely",
+      "publishedAt": "2026-11-30T02:55:07.000Z",
+      "ref": "I26",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Stop burning ad spend. Audit, build & run campaigns safely",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-01T06:56:16.181Z"
+      }
+    },
+    {
+      "id": "f4271bde1e",
+      "normUrl": "https://producthunt.com/products/deskfit",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "DeskFit",
+      "url": "https://www.producthunt.com/products/deskfit",
+      "summary": "Your AI movement alarm and accountability app",
+      "publishedAt": "2026-11-19T04:08:43.000Z",
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Your AI movement alarm and accountability app",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-01T06:56:35.893Z"
+      }
+    },
+    {
+      "id": "8dff3725ed",
+      "normUrl": "https://producthunt.com/products/episode-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Episode",
+      "url": "https://www.producthunt.com/products/episode-2",
+      "summary": "Import Claude or Figma pages and A/B test them live",
+      "publishedAt": "2026-11-23T15:55:39.000Z",
+      "ref": "I28",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Import Claude or Figma pages and A/B test them live",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-01T06:56:55.874Z"
+      }
+    },
+    {
+      "id": "685fc906d7",
+      "normUrl": "https://producthunt.com/products/nobody-knows-my-app-nykma",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Nobody Knows My App",
+      "url": "https://www.producthunt.com/products/nobody-knows-my-app-nykma",
+      "summary": "The shortest way from an app to its ad",
+      "publishedAt": "2026-11-22T21:56:06.000Z",
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The shortest way from an app to its ad",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Nobody knows how to cite 4chan mathematicians who solved an interesting problem",
+            "points": 714,
+            "url": "https://news.ycombinator.com/item?id=18292061"
+          },
+          {
+            "title": "Nobody knows how to build with AI yet",
+            "points": 526,
+            "url": "https://news.ycombinator.com/item?id=44616479"
+          },
+          {
+            "title": "Apple Insiders Say Nobody Knows What’s Going on with Bloomberg's Hack Story",
+            "points": 458,
+            "url": "https://news.ycombinator.com/item?id=18152792"
+          }
+        ],
+        "fetchedAt": "2026-12-01T06:57:16.136Z"
+      }
+    },
+    {
+      "id": "d696833952",
+      "normUrl": "https://producthunt.com/products/adctrl",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "AdCtrl",
+      "url": "https://www.producthunt.com/products/adctrl",
+      "summary": "The ad agency inside your AI.",
+      "publishedAt": "2026-11-26T21:49:54.000Z",
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The ad agency inside your AI.",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-01T06:57:35.896Z"
+      }
+    },
+    {
+      "id": "a9eff547c0",
+      "normUrl": "https://producthunt.com/products/heyarlo",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "HeyArlo",
+      "url": "https://www.producthunt.com/products/heyarlo",
+      "summary": "Your app can now sell, demo and support itself",
+      "publishedAt": "2026-11-28T08:54:52.000Z",
+      "ref": "I31",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Your app can now sell, demo and support itself",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-01T06:57:55.912Z"
+      }
+    },
+    {
+      "id": "4f92527be6",
+      "normUrl": "https://producthunt.com/products/nullfar",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "nullfar",
+      "url": "https://www.producthunt.com/products/nullfar",
+      "summary": "Browser video calls over encrypted WebRTC with 0 setup",
+      "publishedAt": "2026-11-29T19:52:08.000Z",
+      "ref": "I32",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Browser video calls over encrypted WebRTC with 0 setup",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-01T06:58:15.929Z"
+      }
+    },
+    {
+      "id": "459be5a00b",
+      "normUrl": "https://producthunt.com/products/august-cyber",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "August Cyber",
+      "url": "https://www.producthunt.com/products/august-cyber",
+      "summary": "Find and fix real security bugs in your software",
+      "publishedAt": "2026-11-29T20:28:16.000Z",
+      "ref": "I33",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Find and fix real security bugs in your software",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Tesla plans for 375,000 Cybertrucks per year",
+            "points": 40,
+            "url": "https://news.ycombinator.com/item?id=36243360"
+          }
+        ],
+        "fetchedAt": "2026-12-01T06:58:36.205Z"
+      }
+    },
+    {
+      "id": "1df500d34f",
+      "normUrl": "https://producthunt.com/products/aeosome",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "AEOsome",
+      "url": "https://www.producthunt.com/products/aeosome",
+      "summary": "Helps stores get their products recommended by AI",
+      "publishedAt": "2026-11-23T18:08:21.000Z",
+      "ref": "I34",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Helps stores get their products recommended by AI",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-01T06:58:55.961Z"
+      }
+    },
+    {
+      "id": "d1fb06e275",
+      "normUrl": "https://producthunt.com/products/fastn-ai",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "fastn",
+      "url": "https://www.producthunt.com/products/fastn-ai",
+      "summary": "AI agents build integrations your customers can customize",
+      "publishedAt": "2026-11-25T22:27:36.000Z",
+      "ref": "I35",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d1a086f03f",
+      "normUrl": "https://producthunt.com/products/kogvio",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Kogvio 2.0",
+      "url": "https://www.producthunt.com/products/kogvio",
+      "summary": "The System-Wide AI Vision Copilot",
+      "publishedAt": "2026-11-29T19:43:13.000Z",
+      "ref": "I36",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "3ad3a0f508",
+      "normUrl": "https://producthunt.com/products/sigship",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "SIGSHIP",
+      "url": "https://www.producthunt.com/products/sigship",
+      "summary": "The go/no-go check for AI-built apps",
+      "publishedAt": "2026-11-08T09:22:58.000Z",
+      "ref": "I37",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "ee1e057c58",
+      "normUrl": "https://producthunt.com/products/not24get",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "not24get.me",
+      "url": "https://www.producthunt.com/products/not24get",
+      "summary": "Now with stored page copies, dead-link checks and AI search",
+      "publishedAt": "2026-11-29T19:26:07.000Z",
+      "ref": "I38",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "406951a5ff",
+      "normUrl": "https://producthunt.com/products/cadyam",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "CadYam",
+      "url": "https://www.producthunt.com/products/cadyam",
+      "summary": "Design homes, fashion, videos, and more with your AI agent",
+      "publishedAt": "2026-11-23T19:35:55.000Z",
+      "ref": "I39",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "6a2d47f5fc",
+      "normUrl": "https://producthunt.com/products/adject",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Adject 3.0",
+      "url": "https://www.producthunt.com/products/adject",
+      "summary": "AI agent for product data, listings and visuals",
+      "publishedAt": "2026-11-29T15:47:37.000Z",
+      "ref": "I40",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9955f374a7",
+      "normUrl": "https://producthunt.com/products/fere-ai",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Fere AI 2.0",
+      "url": "https://www.producthunt.com/products/fere-ai",
+      "summary": "Pick an AI agent, fund it, and it trades for you 24/7",
+      "publishedAt": "2026-11-25T23:29:23.000Z",
+      "ref": "I41",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "39fb3f08c6",
+      "normUrl": "https://news.ycombinator.com/item?id=50709791",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Comentr – community+forum based discussions and deeply nested comments",
+      "url": "https://news.ycombinator.com/item?id=50709791",
+      "externalUrl": "https://www.comentr.com/",
+      "summary": "I’ve been working on Comentr, a community discussion site for a while now. I started the original project about 15 years ago, and I’ve spent the last few years rebuilding it. I grew up using BBSs and web forums, and I miss those days a bit.. also, I just kinda like making websites like this. A few things it supports: Communities + Forums, so different topics can have their own space within the same community. Each community can have its own rules and mods. Users can build collections to make custom feeds based on their preferred forums.",
+      "deepenKey": "50709791",
+      "via": null,
+      "signal": {
+        "points": 9,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-01T01:59:38Z",
+      "ref": "I42",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I’ve been working on Comentr, a community discussion site for a while now. I started the original project about 15 years ago, and I’ve spent the last few years rebuilding it. I grew up using BBSs and web forums, and I miss those days a bit.. also, I just kinda like making websites like this. A few things it supports: Communities + Forums, so different topics can have their own space within the same community. Each community can have its own rules and mods. Users can build collections to make custom feeds based on their preferred forums. Multiple identities under one account, without them being publicly linked. Anonymous posting is also available where communities allow it. Public moderation logs, so people can see moderation actions. There are threads, polls, and albums, with deeply nested comments and replies (not unlimited depth, but very deep). Example poll: https://www.comentr.com/comentr/01M745H75PK83X66P0Z0QF1N66 Example album: https://www.comentr.com/comentr/01M746HVW9RG72X2SWXZKC83R6 Since this is basically a new site pretty much all of the content you see on it now comes from an automated curator bot that crawls several hundred sources and submits automatically, but that's not the intended long term use-case (assuming people start using the site). I’d love for people to poke around, create or join a community, or try making a post. Let me know what feels confusing, what breaks, and what would make you want to come back. Feedback very much welcome, positive, negative, constructive, whatever..",
+        "comments": [
+          {
+            "text": "Good looking site! Reminds me of Reddit. These sites always have a chicken and an egg problem, very hard to get them off the ground."
+          },
+          {
+            "text": "I recently also built a hacker news clone(1) and I realised the hardest part was spam because as soon as I put it live there was a ton of spam that seeped through within an hour. Given AI has almost taken over - how do you see handling spam on comentr ! Congratulation on the launch. It looked polished on many parts. Have you tested it with 200-300 threaded comments ? I found going more than 4 levels deep almost destroys the commenting readability especially if wider than 800px Most of it was russian bots and a lot of them were automated scripts trying to post comments on the live instance. It took an hour to clean most of it and write rules. 1) https://news.hatamoto.dev"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Show HN: Comentr – community+forum based discussions and deeply nested comments",
+            "points": 10,
+            "url": "https://news.ycombinator.com/item?id=50709791"
+          }
+        ],
+        "fetchedAt": "2026-12-01T06:58:56.576Z"
+      }
+    }
+  ],
+  "deepenedAt": "2026-12-01T06:58:56.577Z"
+}

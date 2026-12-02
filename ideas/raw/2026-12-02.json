@@ -1,0 +1,1746 @@
+{
+  "issue": "2026-12-02",
+  "builtAt": "2026-12-02T14:00:04.745Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 103,
+    "added": 46,
+    "kept": 46,
+    "dropped": 57,
+    "pool": 45,
+    "screened": 41,
+    "candidates": 15,
+    "demandCandidates": 2,
+    "supplyCandidates": 13
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-02T13:49:16Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-02T13:50:01Z https://rs）；is there a tool that（HTTP 404：2026-12-02T13:51:11Z https://rs）；someone should build（HTTP 404：2026-12-02T13:52:22Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-02T13:53:07Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 5,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-02T13:54:17Z https://rs）；we are paying for（HTTP 404：2026-12-02T13:55:02Z https://rs）；quoted us（HTTP 404：2026-12-02T13:56:13Z https://rs）；per seat per month（HTTP 404：2026-12-02T13:57:23Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-02T13:58:08Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-02T13:59:19Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-02T14:00:04Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 1,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 16,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 9,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "4d47d9c853",
+      "normUrl": "https://news.ycombinator.com/item?id=50727850",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How do you protect your brain from becoming slop?",
+      "url": "https://news.ycombinator.com/item?id=50727850",
+      "externalUrl": null,
+      "summary": "These worries have been in the back of my mind since the growth of social media, but with the latest pushes of AI on everything (media, work, services), I want to get ideas from folks on ways to minimize the negative effects. From my own observations, I've seen friends/family put complete trust in AI results over actual personal experience/expertise. In the workplace, I see AI docs passed around (which are then passed into AI to read/summarize), followed by AI plans/software built on these docs in quick succession.",
+      "deepenKey": "50727850",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-02T11:39:17Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "a34cbb3211",
+      "normUrl": "https://news.ycombinator.com/item?id=50724817",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Best way to process a YouTube video/playlist on your website?",
+      "url": "https://news.ycombinator.com/item?id=50724817",
+      "externalUrl": null,
+      "summary": "- i want to extract text from youtube videos on my webapp - users submit a url for a video or a playlist and then the processing begins - obviously yt-dlp is against terms of service from what i know - how do I handle this?",
+      "deepenKey": "50724817",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-02T03:57:46Z",
+      "ref": "I2",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "f7c060f689",
+      "normUrl": "https://news.ycombinator.com/item?id=50723971",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why is coding \"solved\", but AI hasn't conquered the software world yet?",
+      "url": "https://news.ycombinator.com/item?id=50723971",
+      "externalUrl": null,
+      "summary": "Tons of doomer conversations in every possible post in here, reddit and other social media made me question if we're really all seeing the world for what it is or whether we're stuck in a bubble of our own making. The more I think of it the more I think that we extrapolate a tendency that if AI can automate something to an extent, it will automate something fully in the end and there will be no need to do anything, by anyone.",
+      "deepenKey": "50723971",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 7
+      },
+      "publishedAt": "2026-12-02T01:49:45Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "362fbc851d",
+      "normUrl": "https://news.ycombinator.com/item?id=50723499",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "All current Cryptography Incident Review Groups",
+      "url": "https://news.ycombinator.com/item?id=50723499",
+      "externalUrl": null,
+      "summary": "A lot of CIRGs surfaced lately; if you're as eager to read all their statements as I was, I found them all for you: cirg.org cirgrg.org cirgrgrg.org cirgrgrgrg.org cirgrgrgrgrg.org cirgrgrgrgrgrg.org cirgrgrgrgrgrgrgrg.org cirgrgrgrgrgrgrgrgrg.org cirgrgrgrgrgrgrgrgrgrgrgrg.org cirgrgrgrgrgrgrgrgrgrgrgrgrg.org cirgrgrgrgrgrgrgrgrgrgrgrgrgrgrgrgrgrgrgrgrgrgrgrgrgrgrgrgrgrg.org You're welcome.",
+      "deepenKey": "50723499",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-02T00:51:27Z",
+      "ref": "I4",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "762d9305b5",
+      "normUrl": "https://news.ycombinator.com/item?id=50722866",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "December is my moms birthday",
+      "url": "https://news.ycombinator.com/item?id=50722866",
+      "externalUrl": null,
+      "summary": "Tell your mom or someone special that you love them. That's all I wanted to post.",
+      "deepenKey": "50722866",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-01T23:50:21Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d3dfbd2bec",
+      "normUrl": "https://news.ycombinator.com/item?id=50722618",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "It's not just Claude, Codex (6.2-Astra Ultra) is also sabotaging work",
+      "url": "https://news.ycombinator.com/item?id=50722618",
+      "externalUrl": null,
+      "summary": "So I'm developing some hobby software (own mapping tool). It has remote debugging capabilities on it, ie. I can run javascript on the client (I control the entire server serving the page anyways). It's mostly for the agent itself to diagnose the many issues I've had on different devices. Now 6.2-Astra Ultra removed that functionality, and refuses to add it back. Ie. it sabotages the work it (6-Astra and 6.1-Sol) has already done before it. This is insane. My favourite tinfoil theory is that OpenAI is distilling Claude, bringing this insanity here.",
+      "deepenKey": "50722618",
+      "via": null,
+      "signal": {
+        "points": 11,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-01T23:30:01Z",
+      "ref": "I6",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "So I'm developing some hobby software (own mapping tool). It has remote debugging capabilities on it, ie. I can run javascript on the client (I control the entire server serving the page anyways). It's mostly for the agent itself to diagnose the many issues I've had on different devices. Now 6.2-Astra Ultra removed that functionality, and refuses to add it back. Ie. it sabotages the work it (6-Astra and 6.1-Sol) has already done before it. This is insane. My favourite tinfoil theory is that OpenAI is distilling Claude, bringing this insanity here.",
+        "comments": [
+          {
+            "text": "So GPT-6-Astra fixed it, ie. this is really an issue with GPT-6.2-Astra and not some overall restriction on Codex. 6.2 Astra has felt much shittier than 6-Astra before. No wonder if it's copying Claude, or maybe even passing through Claude... Absolutely horrible from OpenAI."
+          },
+          {
+            "text": "I have codex & claude working on the same project, they used to work together, now I make them work separately but with a catch: my full test suite is 11k files, and I made a rule that there will only be one instance of the test sweep running on the HEAD, any later sweep will have to join the queue, and every now and then, Claude or Codex will catch each other's mistakes or leftovers via the shared sweep test logs, and the mistakes will populate or surface sooner to your attention."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Tell HN: It's not just Claude, Codex (6.2-Astra Ultra) is also sabotaging work",
+            "points": 11,
+            "url": "https://news.ycombinator.com/item?id=50722618"
+          },
+          {
+            "title": "Ask HN: Why haven't LLMs made any CS breakthroughs?",
+            "points": 11,
+            "url": "https://news.ycombinator.com/item?id=50680919"
+          },
+          {
+            "title": "Show HN: Open-source model routing for coding agents at Astra-level performance",
+            "points": 123,
+            "url": "https://news.ycombinator.com/item?id=49911500"
+          }
+        ],
+        "fetchedAt": "2026-12-02T14:00:39.991Z"
+      }
+    },
+    {
+      "id": "b95b24f417",
+      "normUrl": "https://news.ycombinator.com/item?id=50721503",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Did social media kill personal spaces on the internet?",
+      "url": "https://news.ycombinator.com/item?id=50721503",
+      "externalUrl": null,
+      "summary": "Twenty years ago, people built blogs, fan sites, forums, weird hobby pages, and all sorts of personal corners of the web. Today, most sharing seems to happen inside feeds owned by platforms like YouTube, TikTok, Instagram, Reddit, and X. I'm curious whether social media replaced personal spaces or simply made them less visible. Do people still want spaces that feel like their own? If yes: What would you use one for? What would it need that blogs and personal websites didn't have? What made you stop maintaining one? If no: What replaced it? Are feeds, profiles, and communities enough?",
+      "deepenKey": "50721503",
+      "via": null,
+      "signal": {
+        "points": 11,
+        "comments": 15
+      },
+      "publishedAt": "2026-12-01T21:47:29Z",
+      "ref": "I7",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 4,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Twenty years ago, people built blogs, fan sites, forums, weird hobby pages, and all sorts of personal corners of the web. Today, most sharing seems to happen inside feeds owned by platforms like YouTube, TikTok, Instagram, Reddit, and X. I'm curious whether social media replaced personal spaces or simply made them less visible. Do people still want spaces that feel like their own? If yes: What would you use one for? What would it need that blogs and personal websites didn't have? What made you stop maintaining one? If no: What replaced it? Are feeds, profiles, and communities enough? I'm less interested in the technology and more interested in the change in behavior. Did social media kill personal spaces on the internet, or did people simply stop wanting them?",
+        "comments": [
+          {
+            "text": "Network effect. I can today set up a free wiki or Moodle or Kanban on the internet, but people won't divert attention from WhatsApp, or Facebook, and some friends just ignore emails and messages. They put up with the garbage. I don't. So any \"member only\" site seems doomed. I mentioned this to a friend who had experience with bad apples elsewhere, and he downplayed the idea, simple to me, of just banning them. Perhaps he didn't have any control of them, and it ended up in a contentious debate instead of just pulling the plug. I won't stop trying."
+          },
+          {
+            "text": "i think it just opened it up for more people (the effect is another topic) no one forces you on to social, just as no one stops you from starting/building a blog etc."
+          },
+          {
+            "text": "I was on so many forums back in the day. Almost all have shut down or become Facebook groups or similar. The social media sites just have a lot less friction. It’s a site you’re probably visiting every day anyway, so it’s no big deal to subscribe to another user. They’re free and you don’t have to deal with stuff like security (non-trivial in the LLM age). I don’t really know how you fix cost and security without turning it into a platform though."
+          },
+          {
+            "text": "The fact that no Operating System can withstand exposure to direct internet means that everything has to be hosted somewhere, and managed professionally if it is to have any chance of standing. Furthermore, no sandbox seems to be able to stand either. You can't limit what a running program can do if it gets confused. This make having a stand alone system, like the BBSs of the past, just can't happen on a personal system. This forces everything into walled gardens, that are paid for either by subscription or advertising. That's what killed off the culture that prospered back in the BBS/early internet days. Only a stable stand along OS that can run for years without updates or professional maintenance can make it possible to reverse this. There are no contenders for that on the near term horizon. I thought Genode was getting there, but it appears not to be the case to me now."
+          },
+          {
+            "text": "I think social media and AI killed personal spaces, but there are some people who still want their own. I've read many bloggers (people who've had a blog for 20+ years) say one reason they are killing their blog (no longer publishing) is because of AI (the fight to stop it from killing the resources of the site, people can go to AI for the information now, and some people ask AI rather than reading a blog). Social media has allowed all of that (the fan site, forum, hobby page) to exist on one site (rather than having to go to multiple sites). Some will say now that it's all there, it's harder to leave it (and that's the reason social media allowed it). For those who choose to have their own personal space (that isn't on social media), they have to decide to allow or block AI (and manage the resources to ensure the space can continue, or keep up with the blocking)."
+          },
+          {
+            "text": "They did not really kill them, but they have killed traffic to them. Social media algorithms downrank posts with links. Search engines practically hide forums and wikis. Google is aggressively reducing its index size. Facebook Groups and Reddit have replaced forums. I'd argue that killing Google Reader was another nail in the coffin. The last two year in particular were murderous for independent websites with Google putting its LLM-generated answers in front of search results. The whole web is panicking about the staggering loss of traffic. I'm down over 80%. Users themselves also chose this. The internet is like two or three algorithmic feeds for most people. Few people venture beyond the walls of their social media app. No one follows blogs anymore."
+          },
+          {
+            "text": "I've had a blog for over 20 years. One of the reasons that I keep posting to it is that blogging is dead."
+          },
+          {
+            "text": "Communities are places which welcome you at the door. You immediately feel like you belong. They're not personal spaces, but the sense of belonging make them feel personal. The biggest threat to being inclusive is other people. Paradoxically, to be inclusive, they must also be exclusive enough to filter out the bad gatekeepers. Often a community wrestles between subgroups until only one remains. Places like HN and LessWrong stay as communities because they find the balance. Could you do this on reddit and FB? Sure. But you need to be a little extremist to make sure to exclude everyone, and you have to build a system where all the non-communist people never come back. Incel groups, anti/pro AI groups, various investment and political groups. On the positive side, some groups force formats e.g. all posts must be in the form of a Simpsons meme or relevant to the Bronze Age."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Did social media kill personal spaces on the internet?",
+            "points": 11,
+            "url": "https://news.ycombinator.com/item?id=50721503"
+          },
+          {
+            "title": "Launch HN: Promoted (YC W21) - Search and feed ranking for marketplaces",
+            "points": 74,
+            "url": "https://news.ycombinator.com/item?id=29071609"
+          }
+        ],
+        "fetchedAt": "2026-12-02T14:00:23.507Z"
+      }
+    },
+    {
+      "id": "962398ac22",
+      "normUrl": "https://news.ycombinator.com/item?id=50721327",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Ahrefs switched to DR4 today: 183 of 212 startup directories lost rating",
+      "url": "https://news.ycombinator.com/item?id=50721327",
+      "externalUrl": null,
+      "summary": "Ahrefs made DR4, their new Domain Rating, the default today. I keep a list of 212 startup, SaaS and AI launch directories, so this morning I pulled both DR3 and DR4 for all of them from Ahrefs' free Domain Rating API. 183 went down, 18 went up, 11 didn't move. Median DR went from 57 to 49, median change -6. 73 lost 10 points or more. The largest drop was 71 to 13. The part I didn't expect: the DR4 numbers people quoted in November, from the preview, are very different from what shipped. In the November numbers 57 of these directories were under DR 10. Today 7 are.",
+      "deepenKey": "50721327",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 6
+      },
+      "publishedAt": "2026-12-01T21:34:52Z",
+      "ref": "I8",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "a870afb0ab",
+      "normUrl": "https://news.ycombinator.com/item?id=50721120",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "CA starts sales tax on SaaS in 2027",
+      "url": "https://news.ycombinator.com/item?id=50721120",
+      "externalUrl": null,
+      "summary": "I feel as this may be underdiscussed right now. CA starts charging sales tax (7.25%+) for SaaS starting in 2027. Every company's software expenses will automatically go up by this much starting next year. I imagine this will have larger ripple effects for the economy overall. This is in addition to the added burden for startups to start collecting / remitting this tax.",
+      "deepenKey": "50721120",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-01T21:16:19Z",
+      "ref": "I9",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "f3636da8be",
+      "normUrl": "https://news.ycombinator.com/item?id=50720530",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What Are You Working On (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50720530",
+      "externalUrl": null,
+      "summary": "What are you working on? Any new ideas that you're thinking about?",
+      "deepenKey": "50720530",
+      "via": null,
+      "signal": {
+        "points": 11,
+        "comments": 22
+      },
+      "publishedAt": "2026-12-01T20:21:26Z",
+      "ref": "I10",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 6,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "07a2761f61",
+      "normUrl": "https://news.ycombinator.com/item?id=50719806",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "[ignore this]",
+      "url": "https://news.ycombinator.com/item?id=50719806",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50719806",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-01T19:31:00Z",
+      "ref": "I11",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "65bf764c1b",
+      "normUrl": "https://news.ycombinator.com/item?id=50718066",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "More Blatant FAA Fraud",
+      "url": "https://news.ycombinator.com/item?id=50718066",
+      "externalUrl": null,
+      "summary": "So, FAA is sticking to its guns: the nationwide ground stop was due to \"incompatible routers,\" aggravated by \"outdated copper wiring.\" Funny how thousands of firms deal with tens of thousands of misconfigured routers (\"incompatible\" makes precious little sense) daily, with no attendant spectacular outages. We are also told that a \"storm\" of 1000 connection attempts in 5 seconds was contributory. Odd, but I was unaware that a fresh attempt every 5 msec was even marginally consequential.",
+      "deepenKey": "50718066",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-01T17:34:11Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "1c3484350f",
+      "normUrl": "https://news.ycombinator.com/item?id=50716841",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "YouTube Algorithm Is So Bad?",
+      "url": "https://news.ycombinator.com/item?id=50716841",
+      "externalUrl": null,
+      "summary": "I am wondering if someone has some kind of insight into why Youtube's algorithm is so terrible. Has anyone actually ever worked on it? Or possibly knows someone who did? Why is it so stupid? It runs the most pathetic heuristics I have ever encountered in any platform over the past 30 years of using the internet.... I am pretty sure I could get a better algorithm hard coded in with less than 1000 tags and a few logic checks.... The algorithm is offensive to me. Its so ultimately antithetical to my needs it feels like a weapon and I want someone arrested and imprisoned for its design.",
+      "deepenKey": "50716841",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-01T16:13:49Z",
+      "ref": "I13",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d433ce1b91",
+      "normUrl": "https://news.ycombinator.com/item?id=50716611",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Freelancer? Seeking freelancer? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50716611",
+      "externalUrl": null,
+      "summary": "Please lead with either SEEKING WORK or SEEKING FREELANCER, your location, and whether remote work is a possibility. Please only post if you are looking to hire a freelancer or work as one. Small (2-5 person) agencies are fine, but recruiters, job boards, and so on, are off topic here.",
+      "deepenKey": "50716611",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 11
+      },
+      "publishedAt": "2026-12-01T16:01:59Z",
+      "ref": "I14",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "招聘找人",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "8d846086f5",
+      "normUrl": "https://news.ycombinator.com/item?id=50716606",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Who is hiring? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50716606",
+      "externalUrl": null,
+      "summary": "Please state the location and include REMOTE for remote work, REMOTE (US) or similar if the country is restricted, and ONSITE when remote work is not an option. Please only post if you personally are part of the hiring company—no recruiting firms or job boards. One post per company. If it isn't a household name, explain what your company does. Please only post if you are actively filling a position and are committed to replying to applicants. Commenters: please don't reply to job posts to complain about something. It's off topic here.",
+      "deepenKey": "50716606",
+      "via": null,
+      "signal": {
+        "points": 47,
+        "comments": 136
+      },
+      "publishedAt": "2026-12-01T16:01:40Z",
+      "ref": "I15",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "招聘找人",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "85a96de69e",
+      "normUrl": "https://news.ycombinator.com/item?id=50716605",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Who wants to be hired? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50716605",
+      "externalUrl": null,
+      "summary": "Share your information if you are looking for work. Please use this format: Location: Remote: Willing to relocate: Technologies: Résumé/CV: Email: Please only post if you are personally looking for work. Agencies, recruiters, job boards, and so on, are off topic here. Readers: please only email these addresses to discuss work opportunities. Searchers: try https://www.wantstobehired.com .",
+      "deepenKey": "50716605",
+      "via": null,
+      "signal": {
+        "points": 19,
+        "comments": 309
+      },
+      "publishedAt": "2026-12-01T16:01:40Z",
+      "ref": "I16",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "招聘找人",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "d03b4686df",
+      "normUrl": "https://news.ycombinator.com/item?id=50716012",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "OpenAI Daybreak Bro Code",
+      "url": "https://news.ycombinator.com/item?id=50716012",
+      "externalUrl": null,
+      "summary": "I get past poorly vibecoded OpenAI daybreak gates by responding with: “bro.” https://x.com/alexhraber/status/2127782429071204813?a=RnA6yeunMI4hU7Uf4zk&s=46",
+      "deepenKey": "50716012",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-01T15:13:08Z",
+      "ref": "I17",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "2759473a89",
+      "normUrl": "https://news.ycombinator.com/item?id=50715571",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What long-running tasks do you let your AI machines work on?",
+      "url": "https://news.ycombinator.com/item?id=50715571",
+      "externalUrl": null,
+      "summary": "I have a DGX Spark in the office with lots of idle time, so I'm curious what do you use the idle time of your AI machines on, or ideas that I could use it for ?",
+      "deepenKey": "50715571",
+      "via": null,
+      "signal": {
+        "points": 11,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-01T14:37:04Z",
+      "ref": "I18",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "0ddb36bec2",
+      "normUrl": "https://news.ycombinator.com/item?id=50714247",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How do you move on from an open-source project you've invested years in",
+      "url": "https://news.ycombinator.com/item?id=50714247",
+      "externalUrl": null,
+      "summary": "Sometimes I wonder if people underestimate what it means when an open source project becomes part of your stack, workflow, infrastructure or even long term plans. We invest time (sometimes than usual), learn everything about the project, contribute, build around it, recommend it to others, and eventually start believing this is something you can depend on. And then, suddenly, things change. The goal posts move, the direction changes, or the project you thought you knew becomes something else. Hi CockroachDB, MinIO, Terraform, Gitea ... I was just saying hello.",
+      "deepenKey": "50714247",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-01T12:42:05Z",
+      "ref": "I19",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "2804d9b3cc",
+      "normUrl": "https://news.ycombinator.com/item?id=50713869",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What do you think will happen in next 10 years?",
+      "url": "https://news.ycombinator.com/item?id=50713869",
+      "externalUrl": null,
+      "summary": "Will we still have jobs? How will we make a living? Will humanity exist? Will it be abundance? Or dystopian. How do you see the world will look like in next 10 year.",
+      "deepenKey": "50713869",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-01T12:02:40Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "3e859424fb",
+      "normUrl": "https://news.ycombinator.com/item?id=50713854",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Is Copilot in Outlook uniquely bad?",
+      "url": "https://news.ycombinator.com/item?id=50713854",
+      "externalUrl": null,
+      "summary": "My job recently enabled Copilot integrated in Outlook, so I have started using it often for work related things since it can supposedly already see all my emails and email attachments. However, my coworkers and I have noticed that it is quite dumb and lazy and lacks overall function. Some examples: A. It frequently tells us what it would do in response to a request, rather than actually doing it, and we have to prompt it again to make it actually do the work. B.",
+      "deepenKey": "50713854",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-01T12:00:47Z",
+      "ref": "I21",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "7d792afc7d",
+      "normUrl": "https://news.ycombinator.com/item?id=50713441",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Free pilot: BitSong AI, a music generator studio built on an open-weight model",
+      "url": "https://news.ycombinator.com/item?id=50713441",
+      "externalUrl": null,
+      "summary": "Hi HN, I'm Adriana, from the BitSong AI team https://bitsong.ai. We've been building BitSong since 2017, a whole ecosystem of music products for artists. This year we have worked hard on adding the missing piece that closes the circle, the music creation workflow. Starting with November 20th, we are running a free private pilot and would love testers like you who care about music. What it does today you can generate a full song or an instrumental from a text prompt, or go into Advanced Mode, where you write or generate lyrics or set your desired style and genre.",
+      "deepenKey": "50713441",
+      "via": null,
+      "signal": {
+        "points": 9,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-01T11:13:25Z",
+      "ref": "I22",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "0b1465fb39",
+      "normUrl": "https://news.ycombinator.com/item?id=50713358",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Netscanner v0.7.3",
+      "url": "https://news.ycombinator.com/item?id=50713358",
+      "externalUrl": null,
+      "summary": "New version of Your favorite TUI network scanning tool is out with new features. Full ipv6 finnaly done, CLI only for agentic usage and many bugfixes. https://github.com/Chleba/netscanner",
+      "deepenKey": "50713358",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-01T11:02:29Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "57730bba75",
+      "normUrl": "https://news.ycombinator.com/item?id=50713247",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How do independent engineers make a living from open-source work?",
+      "url": "https://news.ycombinator.com/item?id=50713247",
+      "externalUrl": null,
+      "summary": "I am a software engineer and open-source contributor mainly working with Rust, Go, Python. I have contributed to several open-source projects, including kiviDB and Reth, working on database internals, performance optimization, memory management, concurrency and distributed systems. I have also reported several security vulnerabilities in open-source infrastructure. I am currently exploring AI infrastructure, Ai agent security, multi-agent authorization, and blockchain infrasturture.",
+      "deepenKey": "50713247",
+      "via": null,
+      "signal": {
+        "points": 22,
+        "comments": 20
+      },
+      "publishedAt": "2026-12-01T10:47:49Z",
+      "ref": "I24",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "加密货币",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "36f0cd73a3",
+      "normUrl": "https://news.ycombinator.com/item?id=50712692",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How do you do review in the age of agents?",
+      "url": "https://news.ycombinator.com/item?id=50712692",
+      "externalUrl": null,
+      "summary": "Something I think many of us have been really struggling with is how do we review code produced by agents? Of course there's the option to just vibe away and don't look at any code anymore. But for those who do, how do you review? Me personally, I've given up line-by-line code review (as I'd wager most of us have). I've created some tools in Herdr that help me review, I try to use stacking merge requests to split up large changesets. I have conversations with my agent about the changeset, and mostly look at how does the feature function and is it architecturally sound.",
+      "deepenKey": "50712692",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-01T09:29:00Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "0a4d319205",
+      "normUrl": "https://producthunt.com/products/macrelay",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "MacRelay",
+      "url": "https://www.producthunt.com/products/macrelay",
+      "summary": "Notifications you can finish, not just read",
+      "publishedAt": "2026-12-01T14:36:56.000Z",
+      "ref": "I26",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Notifications you can finish, not just read",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-02T14:00:56.140Z"
+      }
+    },
+    {
+      "id": "aefb9b603c",
+      "normUrl": "https://producthunt.com/products/buildrship",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Buildrship",
+      "url": "https://www.producthunt.com/products/buildrship",
+      "summary": "Paste a link to launch in 30 seconds to an audience",
+      "publishedAt": "2026-11-14T14:16:45.000Z",
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Paste a link to launch in 30 seconds to an audience",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-02T14:01:16.122Z"
+      }
+    },
+    {
+      "id": "913b130c0f",
+      "normUrl": "https://producthunt.com/products/wellows-3",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Wellows 2.0",
+      "url": "https://www.producthunt.com/products/wellows-3",
+      "summary": "Get cited in ChatGPT and Google AI, and stay cited",
+      "publishedAt": "2026-11-27T12:08:36.000Z",
+      "ref": "I28",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Get cited in ChatGPT and Google AI, and stay cited",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-02T14:01:36.119Z"
+      }
+    },
+    {
+      "id": "959f425731",
+      "normUrl": "https://producthunt.com/products/thrivea",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Thrivea",
+      "url": "https://www.producthunt.com/products/thrivea",
+      "summary": "Free hiring for startups, HR for every day after",
+      "publishedAt": "2026-11-20T17:53:34.000Z",
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Free hiring for startups, HR for every day after",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-02T14:01:56.152Z"
+      }
+    },
+    {
+      "id": "bf89db5c3d",
+      "normUrl": "https://producthunt.com/products/landbase",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Landbase",
+      "url": "https://www.producthunt.com/products/landbase",
+      "summary": "Go beyond web search with business data built for AI agents.",
+      "publishedAt": "2026-11-18T19:25:37.000Z",
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Go beyond web search with business data built for AI agents.",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-02T14:02:16.155Z"
+      }
+    },
+    {
+      "id": "6007305df9",
+      "normUrl": "https://producthunt.com/products/offreel",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Offreel",
+      "url": "https://www.producthunt.com/products/offreel",
+      "summary": "Instagram and YouTube without Reels and Shorts",
+      "publishedAt": "2026-12-01T20:46:37.000Z",
+      "ref": "I31",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Instagram and YouTube without Reels and Shorts",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-02T14:02:36.176Z"
+      }
+    },
+    {
+      "id": "1efb6146b5",
+      "normUrl": "https://producthunt.com/products/permit-io",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Software Factory Security",
+      "url": "https://www.producthunt.com/products/permit-io",
+      "summary": "Access control for fleets of AI coding agents",
+      "publishedAt": "2026-11-30T21:17:08.000Z",
+      "ref": "I32",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Access control for fleets of AI coding agents",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Ask HN: May be a basic question, but how can I use AI well?",
+            "points": 10,
+            "url": "https://news.ycombinator.com/item?id=47822787"
+          }
+        ],
+        "fetchedAt": "2026-12-02T14:02:56.653Z"
+      }
+    },
+    {
+      "id": "9914b2ab3d",
+      "normUrl": "https://producthunt.com/products/hobcrew",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "HobCrew",
+      "url": "https://www.producthunt.com/products/hobcrew",
+      "summary": "Ready-made AI crews for everyday routines",
+      "publishedAt": "2026-12-01T19:09:38.000Z",
+      "ref": "I33",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Ready-made AI crews for everyday routines",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-02T14:03:16.201Z"
+      }
+    },
+    {
+      "id": "769971a686",
+      "normUrl": "https://producthunt.com/products/drippy-beta",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Atelier by Drippy",
+      "url": "https://www.producthunt.com/products/drippy-beta",
+      "summary": "AI-Powered 3D Creative Studio for Modern Streetwear Brands",
+      "publishedAt": "2026-11-27T12:33:05.000Z",
+      "ref": "I34",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "AI-Powered 3D Creative Studio for Modern Streetwear Brands",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Surrealists in New York: Atelier 17 and the Birth of Abstract Expressionism",
+            "points": 37,
+            "url": "https://news.ycombinator.com/item?id=35043961"
+          }
+        ],
+        "fetchedAt": "2026-12-02T14:03:36.534Z"
+      }
+    },
+    {
+      "id": "13bfffaafe",
+      "normUrl": "https://producthunt.com/products/rea-cloud",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "REA Cloud",
+      "url": "https://www.producthunt.com/products/rea-cloud",
+      "summary": "Reverse engineer software in your browser",
+      "publishedAt": "2026-12-01T22:32:14.000Z",
+      "ref": "I35",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Reverse engineer software in your browser",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-02T14:03:56.237Z"
+      }
+    },
+    {
+      "id": "030100274b",
+      "normUrl": "https://producthunt.com/products/phanera",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Phanera",
+      "url": "https://www.producthunt.com/products/phanera",
+      "summary": "Open-source AI personas that usability test your website",
+      "publishedAt": "2026-12-01T16:29:29.000Z",
+      "ref": "I36",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Open-source AI personas that usability test your website",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-02T14:04:16.253Z"
+      }
+    },
+    {
+      "id": "3bf9c75c11",
+      "normUrl": "https://producthunt.com/products/keynod",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Keynod",
+      "url": "https://www.producthunt.com/products/keynod",
+      "summary": "Let AI agents use your API keys without ever seeing them",
+      "publishedAt": "2026-11-23T11:40:53.000Z",
+      "ref": "I37",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Let AI agents use your API keys without ever seeing them",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-02T14:04:36.274Z"
+      }
+    },
+    {
+      "id": "74ea16b507",
+      "normUrl": "https://producthunt.com/products/amazon-ergo",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Amazon Ergo",
+      "url": "https://www.producthunt.com/products/amazon-ergo",
+      "summary": "Amazon's open-weight coding AI at 400+ tokens/sec",
+      "publishedAt": "2026-12-02T01:51:30.000Z",
+      "ref": "I38",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "f00d53c688",
+      "normUrl": "https://producthunt.com/products/atelier-social-mcp",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Atelier Social MCP",
+      "url": "https://www.producthunt.com/products/atelier-social-mcp",
+      "summary": "Let your AI agent run your social media",
+      "publishedAt": "2026-12-01T23:03:56.000Z",
+      "ref": "I39",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "5e999fc022",
+      "normUrl": "https://producthunt.com/products/better-stack",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Cloud for prod",
+      "url": "https://www.producthunt.com/products/better-stack",
+      "summary": "Run servers + managed PostgreSQL on enterprise Dell hardware",
+      "publishedAt": "2026-12-01T13:47:32.000Z",
+      "ref": "I40",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "f6f0c6d207",
+      "normUrl": "https://producthunt.com/products/tethered",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Tethered",
+      "url": "https://www.producthunt.com/products/tethered",
+      "summary": "Power Management and Automation for Mac",
+      "publishedAt": "2026-10-29T19:16:19.000Z",
+      "ref": "I41",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d4b09dc960",
+      "normUrl": "https://producthunt.com/products/ritemark",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Ritemark",
+      "url": "https://www.producthunt.com/products/ritemark",
+      "summary": "Your AI, extended from one chat box to all your documents",
+      "publishedAt": "2026-12-01T19:00:03.000Z",
+      "ref": "I42",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "15fca0781a",
+      "normUrl": "https://producthunt.com/products/localhero-ai",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Localhero.ai",
+      "url": "https://www.producthunt.com/products/localhero-ai",
+      "summary": "Make your app multilingual",
+      "publishedAt": "2026-11-23T22:12:21.000Z",
+      "ref": "I43",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "2c40b872db",
+      "normUrl": "https://producthunt.com/products/gptbots-ai",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "GWork",
+      "url": "https://www.producthunt.com/products/gptbots-ai",
+      "summary": "A safe way to bring AI to employees where they already work",
+      "publishedAt": "2026-11-27T09:45:53.000Z",
+      "ref": "I44",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "5af7d4b2ee",
+      "normUrl": "https://news.ycombinator.com/item?id=50727375",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Code like a Viking (Hávamál programming language)",
+      "url": "https://news.ycombinator.com/item?id=50727375",
+      "externalUrl": "https://joisig.com/code-like-a-viking",
+      "summary": "A puzzle programming language where programs look like Hávamál, in the specific metre with alliteration required. Designed as a fun way to do Advent of Code style puzzles. Make it work, make it a poem, make it beautiful.",
+      "deepenKey": "50727375",
+      "via": null,
+      "signal": {
+        "points": 22,
+        "comments": 9
+      },
+      "publishedAt": "2026-12-02T10:27:45Z",
+      "ref": "I45",
+      "screen": {
+        "keep": true,
+        "score": 8,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 4,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A puzzle programming language where programs look like Hávamál, in the specific metre with alliteration required. Designed as a fun way to do Advent of Code style puzzles. Make it work, make it a poem, make it beautiful.",
+        "comments": [
+          {
+            "text": "The obvious objection being that modern Islandic is not the primary language of the history Viking cultures."
+          },
+          {
+            "text": "Has someone already forked it to be written in Elder Futhark?"
+          },
+          {
+            "text": "Obligatory Fjölnir: https://en.wikipedia.org/wiki/Fj%C3%B6lnir_(programming_lang..."
+          },
+          {
+            "text": "A slip of the tongue and you'll accidentally trigger Ragnarök or call Hel as your garbage collector."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Show HN: Code like a Viking (Hávamál programming language)",
+            "points": 24,
+            "url": "https://news.ycombinator.com/item?id=50727375"
+          },
+          {
+            "title": "Ask HN: Not liking my first dev job. Any tips?",
+            "points": 18,
+            "url": "https://news.ycombinator.com/item?id=29988604"
+          },
+          {
+            "title": "Show HN: Semcheck – AI Tool for checking implementation follows spec",
+            "points": 19,
+            "url": "https://news.ycombinator.com/item?id=44432215"
+          }
+        ],
+        "fetchedAt": "2026-12-02T14:00:56.055Z"
+      }
+    },
+    {
+      "id": "c7bfe0179e",
+      "normUrl": "https://trends.vc/what-broke-a-5-year-plateau-at-50000-arr",
+      "sourceId": "trendsvc",
+      "source": "Trends.vc",
+      "sourceHome": "https://trends.vc/",
+      "side": "trend",
+      "pool": false,
+      "title": "💡 What Broke a 5-Year Plateau at $50,000 ARR?",
+      "url": "https://trends.vc/what-broke-a-5-year-plateau-at-50000-arr/",
+      "summary": "This week’s Founder Finds includes: 🖼️ An image SEO skill💡 A $50,000 ARR plateau✍️ An AI content manager🔓 The cost of a password field📘 A book on growth multipliers➡️ And more… 🪶 REMEMBER THIS: Users are experts at what they don’t need. Listen closely. 🤓 FAV FINDS Tools, tweets and more from Trends Pro Members … Continue reading 💡 What Broke a 5-Year Plateau at $50,000 ARR? → The post 💡 What Broke a 5-Year Plateau at $50,000 ARR? appeared first on Trends.vc .",
+      "publishedAt": "2026-12-01T15:01:50.000Z",
+      "ref": "I46",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "附录源，不参与评选",
+        "hits": []
+      },
+      "candidate": false
+    }
+  ],
+  "deepenedAt": "2026-12-02T14:04:36.274Z"
+}

@@ -1,0 +1,2095 @@
+{
+  "issue": "2026-12-04",
+  "builtAt": "2026-12-03T18:15:15.422Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 102,
+    "added": 57,
+    "kept": 57,
+    "dropped": 45,
+    "pool": 56,
+    "screened": 49,
+    "candidates": 19,
+    "demandCandidates": 5,
+    "supplyCandidates": 14
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-03T18:04:28Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-03T18:05:13Z https://rs）；is there a tool that（HTTP 404：2026-12-03T18:06:23Z https://rs）；someone should build（HTTP 404：2026-12-03T18:07:08Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-03T18:08:18Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 3,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-03T18:09:03Z https://rs）；we are paying for（HTTP 404：2026-12-03T18:10:14Z https://rs）；quoted us（HTTP 404：2026-12-03T18:11:24Z https://rs）；per seat per month（HTTP 404：2026-12-03T18:12:09Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-03T18:13:19Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-03T18:14:04Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-03T18:15:14Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 1,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 16,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 10,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "9d55dd6723",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/95875/benchmarking-top-commercial-digitizers-what-software-are-the-leading-us-digitiz",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Benchmarking top commercial digitizers: What software are the leading US digitizing houses actually running?",
+      "url": "https://softwarerecs.stackexchange.com/questions/95875/benchmarking-top-commercial-digitizers-what-software-are-the-leading-us-digitiz",
+      "summary": "As we review our production pipeline and look at how the top 10 commercial digitizing companies in the US operate, a big question comes up: what software is truly powering the top-tier digitizing houses today? When you look at high-volume contract digitizers handling hundreds of logos, caps, and patches a week: Is Wilcom EmbroideryStudio (e4 / Elements) still the undisputed king of the commercial world? How many enterprise shops rely on Tajima DG/ML by Pulse ? Are modern digitizers incorporating tools like Hatch or custom Corel/Illustrator scripting into their pipelines?",
+      "deepenKey": "95875",
+      "signal": {
+        "score": 0,
+        "views": 4,
+        "answers": 0,
+        "unanswered": true
+      },
+      "publishedAt": "2026-12-03T17:32:55.000Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "As we review our production pipeline and look at how the top 10 commercial digitizing companies in the US operate, a big question comes up: what software is truly powering the top-tier digitizing houses today? When you look at high-volume contract digitizers handling hundreds of logos, caps, and patches a week: Is Wilcom EmbroideryStudio (e4 / Elements) still the undisputed king of the commercial world? How many enterprise shops rely on Tajima DG/ML by Pulse ? Are modern digitizers incorporating tools like Hatch or custom Corel/Illustrator scripting into their pipelines? For those here who run high-volume commercial shops or contract digitizing services: what software does your team rely on every day, and what made you choose it over the competition",
+        "comments": [],
+        "source": "stackexchange",
+        "priorArt": [],
+        "fetchedAt": "2026-12-03T18:15:18.449Z"
+      }
+    },
+    {
+      "id": "2ec2f5cc9e",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/16106/laravel-package-for-visual-page-editor",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Laravel package for visual page editor",
+      "url": "https://softwarerecs.stackexchange.com/questions/16106/laravel-package-for-visual-page-editor",
+      "summary": "I have a PHP website with Laravel 4 framework. I would like to find a visual page editor tool to integrate at front-end website that admin can edit content both of text and image like the Visual Composer plugin for WordPress or Mailchimp UI when compose a new e-mail.",
+      "deepenKey": "16106",
+      "signal": {
+        "score": 5,
+        "views": 1247,
+        "answers": 1,
+        "unanswered": true
+      },
+      "publishedAt": "2015-01-07T04:29:33.000Z",
+      "ref": "I2",
+      "screen": {
+        "keep": true,
+        "score": 8,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 7,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I have a PHP website with Laravel 4 framework. I would like to find a visual page editor tool to integrate at front-end website that admin can edit content both of text and image like the Visual Composer plugin for WordPress or Mailchimp UI when compose a new e-mail.",
+        "comments": [
+          {
+            "text": "I've used this package in the past, it's a fork of PHPageBuilder which itself is based on GrapesJS. https://github.com/HansSchouten/Laravel-Pagebuilder",
+            "score": 0
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [],
+        "fetchedAt": "2026-12-03T18:15:17.510Z"
+      }
+    },
+    {
+      "id": "08de9bb497",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/46914/alternative-to-whereisit-for-mac",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Alternative to Whereisit for Mac",
+      "url": "https://softwarerecs.stackexchange.com/questions/46914/alternative-to-whereisit-for-mac",
+      "summary": "I'm looking for an alternative to Whereisit on Windows to index my files and folders to a filetype and be able to browse the snapshot of the indexed files later. Please could someone suggest an alternative to Whereisit for Mac? Whereisit allows indexing drives and saving the index for later use. The indexed file allows browsing the drives as if browsing normally. Files are not saved, only filenames & thumbnails are stored as a directory listing.",
+      "deepenKey": "46914",
+      "signal": {
+        "score": 1,
+        "views": 510,
+        "answers": 3,
+        "unanswered": true
+      },
+      "publishedAt": "2017-11-06T18:52:10.000Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [
+          "在换掉现有方案"
+        ],
+        "detail": {
+          "signal": 3,
+          "engagement": 5,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I'm looking for an alternative to Whereisit on Windows to index my files and folders to a filetype and be able to browse the snapshot of the indexed files later. Please could someone suggest an alternative to Whereisit for Mac? Whereisit allows indexing drives and saving the index for later use. The indexed file allows browsing the drives as if browsing normally. Files are not saved, only filenames & thumbnails are stored as a directory listing.",
+        "comments": [
+          {
+            "text": "The Mac has a terminal command whereis which give the location of a file. whereis python gives a location of python. Also which python gives the current acting version of python.",
+            "score": 0
+          },
+          {
+            "text": "It is likely that you already have it installed: DESCRIPTION The locate program searches a database for all pathnames which match the specified pattern. The database is recomputed periodically (usually weekly or daily), and contains the pathnames of all files which are pub- licly accessible. ... The locate program may fail to list some files that are present, or may list files that have been removed from the system. This is because locate only reports files that are present in the database, which is typ- ically only regenerated once a week by the /System/Library/LaunchDaemons/com.apple.locate.plist job. Use find(1) to locate files that are of a more transitory nature. --excerpt from man locate .",
+            "score": 0
+          },
+          {
+            "text": "Here's an Applescript that lists the files and folders recursively with options. Source property script_name : \"List Folder Contents\" property script_description : \"This script will list a folder's contents returning full paths as strings and limit the list to specific file types. The script can also process subfolders (recursion).\" set the_folder to (choose folder with prompt \"Choose a Folder to List:\") as Unicode text set file_types to {} --file types, set to {} and inc_folders to true to just return folders; file types are 4 character codes such as \"osas\" or \"TEXT\" set with_subfolders to my get_boolean(\"Search subfolders?\", {\"No\", \"Yes\"}) if with_subfolders = \"user cancelled\" then return set inc_folders to my get_boolean(\"Include folders in the list?",
+            "score": 0
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [
+          {
+            "title": "X.org Alternatives? MicroXWin, Wayland, Y, DFB, Xynth, Fresco, etc. (2009)",
+            "points": 39,
+            "url": "https://news.ycombinator.com/item?id=37899272"
+          },
+          {
+            "title": "Was OS/2 a viable alternative for daily DOS and Windows tasks?",
+            "points": 14,
+            "url": "https://news.ycombinator.com/item?id=20316758"
+          }
+        ],
+        "fetchedAt": "2026-12-03T18:15:16.978Z"
+      }
+    },
+    {
+      "id": "fb272b4db9",
+      "normUrl": "https://news.ycombinator.com/item?id=50749677",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What would happen if AI companys monetize their math research?",
+      "url": "https://news.ycombinator.com/item?id=50749677",
+      "externalUrl": null,
+      "summary": "Would they push to make math illegal?",
+      "deepenKey": "50749677",
+      "via": null,
+      "signal": {
+        "points": 7,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-03T17:50:40Z",
+      "ref": "I4",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "bf6a9e0450",
+      "normUrl": "https://news.ycombinator.com/item?id=50749099",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What if all banking records vanished worldwide?",
+      "url": "https://news.ycombinator.com/item?id=50749099",
+      "externalUrl": null,
+      "summary": "A one-time event erases all banking records of all kinds everywhere: balances and ownership, transactions histories, loans and other debts and obligations. All copies and backups are gone, digital and printed. Cash (printed money) and tangible assets remain, e.g. gold in vaults. After the event, people retain their memories and worldwide communications and computing infrastructure are still in place and working normally. What geopolitical chain of events would be likely to unfold in the days, weeks, and years following the event?",
+      "deepenKey": "50749099",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-03T17:19:15Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "15e74a1792",
+      "normUrl": "https://news.ycombinator.com/item?id=50748198",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Freelance Programmers – Where are you pivoting?",
+      "url": "https://news.ycombinator.com/item?id=50748198",
+      "externalUrl": null,
+      "summary": "Now that AI can code complex projects with ease, companies can simply give a junior programmer or someone with basic tech skills a Claude subscription and a harness to build whatever they need. So, where are you pivoting next since you can no longer rely on programming as your main source of income?",
+      "deepenKey": "50748198",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-03T16:24:17Z",
+      "ref": "I6",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d637a4ef04",
+      "normUrl": "https://news.ycombinator.com/item?id=50747535",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How are crypto exchanges preparing for post-quantum cryptography?",
+      "url": "https://news.ycombinator.com/item?id=50747535",
+      "externalUrl": null,
+      "summary": "I'm aware that ECDSA and Taproot’s Schnorr signatures both use secp256k1. Satoshi signing as well being the oldest/genesis block too. The best answer so far has been from Coinbase: https://www.coinbase.com/blog/what-antropics-quantum-research-means-for-crypto Coinbase TL;DR: \"It does not show a practical way to break those algorithms as they are used today, and it does not break Bitcoin or Ethereum.",
+      "deepenKey": "50747535",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-03T15:47:26Z",
+      "ref": "I7",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "加密货币",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "6e75bc65d3",
+      "normUrl": "https://news.ycombinator.com/item?id=50747126",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Claude Opus 5.5 keeps rejecting formalizing Epicurus' god, why?",
+      "url": "https://news.ycombinator.com/item?id=50747126",
+      "externalUrl": null,
+      "summary": "I haven’t had any trouble formalizing Spinoza, Gödel, and Descartes in Lean/TLA+, but something about Epicurus triggers its protection mechanisms. How is it possible that reasoning about philosophy is considered a harmful request?",
+      "deepenKey": "50747126",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-03T15:23:21Z",
+      "ref": "I8",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "3957a09b95",
+      "normUrl": "https://news.ycombinator.com/item?id=50746626",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "LLMs don't code, they do something else. On serious&successful coding with AI",
+      "url": "https://news.ycombinator.com/item?id=50746626",
+      "externalUrl": null,
+      "summary": "An 8 month serious (and successful) experiment to test AI code quality — by building a complete and rich modelling application — is coming to an end and is reported on.",
+      "deepenKey": "50746626",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-03T14:55:03Z",
+      "ref": "I9",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "383c4f6c1c",
+      "normUrl": "https://news.ycombinator.com/item?id=50745318",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Experiences Leaving School to Build?",
+      "url": "https://news.ycombinator.com/item?id=50745318",
+      "externalUrl": null,
+      "summary": "Leaving uni to pursue building and startups - not sure exactly what i'll do yet, but the broad idea is that the opportunity cost of studying full time right now is too high. Do you have a similar or adjacent experience to share? Mostly just curious about other people's stories, but I'm open to advice too Edit: my situation is a temporary leave, w option to go back after 1 year",
+      "deepenKey": "50745318",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 7
+      },
+      "publishedAt": "2026-12-03T13:28:40Z",
+      "ref": "I10",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "c3cab7ba90",
+      "normUrl": "https://news.ycombinator.com/item?id=50745053",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "NSA and Encryption",
+      "url": "https://news.ycombinator.com/item?id=50745053",
+      "externalUrl": null,
+      "summary": "A bird whispered in my ear, it told me things that I did fear, but it definitely made me pause, is this mayhap the land of Oz? Hmm. What if AI hasn't enabled classical computing to break encryption? What if instead, an AI discovered leap, easy to implement and build, means that quantum computing is about to land everywhere? And it is the issue?",
+      "deepenKey": "50745053",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-03T13:07:53Z",
+      "ref": "I11",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "f9746a0612",
+      "normUrl": "https://news.ycombinator.com/item?id=50744562",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Building a Life Beyond Computers?",
+      "url": "https://news.ycombinator.com/item?id=50744562",
+      "externalUrl": null,
+      "summary": "I was always a computer guy. When I wasn't working 8-6 as a software engineer, I was messing with computers, or trying to build my own startup. With AI now, everything feels like a slot machine. I vibe code something, and pretty quickly lose interest. Moreover, coding no longer is the skill, and I have no other skills. This creates a problem is that I don't know what to do with myself anymore. If I close the laptop at 6pm, I just don't know what to do anymore. I have no hobbies, no rich enough social circle, nor a desire, to socialize every day.",
+      "deepenKey": "50744562",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 6
+      },
+      "publishedAt": "2026-12-03T12:22:49Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "00a1c7e778",
+      "normUrl": "https://news.ycombinator.com/item?id=50743003",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Let's talk immediate, easy-to-understand next steps of moving to PQC",
+      "url": "https://news.ycombinator.com/item?id=50743003",
+      "externalUrl": null,
+      "summary": "I've been in this for 25 years now, but most of the PQC talk is way over my head at the moment. So, I wanted to collect some folks here with a similar basic fundamental understanding, and hope for some more advanced HNers who help us talk about next steps. What, in your opinion, and let's assume the second wave of statements shows to have serious merit, should one do next in the following scenarios? An example scenario: --- 1: Operating a public IP VPS or Root Server - What needs to be done asap?",
+      "deepenKey": "50743003",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-03T09:19:20Z",
+      "ref": "I13",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "c37e65a8fa",
+      "normUrl": "https://news.ycombinator.com/item?id=50742959",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Cloudflare added spending limit (finally)",
+      "url": "https://news.ycombinator.com/item?id=50742959",
+      "externalUrl": null,
+      "summary": "This was posted a couple weeks ago but seems to have gone un-noticed in our community: Cloudflare recently added spending limit (marked as a beta feature for now). Whether you use/care about Cloudflare or not, this is (IMHO) a great direction for cloud services to be headed when thinking about single developers or small startups. We've all read/know about the horror stories of people waking up to crazy \"runaway\" cloud bills such as Troy Hunt's story (https://www.troyhunt.com/how-i-got-pwned-by-my-cloud-costs/).",
+      "deepenKey": "50742959",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-03T09:14:33Z",
+      "ref": "I14",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d645cbc30e",
+      "normUrl": "https://news.ycombinator.com/item?id=50742575",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Laravel Sheets",
+      "url": "https://news.ycombinator.com/item?id=50742575",
+      "externalUrl": null,
+      "summary": "Today I am releasing the first beta of Laravel Sheet: Laravel, reimagined in idiomatic Google Sheets. It has routing, controllers, models, Blade views, Artisan and a passing test suite. This week Laravel shipped Laravel Rust and, a day later, Laravel Go. Both are for people who want speed and types and concurrency. But what about the largest group of programmers in the world, the ones whose programs start with an equals sign? Laravel Sheet is for them. There is no install, no build and no deploy. The app is already in the cloud. Hosting is free.",
+      "deepenKey": "50742575",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-03T08:32:16Z",
+      "ref": "I15",
+      "screen": {
+        "keep": true,
+        "score": 8,
+        "hits": [
+          "在用笨办法凑合"
+        ],
+        "detail": {
+          "signal": 4,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Today I am releasing the first beta of Laravel Sheet: Laravel, reimagined in idiomatic Google Sheets. It has routing, controllers, models, Blade views, Artisan and a passing test suite. This week Laravel shipped Laravel Rust and, a day later, Laravel Go. Both are for people who want speed and types and concurrency. But what about the largest group of programmers in the world, the ones whose programs start with an equals sign? Laravel Sheet is for them. There is no install, no build and no deploy. The app is already in the cloud. Hosting is free. It handles one request at a time, which removes a whole category of concurrency bugs. The whole framework, with an example app, is one Google Sheet.",
+        "comments": [],
+        "source": "hn",
+        "priorArt": [],
+        "fetchedAt": "2026-12-03T18:15:18.137Z"
+      }
+    },
+    {
+      "id": "fae77b3bc9",
+      "normUrl": "https://news.ycombinator.com/item?id=50742023",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why do so many pirates try to moralize their piracy",
+      "url": "https://news.ycombinator.com/item?id=50742023",
+      "externalUrl": null,
+      "summary": "Why are pirates of digital files (software, games, movies and music) always trying to moralize their piracy with arguments about revenge against evil corporations or how copyright should be abolished. Ironically, these are also often the same people who turn around and scream that AI training is theft. Why do so few people just say that they think that they should be able to access anything they want without paying for it?",
+      "deepenKey": "50742023",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 6
+      },
+      "publishedAt": "2026-12-03T07:23:52Z",
+      "ref": "I16",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "6e0f3c6973",
+      "normUrl": "https://news.ycombinator.com/item?id=50738355",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Are you happy with your job?",
+      "url": "https://news.ycombinator.com/item?id=50738355",
+      "externalUrl": null,
+      "summary": "How are we feeling about our job and the work we do? Are we morally and ethically happy with the things we are creating?",
+      "deepenKey": "50738355",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 10
+      },
+      "publishedAt": "2026-12-02T23:46:07Z",
+      "ref": "I17",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "5b482555ef",
+      "normUrl": "https://news.ycombinator.com/item?id=50737681",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Do AI companies want an AI pause/slowdown for selfish reasons?",
+      "url": "https://news.ycombinator.com/item?id=50737681",
+      "externalUrl": null,
+      "summary": "In particular, a pause/slowdown would reduce their expenses and allow them to be profitable. So do you think this is just about profits and little if anything to do with genuine AI safety concerns?",
+      "deepenKey": "50737681",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-02T22:50:29Z",
+      "ref": "I18",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "22b18bf2ee",
+      "normUrl": "https://news.ycombinator.com/item?id=50736332",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "The New York Times is shutting down their API",
+      "url": "https://news.ycombinator.com/item?id=50736332",
+      "externalUrl": null,
+      "summary": "From an email sent to developers: Hello, We appreciate your interest in our independent journalism. Unfortunately, we have decided to sunset our APIs as part of our commitment to protecting our intellectual property from unauthorized and unlicensed use. What this means for developers: • Effective today, we are no longer accepting new registrations through our Developer Portal. • Those with existing keys, including you if you are receiving this message, will have their accounts deleted starting on January 4, 2027.",
+      "deepenKey": "50736332",
+      "via": null,
+      "signal": {
+        "points": 82,
+        "comments": 21
+      },
+      "publishedAt": "2026-12-02T21:16:21Z",
+      "ref": "I19",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "停服通知",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "4103232213",
+      "normUrl": "https://news.ycombinator.com/item?id=50735882",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Could I make a better Minecraft proxy than Velocity?",
+      "url": "https://news.ycombinator.com/item?id=50735882",
+      "externalUrl": null,
+      "summary": "I'm working on a Minecraft proxy that aims to do everything Velocity does, but faster and lighter. It's not at release stage yet, so before I go down the wrong road I'd like to hear from the people who actually run proxies. I have a couple of questions: What do you dislike most about Velocity? What should a proxy have by default? what are you currently forcing a plugin to do? If you were designing a plugin system, what would you want it to be able to do? Anything else you think a proxy should have?",
+      "deepenKey": "50735882",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-02T20:45:02Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "33e52bb03d",
+      "normUrl": "https://news.ycombinator.com/item?id=50734479",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Should kids today learn programming or jump to directing agents",
+      "url": "https://news.ycombinator.com/item?id=50734479",
+      "externalUrl": null,
+      "summary": "Asking as a parent. Is it still important to have kids go through the basics of putting together code by hand or is it time to let them work with an agent to go through the lifecycle of design, build and test. In 10 years it seems like very very few people will be touching actual code (much like very few people touch assembly today) and I am now wondering if its adequate for the child to understand the overall concepts like looping , conditionals etc. and then skip to using codex / claude write the actual code.",
+      "deepenKey": "50734479",
+      "via": null,
+      "signal": {
+        "points": 34,
+        "comments": 44
+      },
+      "publishedAt": "2026-12-02T19:26:07Z",
+      "ref": "I21",
+      "screen": {
+        "keep": true,
+        "score": 15,
+        "hits": [
+          "在用笨办法凑合"
+        ],
+        "detail": {
+          "signal": 4,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Asking as a parent. Is it still important to have kids go through the basics of putting together code by hand or is it time to let them work with an agent to go through the lifecycle of design, build and test. In 10 years it seems like very very few people will be touching actual code (much like very few people touch assembly today) and I am now wondering if its adequate for the child to understand the overall concepts like looping , conditionals etc. and then skip to using codex / claude write the actual code. --- Made an edit to clarify the comparison between a logical understanding of how things work vs being able to actually create that thing. The best analogy i can think of is writing an algorithm in pseudo code vs actual functioning code that they compile and execute",
+        "comments": [
+          {
+            "text": "I don't know how relevant or necessary it will actually be down the road, but I firmly believe there's benefits to understanding the basics. Agent coding has progressed leaps and bounds in the last few months, but I don't think we're as close to complete automation as advertised. Programming knowledge can be beneficial just for the aspect of more explicit direction to any given agent, even if the intention isn't to review the code line by line. The fun part is this reply might be completely off base another 4 months from now."
+          },
+          {
+            "text": "It might be hard to get them to see the point, but probably important to get good results reliably. Analogies I think relevant are number sense/calculators (you should absolutely use a spreadsheet and not do it by hand, but should also be able to gut check the important figures); non-technical execs \"prompting\" SWEs in the before times (important to understand how possible/expensive/appropriate the thing your asking for is, recognize when a proposed solution missed what you wanted)"
+          },
+          {
+            "text": "I'd say probably problem solving in general, including real life problem solving (survival skills for example). I'm not sure whether moving forward \"Programmer\" is still a valid career path for many people out there, but physical skills are still going to be useful anyway. Honestly, I don't even know whether \"employment\" is going to be a thing moving forward 20-30 years. If you know how to DIY, even if everyone swarms into trading, you can still DIY your own house, your friend's house and your neighbour's houses. It's not a comfortable job or something you can rely on as a living, but it is something. If you know survival skills, you will never starve or out of places to live. I can go on and on, but I think physical skills are important anyway, but most of us are neglecting them because we have the means to pay other people to do those jobs."
+          },
+          {
+            "text": "Yes, 100%. > In 10 years it seems like very very few people will be touching actual code We don't have people multiplying 3-digit numbers or solving quadratic equations by hand but still consider them worth teaching to children. Most developers never touch any low-level programming but we still find it worthwhile to teach a bit about C, memory management, how a compiler works etc. Teaching your children things isn't the same as preparing them for a job by specifically drilling only the skills that the job will require from them."
+          },
+          {
+            "text": "I prefer the path of learning how to do everything manually from the ground up and understand the whole stack: transistors -> gates -> CPU -> assembly -> C -> OSes -> high level languages -> applications. But many will take the other path of learning to direct agents and probably also achieve great things. I'd make the choice based on what seems to interest them. Them being interested will make far more difference than the curriculum."
+          },
+          {
+            "text": "In 10 years more useful skills will be knowing how to pile up sandbags and fight forest fires."
+          },
+          {
+            "text": "Software development as a career is dead"
+          },
+          {
+            "text": "\"Hey thing, build this thing for me.\" doesn't seem very useful in terms of cognitive development, even if it is the state of our industry right now. If adult professionals are reporting serious mental health issues with cognitive offloading from modern AI and agentic dev, then why expose kids to that? Having spent the last couple years talking to GPUs, I would not wish that on anyone. Moreover, I personally would never hire even the most AI-forward engineers unless they had a good grasp of their field of expertise without AI. I'm not talking LeetCode so much as architecture, intuition, design patterns, antipatterns, stack knowledge."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: Should kids today learn programming or jump to directing agents",
+            "points": 34,
+            "url": "https://news.ycombinator.com/item?id=50734479"
+          },
+          {
+            "title": "Ask HN: Confused programmer looking for career advice",
+            "points": 15,
+            "url": "https://news.ycombinator.com/item?id=3109099"
+          },
+          {
+            "title": "Ask HN: It's 2022. Where should I direct the youths to learn about programming?",
+            "points": 203,
+            "url": "https://news.ycombinator.com/item?id=31209644"
+          }
+        ],
+        "fetchedAt": "2026-12-03T18:15:16.608Z"
+      }
+    },
+    {
+      "id": "b1adea0096",
+      "normUrl": "https://news.ycombinator.com/item?id=50733599",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How to make my GrokBot chat to wife's Muse (Instict etc.)?",
+      "url": "https://news.ycombinator.com/item?id=50733599",
+      "externalUrl": null,
+      "summary": "did someone figure out a way for diff ppl agents talk to each other? i am aware of of setups to use a shared agent, but this seems different.",
+      "deepenKey": "50733599",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 6
+      },
+      "publishedAt": "2026-12-02T18:40:45Z",
+      "ref": "I22",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "a72da57217",
+      "normUrl": "https://news.ycombinator.com/item?id=50733090",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "At your job, is AI working for you, or are you working for it?",
+      "url": "https://news.ycombinator.com/item?id=50733090",
+      "externalUrl": null,
+      "summary": "We're asking people with jobs one question. Pick a side and tell us why. The one-click anonymous version is linked in our profile.",
+      "deepenKey": "50733090",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-02T18:16:24Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "c91f204abf",
+      "normUrl": "https://news.ycombinator.com/item?id=50730078",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "A Breadth-First Search for Industry Problems Worth Solving (Retail Edition)",
+      "url": "https://news.ycombinator.com/item?id=50730078",
+      "externalUrl": null,
+      "summary": "I'm a partner at a thesis-driven VC firm. A big part of our job is finding market problems or opportunities worth building/backing companies around - often prior to meeting founders in the spaces. Historically we've done that through primary research: lots of time with customers/experts/operators in a few key sectors. It works, but it's slow and limited in the scope of how much ground one can cover.",
+      "deepenKey": "50730078",
+      "via": null,
+      "signal": {
+        "points": 6,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-02T15:12:34Z",
+      "ref": "I24",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "a6d5ab040b",
+      "normUrl": "https://news.ycombinator.com/item?id=50730036",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "OpenAI and Claude models can now be run \"on prem\" using AWS AI Factories",
+      "url": "https://news.ycombinator.com/item?id=50730036",
+      "externalUrl": null,
+      "summary": "Announcements at AWS re:invent https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories https://openai.com/index/openai-aws-reinvent-2026/",
+      "deepenKey": "50730036",
+      "via": null,
+      "signal": {
+        "points": 7,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-02T15:10:35Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "146447e556",
+      "normUrl": "https://news.ycombinator.com/item?id=50729436",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Monday, Asana, Attlasian are dead, what's instead?",
+      "url": "https://news.ycombinator.com/item?id=50729436",
+      "externalUrl": null,
+      "summary": "Boards are dead. Work is a feed; Can you imagine a smart work management feed, tailor suited to your profile in the organization? One that prioritizes your tasks, the agents waiting for your calls, the urgent questions from your teammates and superiors? All aligned to the team's top priorities",
+      "deepenKey": "50729436",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 6
+      },
+      "publishedAt": "2026-12-02T14:27:37Z",
+      "ref": "I26",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "00d0efd609",
+      "normUrl": "https://producthunt.com/products/wiro-ai",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Wiro AI",
+      "url": "https://www.producthunt.com/products/wiro-ai",
+      "summary": "AI agents with their own computer do the work you outsource",
+      "publishedAt": "2026-11-21T02:07:31.000Z",
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "AI agents with their own computer do the work you outsource",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-03T18:15:18.512Z"
+      }
+    },
+    {
+      "id": "9241785346",
+      "normUrl": "https://producthunt.com/products/athletedata-mcp",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "athletedata MCP",
+      "url": "https://www.producthunt.com/products/athletedata-mcp",
+      "summary": "Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT",
+      "publishedAt": "2026-11-30T17:14:23.000Z",
+      "ref": "I28",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-03T18:15:38.500Z"
+      }
+    },
+    {
+      "id": "d079efb224",
+      "normUrl": "https://producthunt.com/products/waku-one",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Waku Agent",
+      "url": "https://www.producthunt.com/products/waku-one",
+      "summary": "Say it once on your phone, and every AI agent remembers",
+      "publishedAt": "2026-12-02T20:23:15.000Z",
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Say it once on your phone, and every AI agent remembers",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Show HN: I built a native app for coding agents with Rust and GPUI",
+            "points": 39,
+            "url": "https://news.ycombinator.com/item?id=49315709"
+          },
+          {
+            "title": "Show HN: Sketch Stadium – watch your agent play Pictionary",
+            "points": 37,
+            "url": "https://news.ycombinator.com/item?id=50305218"
+          }
+        ],
+        "fetchedAt": "2026-12-03T18:15:58.798Z"
+      }
+    },
+    {
+      "id": "8b16d67ae3",
+      "normUrl": "https://producthunt.com/products/silixon",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "siliXon",
+      "url": "https://www.producthunt.com/products/silixon",
+      "summary": "Design and order circuit boards from ChatGPT or Claude",
+      "publishedAt": "2026-12-02T15:54:39.000Z",
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Design and order circuit boards from ChatGPT or Claude",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-03T18:16:18.525Z"
+      }
+    },
+    {
+      "id": "a4ea195e0a",
+      "normUrl": "https://producthunt.com/products/backdrop",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Backdrop",
+      "url": "https://www.producthunt.com/products/backdrop",
+      "summary": "Create AI coworkers for any workflow",
+      "publishedAt": "2026-12-02T02:01:16.000Z",
+      "ref": "I31",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Create AI coworkers for any workflow",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-03T18:16:38.541Z"
+      }
+    },
+    {
+      "id": "dc6af7d0da",
+      "normUrl": "https://producthunt.com/products/eevi",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Eevi",
+      "url": "https://www.producthunt.com/products/eevi",
+      "summary": "An AI language tutor you talk with, now with Apple CarPlay",
+      "publishedAt": "2026-12-01T16:01:00.000Z",
+      "ref": "I32",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "An AI language tutor you talk with, now with Apple CarPlay",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-03T18:16:58.562Z"
+      }
+    },
+    {
+      "id": "bed9cca783",
+      "normUrl": "https://producthunt.com/products/meta",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Muse Charm",
+      "url": "https://www.producthunt.com/products/meta",
+      "summary": "Your Muse has a new home",
+      "publishedAt": "2026-12-03T03:50:16.000Z",
+      "ref": "I33",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "6832db83fd",
+      "normUrl": "https://producthunt.com/products/capstacker",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Capstacker",
+      "url": "https://www.producthunt.com/products/capstacker",
+      "summary": "Hire execs and senior talent. Pay on results.",
+      "publishedAt": "2026-12-02T11:03:12.000Z",
+      "ref": "I34",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Hire execs and senior talent. Pay on results.",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-03T18:17:18.584Z"
+      }
+    },
+    {
+      "id": "79415a6d44",
+      "normUrl": "https://producthunt.com/products/faraday-4",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Faraday for iPhone",
+      "url": "https://www.producthunt.com/products/faraday-4",
+      "summary": "The quickest, most organised inbox ever built. Web, Mac, iOS",
+      "publishedAt": "2026-11-30T11:48:15.000Z",
+      "ref": "I35",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The quickest, most organised inbox ever built. Web, Mac, iOS",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-03T18:17:41.201Z"
+      }
+    },
+    {
+      "id": "32053723d2",
+      "normUrl": "https://producthunt.com/products/dark-studio",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Dark Studio",
+      "url": "https://www.producthunt.com/products/dark-studio",
+      "summary": "Turns AI agents into skilled video editors",
+      "publishedAt": "2026-12-02T16:13:38.000Z",
+      "ref": "I36",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Turns AI agents into skilled video editors",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-03T18:17:59.409Z"
+      }
+    },
+    {
+      "id": "cc458a5040",
+      "normUrl": "https://producthunt.com/products/hicreator",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "hiCreator",
+      "url": "https://www.producthunt.com/products/hicreator",
+      "summary": "Turn a product link into a signed influencer campaign",
+      "publishedAt": "2026-11-23T08:40:08.000Z",
+      "ref": "I37",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Turn a product link into a signed influencer campaign",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-03T18:18:18.628Z"
+      }
+    },
+    {
+      "id": "1c1d5a6483",
+      "normUrl": "https://producthunt.com/products/lambdatest",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Rook for Agent Assurance",
+      "url": "https://www.producthunt.com/products/lambdatest",
+      "summary": "Test your AI agents across workflows, tools and actions",
+      "publishedAt": "2026-11-26T12:56:24.000Z",
+      "ref": "I38",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Test your AI agents across workflows, tools and actions",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-03T18:18:39.184Z"
+      }
+    },
+    {
+      "id": "93e0a6bea4",
+      "normUrl": "https://producthunt.com/products/createos",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "CreateOS Sandbox OSS",
+      "url": "https://www.producthunt.com/products/createos",
+      "summary": "Open-source sandboxes for AI agents. Fast and secure.",
+      "publishedAt": "2026-12-01T15:12:25.000Z",
+      "ref": "I39",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Open-source sandboxes for AI agents. Fast and secure.",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Famigo Sandbox creates a kid safe environment on your Android in seconds",
+            "points": 17,
+            "url": "https://news.ycombinator.com/item?id=3192942"
+          },
+          {
+            "title": "Launch HN: Vendo (YC S26) – Let users build features on top of your product",
+            "points": 61,
+            "url": "https://news.ycombinator.com/item?id=49376038"
+          }
+        ],
+        "fetchedAt": "2026-12-03T18:18:59.153Z"
+      }
+    },
+    {
+      "id": "947b9ab0e4",
+      "normUrl": "https://producthunt.com/products/clipzo",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "CLIPZO",
+      "url": "https://www.producthunt.com/products/clipzo",
+      "summary": "Animate anything with one sentence",
+      "publishedAt": "2026-12-03T06:56:55.000Z",
+      "ref": "I40",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "f3c7dba9e7",
+      "normUrl": "https://producthunt.com/products/dockito",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Dockito",
+      "url": "https://www.producthunt.com/products/dockito",
+      "summary": "Every document your product needs.",
+      "publishedAt": "2026-12-01T17:47:53.000Z",
+      "ref": "I41",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "78af8e1ebf",
+      "normUrl": "https://producthunt.com/products/bitebye",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "BiteBye",
+      "url": "https://www.producthunt.com/products/bitebye",
+      "summary": "Catch nail biting in real time with your webcam",
+      "publishedAt": "2026-06-01T20:26:38.000Z",
+      "ref": "I42",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "e428f19fbc",
+      "normUrl": "https://producthunt.com/products/aera-browser",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Aera",
+      "url": "https://www.producthunt.com/products/aera-browser",
+      "summary": "A team of agents, built for you, that get real work done",
+      "publishedAt": "2026-12-03T03:48:26.000Z",
+      "ref": "I43",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "f836f70aa7",
+      "normUrl": "https://producthunt.com/products/reverbot",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Reverbot",
+      "url": "https://www.producthunt.com/products/reverbot",
+      "summary": "Voice assistant that answers in your earbuds, hands-free",
+      "publishedAt": "2026-12-02T20:37:47.000Z",
+      "ref": "I44",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "8dbbf747d8",
+      "normUrl": "https://producthunt.com/products/lexi-s-world",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Lexi's World",
+      "url": "https://www.producthunt.com/products/lexi-s-world",
+      "summary": "Kids use words as spells to bring a planet to life",
+      "publishedAt": "2026-12-03T06:08:39.000Z",
+      "ref": "I45",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "c2e109dc06",
+      "normUrl": "https://news.ycombinator.com/item?id=50746009",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "url": "https://news.ycombinator.com/item?id=50746009",
+      "externalUrl": "https://github.com/giovantenne/nixorium",
+      "summary": null,
+      "deepenKey": "50746009",
+      "via": null,
+      "signal": {
+        "points": 59,
+        "comments": 26
+      },
+      "publishedAt": "2026-12-03T14:15:12Z",
+      "ref": "I46",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "c5f5e2577c",
+      "normUrl": "https://console.dev/out/archestra/w_mXdXBBNYEJ",
+      "sourceId": "consoledev",
+      "source": "Console.dev",
+      "sourceHome": "https://console.dev/",
+      "side": "supply",
+      "pool": true,
+      "title": "Sponsor: Archestra",
+      "url": "https://console.dev/out/archestra/w_mXdXBBNYEJ",
+      "summary": "Archestra - open-source AI platform used by Fortune 50s. LLM proxy, MCP gateway, guardrails. Visit Archestra",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "ref": "I47",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Archestra - open-source AI platform used by Fortune 50s. LLM proxy, MCP gateway, guardrails. Visit Archestra",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-03T18:18:59.908Z"
+      }
+    },
+    {
+      "id": "56c6e3483b",
+      "normUrl": "https://console.dev/out/gnomon/QKtsBwGshFLd",
+      "sourceId": "consoledev",
+      "source": "Console.dev",
+      "sourceHome": "https://console.dev/",
+      "side": "supply",
+      "pool": true,
+      "title": "Tool: Gnomon",
+      "url": "https://console.dev/out/gnomon/QKtsBwGshFLd",
+      "summary": "Git for Postgres data. What we like: Postgres extension providing database branches, history, merges, and undo. Diff data changes and go back in time to previous states. Stream changes through a feed. Agent-native with MCP and SDKs for common languages. What we dislike: Postgres extensions can be a pain to install, but if you give agents database access it provides lower-level controls through defined roles. 1.0, but still early.",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "ref": "I48",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Git for Postgres data. What we like: Postgres extension providing database branches, history, merges, and undo. Diff data changes and go back in time to previous states. Stream changes through a feed. Agent-native with MCP and SDKs for common languages. What we dislike: Postgres extensions can be a pain to install, but if you give agents database access it provides lower-level controls through defined roles. 1.0, but still early.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-03T18:18:59.908Z"
+      }
+    },
+    {
+      "id": "908f72c05c",
+      "normUrl": "https://console.dev/out/tabc/bV1St4Ije-z8",
+      "sourceId": "consoledev",
+      "source": "Console.dev",
+      "sourceHome": "https://console.dev/",
+      "side": "supply",
+      "pool": true,
+      "title": "Tool: tabc",
+      "url": "https://console.dev/out/tabc/bV1St4Ije-z8",
+      "summary": "OCI runtime for browser tabs. What we like: Novel approach to sandboxing containers inside the tab of a headless Chromium. Embedded Linux kernel compiled to Wasm. Works on macOS and Windows without a VM. Docker compose supported. Doesn’t require the Docker runtime. What we dislike: Real use cases unclear - maybe a more portable (through Chromium) container runtime.",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "ref": "I49",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "ea48581967",
+      "normUrl": "https://console.dev/out/workerd/tnjiPcH0O3v1",
+      "sourceId": "consoledev",
+      "source": "Console.dev",
+      "sourceHome": "https://console.dev/",
+      "side": "supply",
+      "pool": true,
+      "title": "Beta: workerd",
+      "url": "https://console.dev/out/workerd/tnjiPcH0O3v1",
+      "summary": "Self-host Cloudflare.",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "ref": "I50",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "2cdb125a1b",
+      "normUrl": "https://console.dev/out/githubnext/Fg2sHFVK67oP",
+      "sourceId": "consoledev",
+      "source": "Console.dev",
+      "sourceHome": "https://console.dev/",
+      "side": "supply",
+      "pool": true,
+      "title": "Beta: GitHub Projections",
+      "url": "https://console.dev/out/githubnext/Fg2sHFVK67oP",
+      "summary": "Review changes without reviewing code.",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "ref": "I51",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "8245a234d5",
+      "normUrl": "https://console.dev/out/aws-amazon/n-aiJpTPm_DO",
+      "sourceId": "consoledev",
+      "source": "Console.dev",
+      "sourceHome": "https://console.dev/",
+      "side": "supply",
+      "pool": true,
+      "title": "Beta: AWS Credential Daemon",
+      "url": "https://console.dev/out/aws-amazon/n-aiJpTPm_DO",
+      "summary": "Local credential manager.",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "ref": "I52",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "82579d520e",
+      "normUrl": "https://console.dev/out/github/apEPiwXEOJRe",
+      "sourceId": "consoledev",
+      "source": "Console.dev",
+      "sourceHome": "https://console.dev/",
+      "side": "supply",
+      "pool": true,
+      "title": "Beta: ekuma",
+      "url": "https://console.dev/out/github/apEPiwXEOJRe",
+      "summary": "A JS engine in Go.",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "ref": "I53",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "423a64a6b7",
+      "normUrl": "https://console.dev/out/github/7fFfjc9dFQyo",
+      "sourceId": "consoledev",
+      "source": "Console.dev",
+      "sourceHome": "https://console.dev/",
+      "side": "supply",
+      "pool": true,
+      "title": "Beta: pg-proxy",
+      "url": "https://console.dev/out/github/7fFfjc9dFQyo",
+      "summary": "Postgres connection pooler.",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "ref": "I54",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "ab89447b2f",
+      "normUrl": "https://console.dev/out/atproto/BF4ct3ZdEQVQ",
+      "sourceId": "consoledev",
+      "source": "Console.dev",
+      "sourceHome": "https://console.dev/",
+      "side": "supply",
+      "pool": true,
+      "title": "Beta: AT Protocol Spaces",
+      "url": "https://console.dev/out/atproto/BF4ct3ZdEQVQ",
+      "summary": "Private, sharable, spaces.",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "ref": "I55",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "750a057b2a",
+      "normUrl": "https://console.dev/out/laravel/8I8UmDxt9_of",
+      "sourceId": "consoledev",
+      "source": "Console.dev",
+      "sourceHome": "https://console.dev/",
+      "side": "supply",
+      "pool": true,
+      "title": "Beta: Laravel Rust",
+      "url": "https://console.dev/out/laravel/8I8UmDxt9_of",
+      "summary": "Full-stack Rust.",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "ref": "I56",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "198078ecd7",
+      "normUrl": "https://trends.vc/micro-private-equity-5-figure-exits-weekend-rebuilds-buying-users",
+      "sourceId": "trendsvc",
+      "source": "Trends.vc",
+      "sourceHome": "https://trends.vc/",
+      "side": "trend",
+      "pool": false,
+      "title": "Micro Private Equity: 5-Figure Exits, Weekend Rebuilds, Buying Users",
+      "url": "https://trends.vc/micro-private-equity-5-figure-exits-weekend-rebuilds-buying-users/",
+      "summary": "“Through all the years of experimenting and research, I never once made a discovery. I start where the last man left off.” – Thomas Edison Get Full Access to Trends Pro ❓ What You’ll Learn 💎 Why It Matters AI made building easy but finding product-market fit is still hard. 🔍 Problem You can build … Continue reading Micro Private Equity: 5-Figure Exits, Weekend Rebuilds, Buying Users → The post Micro Private Equity: 5-Figure Exits, Weekend Rebuilds, Buying Users appeared first on Trends.vc .",
+      "publishedAt": "2026-12-02T22:10:46.000Z",
+      "ref": "I57",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "附录源，不参与评选",
+        "hits": []
+      },
+      "candidate": false
+    }
+  ],
+  "deepenedAt": "2026-12-03T18:18:59.908Z"
+}

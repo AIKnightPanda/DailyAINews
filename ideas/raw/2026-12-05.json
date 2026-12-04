@@ -1,0 +1,2218 @@
+{
+  "issue": "2026-12-05",
+  "builtAt": "2026-12-04T23:21:11.749Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 100,
+    "added": 55,
+    "kept": 55,
+    "dropped": 45,
+    "pool": 55,
+    "screened": 49,
+    "candidates": 25,
+    "demandCandidates": 4,
+    "supplyCandidates": 21
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-04T23:10:42Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-04T23:11:08Z https://rs）；is there a tool that（HTTP 404：2026-12-04T23:12:18Z https://rs）；someone should build（HTTP 404：2026-12-04T23:13:03Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-04T23:14:14Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 3,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-04T23:15:24Z https://rs）；we are paying for（HTTP 404：2026-12-04T23:16:09Z https://rs）；quoted us（HTTP 404：2026-12-04T23:17:19Z https://rs）；per seat per month（HTTP 404：2026-12-04T23:18:05Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-04T23:19:15Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-04T23:20:00Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-04T23:21:11Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 0,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 6,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 10,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 10,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "e1a2914814",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/95427/free-low-cost-tool-with-kanban-collaborative-docs-ticket-workflow-multi-entit",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Free/low-cost tool with Kanban, collaborative docs, ticket workflow, multi-entity permissions, and French UI support",
+      "url": "https://softwarerecs.stackexchange.com/questions/95427/free-low-cost-tool-with-kanban-collaborative-docs-ticket-workflow-multi-entit",
+      "summary": "I'm looking for a free or very low-budget tool (no dedicated budget). Context: One central entity + several satellite entities Satellites are not concerned by all evolutions of the central entity's website Working with an external provider The project team wants to put everything in the tool (including meeting minutes) But I prefer to keep meeting minutes separate (need a responsible person, validation before freezing, the provider doesn't need to see them) Needs: Kanban Online document storage Online structured documentation writing and updating Ticket-like request management with…",
+      "deepenKey": "95427",
+      "signal": {
+        "score": 1,
+        "views": 63,
+        "answers": 2,
+        "unanswered": true
+      },
+      "publishedAt": "2026-06-05T16:42:53.000Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I'm looking for a free or very low-budget tool (no dedicated budget). Context: One central entity + several satellite entities Satellites are not concerned by all evolutions of the central entity's website Working with an external provider The project team wants to put everything in the tool (including meeting minutes) But I prefer to keep meeting minutes separate (need a responsible person, validation before freezing, the provider doesn't need to see them) Needs: Kanban Online document storage Online structured documentation writing and updating Ticket-like request management with interactive workflow Security / differentiated access rights Constraints: Small to medium team (beetween 4 end 15 people, not all active at the same time) Possible turnover (volunteer-based team) Quick onboarding My question: What tool do you recommend? Bonus: If possible, the tool should support French (UI and content). Additional questions: Should I model explicit roles (central / satellites / provider) in the tool? Satellites: separate teams or separate projects? Is there a lightweight tool that doesn't force meeting minutes into the workflow? Feedback welcome.",
+        "comments": [
+          {
+            "text": "Disclosure: I'm the developer of Pinateca ( https://pinateca.com ), so weigh this accordingly. It covers part of your list, not all of it. What fits: Kanban, plus Gantt, calendar, list and grid boards, all on the free plan, which has no time limit and covers 5 people and 10 boards (above that it's $5 per person per month). Roles and per-board permissions, so the central team, each satellite and the provider see only the boards they need. View-only guests don't count as seats. Useful for an external provider, for people who only follow along, and with turnover. French interface. What doesn't fit: There's no wiki or structured documentation module, so your docs and meeting minutes would still live in a separate tool. That lines up with your wish to keep minutes out of the workflow anyway.",
+            "score": 0
+          },
+          {
+            "text": "I work with TechXaro One, it is not fully free but it has a free trial, so you can test it with your team first. Keep the satellites as separate projects, that way each one only sees its own work.",
+            "score": 0
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [],
+        "fetchedAt": "2026-12-04T23:21:13.834Z"
+      }
+    },
+    {
+      "id": "1b58f4032c",
+      "normUrl": "https://news.ycombinator.com/item?id=50767728",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "YouTube browser tab counts as active stream?",
+      "url": "https://news.ycombinator.com/item?id=50767728",
+      "externalUrl": null,
+      "summary": "Recently, YouTube has been stopping playback due to \"too many devices streaming\". I've contacted YouTube Premium support and they've confirmed that each YouTube tab in Chrome counts as an active device. This means that if I have a YouTube tab open on my laptop (asleep at home and not streaming), I am not able to stream on YouTube Music on my phone. This is something recent as I've had YouTube Premium for years and never encountered this issue. The solution offered to me was to close all YouTube tabs on my laptop before trying to stream on my phone.",
+      "deepenKey": "50767728",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-04T22:21:06Z",
+      "ref": "I2",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "个人设备问题",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "2dc862f512",
+      "normUrl": "https://news.ycombinator.com/item?id=50766487",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How do you keep an analytics tool read only on MySQL",
+      "url": "https://news.ycombinator.com/item?id=50766487",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50766487",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-04T20:37:32Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "4d9572e1cc",
+      "normUrl": "https://news.ycombinator.com/item?id=50765512",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Is building a SaaS business still worth it?",
+      "url": "https://news.ycombinator.com/item?id=50765512",
+      "externalUrl": null,
+      "summary": "I am specifically talking about small - medium scale SaaS type online services… it’s so easy to build fully functional web apps with AI, like with a couple prompts to Gemini Neon it was able to build a very damn good photo editor and all that capability costs me is $20/month, I didn’t even have to look at the code I just told it what to do and the end result was nearly flawless. I’ve always dreamed of building an online business to get my butt out of the work force but it feels like a waste of time to try.",
+      "deepenKey": "50765512",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 6
+      },
+      "publishedAt": "2026-12-04T19:19:43Z",
+      "ref": "I4",
+      "screen": {
+        "keep": true,
+        "score": 10,
+        "hits": [
+          "提到了具体金额"
+        ],
+        "detail": {
+          "signal": 5,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I am specifically talking about small - medium scale SaaS type online services… it’s so easy to build fully functional web apps with AI, like with a couple prompts to Gemini Neon it was able to build a very damn good photo editor and all that capability costs me is $20/month, I didn’t even have to look at the code I just told it what to do and the end result was nearly flawless. I’ve always dreamed of building an online business to get my butt out of the work force but it feels like a waste of time to try.",
+        "comments": [
+          {
+            "text": "There are other types of SaaS' that aren't as cool or glamorous as frontend web apps"
+          },
+          {
+            "text": "I think you have to look at it from the viewpoint of \"does this specific SaaS satisfy a market need for customers ?\" in which case the answer could be yes or no. Contrast that to the \"Does a SaaS business satisfy a market need for investors?\" which was true 5 years ago because of https://en.wikipedia.org/wiki/Net_present_value but now investors have a need for \"exposure to AI\" whether or not customers care."
+          },
+          {
+            "text": "I recently checked Adobe, Figma and other SaaS companies who report finances publicly, they all reporting revenue growth within 10-30% with slightly lower margins (down 1-4%)."
+          },
+          {
+            "text": "Yes, but you need to have some other advantage than just the software. This could be network effects (the other people using your app), deals you sign with other companies, or tackling something that’s hard. Other advantages could be scale: if it’s cheaper for you to split the costs among multiple customers and offer a low price than it would be for someone to host it for just their own usage. For my company’s platform we use custom hardware for certain things that makes it hard to clone with just EC2. But the days of charging high prices for what is essentially just a CRUD app and a database are over."
+          },
+          {
+            "text": "Solve a real problem for one person who actually pays you for it. You are leading with the product first instead of talking to people with problems to fix."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Show HN: We released an open-source platform for fast enterprise app development",
+            "points": 11,
+            "url": "https://news.ycombinator.com/item?id=40039893"
+          }
+        ],
+        "fetchedAt": "2026-12-04T23:21:13.066Z"
+      }
+    },
+    {
+      "id": "8bae8e547d",
+      "normUrl": "https://news.ycombinator.com/item?id=50763837",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Will we need gyms for our brains in the age of AI?",
+      "url": "https://news.ycombinator.com/item?id=50763837",
+      "externalUrl": null,
+      "summary": "When steam machine and electricity took over manual and physical work, it led to the industrial revolution. With reduced need for physical work, we had to find other ways to exercise our bodies and stay physically fit (gym, calisthenics etc.) I have two young children and have been wondering about their future. For instance, I introduced my daughter to puzzles, and she gradually became able to complete 100-piece puzzles at the age of three. My intention was to help her develop her ability to focus.",
+      "deepenKey": "50763837",
+      "via": null,
+      "signal": {
+        "points": 8,
+        "comments": 7
+      },
+      "publishedAt": "2026-12-04T17:22:09Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "ea312c3565",
+      "normUrl": "https://news.ycombinator.com/item?id=50762488",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Hybrid or Pure PQC?",
+      "url": "https://news.ycombinator.com/item?id=50762488",
+      "externalUrl": null,
+      "summary": "Seems like NSA is recommending pure PQC for everyone, but the galactic weakness was found in PQC, and others are also rumoring that NSA is pushing this because they may have a backdoor into PQC already. If I look at announcements over the last couple days it seems different folks are taking different approaches: Filippo Valsorda recommends hybrid for TLS & SSH, pure PQC for PKI WireGuard is hybrid/layered today but TBD in the future Cloudflare using hybrid for encryption, but moving to pure PQC for certs/auth Tailscale is moving away from hybrid into full PQC Let's Encrypt moving from…",
+      "deepenKey": "50762488",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-04T15:53:54Z",
+      "ref": "I6",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "203b8300a4",
+      "normUrl": "https://news.ycombinator.com/item?id=50760181",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Do you merge PRs manually?",
+      "url": "https://news.ycombinator.com/item?id=50760181",
+      "externalUrl": null,
+      "summary": "yeah because i do! It's difficult to trust Agent even today, they assume most of the things instead of clarifying. I think finding bug in production consumes more time than merging PRs manually would take.",
+      "deepenKey": "50760181",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-04T13:03:34Z",
+      "ref": "I7",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [
+          "在用笨办法凑合"
+        ],
+        "detail": {
+          "signal": 4,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "b3e4163dca",
+      "normUrl": "https://news.ycombinator.com/item?id=50760079",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What non-AI products are you working on?",
+      "url": "https://news.ycombinator.com/item?id=50760079",
+      "externalUrl": null,
+      "summary": "Many products don't need AI feature at all.",
+      "deepenKey": "50760079",
+      "via": null,
+      "signal": {
+        "points": 63,
+        "comments": 89
+      },
+      "publishedAt": "2026-12-04T12:52:27Z",
+      "ref": "I8",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9f4e712f48",
+      "normUrl": "https://news.ycombinator.com/item?id=50759300",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "PQC Reading List?",
+      "url": "https://news.ycombinator.com/item?id=50759300",
+      "externalUrl": null,
+      "summary": "Hello, my background is not in cryptography nor theoretical CS, but given this week news I feel the least I can do is try to understand what everyone is talking about. All of this feels already over the singularity to me, how do I get back on track? I’m not after the eli5 versions, more interested in the fundamentals",
+      "deepenKey": "50759300",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-04T11:16:41Z",
+      "ref": "I9",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "814651c5aa",
+      "normUrl": "https://news.ycombinator.com/item?id=50759127",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Do not let AI use AWS in browser",
+      "url": "https://news.ycombinator.com/item?id=50759127",
+      "externalUrl": null,
+      "summary": "I made the mistake of having chat GPT use my logged in AWS account from the browser to set up some lambda function. (a bit stupid I know but I was just trying to check to see if something worked). Now my account has been closed, and I have no way of opening it. I had it for 9 years and support completely ignores me. Case #179636948300017 if anyone at AWS can do something It's just hobby account so of course I can't get any support whatsoever. I have even contacted people who I know who work for Amazon and they can't do anything either.",
+      "deepenKey": "50759127",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-04T10:50:13Z",
+      "ref": "I10",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "自推",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "1a75fdc2fd",
+      "normUrl": "https://news.ycombinator.com/item?id=50757609",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why are so many of the 'new' posts so quickly [dead] these days?",
+      "url": "https://news.ycombinator.com/item?id=50757609",
+      "externalUrl": null,
+      "summary": "Looking at /newest right now, and 15 of the newest 30 posts are [dead]. Anecdotally it seems to me that the /newest posts becoming [dead] has steadily become more frequent. None of the [dead] at this moment seem to violate any rules (which is actually unusual; typically something like 10% of /newest violate the guideline, \"If they'd cover it on TV news, it's probably off-topic.\"). A couple immediately seem like obvious spam, so that makes sense, and a couple others don't use the original title, though I don't know how typical it is to flag for that.",
+      "deepenKey": "50757609",
+      "via": null,
+      "signal": {
+        "points": 7,
+        "comments": 10
+      },
+      "publishedAt": "2026-12-04T07:38:18Z",
+      "ref": "I11",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "597b41e852",
+      "normUrl": "https://news.ycombinator.com/item?id=50757067",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "The next frontier in AI is making it sound like a normal person",
+      "url": "https://news.ycombinator.com/item?id=50757067",
+      "externalUrl": null,
+      "summary": "So that I can understand what in the hell it's trying to say. We nailed this in 2020 before RLHF. Then we destroyed it and it's been steadily getting worse. I can't even prove it to you because OpenAI shut down Davinci a few weeks ago. The last non-cringe LLM on the planet. You'll have to take my word for it. It just sounded like a guy. I don't know why RLHF does that but we should figure out a way to make it stop doing that. The cringe factor is real, but honestly it just hurts my brain and makes it hard to understand. Make language models actually model language again.",
+      "deepenKey": "50757067",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-04T06:13:05Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "1eba53d6a6",
+      "normUrl": "https://news.ycombinator.com/item?id=50756565",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "HN search (Algolia) supports exact match using straight quotes only",
+      "url": "https://news.ycombinator.com/item?id=50756565",
+      "externalUrl": null,
+      "summary": "For months I’ve been bewildered why “exact match” returns in-”exact match”-es. Reading a thread of folks who reported HN respects exact match, I realized \"exact match\" was the answer—note minute difference in those quotation marks. (On iOS, hold the quote button and release it after one second. Unless you have smart quotes disabled anyway.)",
+      "deepenKey": "50756565",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-04T04:46:04Z",
+      "ref": "I13",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "299ead0f00",
+      "normUrl": "https://news.ycombinator.com/item?id=50756320",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "This Quarter saw the highest 'Who Wants To Be Hired' comments",
+      "url": "https://news.ycombinator.com/item?id=50756320",
+      "externalUrl": null,
+      "summary": "Past few months have seen a noticeable uptick in comments on 'Who Wants to be Hired?' thread, which, to an extent, can be seen as a proxy for the tech job market. COVID saw a bump, then ZIRP bubble burst saw a bump, but this one has eclipsed all of them. Now, this could also be driven by bots and AI agents, but it could also be a worrying signal about the state of the job market. Graph: https://i.magecdn.com/d2b508/b6e372_hnwhoishiring Data: https://gist.github.com/shubhamjain/580a366dac7a578c3ca13ce927327f39",
+      "deepenKey": "50756320",
+      "via": null,
+      "signal": {
+        "points": 10,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-04T04:06:45Z",
+      "ref": "I14",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "招聘找人",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "ac83a86ebb",
+      "normUrl": "https://news.ycombinator.com/item?id=50755889",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What are we talking about when we talk about Harvest Now, Decrypt Later?",
+      "url": "https://news.ycombinator.com/item?id=50755889",
+      "externalUrl": null,
+      "summary": "I do extensive business with he.net which is a large transit provider that probably sustains more than 100 Tbps, or ~400,000 PB/year. A high estimate of global LTO production in 2026 is ~100,000 PB/year. This assumes no redundancy - the raw capacity of the entire world production is only 1/4 this one transit provider. It's possible that global hard drive production, in Terabytes, is around 2 million PB, which might be close to annual US Internet traffic. So when we discuss \"Harvest Now, Decrypt Later\"[1], what are we talking about ?",
+      "deepenKey": "50755889",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-04T03:07:21Z",
+      "ref": "I15",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "e26579b0c7",
+      "normUrl": "https://news.ycombinator.com/item?id=50754434",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How to present my work (Internet and Software) to 3rd graders?",
+      "url": "https://news.ycombinator.com/item?id=50754434",
+      "externalUrl": null,
+      "summary": "I work as a Software Engineer, mostly web services, but I hack on all sorts of things. I got asked to present my work in front of 3rd graders (really just 20-30mins). This class got Chromebooks for the first time this year. And the teacher also asked if I could get a little bit into safety online (they aren't allowed to use Google yet, but will so soon). Any ideas how to phrase or present work for this type of audience? :) How can I \"wow\" them, show the magic of the internet, and in a fun way, maybe explain which sites to trust?",
+      "deepenKey": "50754434",
+      "via": null,
+      "signal": {
+        "points": 7,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-04T00:11:23Z",
+      "ref": "I16",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "c800568691",
+      "normUrl": "https://news.ycombinator.com/item?id=50752017",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What are you using for an IDE these days?",
+      "url": "https://news.ycombinator.com/item?id=50752017",
+      "externalUrl": null,
+      "summary": "I've been a happy Cursor user for a while now, though I find the Grok models that it keeps pushing on me to be less helpful. Now that it is rebranded as Grok Build, I suspect things won't get better, and am looking for an alternative. What do you use for code editing with AI assist?",
+      "deepenKey": "50752017",
+      "via": null,
+      "signal": {
+        "points": 12,
+        "comments": 21
+      },
+      "publishedAt": "2026-12-03T20:34:03Z",
+      "ref": "I17",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 6,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I've been a happy Cursor user for a while now, though I find the Grok models that it keeps pushing on me to be less helpful. Now that it is rebranded as Grok Build, I suspect things won't get better, and am looking for an alternative. What do you use for code editing with AI assist?",
+        "comments": [
+          {
+            "text": "Actually - I did build my own IDE. Exactly what I need. Where git worktrees and programs, terminals are first class citizens. https://github.com/Warsaw-Dynamics/ive"
+          },
+          {
+            "text": "Just agents + my agent multiplexer (moontasks) https://antoinemopa.github.io/moontasks/"
+          },
+          {
+            "text": "Is really hard to not using vim. I would like to have it more like Vscode but most I can do is install nvim plugin in Vscode. IDEs are less attractive since agents, but I still want to open a file instantly, edit it, browse changes, and jump to files in a second"
+          },
+          {
+            "text": "I am using Cursor but now has departed from VS code like UI so probably going back to neovim and opencode"
+          },
+          {
+            "text": "Emacs in Kitty terminal, in tandem with the Codex desktop app for macOS."
+          },
+          {
+            "text": "I still use vscode with extensions for codex, claude code, copilot and any other harness. It doesn't get in the way and I prefer having everything in one place"
+          },
+          {
+            "text": "From using PyCharm in the pre-AI times, I am now using Zed -lightweight and faster. For my work I still need to review and work on code at times. Zed has a nice diff view etc. Otherwise just Claude Linux Desktop. :)"
+          },
+          {
+            "text": "Just using VScode to read code from time to time, using my own tool ( https://kapelle.dev/ ) to start multiple agents on tasks. Haven't been writing code manually for over half a year now."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: What blogging platform are you using these days?",
+            "points": 43,
+            "url": "https://news.ycombinator.com/item?id=11823152"
+          },
+          {
+            "title": "Ask HN: What email service are you using these days?",
+            "points": 16,
+            "url": "https://news.ycombinator.com/item?id=38673604"
+          },
+          {
+            "title": "Ask HN: What domain registrar are you using these days?",
+            "points": 10,
+            "url": "https://news.ycombinator.com/item?id=13008970"
+          }
+        ],
+        "fetchedAt": "2026-12-04T23:21:13.455Z"
+      }
+    },
+    {
+      "id": "6e5ae8abeb",
+      "normUrl": "https://news.ycombinator.com/item?id=50751478",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "In your experience, does life have a way of working itself out?",
+      "url": "https://news.ycombinator.com/item?id=50751478",
+      "externalUrl": null,
+      "summary": "Do you agree that things have a way of working themselves out? I'm going through some things in my life and I just thought to ask.",
+      "deepenKey": "50751478",
+      "via": null,
+      "signal": {
+        "points": 6,
+        "comments": 8
+      },
+      "publishedAt": "2026-12-03T19:54:18Z",
+      "ref": "I18",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "6f55a89c90",
+      "normUrl": "https://news.ycombinator.com/item?id=50750766",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Has AI changed what your team is willing to self-host at work?",
+      "url": "https://news.ycombinator.com/item?id=50750766",
+      "externalUrl": null,
+      "summary": "The “AI made self-hosting fun again” post got me thinking. It's interesting to see how AI helped him automate some of the work of keeping his home server running. I’m curious whether that’s changed what teams are willing to self-host at work. If AI changed that decision for your team, what was the app and what made you change now?",
+      "deepenKey": "50750766",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-03T19:03:37Z",
+      "ref": "I19",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "有具体人群"
+        ],
+        "detail": {
+          "signal": 3,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "b2d54e058b",
+      "normUrl": "https://news.ycombinator.com/item?id=50750281",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why Aren't You Vibecoding?",
+      "url": "https://news.ycombinator.com/item?id=50750281",
+      "externalUrl": null,
+      "summary": "I promise this is a genuine question and not some autistic attempt at asserting technical superiority. Many engineers have been purely vibecoding for years at this point. If you still read or write code manually, I'm genuinely curious why? Is it because your software is too complex? corporate rules? skepticism? It seems clear at this point that in the future we will talk to AI and it will code in a low level language, then explain it to us in english? Yet I still see many extremely smart people working on tools to improve manual code reading/writing.",
+      "deepenKey": "50750281",
+      "via": null,
+      "signal": {
+        "points": 10,
+        "comments": 31
+      },
+      "publishedAt": "2026-12-03T18:29:15Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": 14,
+        "hits": [
+          "在用笨办法凑合"
+        ],
+        "detail": {
+          "signal": 4,
+          "engagement": 7,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I promise this is a genuine question and not some autistic attempt at asserting technical superiority. Many engineers have been purely vibecoding for years at this point. If you still read or write code manually, I'm genuinely curious why? Is it because your software is too complex? corporate rules? skepticism? It seems clear at this point that in the future we will talk to AI and it will code in a low level language, then explain it to us in english? Yet I still see many extremely smart people working on tools to improve manual code reading/writing. How are they different from those building better typewriters in 1990?",
+        "comments": [
+          {
+            "text": "Anyone not vibecoding is simply not an engineer anymore."
+          },
+          {
+            "text": "Because I'm too busy doom-refreshing to see if this NSA news amounts to anything. Like the rest of HN, I'll get back to vibecoding when this all blows over."
+          },
+          {
+            "text": "Because I enjoy writing the code in my style and solving problems with my brain."
+          },
+          {
+            "text": ">It seems clear at this point that in the future we will talk to AI and it will code in a low level language, then explain it to us in English? It doesn't seem that clear to me. What is clear is a lot of mediocre developers are getting a boost from AI and are happy to shout about it at every opportunity. Whether they will still have a job in a year or two is an open question."
+          },
+          {
+            "text": "> Many engineers have been purely vibecoding for years at this point. If you still read or write code manually, I'm genuinely curious why? Depends on the software you are building and it is always the cost of liability and when something goes catastrophically wrong. If you are building a game, sure vibe code it. But surely you want your internal critical payments to work at Stripe, and current account bank transfers at large multi-national banks around the world."
+          },
+          {
+            "text": "For scientific computing, often times prompting can be a bottleneck when you'd rather just verify an algorithm as you are designing it. Once I'm in the later stages, I'll begin prompting for test suites, performance enhancements, etc., but I find it easier to write the code of what I'm trying to do rather than explaining it to an LLM first."
+          },
+          {
+            "text": "I vibecode because that is all I can do. I am not a proper developer. Sure, I used to write some Perl but I am hesitant to even upload my old code to an LLM as I will have to be ready for some humiliation. I need to just bite the bullet and get it out of the way. I just had Gemini and Grok battle it out to write a function on my image board that will convert LLM-speak to human speak. I was honestly surprised they let me do that and were willing to cooperate with each other. Gemini would create the tests, Grok had to solve it. Anything Grok got wrong, Gemini would provide corrective instruction. It took a few hours and was a lot of fun. Grok eventually became exceedingly good on its own and beat the boss level. Grok on Expert, not Heavy - free version of Gemini"
+          },
+          {
+            "text": "Vibecoding went mainstream with GPT-5.1 and Opus 4.5 so \"purely vibecoding for years\" seems like a stretch."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: Why Aren't You Vibecoding?",
+            "points": 10,
+            "url": "https://news.ycombinator.com/item?id=50750281"
+          },
+          {
+            "title": "Ask HN: How do you audit LLM code in programming languages you don't know?",
+            "points": 13,
+            "url": "https://news.ycombinator.com/item?id=46992895"
+          }
+        ],
+        "fetchedAt": "2026-12-04T23:21:12.677Z"
+      }
+    },
+    {
+      "id": "ee3d99797b",
+      "normUrl": "https://news.ycombinator.com/item?id=50748999",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Did 'datasheets for datasets' ever take off?",
+      "url": "https://news.ycombinator.com/item?id=50748999",
+      "externalUrl": null,
+      "summary": "I'm a librarian working with a variety of cultural heritage and other data. We are interested in packaging it as datasets where possible and useful. There's somewhat of a movement behind 'datasheets for data sets' based on this [1] paper and this [2] follow-up. The papers are well cited but wondering if these datasheets are genuinely useful, or looked for amongst people using ML datasets / AI training data? 1. https://www.microsoft.com/en-us/research/wp-content/uploads/2019/01/1803.09010.pdf 2. https://cacm.acm.org/research/datasheets-for-datasets/",
+      "deepenKey": "50748999",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-03T17:12:50Z",
+      "ref": "I21",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "72eeba8e94",
+      "normUrl": "https://news.ycombinator.com/item?id=50748254",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Horcrux Diary – Browser-based interactive parchment with OCR and AI",
+      "url": "https://news.ycombinator.com/item?id=50748254",
+      "externalUrl": null,
+      "summary": "Hi HN! I'm a new dev and this is my second pet project, inspired by Maxime Rivest's idea for reMarkable, which I brought to the open web. Under the hood is a custom Canvas with ink absorption physics, client-side handwriting recognition via Tesseract.js, and an LLM with character and 9 hidden easter eggs. Since I'm still gaining experience, I'd be very glad for any feedback, especially if you find bugs or suggest how to improve the text recognition pipeline. github: https://github.com/Nata-Abashkina/horcrux-canvas",
+      "deepenKey": "50748254",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-03T16:27:48Z",
+      "ref": "I22",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "e3d8014c0d",
+      "normUrl": "https://producthunt.com/products/finerd-split",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "finerd split",
+      "url": "https://www.producthunt.com/products/finerd-split",
+      "summary": "An AI agent for splitting expenses in your group chat",
+      "publishedAt": "2026-11-27T10:48:43.000Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "An AI agent for splitting expenses in your group chat",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-04T23:21:14.147Z"
+      }
+    },
+    {
+      "id": "8169916a5a",
+      "normUrl": "https://producthunt.com/products/duospot",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Duospot",
+      "url": "https://www.producthunt.com/products/duospot",
+      "summary": "Leave a photo in the spot it was taken",
+      "publishedAt": "2026-12-03T21:03:36.000Z",
+      "ref": "I24",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Leave a photo in the spot it was taken",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-04T23:21:33.882Z"
+      }
+    },
+    {
+      "id": "8d97a7eb21",
+      "normUrl": "https://producthunt.com/products/sploithound",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "sploithound",
+      "url": "https://www.producthunt.com/products/sploithound",
+      "summary": "Spot fake exploits and hidden malware in GitHub repos",
+      "publishedAt": "2026-11-30T09:40:15.000Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Spot fake exploits and hidden malware in GitHub repos",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-04T23:21:53.903Z"
+      }
+    },
+    {
+      "id": "3f36f46272",
+      "normUrl": "https://producthunt.com/products/doodle-5",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Doodle 1.0 for Windows",
+      "url": "https://www.producthunt.com/products/doodle-5",
+      "summary": "Talk into any app, get meeting notes, grow new skills",
+      "publishedAt": "2026-12-04T06:58:20.000Z",
+      "ref": "I26",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Talk into any app, get meeting notes, grow new skills",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-04T23:22:14.215Z"
+      }
+    },
+    {
+      "id": "22951c2e1b",
+      "normUrl": "https://producthunt.com/products/notchone",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "NotchOne",
+      "url": "https://www.producthunt.com/products/notchone",
+      "summary": "Claude Code and Codex, living in your notch",
+      "publishedAt": "2026-12-02T12:16:28.000Z",
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Claude Code and Codex, living in your notch",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-04T23:22:33.934Z"
+      }
+    },
+    {
+      "id": "4b32b83d09",
+      "normUrl": "https://producthunt.com/products/notchy-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Notchy",
+      "url": "https://www.producthunt.com/products/notchy-2",
+      "summary": "The notch Windows never had. Now it talks back.",
+      "publishedAt": "2026-12-03T16:34:55.000Z",
+      "ref": "I28",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The notch Windows never had. Now it talks back.",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-04T23:22:53.947Z"
+      }
+    },
+    {
+      "id": "617011bc6c",
+      "normUrl": "https://producthunt.com/products/daymoon",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Daymoon",
+      "url": "https://www.producthunt.com/products/daymoon",
+      "summary": "Can ChatGPT read your docs? Find out and fix what it can't",
+      "publishedAt": "2026-12-03T12:03:12.000Z",
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Can ChatGPT read your docs? Find out and fix what it can't",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-04T23:23:13.970Z"
+      }
+    },
+    {
+      "id": "02d0d89efd",
+      "normUrl": "https://producthunt.com/products/capies",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Capies",
+      "url": "https://www.producthunt.com/products/capies",
+      "summary": "Your desktop companion for a smoother workflow",
+      "publishedAt": "2026-12-03T18:09:39.000Z",
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Your desktop companion for a smoother workflow",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-04T23:23:33.989Z"
+      }
+    },
+    {
+      "id": "fbe02a7c19",
+      "normUrl": "https://producthunt.com/products/netclicker",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Netclicker",
+      "url": "https://www.producthunt.com/products/netclicker",
+      "summary": "Turn your phone into a streaming remote for your computer",
+      "publishedAt": "2026-12-03T14:28:11.000Z",
+      "ref": "I31",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Turn your phone into a streaming remote for your computer",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-04T23:23:53.992Z"
+      }
+    },
+    {
+      "id": "430702d356",
+      "normUrl": "https://producthunt.com/products/stuck-hunt",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Stuck Hunt",
+      "url": "https://www.producthunt.com/products/stuck-hunt",
+      "summary": "Rex session cleanup game",
+      "publishedAt": "2026-12-03T13:57:19.000Z",
+      "ref": "I32",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "79453a7f8d",
+      "normUrl": "https://producthunt.com/products/ripply-notes",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Ripply Notes",
+      "url": "https://www.producthunt.com/products/ripply-notes",
+      "summary": "Sticky notes for your ChatGPT, Claude and Gemini chats",
+      "publishedAt": "2026-12-03T16:59:03.000Z",
+      "ref": "I33",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Sticky notes for your ChatGPT, Claude and Gemini chats",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-04T23:24:14.248Z"
+      }
+    },
+    {
+      "id": "114707b29d",
+      "normUrl": "https://producthunt.com/products/chrupio",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Chrupio",
+      "url": "https://www.producthunt.com/products/chrupio",
+      "summary": "Records Slack huddles, knows voices, runs on Claude Code",
+      "publishedAt": "2026-12-03T18:06:51.000Z",
+      "ref": "I34",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Records Slack huddles, knows voices, runs on Claude Code",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-04T23:24:34.029Z"
+      }
+    },
+    {
+      "id": "06041c6a2c",
+      "normUrl": "https://producthunt.com/products/pictory",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Pictory",
+      "url": "https://www.producthunt.com/products/pictory",
+      "summary": "Make complete videos in Pictory, Claude, or ChatGPT",
+      "publishedAt": "2026-11-27T17:12:04.000Z",
+      "ref": "I35",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Make complete videos in Pictory, Claude, or ChatGPT",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-04T23:24:54.047Z"
+      }
+    },
+    {
+      "id": "be258be0de",
+      "normUrl": "https://producthunt.com/products/soduwork",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "SoduWork",
+      "url": "https://www.producthunt.com/products/soduwork",
+      "summary": "AI that works for every role",
+      "publishedAt": "2026-11-03T11:31:14.000Z",
+      "ref": "I36",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "e6b0c01627",
+      "normUrl": "https://producthunt.com/products/glen",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Glen",
+      "url": "https://www.producthunt.com/products/glen",
+      "summary": "A shared memory for all your companies agents.",
+      "publishedAt": "2026-11-05T04:24:26.000Z",
+      "ref": "I37",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "5c80429cfa",
+      "normUrl": "https://producthunt.com/products/mikama-for-stripe",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Mikama for Stripe",
+      "url": "https://www.producthunt.com/products/mikama-for-stripe",
+      "summary": "Turn your Stripe Dashboard into a full set of books",
+      "publishedAt": "2026-11-04T16:09:56.000Z",
+      "ref": "I38",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d7f55734c8",
+      "normUrl": "https://producthunt.com/products/mozilla-ai",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Otari by Mozilla AI",
+      "url": "https://www.producthunt.com/products/mozilla-ai",
+      "summary": "Every model and tool your agents need",
+      "publishedAt": "2026-07-02T13:33:06.000Z",
+      "ref": "I39",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "982812cbf0",
+      "normUrl": "https://producthunt.com/products/zeniscan",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Zeniscan",
+      "url": "https://www.producthunt.com/products/zeniscan",
+      "summary": "Accessibility risk scan & AI agent readiness, in 5 minutes",
+      "publishedAt": "2026-11-27T11:30:36.000Z",
+      "ref": "I40",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "f8dd60bbf2",
+      "normUrl": "https://producthunt.com/products/minimax",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "MiniMax M4",
+      "url": "https://www.producthunt.com/products/minimax",
+      "summary": "Scaling intelligence under compute constraints",
+      "publishedAt": "2026-12-04T01:07:34.000Z",
+      "ref": "I41",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "f49aa64952",
+      "normUrl": "https://news.ycombinator.com/item?id=50767278",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
+      "url": "https://news.ycombinator.com/item?id=50767278",
+      "externalUrl": "https://superdurable.io/",
+      "summary": "Hi HN - I am Long here with my co-founder Zane Zheng. Today we want to share our durable execution engine. We launched it last month, then a few companies using it production now and gave us really good feedback. https://github.com/superdurable/dex It's zero dependencies. You can use Object Storage like S3 or just local disk only. The sever is built in Rust, with only 22MB in size, and only requires tens of MB memory to run (so you can run in a device). It's easy to operate - single binary with S3 dependency.",
+      "deepenKey": "50767278",
+      "via": null,
+      "signal": {
+        "points": 10,
+        "comments": 6
+      },
+      "publishedAt": "2026-12-04T21:39:40Z",
+      "ref": "I42",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "98077effb5",
+      "normUrl": "https://news.ycombinator.com/item?id=50766754",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "AI tools that run in browser via WebGPU with no uploads",
+      "url": "https://news.ycombinator.com/item?id=50766754",
+      "externalUrl": "https://offlaneai.com/",
+      "summary": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expensive servers, everything works in my browser. There are fifty free tools for photos, video, audio and PDF. Some examples: background removal, subtitles for video, speech to text, video compression, converter.",
+      "deepenKey": "50766754",
+      "via": null,
+      "signal": {
+        "points": 13,
+        "comments": 6
+      },
+      "publishedAt": "2026-12-04T20:58:12Z",
+      "ref": "I43",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "992d8ddd27",
+      "normUrl": "https://news.ycombinator.com/item?id=50765469",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Plastic disk force chain simulator",
+      "url": "https://news.ycombinator.com/item?id=50765469",
+      "externalUrl": "https://forcechains.jkool.dev/",
+      "summary": "I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process. You can add disks or increase pressure and see how the force redistibutes itself through the pile.",
+      "deepenKey": "50765469",
+      "via": null,
+      "signal": {
+        "points": 17,
+        "comments": 7
+      },
+      "publishedAt": "2026-12-04T19:15:57Z",
+      "ref": "I44",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process. You can add disks or increase pressure and see how the force redistibutes itself through the pile.",
+        "comments": [
+          {
+            "text": "Very hard to get any disks to stay up with the floor removed, even with increased side force and friction."
+          },
+          {
+            "text": "If nothing else, that is somehow very satisfying to play with :)"
+          },
+          {
+            "text": "Credits for the inspiration: https://m.youtube.com/watch?v=FaxbxdI64UM . Interesting concept! I tried to simulate as much of the physics as possible."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Show HN: Plastic disk force chain simulator",
+            "points": 17,
+            "url": "https://news.ycombinator.com/item?id=50765469"
+          }
+        ],
+        "fetchedAt": "2026-12-04T23:24:54.634Z"
+      }
+    },
+    {
+      "id": "61acee0805",
+      "normUrl": "https://news.ycombinator.com/item?id=50763534",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "My little VHS digitization project that turned into a family archive",
+      "url": "https://news.ycombinator.com/item?id=50763534",
+      "externalUrl": "https://tapesplit.org",
+      "summary": "Thirty-one hours of my family's home videos, and no idea where to start. So I built something to watch them for me.",
+      "deepenKey": "50763534",
+      "via": null,
+      "signal": {
+        "points": 17,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-04T17:01:04Z",
+      "ref": "I45",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Thirty-one hours of my family's home videos, and no idea where to start. So I built something to watch them for me.",
+        "comments": [
+          {
+            "text": "Great work! Would you accept a PR to support S3 compatible targets? Think Backblaze B2 for cloud, Minio and Garage for local NAS, and the Internet Archive's Vault product."
+          },
+          {
+            "text": "Excellent! I have a pile of old DVD' which are originally VHS family videos, that's on my to do for years. This project definitely increases my motivation to pick it up again for digital archiving. I also recently learned about https://github.com/automatic-ripping-machine/automatic-rippi... that will also be helpful for me and perhaps someone else reading this"
+          },
+          {
+            "text": "Having done exactly this, with basically just ffmpeg and a python script 5 years ago, this is sad. 31 hours of footage is uh, not at all a difficult task to sift through. Again, I did it. The day before Christmas. Which motivated me to build a short highlight reel to share with family. 4 hours before Christmas. It was more difficult to figure out which commands I had to ship to ffmpeg to handle splitting up the 6 hour per tape stream into discrete video files without too much extra encoding than it was to scrub through those same hours of tape to hand label each of those clips. You looked at 31 hours of family memories and nostalgia and viewed that as a chore? That AI should take such a task off your hands?"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Show HN: My little VHS digitization project that turned into a family archive",
+            "points": 17,
+            "url": "https://news.ycombinator.com/item?id=50763534"
+          }
+        ],
+        "fetchedAt": "2026-12-04T23:24:55.561Z"
+      }
+    },
+    {
+      "id": "b8766d4560",
+      "normUrl": "https://news.ycombinator.com/item?id=50763478",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Are we post-quantum? Check your site's TLS",
+      "url": "https://news.ycombinator.com/item?id=50763478",
+      "externalUrl": "https://arewepostquantum.com/",
+      "summary": null,
+      "deepenKey": "50763478",
+      "via": null,
+      "signal": {
+        "points": 8,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-04T16:57:46Z",
+      "ref": "I46",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "3f35e4064f",
+      "normUrl": "https://news.ycombinator.com/item?id=50762807",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Tacit, silent speech headphones that work without calibration",
+      "url": "https://news.ycombinator.com/item?id=50762807",
+      "externalUrl": null,
+      "summary": "Hi HN, we are Tyler Benster (tbenst) and Guy Wilson (ghwilson), co-founders of Tacit (www.tacit.ai). We've been working on silent speech since 2019, when we were both PhD students at Stanford, and came out of stealth on Tuesday. We've built headphones that let you talk to your devices without making a sound. You lip sync your words, and radio sensors embedded in the headphones sense the movements of your lips, tongue and jaw. We decode these signals into text using ML. It's open vocabulary and works zero-shot (no user-specific training data or calibration).",
+      "deepenKey": "50762807",
+      "via": null,
+      "signal": {
+        "points": 10,
+        "comments": 9
+      },
+      "publishedAt": "2026-12-04T16:15:37Z",
+      "ref": "I47",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "76608378b6",
+      "normUrl": "https://github.com/mattpocock/skills",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "signal": {
+        "language": "Shell",
+        "points": 743
+      },
+      "publishedAt": null,
+      "ref": "I48",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Skills for Real Engineers. Straight from my .agents directory.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-04T23:24:55.794Z"
+      }
+    },
+    {
+      "id": "f3f7900e4a",
+      "normUrl": "https://github.com/bitcoin/bitcoin",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "summary": "Bitcoin Core integration/staging tree",
+      "signal": {
+        "language": "C++",
+        "points": 47
+      },
+      "publishedAt": null,
+      "ref": "I49",
+      "screen": {
+        "keep": true,
+        "score": 10,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 6,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Bitcoin Core integration/staging tree",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Bitcoin Core: Bitcoin Core 0.21.1 released with Taproot activation code",
+            "points": 150,
+            "url": "https://news.ycombinator.com/item?id=27020002"
+          },
+          {
+            "title": "That which does not kill Bitcoin makes Bitcoin stronger",
+            "points": 130,
+            "url": "https://news.ycombinator.com/item?id=7307656"
+          },
+          {
+            "title": "Show HN: Bitcoinica - Advanced Bitcoin Trading Platform",
+            "points": 129,
+            "url": "https://news.ycombinator.com/item?id=2973301"
+          }
+        ],
+        "fetchedAt": "2026-12-04T23:24:57.174Z"
+      }
+    },
+    {
+      "id": "3def475be6",
+      "normUrl": "https://github.com/thesysdev/openui",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "summary": "The Open Standard for Generative UI",
+      "signal": {
+        "language": "TypeScript",
+        "points": 222
+      },
+      "publishedAt": null,
+      "ref": "I50",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The Open Standard for Generative UI",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-04T23:24:56.060Z"
+      }
+    },
+    {
+      "id": "5b71294a71",
+      "normUrl": "https://github.com/andrewyng/openworker",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "summary": null,
+      "signal": {
+        "language": "Python",
+        "points": 291
+      },
+      "publishedAt": null,
+      "ref": "I51",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "f3312b4385",
+      "normUrl": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "Universidade-Livre/ciencia-da-computacao",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "summary": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "signal": {
+        "language": null,
+        "points": 58
+      },
+      "publishedAt": null,
+      "ref": "I52",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 7,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-04T23:24:56.959Z"
+      }
+    },
+    {
+      "id": "5b852af398",
+      "normUrl": "https://github.com/ravindu644/Droidspaces-OSS",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "ravindu644/Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "summary": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "signal": {
+        "language": "Kotlin",
+        "points": 134
+      },
+      "publishedAt": null,
+      "ref": "I53",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-04T23:24:56.263Z"
+      }
+    },
+    {
+      "id": "d41cb98c07",
+      "normUrl": "https://github.com/Infisical/infisical",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "signal": {
+        "language": "TypeScript",
+        "points": 102
+      },
+      "publishedAt": null,
+      "ref": "I54",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Show HN: Infisical – open-source secrets manager",
+            "points": 232,
+            "url": "https://news.ycombinator.com/item?id=34055132"
+          },
+          {
+            "title": "Launch HN: Infisical (YC W23) – Open-source secrets manager for developers",
+            "points": 231,
+            "url": "https://news.ycombinator.com/item?id=34955699"
+          },
+          {
+            "title": "Show HN: Infisical – open-source secret management platform",
+            "points": 131,
+            "url": "https://news.ycombinator.com/item?id=36788210"
+          }
+        ],
+        "fetchedAt": "2026-12-04T23:24:56.536Z"
+      }
+    },
+    {
+      "id": "1606cfe2c2",
+      "normUrl": "https://github.com/TauricResearch/TradingAgents",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "summary": "TradingAgents: Towards Agentic Finance Research",
+      "signal": {
+        "language": "TypeScript",
+        "points": 212
+      },
+      "publishedAt": null,
+      "ref": "I55",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "TradingAgents: Towards Agentic Finance Research",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Multi-Agents LLM Financial Trading Framework",
+            "points": 120,
+            "url": "https://news.ycombinator.com/item?id=49605822"
+          }
+        ],
+        "fetchedAt": "2026-12-04T23:24:56.735Z"
+      }
+    }
+  ],
+  "deepenedAt": "2026-12-04T23:24:57.175Z"
+}

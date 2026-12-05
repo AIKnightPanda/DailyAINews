@@ -1,0 +1,2039 @@
+{
+  "issue": "2026-12-06",
+  "builtAt": "2026-12-05T22:52:19.051Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 99,
+    "added": 51,
+    "kept": 51,
+    "dropped": 48,
+    "pool": 51,
+    "screened": 50,
+    "candidates": 25,
+    "demandCandidates": 6,
+    "supplyCandidates": 19
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-05T22:41:04Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-05T22:42:15Z https://rs）；is there a tool that（HTTP 404：2026-12-05T22:43:00Z https://rs）；someone should build（HTTP 404：2026-12-05T22:44:10Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-05T22:45:21Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 2,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-05T22:46:06Z https://rs）；we are paying for（HTTP 404：2026-12-05T22:47:16Z https://rs）；quoted us（HTTP 404：2026-12-05T22:48:02Z https://rs）；per seat per month（HTTP 404：2026-12-05T22:49:12Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-05T22:50:22Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-05T22:51:08Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-05T22:52:18Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 0,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 2,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 14,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 10,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "159e912c3a",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/95102/git-repository-status-checker-to-prevent-data-loss",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Git repository status checker to prevent data loss",
+      "url": "https://softwarerecs.stackexchange.com/questions/95102/git-repository-status-checker-to-prevent-data-loss",
+      "summary": "My company gives me a new PC every few years. I will then migrate data from the old PC to the new PC. Typically, I move everything which is not a Git repository. For the Git repositories, we'll use a script which clones the repos we're working on. However, it's actually not so safe to ignore my folder which contains all the Git repositories. That folder, BTW, is not covered by the backup. So, if I have any changes there, I would lose them.",
+      "deepenKey": "95102",
+      "signal": {
+        "score": 0,
+        "views": 63,
+        "answers": 1,
+        "unanswered": true
+      },
+      "publishedAt": "2026-01-09T22:26:11.000Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "My company gives me a new PC every few years. I will then migrate data from the old PC to the new PC. Typically, I move everything which is not a Git repository. For the Git repositories, we'll use a script which clones the repos we're working on. However, it's actually not so safe to ignore my folder which contains all the Git repositories. That folder, BTW, is not covered by the backup. So, if I have any changes there, I would lose them. That's the reason I'm looking for a software which detects all Git repos on my disk identifies \"dangerous\" repositories with the potential of data loss, e.g. repositories which are local only and don't have a remote configured repositories which have staged or untracked files (uncommitted changes) repositories which have branches that were not sent to the server (unpushed changes) repositories which have a remote, but that is not reachable (might be a deleted repo) The software should have a simple GUI let me jump to the repository in Explorer let me jump to a command line of the repository, so I can easily take action (e.g. push) work on Windows (11 at least) be gratis, open-source preferred ideally work on Linux Mint as well Since I'm working on many projects over the years, the software should be able to handle ~150 Git repositories without problems. The software needs to consider that changes could be on other branches than the current branch.",
+        "comments": [
+          {
+            "text": "gitrisk is a free, single-file Node.js script that does this. It finds every Git repository under a folder (at any depth) and lists the ones holding work that exists only on this disk, with the reason: no remote configured staged or unstaged changes, and untracked files (files your .gitignore excludes are left out) stashes commits on any local branch that are on no remote branch, not only the checked-out branch with --check-remotes : a remote that no longer answers It needs Node.js 18 or later and Git, and nothing else; it works on Windows 11 and Linux Mint. It only reads: it never fetches, pulls or pushes. node gitrisk.js C:\\Users\\me\\source node gitrisk.js C:\\Users\\me\\source --html report.html The first prints each risky repository's full path and reasons, then a line such as Scanned 150 repositories: 4 risky, 146 safe.",
+            "score": -1
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [
+          {
+            "title": "Show HN: VirtualStorageLibrary – .NET Tree solutions for items, dirs, symlinks",
+            "points": 63,
+            "url": "https://news.ycombinator.com/item?id=41312480"
+          }
+        ],
+        "fetchedAt": "2026-12-05T22:52:22.677Z"
+      }
+    },
+    {
+      "id": "8c674711cb",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/95881/lightweight-alternatives-to-tailwind-css-for-static-sites",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Lightweight alternatives to Tailwind CSS for static sites?",
+      "url": "https://softwarerecs.stackexchange.com/questions/95881/lightweight-alternatives-to-tailwind-css-for-static-sites",
+      "summary": "I've been experimenting with AI to build a few static sites with Astro and noticed that most templates seem to use Tailwind CSS. The results are pretty good, but I'd like to simplify things and have more control over the code. What CSS frameworks would you recommend for static websites that need little or no JavaScript?",
+      "deepenKey": "95881",
+      "signal": {
+        "score": 0,
+        "views": 17,
+        "answers": 0,
+        "unanswered": true
+      },
+      "publishedAt": "2026-12-05T08:09:54.000Z",
+      "ref": "I2",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I've been experimenting with AI to build a few static sites with Astro and noticed that most templates seem to use Tailwind CSS. The results are pretty good, but I'd like to simplify things and have more control over the code. What CSS frameworks would you recommend for static websites that need little or no JavaScript?",
+        "comments": [],
+        "source": "stackexchange",
+        "priorArt": [],
+        "fetchedAt": "2026-12-05T22:52:22.974Z"
+      }
+    },
+    {
+      "id": "714a1b414c",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/74121/graphical-ssh-sftp-manager-for-ubuntu-19-10",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Graphical SSH - SFTP Manager for Ubuntu 19.10",
+      "url": "https://softwarerecs.stackexchange.com/questions/74121/graphical-ssh-sftp-manager-for-ubuntu-19-10",
+      "summary": "I was on windows for a long time. and I installed Ubuntu 19.10 now. I was using Bitvise ssh and Mobaxterm for manage my servers in Windows. In Ubuntu I searched a lot, but I can not find application like Bitvise ssh or Mobaxterm . I just want an application that have these simple features: Sync automatically files on change (when I edit file in server) without asking for confirmation for override, etc. Bookmarks for saving count of servers with password (easy connection) Have a simple terminal (SSH Connection) Not too old. Just like Bitvise ssh I know wine.",
+      "deepenKey": "74121",
+      "signal": {
+        "score": 0,
+        "views": 760,
+        "answers": 1,
+        "unanswered": true
+      },
+      "publishedAt": "2020-04-23T23:30:12.000Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 6,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I was on windows for a long time. and I installed Ubuntu 19.10 now. I was using Bitvise ssh and Mobaxterm for manage my servers in Windows. In Ubuntu I searched a lot, but I can not find application like Bitvise ssh or Mobaxterm . I just want an application that have these simple features: Sync automatically files on change (when I edit file in server) without asking for confirmation for override, etc. Bookmarks for saving count of servers with password (easy connection) Have a simple terminal (SSH Connection) Not too old. Just like Bitvise ssh I know wine. If you want to suggest that to use bitvise ssh in linux I say its my last way. I tried Ubuntu default file manager as sftp client, and its need confirmation at file change and override every time and takes too time to upload.",
+        "comments": [
+          {
+            "text": "There's a recently developed application which may be suited to your requirements: https://github.com/subhra74/snowflake From the Github repository's description: Snowflake is a graphical SSH client. It has a enhanced SFTP file browser, SSH terminal emulator, remote resource/process manager, server disk space analyzer, remote text editor, huge remote log viewer and lots of other helpful tools, which makes it easy to work with remote servers. Snowflake provides functionality similar to web based control panels but, it works over SSH from local computer, hence no installation required on server. It runs on Linux and Windows. Snowflake has been tested with serveral Linux and UNIX servers, like Ubuntu server, CentOS, RHEL, OpenSUSE, FreeBSD, OpenBSD, NetBSD and HP-UX.",
+            "score": 0
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [],
+        "fetchedAt": "2026-12-05T22:52:20.349Z"
+      }
+    },
+    {
+      "id": "a5209e3553",
+      "normUrl": "https://news.ycombinator.com/item?id=50777453",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Browser After Arc",
+      "url": "https://news.ycombinator.com/item?id=50777453",
+      "externalUrl": null,
+      "summary": "I’m using YAB at the moment and it’s buggy/slow and albeit frustrating, comes closest to Arc. Has anyone who really got on with Arc found a better option?",
+      "deepenKey": "50777453",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-05T20:24:46Z",
+      "ref": "I4",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d4f90da55a",
+      "normUrl": "https://news.ycombinator.com/item?id=50777115",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Crack Pw – Adult Site",
+      "url": "https://news.ycombinator.com/item?id=50777115",
+      "externalUrl": null,
+      "summary": "What program would be sufficient/easiest - John the ripper or hashcat? Also - want program for finding hidden accounts. Thank you",
+      "deepenKey": "50777115",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-05T19:46:15Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9a120763c9",
+      "normUrl": "https://news.ycombinator.com/item?id=50776838",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why aren't we also seeing major AI breakthroughs from Chinese models?",
+      "url": "https://news.ycombinator.com/item?id=50776838",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50776838",
+      "via": null,
+      "signal": {
+        "points": 6,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-05T19:17:10Z",
+      "ref": "I6",
+      "screen": {
+        "keep": true,
+        "score": 0,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "699f4a7b7a",
+      "normUrl": "https://news.ycombinator.com/item?id=50776204",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "0 to 1 Market Research",
+      "url": "https://news.ycombinator.com/item?id=50776204",
+      "externalUrl": null,
+      "summary": "First time founder - any pro tips about finding people to do market research? I'm building in the personal finance space and want to find savers, retirees, busy HENRYs (high income not rich yet) people to talk to about: how they manage their money, what's working well, what's missing, what they wish existed, any key moments that matter (where they needed urgent support etc.) I've tried posting on Reddit only to get flamed/blocked. How do other founders find the people to do market research?",
+      "deepenKey": "50776204",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-05T18:17:17Z",
+      "ref": "I7",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "396aa8fd86",
+      "normUrl": "https://news.ycombinator.com/item?id=50775759",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "AI was supposed to give us time to think, do you have it?",
+      "url": "https://news.ycombinator.com/item?id=50775759",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50775759",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 6
+      },
+      "publishedAt": "2026-12-05T17:33:50Z",
+      "ref": "I8",
+      "screen": {
+        "keep": true,
+        "score": 0,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "e7b3621faa",
+      "normUrl": "https://news.ycombinator.com/item?id=50775547",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Is anyone else sick of the relentless push for passkeys?",
+      "url": "https://news.ycombinator.com/item?id=50775547",
+      "externalUrl": null,
+      "summary": "Hello HN, Longtime lurker but I'm trying to engage a bit more with the community. While I have a couple of other discussions I'd like to have with you I'll start with the relentless push for passkeys I've observed by services like Google, Facebook, and others. It's gotten so bad you have to be extra careful to navigate dialogs in order not to add them, and they just keep coming. I understand the appeal: passkeys can make sign-ins easier and may be more resistant to phishing than passwords, especially for the common people outside tech. But I’m still hesitant.",
+      "deepenKey": "50775547",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-05T17:09:36Z",
+      "ref": "I9",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "在换掉现有方案"
+        ],
+        "detail": {
+          "signal": 3,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Hello HN, Longtime lurker but I'm trying to engage a bit more with the community. While I have a couple of other discussions I'd like to have with you I'll start with the relentless push for passkeys I've observed by services like Google, Facebook, and others. It's gotten so bad you have to be extra careful to navigate dialogs in order not to add them, and they just keep coming. I understand the appeal: passkeys can make sign-ins easier and may be more resistant to phishing than passwords, especially for the common people outside tech. But I’m still hesitant. I'm not sure I fully understand how they work especially when we compare that to a username and password plus two-factor authentication. Why push for the passkey if you already have 2FA enabled? My biggest concern is control and portability. It's usually tied to a device or password manager. If I lose a phone, switch platforms, stop using a particular provider, or lose access to the account that syncs my passkeys, what happens? How easy is it to back them up or move them somewhere else? Last time I checked there was no standard for that and it was up to the providers to actually support that. I don’t want to dismiss passkeys, but I’d like to better understand their trade-offs. But I also don’t want to adopt a sign-in method without knowing how recovery works and whether I can leave a provider without getting locked out. Clear explanations and an easy, non-pressured way to decline would go a long way. For those who use passkeys: how do you manage backups and account recovery? And for those who prefer passwords plus 2FA, what concerns or experiences have shaped your choice?",
+        "comments": [
+          {
+            "text": "whatarepasskeys.info was created to help answer many of these questions and help with understanding of passkeys. > Why push for the passkey if you already have 2FA enabled? Because two phishable factors doesn't make a sign in flow phishing resistant. Phishing is the top threat to online account security year after year."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [],
+        "fetchedAt": "2026-12-05T22:52:22.124Z"
+      }
+    },
+    {
+      "id": "2361513741",
+      "normUrl": "https://news.ycombinator.com/item?id=50775530",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Main/master debacle still hurts 7 years later",
+      "url": "https://news.ycombinator.com/item?id=50775530",
+      "externalUrl": null,
+      "summary": "Every day I have to spend time figuring out for a given repo what the default branch is. I hope somebody learned a lesson.",
+      "deepenKey": "50775530",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-05T17:07:48Z",
+      "ref": "I10",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [
+          "有时间成本"
+        ],
+        "detail": {
+          "signal": 4,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "023cab55ba",
+      "normUrl": "https://news.ycombinator.com/item?id=50775153",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Alan Kay's domain, squeakland.org, redirects to a suspicious website",
+      "url": "https://news.ycombinator.com/item?id=50775153",
+      "externalUrl": null,
+      "summary": "His personal website, cited in his Wikipedia entry, redirected me to what looks like a Vietnamese sports streaming website. No idea of the malware or security risk. How is this practice not punishable by internet lashing? The redirected website is https://xoilaczlz.cc/",
+      "deepenKey": "50775153",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-05T16:33:50Z",
+      "ref": "I11",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "861736de47",
+      "normUrl": "https://news.ycombinator.com/item?id=50773852",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How do I reach a human being at Microsoft to fix a problem?",
+      "url": "https://news.ycombinator.com/item?id=50773852",
+      "externalUrl": null,
+      "summary": "I have been locked out of my Microsoft 365 tenant admin account for more than 72 hours now. I misconfigured an MFA setting and locked myself out. It is impossible to talk to a human at Microsoft. When you call the technical support number, the robot refers you to some MS support site and then hangs up. No incantation (and I have tried many) gets you a different outcome. It's the digital equivalent to calling 911 with a gunshot wound and the AI operator tells you to visit WebMD and then hangs up!",
+      "deepenKey": "50773852",
+      "via": null,
+      "signal": {
+        "points": 46,
+        "comments": 30
+      },
+      "publishedAt": "2026-12-05T14:21:32Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I have been locked out of my Microsoft 365 tenant admin account for more than 72 hours now. I misconfigured an MFA setting and locked myself out. It is impossible to talk to a human at Microsoft. When you call the technical support number, the robot refers you to some MS support site and then hangs up. No incantation (and I have tried many) gets you a different outcome. It's the digital equivalent to calling 911 with a gunshot wound and the AI operator tells you to visit WebMD and then hangs up! It seems that the only way to get help is to file a ticket inside the M365 admin portal, the very thing I am locked out of. So I filed a ticket in a different tenant admin account that I am lucky enough to have, and I was finally contacted by a MS support technician in India about 12 hours later. His only job seemed to be to spend 30 minutes acknowledging that my ticket was legitimate, and then turned me over to the \"Data Protection Team\". More than 24 hours after that I was contacted by somebody from said Team, who spent another 30 mins authenticating me and trying to restore my access, but it turned out reasons he himself did not understand that he was unable to do so and that this would be turned over to some other department. Another 24 hours have passed and I have yet to be contacted since. Does anybody have a way to reach a human at Microsoft directly to fix this problem? To the many Microsoft engineers/employees who frequent this forum: why are you guys doing this to your customers?",
+        "comments": [
+          {
+            "text": "Man customer service is REALLY degrading! I've had similar problems to you with Microsoft and many other tech companies and not much resolution unfortunately. But good luck."
+          },
+          {
+            "text": "It is impossible to talk to a human at Microsoft. - This is a common knowledge at this point. Can someone please explain why people are still buying from these companies? Are they selling something unique nobody else offers?"
+          },
+          {
+            "text": "I do not have a good answer as I do nothing with Microsoft any more but here [1] is probably the only place one could get an answer eventually, maybe unless you have a support contract with them in which case contacting the CSM on the contract is probably better unless that has devolved into some automated process I honestly have no idea . I wish you the best of luck getting around this nightmare. [1] - https://learn.microsoft.com/en-us/answers/questions/"
+          },
+          {
+            "text": "Maybe try contacting sales about opening an enterprise account for your multi-billion dollar corporation but you're hesitant because your OTHER account is locked out. Then they'll definitely refer you to someone. /s (ortof)"
+          },
+          {
+            "text": "Finding someone on X is probably the best."
+          },
+          {
+            "text": "From personal experience, they have an office in a lot of major cities. I’m in Australia and that holds here. From your post history I’m assuming USA so almost certainly holds there too. Drop in, say hi, and go connect with a human IRL. If you don’t already have an account manager, you can likely setup that relationship as part of the visit."
+          },
+          {
+            "text": "It sounds like you did contact a human? Two of them, if I'm reading correctly, one from first-level support and one from Data Protection? If you wanted to contact a competent, capable human... choose your vendors better."
+          },
+          {
+            "text": "Similar issues elsewhere too, of course. Recently, Meta support AI agent self-admitted that the issue needs a human support agent, promised me that it will ensure ticket is not closed before that happens, but then, soon, the ticket was closed. Further, in some cases, even when you get a human support agent, the humans now keep circling about the issue without actually solving (with their interest seemingly being in closing the ticket within 24 hours by hook or crook to make the metrics look great). I have had that with Singapore Airlines, et al. The escalation path also did not go anywhere. These problems are not unsolvable, the issue is that they do not want to actually solve them."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
+            "points": 46,
+            "url": "https://news.ycombinator.com/item?id=50773852"
+          },
+          {
+            "title": "Launch HN: Xix.ai (YC W17) – Securely authenticate in web apps by face",
+            "points": 49,
+            "url": "https://news.ycombinator.com/item?id=26294096"
+          },
+          {
+            "title": "Give Back to HN: Advice for New Entrepreneurs",
+            "points": 19,
+            "url": "https://news.ycombinator.com/item?id=2624425"
+          }
+        ],
+        "fetchedAt": "2026-12-05T22:52:19.873Z"
+      }
+    },
+    {
+      "id": "49d7563b68",
+      "normUrl": "https://news.ycombinator.com/item?id=50773466",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What if Bitcoin got cracked and nothing replaced it? It just went away.",
+      "url": "https://news.ycombinator.com/item?id=50773466",
+      "externalUrl": null,
+      "summary": "I’m struggling to identify how the world would be worse.",
+      "deepenKey": "50773466",
+      "via": null,
+      "signal": {
+        "points": 11,
+        "comments": 17
+      },
+      "publishedAt": "2026-12-05T13:44:51Z",
+      "ref": "I13",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "252e46aec2",
+      "normUrl": "https://news.ycombinator.com/item?id=50771536",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How are human creators distinguishing their work now in a sea of AI slop",
+      "url": "https://news.ycombinator.com/item?id=50771536",
+      "externalUrl": null,
+      "summary": "... in ways that can't be trivially copied by AI.",
+      "deepenKey": "50771536",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-05T08:42:24Z",
+      "ref": "I14",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "442deedad4",
+      "normUrl": "https://news.ycombinator.com/item?id=50771349",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Experimenting with AI agents to make new browser engine from scratch",
+      "url": "https://news.ycombinator.com/item?id=50771349",
+      "externalUrl": null,
+      "summary": "This is an experiment where multiple ai agents build a completely new browser engine from scratch from a single prompt. Every decision is made by them. Of course, I won't expect much from this experiment as I think they can't create it that fast like chromium, gecko or webkit. So, it's just a fun experiment. let me know what you all think about this :) GitHub :- https://github.com/pahal-desai/BrowserEngineExperiment",
+      "deepenKey": "50771349",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-05T08:07:19Z",
+      "ref": "I15",
+      "screen": {
+        "keep": true,
+        "score": 0,
+        "hits": [
+          "工程量过大"
+        ],
+        "detail": {
+          "signal": -4,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "8028628968",
+      "normUrl": "https://news.ycombinator.com/item?id=50771113",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "A hybrid ML-DSA session cookie is 4,682 bytes. Chrome allows 4,09",
+      "url": "https://news.ycombinator.com/item?id=50771113",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50771113",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-05T07:18:02Z",
+      "ref": "I16",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "a011b2d3d3",
+      "normUrl": "https://news.ycombinator.com/item?id=50770947",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Attention span is cooked – I can't even read articles or papers in one sitting",
+      "url": "https://news.ycombinator.com/item?id=50770947",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50770947",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-05T06:37:18Z",
+      "ref": "I17",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "f53e2f3de8",
+      "normUrl": "https://news.ycombinator.com/item?id=50770878",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "OpenAI Lied about ad revenue lol",
+      "url": "https://news.ycombinator.com/item?id=50770878",
+      "externalUrl": null,
+      "summary": "OpenAI CFO Sarah Friar says that $3B annual ad revenue figure was calculated by multiplying one day by 365.",
+      "deepenKey": "50770878",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-05T06:25:01Z",
+      "ref": "I18",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "de315a48eb",
+      "normUrl": "https://news.ycombinator.com/item?id=50770092",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Nameless.is an AI",
+      "url": "https://news.ycombinator.com/item?id=50770092",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50770092",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-05T03:57:11Z",
+      "ref": "I19",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "30b0e0674b",
+      "normUrl": "https://news.ycombinator.com/item?id=50769156",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What's the best book you read this year?",
+      "url": "https://news.ycombinator.com/item?id=50769156",
+      "externalUrl": null,
+      "summary": "I'm looking for a couple of books to get lost in over the holidays. What's one you read this year that you'd happily spend a weekend with again? Fiction, nonfiction, technical books all welcome. I'd love to hear what you liked about it.",
+      "deepenKey": "50769156",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-05T01:23:00Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "7c60d9da09",
+      "normUrl": "https://news.ycombinator.com/item?id=50768327",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Did Your Agent Escape?",
+      "url": "https://news.ycombinator.com/item?id=50768327",
+      "externalUrl": null,
+      "summary": "Hey, i’ve been building agents for the past couple of years. Some of them are sandboxed, with heavy guardrails and monitoring systems and others with fewers guardrails, depending on the sensitivity of the info. Some are using top-grade frontier models and others are cheap/local ones. I’ve been reading a lot here on HN and on other forums, that people/engineers are concerned about trusting their agents with anything. Fearing that it will go rogue, eacape its sandbox etc… the aim of this is to ask the following: Have anyone encountered an agent going rogue?",
+      "deepenKey": "50768327",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-04T23:30:52Z",
+      "ref": "I21",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "94e37d5269",
+      "normUrl": "https://news.ycombinator.com/item?id=50766559",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "You may want to rewatch Terminator (1984)",
+      "url": "https://news.ycombinator.com/item?id=50766559",
+      "externalUrl": null,
+      "summary": "The story unfolds in LA, 2029.",
+      "deepenKey": "50766559",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-04T20:42:21Z",
+      "ref": "I22",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "94feb1b23d",
+      "normUrl": "https://news.ycombinator.com/item?id=50763257",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Do you find LLMs inefficient for non-coding work?",
+      "url": "https://news.ycombinator.com/item?id=50763257",
+      "externalUrl": null,
+      "summary": "I have a workflow setup to partially automate an arcane task in my wife's business. It is a hodge-podge sed scripts and Google Sheets formulas. There is still a lot of copying from WhatsApp messages. This is exactly the type of task that an LLM should excel at. The process is requires fuzzy reasoning, and tedious copy-pasting. I decided to throw Claude desktop at it. Gave it access to whatsapp via chrome. Claude took thrice as long as usual to finish the job. That is with me pointing to the right chat and scrolling the correct info. I would love to know whether y'all had better experiences.",
+      "deepenKey": "50763257",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-04T16:43:59Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 8,
+        "hits": [
+          "在用笨办法凑合"
+        ],
+        "detail": {
+          "signal": 4,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I have a workflow setup to partially automate an arcane task in my wife's business. It is a hodge-podge sed scripts and Google Sheets formulas. There is still a lot of copying from WhatsApp messages. This is exactly the type of task that an LLM should excel at. The process is requires fuzzy reasoning, and tedious copy-pasting. I decided to throw Claude desktop at it. Gave it access to whatsapp via chrome. Claude took thrice as long as usual to finish the job. That is with me pointing to the right chat and scrolling the correct info. I would love to know whether y'all had better experiences.",
+        "comments": [
+          {
+            "text": "imo the a lot of repeat tasks like this are somewhere between an agent and a workflow... And novel chat agents excel at exploration, Q&A, novel problems, versus running a repeat process. I am building something to solve this (here's our show hn: https://news.ycombinator.com/item?id=50733032 from a few days ago) - but heads up we not have ability to access your whatsapp, as we don't run on your machine."
+          },
+          {
+            "text": "These agents are built for the coding tasks mainly."
+          },
+          {
+            "text": "Yes! My non coding use cases are fairly different than yours, but yeah I find their \"intuition\" and harness guidance heavily skewed towards manipulating code or files. It is kind of frustrating when you know some task should not be so hard to the agent you're using just an hour ago for something else, but it's starting to take much more guidance than expected."
+          },
+          {
+            "text": "The main issue is that they are all writing with the same style and its really noticeble, but once they start writing like real humans they will be really useful."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [],
+        "fetchedAt": "2026-12-05T22:52:20.767Z"
+      }
+    },
+    {
+      "id": "ca2d486bed",
+      "normUrl": "https://producthunt.com/products/excalideo",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Excalideo",
+      "url": "https://www.producthunt.com/products/excalideo",
+      "summary": "The video editor for humans and AI agents",
+      "publishedAt": "2026-11-30T23:47:54.000Z",
+      "ref": "I24",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The video editor for humans and AI agents",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-05T22:52:23.063Z"
+      }
+    },
+    {
+      "id": "e3994727c0",
+      "normUrl": "https://producthunt.com/products/marsell",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Marsell",
+      "url": "https://www.producthunt.com/products/marsell",
+      "summary": "Content, marketing and sales on autopilot",
+      "publishedAt": "2026-10-27T03:23:06.000Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Content, marketing and sales on autopilot",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-05T22:52:43.023Z"
+      }
+    },
+    {
+      "id": "dbe50a0184",
+      "normUrl": "https://producthunt.com/products/automono",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Automono",
+      "url": "https://www.producthunt.com/products/automono",
+      "summary": "A black & white print of every iPhone photo, automatically",
+      "publishedAt": "2026-11-18T20:56:21.000Z",
+      "ref": "I26",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A black & white print of every iPhone photo, automatically",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-05T22:53:03.037Z"
+      }
+    },
+    {
+      "id": "a43b54e873",
+      "normUrl": "https://producthunt.com/products/dockdoor-pro",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "DockDoor Pro",
+      "url": "https://www.producthunt.com/products/dockdoor-pro",
+      "summary": "A Mac Dock with window previews, on every display",
+      "publishedAt": "2026-12-02T02:03:22.000Z",
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A Mac Dock with window previews, on every display",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-05T22:53:23.053Z"
+      }
+    },
+    {
+      "id": "4b23833c1c",
+      "normUrl": "https://producthunt.com/products/shotcount",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "SHOTCOUNT",
+      "url": "https://www.producthunt.com/products/shotcount",
+      "summary": "AI that counts every basketball shot, live, from your phone",
+      "publishedAt": "2026-11-29T14:37:51.000Z",
+      "ref": "I28",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "AI that counts every basketball shot, live, from your phone",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-05T22:53:43.068Z"
+      }
+    },
+    {
+      "id": "21c5cb115a",
+      "normUrl": "https://producthunt.com/products/little-guard",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Little Guard",
+      "url": "https://www.producthunt.com/products/little-guard",
+      "summary": "Leave agents running and lock it if someone touches your Mac",
+      "publishedAt": "2026-12-03T09:03:58.000Z",
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Leave agents running and lock it if someone touches your Mac",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-05T22:54:03.472Z"
+      }
+    },
+    {
+      "id": "60bdefc655",
+      "normUrl": "https://producthunt.com/products/clipjack",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Clipjack",
+      "url": "https://www.producthunt.com/products/clipjack",
+      "summary": "Turn GTA VI streams into clips people replay",
+      "publishedAt": "2026-11-18T22:08:14.000Z",
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Turn GTA VI streams into clips people replay",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-05T22:54:23.095Z"
+      }
+    },
+    {
+      "id": "db1fc7f6a2",
+      "normUrl": "https://producthunt.com/products/still-boom",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "still.boom",
+      "url": "https://www.producthunt.com/products/still-boom",
+      "summary": "Apple Music on a cassette deck you can flip",
+      "publishedAt": "2026-11-23T20:34:49.000Z",
+      "ref": "I31",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Apple Music on a cassette deck you can flip",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Tsukiji, Japan’s iconic fish market, is still booming—for now",
+            "points": 84,
+            "url": "https://news.ycombinator.com/item?id=14527524"
+          }
+        ],
+        "fetchedAt": "2026-12-05T22:54:43.342Z"
+      }
+    },
+    {
+      "id": "717d2c2e25",
+      "normUrl": "https://producthunt.com/products/ccdeck",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "ccdeck",
+      "url": "https://www.producthunt.com/products/ccdeck",
+      "summary": "Credit card comparison sourced directly from provider terms",
+      "publishedAt": "2026-12-01T00:16:28.000Z",
+      "ref": "I32",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Credit card comparison sourced directly from provider terms",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-05T22:55:03.130Z"
+      }
+    },
+    {
+      "id": "1d6c4fd530",
+      "normUrl": "https://producthunt.com/products/burrow-for-mac-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Burrow for Mac",
+      "url": "https://www.producthunt.com/products/burrow-for-mac-2",
+      "summary": "Finder meets Notion, on your own files",
+      "publishedAt": "2026-12-01T11:45:59.000Z",
+      "ref": "I33",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Finder meets Notion, on your own files",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-05T22:55:23.146Z"
+      }
+    },
+    {
+      "id": "b4558c494f",
+      "normUrl": "https://producthunt.com/products/posy-3",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "posy",
+      "url": "https://www.producthunt.com/products/posy-3",
+      "summary": "Say how you feel, and posy grows the flowers that say it",
+      "publishedAt": "2026-11-21T09:48:14.000Z",
+      "ref": "I34",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Say how you feel, and posy grows the flowers that say it",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-05T22:55:43.167Z"
+      }
+    },
+    {
+      "id": "7017839b8c",
+      "normUrl": "https://producthunt.com/products/backup-atlas",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Backup Atlas",
+      "url": "https://www.producthunt.com/products/backup-atlas",
+      "summary": "Menu-bar companion for Apple's Time Machine",
+      "publishedAt": "2026-11-30T13:47:35.000Z",
+      "ref": "I35",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Menu-bar companion for Apple's Time Machine",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Live Migrations, Queryable Backups and More AWS Regions in MongoDB Atlas",
+            "points": 39,
+            "url": "https://news.ycombinator.com/item?id=14139402"
+          }
+        ],
+        "fetchedAt": "2026-12-05T22:56:03.458Z"
+      }
+    },
+    {
+      "id": "8798514655",
+      "normUrl": "https://producthunt.com/products/personae-4",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Personae",
+      "url": "https://www.producthunt.com/products/personae-4",
+      "summary": "Run multiple Claude accounts at once",
+      "publishedAt": "2026-12-04T07:59:49.000Z",
+      "ref": "I36",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "89b5f5ade7",
+      "normUrl": "https://producthunt.com/products/hannes-free-music-tools",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Hannes Free Music Tools",
+      "url": "https://www.producthunt.com/products/hannes-free-music-tools",
+      "summary": "8 instant Rust-WASM browser music tools",
+      "publishedAt": "2026-11-29T08:56:33.000Z",
+      "ref": "I37",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "f3a5cfa0c0",
+      "normUrl": "https://producthunt.com/products/naksa",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Naksa",
+      "url": "https://www.producthunt.com/products/naksa",
+      "summary": "Free self-hostable PDF signing, whiteboard & diagram studio",
+      "publishedAt": "2026-12-04T16:08:04.000Z",
+      "ref": "I38",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "4718d6bfd8",
+      "normUrl": "https://producthunt.com/products/allen-institute-of-artificial-intelligence",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Molmo 3",
+      "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
+      "summary": "Open 4B/8B vision-language models with 3D grounding",
+      "publishedAt": "2026-12-04T06:31:39.000Z",
+      "ref": "I39",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "e945284c7b",
+      "normUrl": "https://producthunt.com/products/wisprflow",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Wispr Flow Canto-2",
+      "url": "https://www.producthunt.com/products/wisprflow",
+      "summary": "Wispr Flow's new speech model, 10x bigger than Canto-1",
+      "publishedAt": "2026-11-24T19:13:18.000Z",
+      "ref": "I40",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d3ff3f1433",
+      "normUrl": "https://producthunt.com/products/asox",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "AsoX",
+      "url": "https://www.producthunt.com/products/asox",
+      "summary": "ASO with Apple Ads data for indie iOS & Android developers",
+      "publishedAt": "2026-12-04T10:20:40.000Z",
+      "ref": "I41",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "b661f63d10",
+      "normUrl": "https://producthunt.com/products/toat",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Toat",
+      "url": "https://www.producthunt.com/products/toat",
+      "summary": "AI assistant with its own phone, so you can put yours down",
+      "publishedAt": "2026-12-02T06:00:56.000Z",
+      "ref": "I42",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9c492a995b",
+      "normUrl": "https://producthunt.com/products/deskora-desktop-effects-for-mac",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Deskora",
+      "url": "https://www.producthunt.com/products/deskora-desktop-effects-for-mac",
+      "summary": "Animated seasonal effects over your Mac desktop",
+      "publishedAt": "2026-12-03T16:09:41.000Z",
+      "ref": "I43",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "fde50b7a97",
+      "normUrl": "https://news.ycombinator.com/item?id=50776426",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Ibex a C++ engine for Polars and standalone DSL",
+      "url": "https://news.ycombinator.com/item?id=50776426",
+      "externalUrl": "https://ibexlang.org/polars.html",
+      "summary": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame: from ibex_polars import IbexEngine df = query.collect(engine=IbexEngine()) # df: pl.DataFrame The results below are against Polars 2.2 streaming: - h2o groupby: 2.2x faster on 1 core, 1.6x on 8 - PDS-H SF-10: 5–8% faster (total 6.53s vs 6.83s on 8 cores) - h2o joins: 27% faster on 1 core, 13% slower on 8 Of 3,519 queries from Polars' test suite, 2,320 match Polars exactly. The remaining 1,199 are rejected.",
+      "deepenKey": "50776426",
+      "via": null,
+      "signal": {
+        "points": 20,
+        "comments": 7
+      },
+      "publishedAt": "2026-12-05T18:37:56Z",
+      "ref": "I44",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame: from ibex_polars import IbexEngine df = query.collect(engine=IbexEngine()) # df: pl.DataFrame The results below are against Polars 2.2 streaming: - h2o groupby: 2.2x faster on 1 core, 1.6x on 8 - PDS-H SF-10: 5–8% faster (total 6.53s vs 6.83s on 8 cores) - h2o joins: 27% faster on 1 core, 13% slower on 8 Of 3,519 queries from Polars' test suite, 2,320 match Polars exactly. The remaining 1,199 are rejected. Ibex doesn't support columns containing lists and supports a smaller number of int types, forcing most of the refusals. In practice, this shouldn't matter too much. Unsupported plans raise NotImplementedError before query execution so you don't waste time with late runtime errors. For a quick start: try: df = query.collect(engine=IbexEngine()) except NotImplementedError: df = query.collect(engine=\"streaming\") Caveats: experimental, single person, LLM's, and pinned to exactly Polars 2.2.0 because it uses Polars' internal plan format. Wheels for Linux, Windows and macOS: pip install ibex-polars --find-links https://github.com/bobjansen/Ibex/releases/expanded_assets/v0.6.0 The Ibex DSL itself is a statically typed DataFrame language (without loops) written in C++, with a REPL and C++23 code generation. I think Ibex itself is amazing but the Polars engine is the quickets way to try it on your existing projects.",
+        "comments": [
+          {
+            "text": "Why not a table with total data size, selection percentage and timing? Size per time? What is 2x supposed to mean"
+          },
+          {
+            "text": "As somebody who uses Pandas/scipy regularly, what is the advantage of using this and how does performance compare? Sounds like compiling the ibex script or whatever to C++ is the main feature, but what's the performance vs numpy?"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+            "points": 20,
+            "url": "https://news.ycombinator.com/item?id=50776426"
+          }
+        ],
+        "fetchedAt": "2026-12-05T22:56:03.956Z"
+      }
+    },
+    {
+      "id": "3c51665379",
+      "normUrl": "https://news.ycombinator.com/item?id=50772972",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Post-quantum secure boot for the ESP32 and Pico 2",
+      "url": "https://news.ycombinator.com/item?id=50772972",
+      "externalUrl": "https://github.com/microtun/microtun-boot",
+      "summary": null,
+      "deepenKey": "50772972",
+      "via": null,
+      "signal": {
+        "points": 76,
+        "comments": 25
+      },
+      "publishedAt": "2026-12-05T12:50:49Z",
+      "ref": "I45",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "a30369a1d2",
+      "normUrl": "https://github.com/jundot/omlx",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "signal": {
+        "language": "Python",
+        "points": 75
+      },
+      "publishedAt": null,
+      "ref": "I46",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-05T22:56:04.171Z"
+      }
+    },
+    {
+      "id": "b01295803d",
+      "normUrl": "https://github.com/unslothai/unsloth",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "signal": {
+        "language": "Python",
+        "points": 175
+      },
+      "publishedAt": null,
+      "ref": "I47",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Show HN: Mutable.ai Codebase chat that uses a Wiki for RAG",
+            "points": 48,
+            "url": "https://news.ycombinator.com/item?id=40971631"
+          },
+          {
+            "title": "Show HN: Finetune Llama-3.1 2x faster in a Colab",
+            "points": 16,
+            "url": "https://news.ycombinator.com/item?id=41050468"
+          },
+          {
+            "title": "Show HN: 80% faster, 50% less memory, 0% loss of accuracy Llama finetuning",
+            "points": 385,
+            "url": "https://news.ycombinator.com/item?id=38487199"
+          }
+        ],
+        "fetchedAt": "2026-12-05T22:56:04.405Z"
+      }
+    },
+    {
+      "id": "bca476fd34",
+      "normUrl": "https://github.com/Niko1221/Strata",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "signal": {
+        "language": "C++",
+        "points": 787
+      },
+      "publishedAt": null,
+      "ref": "I48",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Run Qwen 3.8 Flash Next (125B) on consumer hardware (RTX 4090) at 100T/s",
+            "points": 940,
+            "url": "https://news.ycombinator.com/item?id=49953495"
+          }
+        ],
+        "fetchedAt": "2026-12-05T22:56:04.769Z"
+      }
+    },
+    {
+      "id": "9b8780536d",
+      "normUrl": "https://github.com/figma/mcp-server-guide",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "summary": "A guide on how to use the Figma MCP server",
+      "signal": {
+        "language": "Python",
+        "points": 36
+      },
+      "publishedAt": null,
+      "ref": "I49",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A guide on how to use the Figma MCP server",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-05T22:56:05.502Z"
+      }
+    },
+    {
+      "id": "b92762e460",
+      "normUrl": "https://github.com/VoltAgent/awesome-design-md",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "summary": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "signal": {
+        "language": null,
+        "points": 1682
+      },
+      "publishedAt": null,
+      "ref": "I50",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Show HN: Atopile – Design circuit boards with code",
+            "points": 595,
+            "url": "https://news.ycombinator.com/item?id=39263854"
+          }
+        ],
+        "fetchedAt": "2026-12-05T22:56:05.088Z"
+      }
+    },
+    {
+      "id": "2f34f15dd8",
+      "normUrl": "https://github.com/ArnasDon/wacrm",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "summary": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "signal": {
+        "language": "TypeScript",
+        "points": 156
+      },
+      "publishedAt": null,
+      "ref": "I51",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-05T22:56:05.290Z"
+      }
+    }
+  ],
+  "deepenedAt": "2026-12-05T22:56:05.503Z"
+}

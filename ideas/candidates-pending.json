@@ -1,21 +1,21 @@
 {
-  "fetchedAt": "2026-12-04T23:21:11.196Z",
+  "fetchedAt": "2026-12-05T22:52:18.609Z",
   "windowDays": 3,
-  "windowUntil": "2026-12-05T23:59:59.000Z",
+  "windowUntil": "2026-12-06T23:59:59.000Z",
   "sources": [
     {
       "id": "somebodymakethis",
       "name": "r/SomebodyMakeThis",
       "status": "error",
       "pool": true,
-      "error": "HTTP 404：2026-12-04T23:10:42Z https://rss.reddit.com/ Not Found"
+      "error": "HTTP 404：2026-12-05T22:41:04Z https://rss.reddit.com/ Not Found"
     },
     {
       "id": "reddit-search",
       "name": "Reddit 需求短语",
       "status": "error",
       "pool": true,
-      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-04T23:11:08Z https://rs）；is there a tool that（HTTP 404：2026-12-04T23:12:18Z https://rs）；someone should build（HTTP 404：2026-12-04T23:13:03Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-04T23:14:14Z https://rs）"
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-05T22:42:15Z https://rs）；is there a tool that（HTTP 404：2026-12-05T22:43:00Z https://rs）；someone should build（HTTP 404：2026-12-05T22:44:10Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-05T22:45:21Z https://rs）"
     },
     {
       "id": "softwarerecs",
@@ -35,7 +35,7 @@
       "id": "gh-requests",
       "name": "GitHub 高赞功能请求",
       "status": "ok",
-      "items": 3,
+      "items": 2,
       "pool": true
     },
     {
@@ -43,28 +43,28 @@
       "name": "Reddit 付费信号",
       "status": "error",
       "pool": true,
-      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-04T23:15:24Z https://rs）；we are paying for（HTTP 404：2026-12-04T23:16:09Z https://rs）；quoted us（HTTP 404：2026-12-04T23:17:19Z https://rs）；per seat per month（HTTP 404：2026-12-04T23:18:05Z https://rs）"
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-05T22:46:06Z https://rs）；we are paying for（HTTP 404：2026-12-05T22:47:16Z https://rs）；quoted us（HTTP 404：2026-12-05T22:48:02Z https://rs）；per seat per month（HTTP 404：2026-12-05T22:49:12Z https://rs）"
     },
     {
       "id": "msp",
       "name": "r/msp",
       "status": "error",
       "pool": true,
-      "error": "HTTP 404：2026-12-04T23:19:15Z https://rss.reddit.com/ Not Found"
+      "error": "HTTP 404：2026-12-05T22:50:22Z https://rss.reddit.com/ Not Found"
     },
     {
       "id": "sysadmin",
       "name": "r/sysadmin",
       "status": "error",
       "pool": true,
-      "error": "HTTP 404：2026-12-04T23:20:00Z https://rss.reddit.com/ Not Found"
+      "error": "HTTP 404：2026-12-05T22:51:08Z https://rss.reddit.com/ Not Found"
     },
     {
       "id": "microsaas",
       "name": "r/microsaas",
       "status": "error",
       "pool": true,
-      "error": "HTTP 404：2026-12-04T23:21:11Z https://rss.reddit.com/ Not Found"
+      "error": "HTTP 404：2026-12-05T22:52:18Z https://rss.reddit.com/ Not Found"
     },
     {
       "id": "ycrfs",
@@ -91,14 +91,14 @@
       "id": "showhn",
       "name": "Show HN",
       "status": "ok",
-      "items": 6,
+      "items": 2,
       "pool": true
     },
     {
       "id": "github-trending",
       "name": "GitHub Trending",
       "status": "ok",
-      "items": 10,
+      "items": 14,
       "pool": true
     },
     {
@@ -110,6 +110,66 @@
     }
   ],
   "items": [
+    {
+      "id": "159e912c3a",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/95102/git-repository-status-checker-to-prevent-data-loss",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Git repository status checker to prevent data loss",
+      "url": "https://softwarerecs.stackexchange.com/questions/95102/git-repository-status-checker-to-prevent-data-loss",
+      "summary": "My company gives me a new PC every few years. I will then migrate data from the old PC to the new PC. Typically, I move everything which is not a Git repository. For the Git repositories, we'll use a script which clones the repos we're working on. However, it's actually not so safe to ignore my folder which contains all the Git repositories. That folder, BTW, is not covered by the backup. So, if I have any changes there, I would lose them.",
+      "deepenKey": "95102",
+      "signal": {
+        "score": 0,
+        "views": 63,
+        "answers": 1,
+        "unanswered": true
+      },
+      "publishedAt": "2026-01-09T22:26:11.000Z"
+    },
+    {
+      "id": "8c674711cb",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/95881/lightweight-alternatives-to-tailwind-css-for-static-sites",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Lightweight alternatives to Tailwind CSS for static sites?",
+      "url": "https://softwarerecs.stackexchange.com/questions/95881/lightweight-alternatives-to-tailwind-css-for-static-sites",
+      "summary": "I've been experimenting with AI to build a few static sites with Astro and noticed that most templates seem to use Tailwind CSS. The results are pretty good, but I'd like to simplify things and have more control over the code. What CSS frameworks would you recommend for static websites that need little or no JavaScript?",
+      "deepenKey": "95881",
+      "signal": {
+        "score": 0,
+        "views": 17,
+        "answers": 0,
+        "unanswered": true
+      },
+      "publishedAt": "2026-12-05T08:09:54.000Z"
+    },
+    {
+      "id": "714a1b414c",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/74121/graphical-ssh-sftp-manager-for-ubuntu-19-10",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Graphical SSH - SFTP Manager for Ubuntu 19.10",
+      "url": "https://softwarerecs.stackexchange.com/questions/74121/graphical-ssh-sftp-manager-for-ubuntu-19-10",
+      "summary": "I was on windows for a long time. and I installed Ubuntu 19.10 now. I was using Bitvise ssh and Mobaxterm for manage my servers in Windows. In Ubuntu I searched a lot, but I can not find application like Bitvise ssh or Mobaxterm . I just want an application that have these simple features: Sync automatically files on change (when I edit file in server) without asking for confirmation for override, etc. Bookmarks for saving count of servers with password (easy connection) Have a simple terminal (SSH Connection) Not too old. Just like Bitvise ssh I know wine.",
+      "deepenKey": "74121",
+      "signal": {
+        "score": 0,
+        "views": 760,
+        "answers": 1,
+        "unanswered": true
+      },
+      "publishedAt": "2020-04-23T23:30:12.000Z"
+    },
     {
       "id": "e1a2914814",
       "normUrl": "https://softwarerecs.stackexchange.com/questions/95427/free-low-cost-tool-with-kanban-collaborative-docs-ticket-workflow-multi-entit",
@@ -144,7 +204,7 @@
       "deepenKey": "16106",
       "signal": {
         "score": 5,
-        "views": 1249,
+        "views": 1251,
         "answers": 1,
         "unanswered": true
       },
@@ -164,7 +224,7 @@
       "deepenKey": "46914",
       "signal": {
         "score": 1,
-        "views": 513,
+        "views": 515,
         "answers": 3,
         "unanswered": true
       },
@@ -184,7 +244,7 @@
       "deepenKey": "95225",
       "signal": {
         "score": 2,
-        "views": 92,
+        "views": 94,
         "answers": 2,
         "unanswered": true
       },
@@ -244,7 +304,7 @@
       "deepenKey": "88485",
       "signal": {
         "score": 1,
-        "views": 185,
+        "views": 187,
         "answers": 2,
         "unanswered": true
       },
@@ -264,7 +324,7 @@
       "deepenKey": "95854",
       "signal": {
         "score": 1,
-        "views": 65,
+        "views": 69,
         "answers": 1,
         "unanswered": true
       },
@@ -284,7 +344,7 @@
       "deepenKey": "356",
       "signal": {
         "score": 14,
-        "views": 668,
+        "views": 670,
         "answers": 3,
         "unanswered": true
       },
@@ -304,7 +364,7 @@
       "deepenKey": "73828",
       "signal": {
         "score": 0,
-        "views": 92,
+        "views": 93,
         "answers": 0,
         "unanswered": true
       },
@@ -324,7 +384,7 @@
       "deepenKey": "95408",
       "signal": {
         "score": 1,
-        "views": 74,
+        "views": 75,
         "answers": 1,
         "unanswered": true
       },
@@ -344,7 +404,7 @@
       "deepenKey": "81650",
       "signal": {
         "score": 2,
-        "views": 269,
+        "views": 272,
         "answers": 0,
         "unanswered": true
       },
@@ -384,7 +444,7 @@
       "deepenKey": "87165",
       "signal": {
         "score": 1,
-        "views": 3059,
+        "views": 3067,
         "answers": 2,
         "unanswered": true
       },
@@ -404,7 +464,7 @@
       "deepenKey": "82073",
       "signal": {
         "score": 2,
-        "views": 1283,
+        "views": 1289,
         "answers": 2,
         "unanswered": true
       },
@@ -424,7 +484,7 @@
       "deepenKey": "53673",
       "signal": {
         "score": 0,
-        "views": 283,
+        "views": 284,
         "answers": 0,
         "unanswered": true
       },
@@ -444,7 +504,7 @@
       "deepenKey": "90030",
       "signal": {
         "score": 0,
-        "views": 1316,
+        "views": 1320,
         "answers": 1,
         "unanswered": true
       },
@@ -464,7 +524,7 @@
       "deepenKey": "85008",
       "signal": {
         "score": 5,
-        "views": 532,
+        "views": 537,
         "answers": 1,
         "unanswered": true
       },
@@ -484,7 +544,7 @@
       "deepenKey": "39524",
       "signal": {
         "score": 0,
-        "views": 516,
+        "views": 518,
         "answers": 1,
         "unanswered": true
       },
@@ -504,7 +564,7 @@
       "deepenKey": "39810",
       "signal": {
         "score": 0,
-        "views": 356,
+        "views": 357,
         "answers": 0,
         "unanswered": true
       },
@@ -524,7 +584,7 @@
       "deepenKey": "65626",
       "signal": {
         "score": 1,
-        "views": 81,
+        "views": 82,
         "answers": 0,
         "unanswered": true
       },
@@ -544,71 +604,371 @@
       "deepenKey": "45452",
       "signal": {
         "score": 5,
-        "views": 906,
+        "views": 907,
         "answers": 2,
         "unanswered": true
       },
       "publishedAt": "2017-08-29T16:23:29.000Z"
     },
     {
-      "id": "7b4429b83a",
-      "normUrl": "https://softwarerecs.stackexchange.com/questions/26354/regression-testing-tool",
-      "sourceId": "softwarerecs",
-      "source": "Software Recommendations",
-      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "id": "a5209e3553",
+      "normUrl": "https://news.ycombinator.com/item?id=50777453",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
       "side": "demand",
       "pool": true,
-      "title": "Regression testing tool?",
-      "url": "https://softwarerecs.stackexchange.com/questions/26354/regression-testing-tool",
-      "summary": "I'm starting a scientific computing, command line project using source code that has no automated testing. The previous developer compared results by hand. Before I make changes, I want to set up some testing. What I think would work best would be a regression testing tool. What I have in mind is a tool which: Is configured with a list of regular expressions representing lines to ignore. E.g., lines with absolute file paths, timing statements, output which includes system information (e.g. a user name, machine name), etc. Accepts a list of example command lines w/ input file(s).",
-      "deepenKey": "26354",
+      "title": "Browser After Arc",
+      "url": "https://news.ycombinator.com/item?id=50777453",
+      "externalUrl": null,
+      "summary": "I’m using YAB at the moment and it’s buggy/slow and albeit frustrating, comes closest to Arc. Has anyone who really got on with Arc found a better option?",
+      "deepenKey": "50777453",
+      "via": null,
       "signal": {
-        "score": 1,
-        "views": 200,
-        "answers": 1,
-        "unanswered": true
+        "points": 3,
+        "comments": 1
       },
-      "publishedAt": "2015-11-10T13:52:17.000Z"
+      "publishedAt": "2026-12-05T20:24:46Z"
     },
     {
-      "id": "3b3fa9bebe",
-      "normUrl": "https://softwarerecs.stackexchange.com/questions/90797/mp3-player-timestamp-tag-marker",
-      "sourceId": "softwarerecs",
-      "source": "Software Recommendations",
-      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "id": "d4f90da55a",
+      "normUrl": "https://news.ycombinator.com/item?id=50777115",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
       "side": "demand",
       "pool": true,
-      "title": "MP3 Player Timestamp Tag/Marker",
-      "url": "https://softwarerecs.stackexchange.com/questions/90797/mp3-player-timestamp-tag-marker",
-      "summary": "I'm not really sure what to name this thing I'm looking for, but I've been recording my classes and playing them at home to study. It's hard to go back to topics, and most of my time is consumed just finding which timestamp/topic I'm looking for in one recording. (Mind you, these are multiple days/lessons so there's A LOT.) Maybe y'all know some app I can download where I can add tags/note on timestamps so I can just go back to them without any hassle. I'd really appreciate any suggestions or help I'll get here. TIA!!",
-      "deepenKey": "90797",
+      "title": "Crack Pw – Adult Site",
+      "url": "https://news.ycombinator.com/item?id=50777115",
+      "externalUrl": null,
+      "summary": "What program would be sufficient/easiest - John the ripper or hashcat? Also - want program for finding hidden accounts. Thank you",
+      "deepenKey": "50777115",
+      "via": null,
       "signal": {
-        "score": 1,
-        "views": 83,
-        "answers": 1,
-        "unanswered": true
+        "points": 3,
+        "comments": 0
       },
-      "publishedAt": "2024-07-11T07:11:32.000Z"
+      "publishedAt": "2026-12-05T19:46:15Z"
     },
     {
-      "id": "933d9a9159",
-      "normUrl": "https://softwarerecs.stackexchange.com/questions/95836/how-do-i-give-my-hermes-agents-permanent-memory-institutional-knowledge-and-in",
-      "sourceId": "softwarerecs",
-      "source": "Software Recommendations",
-      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "id": "9a120763c9",
+      "normUrl": "https://news.ycombinator.com/item?id=50776838",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
       "side": "demand",
       "pool": true,
-      "title": "How do I give my Hermes agents permanent memory, institutional knowledge, and intelligent model routing?",
-      "url": "https://softwarerecs.stackexchange.com/questions/95836/how-do-i-give-my-hermes-agents-permanent-memory-institutional-knowledge-and-in",
-      "summary": "I fundamentally want two things from my Hermes agents: I want them to remember everything I ever tell them, and I want them to develop an institutional memory comparable to that of an actual organization. By persistent memory, I mean the ability to reliably recall previous conversations, decisions, preferences, instructions, and their underlying rationale, irrespective of how much time has elapsed, how many sessions have occurred, or which model is being used.",
-      "deepenKey": "95836",
+      "title": "Why aren't we also seeing major AI breakthroughs from Chinese models?",
+      "url": "https://news.ycombinator.com/item?id=50776838",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50776838",
+      "via": null,
       "signal": {
-        "score": 0,
-        "views": 52,
-        "answers": 1,
-        "unanswered": true
+        "points": 6,
+        "comments": 5
       },
-      "publishedAt": "2026-11-24T23:38:58.000Z"
+      "publishedAt": "2026-12-05T19:17:10Z"
+    },
+    {
+      "id": "699f4a7b7a",
+      "normUrl": "https://news.ycombinator.com/item?id=50776204",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "0 to 1 Market Research",
+      "url": "https://news.ycombinator.com/item?id=50776204",
+      "externalUrl": null,
+      "summary": "First time founder - any pro tips about finding people to do market research? I'm building in the personal finance space and want to find savers, retirees, busy HENRYs (high income not rich yet) people to talk to about: how they manage their money, what's working well, what's missing, what they wish existed, any key moments that matter (where they needed urgent support etc.) I've tried posting on Reddit only to get flamed/blocked. How do other founders find the people to do market research?",
+      "deepenKey": "50776204",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-05T18:17:17Z"
+    },
+    {
+      "id": "396aa8fd86",
+      "normUrl": "https://news.ycombinator.com/item?id=50775759",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "AI was supposed to give us time to think, do you have it?",
+      "url": "https://news.ycombinator.com/item?id=50775759",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50775759",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 6
+      },
+      "publishedAt": "2026-12-05T17:33:50Z"
+    },
+    {
+      "id": "e7b3621faa",
+      "normUrl": "https://news.ycombinator.com/item?id=50775547",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Is anyone else sick of the relentless push for passkeys?",
+      "url": "https://news.ycombinator.com/item?id=50775547",
+      "externalUrl": null,
+      "summary": "Hello HN, Longtime lurker but I'm trying to engage a bit more with the community. While I have a couple of other discussions I'd like to have with you I'll start with the relentless push for passkeys I've observed by services like Google, Facebook, and others. It's gotten so bad you have to be extra careful to navigate dialogs in order not to add them, and they just keep coming. I understand the appeal: passkeys can make sign-ins easier and may be more resistant to phishing than passwords, especially for the common people outside tech. But I’m still hesitant.",
+      "deepenKey": "50775547",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-05T17:09:36Z"
+    },
+    {
+      "id": "2361513741",
+      "normUrl": "https://news.ycombinator.com/item?id=50775530",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Main/master debacle still hurts 7 years later",
+      "url": "https://news.ycombinator.com/item?id=50775530",
+      "externalUrl": null,
+      "summary": "Every day I have to spend time figuring out for a given repo what the default branch is. I hope somebody learned a lesson.",
+      "deepenKey": "50775530",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-05T17:07:48Z"
+    },
+    {
+      "id": "023cab55ba",
+      "normUrl": "https://news.ycombinator.com/item?id=50775153",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Alan Kay's domain, squeakland.org, redirects to a suspicious website",
+      "url": "https://news.ycombinator.com/item?id=50775153",
+      "externalUrl": null,
+      "summary": "His personal website, cited in his Wikipedia entry, redirected me to what looks like a Vietnamese sports streaming website. No idea of the malware or security risk. How is this practice not punishable by internet lashing? The redirected website is https://xoilaczlz.cc/",
+      "deepenKey": "50775153",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-05T16:33:50Z"
+    },
+    {
+      "id": "861736de47",
+      "normUrl": "https://news.ycombinator.com/item?id=50773852",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How do I reach a human being at Microsoft to fix a problem?",
+      "url": "https://news.ycombinator.com/item?id=50773852",
+      "externalUrl": null,
+      "summary": "I have been locked out of my Microsoft 365 tenant admin account for more than 72 hours now. I misconfigured an MFA setting and locked myself out. It is impossible to talk to a human at Microsoft. When you call the technical support number, the robot refers you to some MS support site and then hangs up. No incantation (and I have tried many) gets you a different outcome. It's the digital equivalent to calling 911 with a gunshot wound and the AI operator tells you to visit WebMD and then hangs up!",
+      "deepenKey": "50773852",
+      "via": null,
+      "signal": {
+        "points": 46,
+        "comments": 30
+      },
+      "publishedAt": "2026-12-05T14:21:32Z"
+    },
+    {
+      "id": "49d7563b68",
+      "normUrl": "https://news.ycombinator.com/item?id=50773466",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What if Bitcoin got cracked and nothing replaced it? It just went away.",
+      "url": "https://news.ycombinator.com/item?id=50773466",
+      "externalUrl": null,
+      "summary": "I’m struggling to identify how the world would be worse.",
+      "deepenKey": "50773466",
+      "via": null,
+      "signal": {
+        "points": 11,
+        "comments": 17
+      },
+      "publishedAt": "2026-12-05T13:44:51Z"
+    },
+    {
+      "id": "252e46aec2",
+      "normUrl": "https://news.ycombinator.com/item?id=50771536",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How are human creators distinguishing their work now in a sea of AI slop",
+      "url": "https://news.ycombinator.com/item?id=50771536",
+      "externalUrl": null,
+      "summary": "... in ways that can't be trivially copied by AI.",
+      "deepenKey": "50771536",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-05T08:42:24Z"
+    },
+    {
+      "id": "442deedad4",
+      "normUrl": "https://news.ycombinator.com/item?id=50771349",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Experimenting with AI agents to make new browser engine from scratch",
+      "url": "https://news.ycombinator.com/item?id=50771349",
+      "externalUrl": null,
+      "summary": "This is an experiment where multiple ai agents build a completely new browser engine from scratch from a single prompt. Every decision is made by them. Of course, I won't expect much from this experiment as I think they can't create it that fast like chromium, gecko or webkit. So, it's just a fun experiment. let me know what you all think about this :) GitHub :- https://github.com/pahal-desai/BrowserEngineExperiment",
+      "deepenKey": "50771349",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-05T08:07:19Z"
+    },
+    {
+      "id": "8028628968",
+      "normUrl": "https://news.ycombinator.com/item?id=50771113",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "A hybrid ML-DSA session cookie is 4,682 bytes. Chrome allows 4,09",
+      "url": "https://news.ycombinator.com/item?id=50771113",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50771113",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-05T07:18:02Z"
+    },
+    {
+      "id": "a011b2d3d3",
+      "normUrl": "https://news.ycombinator.com/item?id=50770947",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Attention span is cooked – I can't even read articles or papers in one sitting",
+      "url": "https://news.ycombinator.com/item?id=50770947",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50770947",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-05T06:37:18Z"
+    },
+    {
+      "id": "f53e2f3de8",
+      "normUrl": "https://news.ycombinator.com/item?id=50770878",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "OpenAI Lied about ad revenue lol",
+      "url": "https://news.ycombinator.com/item?id=50770878",
+      "externalUrl": null,
+      "summary": "OpenAI CFO Sarah Friar says that $3B annual ad revenue figure was calculated by multiplying one day by 365.",
+      "deepenKey": "50770878",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-05T06:25:01Z"
+    },
+    {
+      "id": "de315a48eb",
+      "normUrl": "https://news.ycombinator.com/item?id=50770092",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Nameless.is an AI",
+      "url": "https://news.ycombinator.com/item?id=50770092",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50770092",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-05T03:57:11Z"
+    },
+    {
+      "id": "30b0e0674b",
+      "normUrl": "https://news.ycombinator.com/item?id=50769156",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What's the best book you read this year?",
+      "url": "https://news.ycombinator.com/item?id=50769156",
+      "externalUrl": null,
+      "summary": "I'm looking for a couple of books to get lost in over the holidays. What's one you read this year that you'd happily spend a weekend with again? Fiction, nonfiction, technical books all welcome. I'd love to hear what you liked about it.",
+      "deepenKey": "50769156",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-05T01:23:00Z"
+    },
+    {
+      "id": "7c60d9da09",
+      "normUrl": "https://news.ycombinator.com/item?id=50768327",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Did Your Agent Escape?",
+      "url": "https://news.ycombinator.com/item?id=50768327",
+      "externalUrl": null,
+      "summary": "Hey, i’ve been building agents for the past couple of years. Some of them are sandboxed, with heavy guardrails and monitoring systems and others with fewers guardrails, depending on the sensitivity of the info. Some are using top-grade frontier models and others are cheap/local ones. I’ve been reading a lot here on HN and on other forums, that people/engineers are concerned about trusting their agents with anything. Fearing that it will go rogue, eacape its sandbox etc… the aim of this is to ask the following: Have anyone encountered an agent going rogue?",
+      "deepenKey": "50768327",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-04T23:30:52Z"
     },
     {
       "id": "1b58f4032c",
@@ -629,6 +989,26 @@
         "comments": 1
       },
       "publishedAt": "2026-12-04T22:21:06Z"
+    },
+    {
+      "id": "94e37d5269",
+      "normUrl": "https://news.ycombinator.com/item?id=50766559",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "You may want to rewatch Terminator (1984)",
+      "url": "https://news.ycombinator.com/item?id=50766559",
+      "externalUrl": null,
+      "summary": "The story unfolds in LA, 2029.",
+      "deepenKey": "50766559",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-04T20:42:21Z"
     },
     {
       "id": "2dc862f512",
@@ -665,8 +1045,8 @@
       "deepenKey": "50765512",
       "via": null,
       "signal": {
-        "points": 5,
-        "comments": 6
+        "points": 7,
+        "comments": 18
       },
       "publishedAt": "2026-12-04T19:19:43Z"
     },
@@ -685,10 +1065,30 @@
       "deepenKey": "50763837",
       "via": null,
       "signal": {
-        "points": 8,
-        "comments": 7
+        "points": 15,
+        "comments": 12
       },
       "publishedAt": "2026-12-04T17:22:09Z"
+    },
+    {
+      "id": "94feb1b23d",
+      "normUrl": "https://news.ycombinator.com/item?id=50763257",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Do you find LLMs inefficient for non-coding work?",
+      "url": "https://news.ycombinator.com/item?id=50763257",
+      "externalUrl": null,
+      "summary": "I have a workflow setup to partially automate an arcane task in my wife's business. It is a hodge-podge sed scripts and Google Sheets formulas. There is still a lot of copying from WhatsApp messages. This is exactly the type of task that an LLM should excel at. The process is requires fuzzy reasoning, and tedious copy-pasting. I decided to throw Claude desktop at it. Gave it access to whatsapp via chrome. Claude took thrice as long as usual to finish the job. That is with me pointing to the right chat and scrolling the correct info. I would love to know whether y'all had better experiences.",
+      "deepenKey": "50763257",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-04T16:43:59Z"
     },
     {
       "id": "ea312c3565",
@@ -705,410 +1105,10 @@
       "deepenKey": "50762488",
       "via": null,
       "signal": {
-        "points": 5,
+        "points": 6,
         "comments": 1
       },
       "publishedAt": "2026-12-04T15:53:54Z"
-    },
-    {
-      "id": "203b8300a4",
-      "normUrl": "https://news.ycombinator.com/item?id=50760181",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "Do you merge PRs manually?",
-      "url": "https://news.ycombinator.com/item?id=50760181",
-      "externalUrl": null,
-      "summary": "yeah because i do! It's difficult to trust Agent even today, they assume most of the things instead of clarifying. I think finding bug in production consumes more time than merging PRs manually would take.",
-      "deepenKey": "50760181",
-      "via": null,
-      "signal": {
-        "points": 3,
-        "comments": 2
-      },
-      "publishedAt": "2026-12-04T13:03:34Z"
-    },
-    {
-      "id": "b3e4163dca",
-      "normUrl": "https://news.ycombinator.com/item?id=50760079",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "What non-AI products are you working on?",
-      "url": "https://news.ycombinator.com/item?id=50760079",
-      "externalUrl": null,
-      "summary": "Many products don't need AI feature at all.",
-      "deepenKey": "50760079",
-      "via": null,
-      "signal": {
-        "points": 63,
-        "comments": 89
-      },
-      "publishedAt": "2026-12-04T12:52:27Z"
-    },
-    {
-      "id": "9f4e712f48",
-      "normUrl": "https://news.ycombinator.com/item?id=50759300",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "PQC Reading List?",
-      "url": "https://news.ycombinator.com/item?id=50759300",
-      "externalUrl": null,
-      "summary": "Hello, my background is not in cryptography nor theoretical CS, but given this week news I feel the least I can do is try to understand what everyone is talking about. All of this feels already over the singularity to me, how do I get back on track? I’m not after the eli5 versions, more interested in the fundamentals",
-      "deepenKey": "50759300",
-      "via": null,
-      "signal": {
-        "points": 3,
-        "comments": 2
-      },
-      "publishedAt": "2026-12-04T11:16:41Z"
-    },
-    {
-      "id": "814651c5aa",
-      "normUrl": "https://news.ycombinator.com/item?id=50759127",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "Do not let AI use AWS in browser",
-      "url": "https://news.ycombinator.com/item?id=50759127",
-      "externalUrl": null,
-      "summary": "I made the mistake of having chat GPT use my logged in AWS account from the browser to set up some lambda function. (a bit stupid I know but I was just trying to check to see if something worked). Now my account has been closed, and I have no way of opening it. I had it for 9 years and support completely ignores me. Case #179636948300017 if anyone at AWS can do something It's just hobby account so of course I can't get any support whatsoever. I have even contacted people who I know who work for Amazon and they can't do anything either.",
-      "deepenKey": "50759127",
-      "via": null,
-      "signal": {
-        "points": 5,
-        "comments": 1
-      },
-      "publishedAt": "2026-12-04T10:50:13Z"
-    },
-    {
-      "id": "1a75fdc2fd",
-      "normUrl": "https://news.ycombinator.com/item?id=50757609",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "Why are so many of the 'new' posts so quickly [dead] these days?",
-      "url": "https://news.ycombinator.com/item?id=50757609",
-      "externalUrl": null,
-      "summary": "Looking at /newest right now, and 15 of the newest 30 posts are [dead]. Anecdotally it seems to me that the /newest posts becoming [dead] has steadily become more frequent. None of the [dead] at this moment seem to violate any rules (which is actually unusual; typically something like 10% of /newest violate the guideline, \"If they'd cover it on TV news, it's probably off-topic.\"). A couple immediately seem like obvious spam, so that makes sense, and a couple others don't use the original title, though I don't know how typical it is to flag for that.",
-      "deepenKey": "50757609",
-      "via": null,
-      "signal": {
-        "points": 7,
-        "comments": 10
-      },
-      "publishedAt": "2026-12-04T07:38:18Z"
-    },
-    {
-      "id": "597b41e852",
-      "normUrl": "https://news.ycombinator.com/item?id=50757067",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "The next frontier in AI is making it sound like a normal person",
-      "url": "https://news.ycombinator.com/item?id=50757067",
-      "externalUrl": null,
-      "summary": "So that I can understand what in the hell it's trying to say. We nailed this in 2020 before RLHF. Then we destroyed it and it's been steadily getting worse. I can't even prove it to you because OpenAI shut down Davinci a few weeks ago. The last non-cringe LLM on the planet. You'll have to take my word for it. It just sounded like a guy. I don't know why RLHF does that but we should figure out a way to make it stop doing that. The cringe factor is real, but honestly it just hurts my brain and makes it hard to understand. Make language models actually model language again.",
-      "deepenKey": "50757067",
-      "via": null,
-      "signal": {
-        "points": 5,
-        "comments": 0
-      },
-      "publishedAt": "2026-12-04T06:13:05Z"
-    },
-    {
-      "id": "1eba53d6a6",
-      "normUrl": "https://news.ycombinator.com/item?id=50756565",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "HN search (Algolia) supports exact match using straight quotes only",
-      "url": "https://news.ycombinator.com/item?id=50756565",
-      "externalUrl": null,
-      "summary": "For months I’ve been bewildered why “exact match” returns in-”exact match”-es. Reading a thread of folks who reported HN respects exact match, I realized \"exact match\" was the answer—note minute difference in those quotation marks. (On iOS, hold the quote button and release it after one second. Unless you have smart quotes disabled anyway.)",
-      "deepenKey": "50756565",
-      "via": null,
-      "signal": {
-        "points": 4,
-        "comments": 5
-      },
-      "publishedAt": "2026-12-04T04:46:04Z"
-    },
-    {
-      "id": "299ead0f00",
-      "normUrl": "https://news.ycombinator.com/item?id=50756320",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "This Quarter saw the highest 'Who Wants To Be Hired' comments",
-      "url": "https://news.ycombinator.com/item?id=50756320",
-      "externalUrl": null,
-      "summary": "Past few months have seen a noticeable uptick in comments on 'Who Wants to be Hired?' thread, which, to an extent, can be seen as a proxy for the tech job market. COVID saw a bump, then ZIRP bubble burst saw a bump, but this one has eclipsed all of them. Now, this could also be driven by bots and AI agents, but it could also be a worrying signal about the state of the job market. Graph: https://i.magecdn.com/d2b508/b6e372_hnwhoishiring Data: https://gist.github.com/shubhamjain/580a366dac7a578c3ca13ce927327f39",
-      "deepenKey": "50756320",
-      "via": null,
-      "signal": {
-        "points": 10,
-        "comments": 5
-      },
-      "publishedAt": "2026-12-04T04:06:45Z"
-    },
-    {
-      "id": "7cb58aa083",
-      "normUrl": "https://news.ycombinator.com/item?id=50755933",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "What are you working on? (December 2026)",
-      "url": "https://news.ycombinator.com/item?id=50755933",
-      "externalUrl": null,
-      "summary": "What are you working on? What have you been curious about lately?",
-      "deepenKey": "50755933",
-      "via": null,
-      "signal": {
-        "points": 15,
-        "comments": 46
-      },
-      "publishedAt": "2026-12-04T03:15:18Z"
-    },
-    {
-      "id": "ac83a86ebb",
-      "normUrl": "https://news.ycombinator.com/item?id=50755889",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "What are we talking about when we talk about Harvest Now, Decrypt Later?",
-      "url": "https://news.ycombinator.com/item?id=50755889",
-      "externalUrl": null,
-      "summary": "I do extensive business with he.net which is a large transit provider that probably sustains more than 100 Tbps, or ~400,000 PB/year. A high estimate of global LTO production in 2026 is ~100,000 PB/year. This assumes no redundancy - the raw capacity of the entire world production is only 1/4 this one transit provider. It's possible that global hard drive production, in Terabytes, is around 2 million PB, which might be close to annual US Internet traffic. So when we discuss \"Harvest Now, Decrypt Later\"[1], what are we talking about ?",
-      "deepenKey": "50755889",
-      "via": null,
-      "signal": {
-        "points": 3,
-        "comments": 1
-      },
-      "publishedAt": "2026-12-04T03:07:21Z"
-    },
-    {
-      "id": "e26579b0c7",
-      "normUrl": "https://news.ycombinator.com/item?id=50754434",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "How to present my work (Internet and Software) to 3rd graders?",
-      "url": "https://news.ycombinator.com/item?id=50754434",
-      "externalUrl": null,
-      "summary": "I work as a Software Engineer, mostly web services, but I hack on all sorts of things. I got asked to present my work in front of 3rd graders (really just 20-30mins). This class got Chromebooks for the first time this year. And the teacher also asked if I could get a little bit into safety online (they aren't allowed to use Google yet, but will so soon). Any ideas how to phrase or present work for this type of audience? :) How can I \"wow\" them, show the magic of the internet, and in a fun way, maybe explain which sites to trust?",
-      "deepenKey": "50754434",
-      "via": null,
-      "signal": {
-        "points": 7,
-        "comments": 0
-      },
-      "publishedAt": "2026-12-04T00:11:23Z"
-    },
-    {
-      "id": "c800568691",
-      "normUrl": "https://news.ycombinator.com/item?id=50752017",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "What are you using for an IDE these days?",
-      "url": "https://news.ycombinator.com/item?id=50752017",
-      "externalUrl": null,
-      "summary": "I've been a happy Cursor user for a while now, though I find the Grok models that it keeps pushing on me to be less helpful. Now that it is rebranded as Grok Build, I suspect things won't get better, and am looking for an alternative. What do you use for code editing with AI assist?",
-      "deepenKey": "50752017",
-      "via": null,
-      "signal": {
-        "points": 12,
-        "comments": 21
-      },
-      "publishedAt": "2026-12-03T20:34:03Z"
-    },
-    {
-      "id": "6e5ae8abeb",
-      "normUrl": "https://news.ycombinator.com/item?id=50751478",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "In your experience, does life have a way of working itself out?",
-      "url": "https://news.ycombinator.com/item?id=50751478",
-      "externalUrl": null,
-      "summary": "Do you agree that things have a way of working themselves out? I'm going through some things in my life and I just thought to ask.",
-      "deepenKey": "50751478",
-      "via": null,
-      "signal": {
-        "points": 6,
-        "comments": 8
-      },
-      "publishedAt": "2026-12-03T19:54:18Z"
-    },
-    {
-      "id": "6f55a89c90",
-      "normUrl": "https://news.ycombinator.com/item?id=50750766",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "Has AI changed what your team is willing to self-host at work?",
-      "url": "https://news.ycombinator.com/item?id=50750766",
-      "externalUrl": null,
-      "summary": "The “AI made self-hosting fun again” post got me thinking. It's interesting to see how AI helped him automate some of the work of keeping his home server running. I’m curious whether that’s changed what teams are willing to self-host at work. If AI changed that decision for your team, what was the app and what made you change now?",
-      "deepenKey": "50750766",
-      "via": null,
-      "signal": {
-        "points": 3,
-        "comments": 2
-      },
-      "publishedAt": "2026-12-03T19:03:37Z"
-    },
-    {
-      "id": "b2d54e058b",
-      "normUrl": "https://news.ycombinator.com/item?id=50750281",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "Why Aren't You Vibecoding?",
-      "url": "https://news.ycombinator.com/item?id=50750281",
-      "externalUrl": null,
-      "summary": "I promise this is a genuine question and not some autistic attempt at asserting technical superiority. Many engineers have been purely vibecoding for years at this point. If you still read or write code manually, I'm genuinely curious why? Is it because your software is too complex? corporate rules? skepticism? It seems clear at this point that in the future we will talk to AI and it will code in a low level language, then explain it to us in english? Yet I still see many extremely smart people working on tools to improve manual code reading/writing.",
-      "deepenKey": "50750281",
-      "via": null,
-      "signal": {
-        "points": 10,
-        "comments": 31
-      },
-      "publishedAt": "2026-12-03T18:29:15Z"
-    },
-    {
-      "id": "fb272b4db9",
-      "normUrl": "https://news.ycombinator.com/item?id=50749677",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "What would happen if AI companys monetize their math research?",
-      "url": "https://news.ycombinator.com/item?id=50749677",
-      "externalUrl": null,
-      "summary": "Would they push to make math illegal?",
-      "deepenKey": "50749677",
-      "via": null,
-      "signal": {
-        "points": 14,
-        "comments": 4
-      },
-      "publishedAt": "2026-12-03T17:50:40Z"
-    },
-    {
-      "id": "bf6a9e0450",
-      "normUrl": "https://news.ycombinator.com/item?id=50749099",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "What if all banking records vanished worldwide?",
-      "url": "https://news.ycombinator.com/item?id=50749099",
-      "externalUrl": null,
-      "summary": "A one-time event erases all banking records of all kinds everywhere: balances and ownership, transactions histories, loans and other debts and obligations. All copies and backups are gone, digital and printed. Cash (printed money) and tangible assets remain, e.g. gold in vaults. After the event, people retain their memories and worldwide communications and computing infrastructure are still in place and working normally. What geopolitical chain of events would be likely to unfold in the days, weeks, and years following the event?",
-      "deepenKey": "50749099",
-      "via": null,
-      "signal": {
-        "points": 9,
-        "comments": 7
-      },
-      "publishedAt": "2026-12-03T17:19:15Z"
-    },
-    {
-      "id": "ee3d99797b",
-      "normUrl": "https://news.ycombinator.com/item?id=50748999",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "Did 'datasheets for datasets' ever take off?",
-      "url": "https://news.ycombinator.com/item?id=50748999",
-      "externalUrl": null,
-      "summary": "I'm a librarian working with a variety of cultural heritage and other data. We are interested in packaging it as datasets where possible and useful. There's somewhat of a movement behind 'datasheets for data sets' based on this [1] paper and this [2] follow-up. The papers are well cited but wondering if these datasheets are genuinely useful, or looked for amongst people using ML datasets / AI training data? 1. https://www.microsoft.com/en-us/research/wp-content/uploads/2019/01/1803.09010.pdf 2. https://cacm.acm.org/research/datasheets-for-datasets/",
-      "deepenKey": "50748999",
-      "via": null,
-      "signal": {
-        "points": 3,
-        "comments": 0
-      },
-      "publishedAt": "2026-12-03T17:12:50Z"
-    },
-    {
-      "id": "72eeba8e94",
-      "normUrl": "https://news.ycombinator.com/item?id=50748254",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "Horcrux Diary – Browser-based interactive parchment with OCR and AI",
-      "url": "https://news.ycombinator.com/item?id=50748254",
-      "externalUrl": null,
-      "summary": "Hi HN! I'm a new dev and this is my second pet project, inspired by Maxime Rivest's idea for reMarkable, which I brought to the open web. Under the hood is a custom Canvas with ink absorption physics, client-side handwriting recognition via Tesseract.js, and an LLM with character and 9 hidden easter eggs. Since I'm still gaining experience, I'd be very glad for any feedback, especially if you find bugs or suggest how to improve the text recognition pipeline. github: https://github.com/Nata-Abashkina/horcrux-canvas",
-      "deepenKey": "50748254",
-      "via": null,
-      "signal": {
-        "points": 3,
-        "comments": 0
-      },
-      "publishedAt": "2026-12-03T16:27:48Z"
-    },
-    {
-      "id": "15e74a1792",
-      "normUrl": "https://news.ycombinator.com/item?id=50748198",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "Freelance Programmers – Where are you pivoting?",
-      "url": "https://news.ycombinator.com/item?id=50748198",
-      "externalUrl": null,
-      "summary": "Now that AI can code complex projects with ease, companies can simply give a junior programmer or someone with basic tech skills a Claude subscription and a harness to build whatever they need. So, where are you pivoting next since you can no longer rely on programming as your main source of income?",
-      "deepenKey": "50748198",
-      "via": null,
-      "signal": {
-        "points": 8,
-        "comments": 11
-      },
-      "publishedAt": "2026-12-03T16:24:17Z"
     },
     {
       "id": "4d92b6529a",
@@ -1122,8 +1122,8 @@
       "url": "https://github.com/openai/codex/issues/58530",
       "summary": "## Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. **Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a long agent session. I would welcome a shared allowance if it preserves or improves the practical capacity available today.** I want to remain a paying customer and eventually upgrade to Pro.",
       "signal": {
-        "thumbsUp": 121,
-        "comments": 90,
+        "thumbsUp": 126,
+        "comments": 94,
         "repo": "openai/codex"
       },
       "publishedAt": "2026-10-31T10:17:51Z"
@@ -1147,24 +1147,6 @@
       "publishedAt": "2026-11-06T15:10:40Z"
     },
     {
-      "id": "a7a0c26ff4",
-      "normUrl": "https://github.com/dsmurrell/onkey/issues/1",
-      "sourceId": "gh-requests",
-      "source": "GitHub 高赞功能请求",
-      "sourceHome": "https://github.com/",
-      "side": "demand",
-      "pool": true,
-      "title": "Want OnKey on Windows or Linux? Vote here",
-      "url": "https://github.com/dsmurrell/onkey/issues/1",
-      "summary": "OnKey is Mac-only for now. If you'd use it on Windows or Linux, add a thumbs-up reaction to this issue (please don't comment just \"+1\": reactions are what get counted, and comments notify everyone watching). If you'd like to say more, a comment is welcome on: - which OS (Windows 10/11, which Linux distro and desktop), - which music app you'd sing along to (Spotify desktop, a browser, something else), - whether you'd help test or build it.",
-      "signal": {
-        "thumbsUp": 50,
-        "comments": 29,
-        "repo": "dsmurrell/onkey"
-      },
-      "publishedAt": "2026-10-22T13:36:37Z"
-    },
-    {
       "id": "8ebf774d51",
       "normUrl": "https://ycombinator.com/rfs",
       "sourceId": "ycrfs",
@@ -1178,384 +1160,355 @@
       "publishedAt": null
     },
     {
-      "id": "e3d8014c0d",
-      "normUrl": "https://producthunt.com/products/finerd-split",
+      "id": "ca2d486bed",
+      "normUrl": "https://producthunt.com/products/excalideo",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "finerd split",
-      "url": "https://www.producthunt.com/products/finerd-split",
-      "summary": "An AI agent for splitting expenses in your group chat",
-      "publishedAt": "2026-11-27T10:48:43.000Z"
+      "title": "Excalideo",
+      "url": "https://www.producthunt.com/products/excalideo",
+      "summary": "The video editor for humans and AI agents",
+      "publishedAt": "2026-11-30T23:47:54.000Z"
     },
     {
-      "id": "8169916a5a",
-      "normUrl": "https://producthunt.com/products/duospot",
+      "id": "e3994727c0",
+      "normUrl": "https://producthunt.com/products/marsell",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Duospot",
-      "url": "https://www.producthunt.com/products/duospot",
-      "summary": "Leave a photo in the spot it was taken",
-      "publishedAt": "2026-12-03T21:03:36.000Z"
+      "title": "Marsell",
+      "url": "https://www.producthunt.com/products/marsell",
+      "summary": "Content, marketing and sales on autopilot",
+      "publishedAt": "2026-10-27T03:23:06.000Z"
     },
     {
-      "id": "8d97a7eb21",
-      "normUrl": "https://producthunt.com/products/sploithound",
+      "id": "dbe50a0184",
+      "normUrl": "https://producthunt.com/products/automono",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "sploithound",
-      "url": "https://www.producthunt.com/products/sploithound",
-      "summary": "Spot fake exploits and hidden malware in GitHub repos",
-      "publishedAt": "2026-11-30T09:40:15.000Z"
+      "title": "Automono",
+      "url": "https://www.producthunt.com/products/automono",
+      "summary": "A black & white print of every iPhone photo, automatically",
+      "publishedAt": "2026-11-18T20:56:21.000Z"
     },
     {
-      "id": "3f36f46272",
-      "normUrl": "https://producthunt.com/products/doodle-5",
+      "id": "a43b54e873",
+      "normUrl": "https://producthunt.com/products/dockdoor-pro",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Doodle 1.0 for Windows",
-      "url": "https://www.producthunt.com/products/doodle-5",
-      "summary": "Talk into any app, get meeting notes, grow new skills",
-      "publishedAt": "2026-12-04T06:58:20.000Z"
+      "title": "DockDoor Pro",
+      "url": "https://www.producthunt.com/products/dockdoor-pro",
+      "summary": "A Mac Dock with window previews, on every display",
+      "publishedAt": "2026-12-02T02:03:22.000Z"
     },
     {
-      "id": "22951c2e1b",
-      "normUrl": "https://producthunt.com/products/notchone",
+      "id": "4b23833c1c",
+      "normUrl": "https://producthunt.com/products/shotcount",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "NotchOne",
-      "url": "https://www.producthunt.com/products/notchone",
-      "summary": "Claude Code and Codex, living in your notch",
-      "publishedAt": "2026-12-02T12:16:28.000Z"
+      "title": "SHOTCOUNT",
+      "url": "https://www.producthunt.com/products/shotcount",
+      "summary": "AI that counts every basketball shot, live, from your phone",
+      "publishedAt": "2026-11-29T14:37:51.000Z"
     },
     {
-      "id": "4b32b83d09",
-      "normUrl": "https://producthunt.com/products/notchy-2",
+      "id": "21c5cb115a",
+      "normUrl": "https://producthunt.com/products/little-guard",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Notchy",
-      "url": "https://www.producthunt.com/products/notchy-2",
-      "summary": "The notch Windows never had. Now it talks back.",
-      "publishedAt": "2026-12-03T16:34:55.000Z"
+      "title": "Little Guard",
+      "url": "https://www.producthunt.com/products/little-guard",
+      "summary": "Leave agents running and lock it if someone touches your Mac",
+      "publishedAt": "2026-12-03T09:03:58.000Z"
     },
     {
-      "id": "617011bc6c",
-      "normUrl": "https://producthunt.com/products/daymoon",
+      "id": "60bdefc655",
+      "normUrl": "https://producthunt.com/products/clipjack",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Daymoon",
-      "url": "https://www.producthunt.com/products/daymoon",
-      "summary": "Can ChatGPT read your docs? Find out and fix what it can't",
-      "publishedAt": "2026-12-03T12:03:12.000Z"
+      "title": "Clipjack",
+      "url": "https://www.producthunt.com/products/clipjack",
+      "summary": "Turn GTA VI streams into clips people replay",
+      "publishedAt": "2026-11-18T22:08:14.000Z"
     },
     {
-      "id": "02d0d89efd",
-      "normUrl": "https://producthunt.com/products/capies",
+      "id": "db1fc7f6a2",
+      "normUrl": "https://producthunt.com/products/still-boom",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Capies",
-      "url": "https://www.producthunt.com/products/capies",
-      "summary": "Your desktop companion for a smoother workflow",
-      "publishedAt": "2026-12-03T18:09:39.000Z"
+      "title": "still.boom",
+      "url": "https://www.producthunt.com/products/still-boom",
+      "summary": "Apple Music on a cassette deck you can flip",
+      "publishedAt": "2026-11-23T20:34:49.000Z"
     },
     {
-      "id": "fbe02a7c19",
-      "normUrl": "https://producthunt.com/products/netclicker",
+      "id": "717d2c2e25",
+      "normUrl": "https://producthunt.com/products/ccdeck",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Netclicker",
-      "url": "https://www.producthunt.com/products/netclicker",
-      "summary": "Turn your phone into a streaming remote for your computer",
-      "publishedAt": "2026-12-03T14:28:11.000Z"
+      "title": "ccdeck",
+      "url": "https://www.producthunt.com/products/ccdeck",
+      "summary": "Credit card comparison sourced directly from provider terms",
+      "publishedAt": "2026-12-01T00:16:28.000Z"
     },
     {
-      "id": "430702d356",
-      "normUrl": "https://producthunt.com/products/stuck-hunt",
+      "id": "1d6c4fd530",
+      "normUrl": "https://producthunt.com/products/burrow-for-mac-2",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Stuck Hunt",
-      "url": "https://www.producthunt.com/products/stuck-hunt",
-      "summary": "Rex session cleanup game",
-      "publishedAt": "2026-12-03T13:57:19.000Z"
+      "title": "Burrow for Mac",
+      "url": "https://www.producthunt.com/products/burrow-for-mac-2",
+      "summary": "Finder meets Notion, on your own files",
+      "publishedAt": "2026-12-01T11:45:59.000Z"
     },
     {
-      "id": "79453a7f8d",
-      "normUrl": "https://producthunt.com/products/ripply-notes",
+      "id": "b4558c494f",
+      "normUrl": "https://producthunt.com/products/posy-3",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Ripply Notes",
-      "url": "https://www.producthunt.com/products/ripply-notes",
-      "summary": "Sticky notes for your ChatGPT, Claude and Gemini chats",
-      "publishedAt": "2026-12-03T16:59:03.000Z"
+      "title": "posy",
+      "url": "https://www.producthunt.com/products/posy-3",
+      "summary": "Say how you feel, and posy grows the flowers that say it",
+      "publishedAt": "2026-11-21T09:48:14.000Z"
     },
     {
-      "id": "114707b29d",
-      "normUrl": "https://producthunt.com/products/chrupio",
+      "id": "7017839b8c",
+      "normUrl": "https://producthunt.com/products/backup-atlas",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Chrupio",
-      "url": "https://www.producthunt.com/products/chrupio",
-      "summary": "Records Slack huddles, knows voices, runs on Claude Code",
-      "publishedAt": "2026-12-03T18:06:51.000Z"
+      "title": "Backup Atlas",
+      "url": "https://www.producthunt.com/products/backup-atlas",
+      "summary": "Menu-bar companion for Apple's Time Machine",
+      "publishedAt": "2026-11-30T13:47:35.000Z"
     },
     {
-      "id": "06041c6a2c",
-      "normUrl": "https://producthunt.com/products/pictory",
+      "id": "8798514655",
+      "normUrl": "https://producthunt.com/products/personae-4",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Pictory",
-      "url": "https://www.producthunt.com/products/pictory",
-      "summary": "Make complete videos in Pictory, Claude, or ChatGPT",
-      "publishedAt": "2026-11-27T17:12:04.000Z"
+      "title": "Personae",
+      "url": "https://www.producthunt.com/products/personae-4",
+      "summary": "Run multiple Claude accounts at once",
+      "publishedAt": "2026-12-04T07:59:49.000Z"
     },
     {
-      "id": "be258be0de",
-      "normUrl": "https://producthunt.com/products/soduwork",
+      "id": "89b5f5ade7",
+      "normUrl": "https://producthunt.com/products/hannes-free-music-tools",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "SoduWork",
-      "url": "https://www.producthunt.com/products/soduwork",
-      "summary": "AI that works for every role",
-      "publishedAt": "2026-11-03T11:31:14.000Z"
+      "title": "Hannes Free Music Tools",
+      "url": "https://www.producthunt.com/products/hannes-free-music-tools",
+      "summary": "8 instant Rust-WASM browser music tools",
+      "publishedAt": "2026-11-29T08:56:33.000Z"
     },
     {
-      "id": "e6b0c01627",
-      "normUrl": "https://producthunt.com/products/glen",
+      "id": "f3a5cfa0c0",
+      "normUrl": "https://producthunt.com/products/naksa",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Glen",
-      "url": "https://www.producthunt.com/products/glen",
-      "summary": "A shared memory for all your companies agents.",
-      "publishedAt": "2026-11-05T04:24:26.000Z"
+      "title": "Naksa",
+      "url": "https://www.producthunt.com/products/naksa",
+      "summary": "Free self-hostable PDF signing, whiteboard & diagram studio",
+      "publishedAt": "2026-12-04T16:08:04.000Z"
     },
     {
-      "id": "5c80429cfa",
-      "normUrl": "https://producthunt.com/products/mikama-for-stripe",
+      "id": "4718d6bfd8",
+      "normUrl": "https://producthunt.com/products/allen-institute-of-artificial-intelligence",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Mikama for Stripe",
-      "url": "https://www.producthunt.com/products/mikama-for-stripe",
-      "summary": "Turn your Stripe Dashboard into a full set of books",
-      "publishedAt": "2026-11-04T16:09:56.000Z"
+      "title": "Molmo 3",
+      "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
+      "summary": "Open 4B/8B vision-language models with 3D grounding",
+      "publishedAt": "2026-12-04T06:31:39.000Z"
     },
     {
-      "id": "d7f55734c8",
-      "normUrl": "https://producthunt.com/products/mozilla-ai",
+      "id": "e945284c7b",
+      "normUrl": "https://producthunt.com/products/wisprflow",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Otari by Mozilla AI",
-      "url": "https://www.producthunt.com/products/mozilla-ai",
-      "summary": "Every model and tool your agents need",
-      "publishedAt": "2026-07-02T13:33:06.000Z"
+      "title": "Wispr Flow Canto-2",
+      "url": "https://www.producthunt.com/products/wisprflow",
+      "summary": "Wispr Flow's new speech model, 10x bigger than Canto-1",
+      "publishedAt": "2026-11-24T19:13:18.000Z"
     },
     {
-      "id": "982812cbf0",
-      "normUrl": "https://producthunt.com/products/zeniscan",
+      "id": "d3ff3f1433",
+      "normUrl": "https://producthunt.com/products/asox",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Zeniscan",
-      "url": "https://www.producthunt.com/products/zeniscan",
-      "summary": "Accessibility risk scan & AI agent readiness, in 5 minutes",
-      "publishedAt": "2026-11-27T11:30:36.000Z"
+      "title": "AsoX",
+      "url": "https://www.producthunt.com/products/asox",
+      "summary": "ASO with Apple Ads data for indie iOS & Android developers",
+      "publishedAt": "2026-12-04T10:20:40.000Z"
     },
     {
-      "id": "f8dd60bbf2",
-      "normUrl": "https://producthunt.com/products/minimax",
+      "id": "b661f63d10",
+      "normUrl": "https://producthunt.com/products/toat",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "MiniMax M4",
-      "url": "https://www.producthunt.com/products/minimax",
-      "summary": "Scaling intelligence under compute constraints",
-      "publishedAt": "2026-12-04T01:07:34.000Z"
+      "title": "Toat",
+      "url": "https://www.producthunt.com/products/toat",
+      "summary": "AI assistant with its own phone, so you can put yours down",
+      "publishedAt": "2026-12-02T06:00:56.000Z"
     },
     {
-      "id": "b1e5d3c087",
-      "normUrl": "https://producthunt.com/products/mai-image-2-3",
+      "id": "9c492a995b",
+      "normUrl": "https://producthunt.com/products/deskora-desktop-effects-for-mac",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "MAI Transcribe 2.5",
-      "url": "https://www.producthunt.com/products/mai-image-2-3",
-      "summary": "Speech-to-text for 65 languages at $0.10 per audio hour",
-      "publishedAt": "2026-12-03T17:21:40.000Z"
+      "title": "Deskora",
+      "url": "https://www.producthunt.com/products/deskora-desktop-effects-for-mac",
+      "summary": "Animated seasonal effects over your Mac desktop",
+      "publishedAt": "2026-12-03T16:09:41.000Z"
     },
     {
-      "id": "f49aa64952",
-      "normUrl": "https://news.ycombinator.com/item?id=50767278",
+      "id": "fde50b7a97",
+      "normUrl": "https://news.ycombinator.com/item?id=50776426",
       "sourceId": "showhn",
       "source": "Show HN",
       "sourceHome": "https://news.ycombinator.com/show",
       "side": "supply",
       "pool": true,
-      "title": "Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
-      "url": "https://news.ycombinator.com/item?id=50767278",
-      "externalUrl": "https://superdurable.io/",
-      "summary": "Hi HN - I am Long here with my co-founder Zane Zheng. Today we want to share our durable execution engine. We launched it last month, then a few companies using it production now and gave us really good feedback. https://github.com/superdurable/dex It's zero dependencies. You can use Object Storage like S3 or just local disk only. The sever is built in Rust, with only 22MB in size, and only requires tens of MB memory to run (so you can run in a device). It's easy to operate - single binary with S3 dependency.",
-      "deepenKey": "50767278",
+      "title": "Ibex a C++ engine for Polars and standalone DSL",
+      "url": "https://news.ycombinator.com/item?id=50776426",
+      "externalUrl": "https://ibexlang.org/polars.html",
+      "summary": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame: from ibex_polars import IbexEngine df = query.collect(engine=IbexEngine()) # df: pl.DataFrame The results below are against Polars 2.2 streaming: - h2o groupby: 2.2x faster on 1 core, 1.6x on 8 - PDS-H SF-10: 5–8% faster (total 6.53s vs 6.83s on 8 cores) - h2o joins: 27% faster on 1 core, 13% slower on 8 Of 3,519 queries from Polars' test suite, 2,320 match Polars exactly. The remaining 1,199 are rejected.",
+      "deepenKey": "50776426",
       "via": null,
       "signal": {
-        "points": 10,
-        "comments": 6
-      },
-      "publishedAt": "2026-12-04T21:39:40Z"
-    },
-    {
-      "id": "98077effb5",
-      "normUrl": "https://news.ycombinator.com/item?id=50766754",
-      "sourceId": "showhn",
-      "source": "Show HN",
-      "sourceHome": "https://news.ycombinator.com/show",
-      "side": "supply",
-      "pool": true,
-      "title": "AI tools that run in browser via WebGPU with no uploads",
-      "url": "https://news.ycombinator.com/item?id=50766754",
-      "externalUrl": "https://offlaneai.com/",
-      "summary": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expensive servers, everything works in my browser. There are fifty free tools for photos, video, audio and PDF. Some examples: background removal, subtitles for video, speech to text, video compression, converter.",
-      "deepenKey": "50766754",
-      "via": null,
-      "signal": {
-        "points": 13,
-        "comments": 6
-      },
-      "publishedAt": "2026-12-04T20:58:12Z"
-    },
-    {
-      "id": "992d8ddd27",
-      "normUrl": "https://news.ycombinator.com/item?id=50765469",
-      "sourceId": "showhn",
-      "source": "Show HN",
-      "sourceHome": "https://news.ycombinator.com/show",
-      "side": "supply",
-      "pool": true,
-      "title": "Plastic disk force chain simulator",
-      "url": "https://news.ycombinator.com/item?id=50765469",
-      "externalUrl": "https://forcechains.jkool.dev/",
-      "summary": "I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process. You can add disks or increase pressure and see how the force redistibutes itself through the pile.",
-      "deepenKey": "50765469",
-      "via": null,
-      "signal": {
-        "points": 17,
+        "points": 20,
         "comments": 7
       },
-      "publishedAt": "2026-12-04T19:15:57Z"
+      "publishedAt": "2026-12-05T18:37:56Z"
     },
     {
-      "id": "61acee0805",
-      "normUrl": "https://news.ycombinator.com/item?id=50763534",
+      "id": "3c51665379",
+      "normUrl": "https://news.ycombinator.com/item?id=50772972",
       "sourceId": "showhn",
       "source": "Show HN",
       "sourceHome": "https://news.ycombinator.com/show",
       "side": "supply",
       "pool": true,
-      "title": "My little VHS digitization project that turned into a family archive",
-      "url": "https://news.ycombinator.com/item?id=50763534",
-      "externalUrl": "https://tapesplit.org",
-      "summary": "Thirty-one hours of my family's home videos, and no idea where to start. So I built something to watch them for me.",
-      "deepenKey": "50763534",
-      "via": null,
-      "signal": {
-        "points": 17,
-        "comments": 5
-      },
-      "publishedAt": "2026-12-04T17:01:04Z"
-    },
-    {
-      "id": "b8766d4560",
-      "normUrl": "https://news.ycombinator.com/item?id=50763478",
-      "sourceId": "showhn",
-      "source": "Show HN",
-      "sourceHome": "https://news.ycombinator.com/show",
-      "side": "supply",
-      "pool": true,
-      "title": "Are we post-quantum? Check your site's TLS",
-      "url": "https://news.ycombinator.com/item?id=50763478",
-      "externalUrl": "https://arewepostquantum.com/",
+      "title": "Post-quantum secure boot for the ESP32 and Pico 2",
+      "url": "https://news.ycombinator.com/item?id=50772972",
+      "externalUrl": "https://github.com/microtun/microtun-boot",
       "summary": null,
-      "deepenKey": "50763478",
+      "deepenKey": "50772972",
       "via": null,
       "signal": {
-        "points": 8,
-        "comments": 1
+        "points": 76,
+        "comments": 25
       },
-      "publishedAt": "2026-12-04T16:57:46Z"
+      "publishedAt": "2026-12-05T12:50:49Z"
     },
     {
-      "id": "3f35e4064f",
-      "normUrl": "https://news.ycombinator.com/item?id=50762807",
-      "sourceId": "showhn",
-      "source": "Show HN",
-      "sourceHome": "https://news.ycombinator.com/show",
+      "id": "d41cb98c07",
+      "normUrl": "https://github.com/Infisical/infisical",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
       "side": "supply",
       "pool": true,
-      "title": "Tacit, silent speech headphones that work without calibration",
-      "url": "https://news.ycombinator.com/item?id=50762807",
-      "externalUrl": null,
-      "summary": "Hi HN, we are Tyler Benster (tbenst) and Guy Wilson (ghwilson), co-founders of Tacit (www.tacit.ai). We've been working on silent speech since 2019, when we were both PhD students at Stanford, and came out of stealth on Tuesday. We've built headphones that let you talk to your devices without making a sound. You lip sync your words, and radio sensors embedded in the headphones sense the movements of your lips, tongue and jaw. We decode these signals into text using ML. It's open vocabulary and works zero-shot (no user-specific training data or calibration).",
-      "deepenKey": "50762807",
-      "via": null,
+      "title": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "signal": {
-        "points": 10,
-        "comments": 9
+        "language": "TypeScript",
+        "points": 513
       },
-      "publishedAt": "2026-12-04T16:15:37Z"
+      "publishedAt": null
+    },
+    {
+      "id": "a30369a1d2",
+      "normUrl": "https://github.com/jundot/omlx",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "signal": {
+        "language": "Python",
+        "points": 75
+      },
+      "publishedAt": null
+    },
+    {
+      "id": "b01295803d",
+      "normUrl": "https://github.com/unslothai/unsloth",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "signal": {
+        "language": "Python",
+        "points": 175
+      },
+      "publishedAt": null
     },
     {
       "id": "76608378b6",
@@ -1570,7 +1523,7 @@
       "summary": "Skills for Real Engineers. Straight from my .agents directory.",
       "signal": {
         "language": "Shell",
-        "points": 743
+        "points": 1117
       },
       "publishedAt": null
     },
@@ -1587,92 +1540,41 @@
       "summary": "Bitcoin Core integration/staging tree",
       "signal": {
         "language": "C++",
-        "points": 47
+        "points": 309
       },
       "publishedAt": null
     },
     {
-      "id": "3def475be6",
-      "normUrl": "https://github.com/thesysdev/openui",
+      "id": "bca476fd34",
+      "normUrl": "https://github.com/Niko1221/Strata",
       "sourceId": "github-trending",
       "source": "GitHub Trending",
       "sourceHome": "https://github.com/trending",
       "side": "supply",
       "pool": true,
-      "title": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "summary": "The Open Standard for Generative UI",
+      "title": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "signal": {
-        "language": "TypeScript",
-        "points": 222
+        "language": "C++",
+        "points": 787
       },
       "publishedAt": null
     },
     {
-      "id": "5b71294a71",
-      "normUrl": "https://github.com/andrewyng/openworker",
+      "id": "7d8321c30b",
+      "normUrl": "https://github.com/ggml-org/llama.cpp",
       "sourceId": "github-trending",
       "source": "GitHub Trending",
       "sourceHome": "https://github.com/trending",
       "side": "supply",
       "pool": true,
-      "title": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "summary": null,
+      "title": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "summary": "LLM inference in C/C++",
       "signal": {
-        "language": "Python",
-        "points": 291
-      },
-      "publishedAt": null
-    },
-    {
-      "id": "f3312b4385",
-      "normUrl": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-      "sourceId": "github-trending",
-      "source": "GitHub Trending",
-      "sourceHome": "https://github.com/trending",
-      "side": "supply",
-      "pool": true,
-      "title": "Universidade-Livre/ciencia-da-computacao",
-      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-      "summary": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-      "signal": {
-        "language": null,
-        "points": 58
-      },
-      "publishedAt": null
-    },
-    {
-      "id": "5b852af398",
-      "normUrl": "https://github.com/ravindu644/Droidspaces-OSS",
-      "sourceId": "github-trending",
-      "source": "GitHub Trending",
-      "sourceHome": "https://github.com/trending",
-      "side": "supply",
-      "pool": true,
-      "title": "ravindu644/Droidspaces-OSS",
-      "url": "https://github.com/ravindu644/Droidspaces-OSS",
-      "summary": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-      "signal": {
-        "language": "Kotlin",
-        "points": 134
-      },
-      "publishedAt": null
-    },
-    {
-      "id": "d41cb98c07",
-      "normUrl": "https://github.com/Infisical/infisical",
-      "sourceId": "github-trending",
-      "source": "GitHub Trending",
-      "sourceHome": "https://github.com/trending",
-      "side": "supply",
-      "pool": true,
-      "title": "Infisical/infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "signal": {
-        "language": "TypeScript",
-        "points": 102
+        "language": "C++",
+        "points": 169
       },
       "publishedAt": null
     },
@@ -1689,7 +1591,58 @@
       "summary": "Cursor plugin specification and official plugins",
       "signal": {
         "language": "TypeScript",
-        "points": 279
+        "points": 276
+      },
+      "publishedAt": null
+    },
+    {
+      "id": "3def475be6",
+      "normUrl": "https://github.com/thesysdev/openui",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "summary": "The Open Standard for Generative UI",
+      "signal": {
+        "language": "TypeScript",
+        "points": 969
+      },
+      "publishedAt": null
+    },
+    {
+      "id": "d1aa340a64",
+      "normUrl": "https://github.com/Alishahryar1/free-claude-code",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "signal": {
+        "language": "Python",
+        "points": 388
+      },
+      "publishedAt": null
+    },
+    {
+      "id": "9b8780536d",
+      "normUrl": "https://github.com/figma/mcp-server-guide",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "summary": "A guide on how to use the Figma MCP server",
+      "signal": {
+        "language": "Python",
+        "points": 36
       },
       "publishedAt": null
     },
@@ -1706,24 +1659,41 @@
       "summary": "Chrome DevTools for coding agents",
       "signal": {
         "language": "TypeScript",
-        "points": 156
+        "points": 346
       },
       "publishedAt": null
     },
     {
-      "id": "1606cfe2c2",
-      "normUrl": "https://github.com/TauricResearch/TradingAgents",
+      "id": "b92762e460",
+      "normUrl": "https://github.com/VoltAgent/awesome-design-md",
       "sourceId": "github-trending",
       "source": "GitHub Trending",
       "sourceHome": "https://github.com/trending",
       "side": "supply",
       "pool": true,
-      "title": "TauricResearch/TradingAgents",
-      "url": "https://github.com/TauricResearch/TradingAgents",
-      "summary": "TradingAgents: Towards Agentic Finance Research",
+      "title": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "summary": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "signal": {
+        "language": null,
+        "points": 1682
+      },
+      "publishedAt": null
+    },
+    {
+      "id": "2f34f15dd8",
+      "normUrl": "https://github.com/ArnasDon/wacrm",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "summary": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "signal": {
         "language": "TypeScript",
-        "points": 212
+        "points": 156
       },
       "publishedAt": null
     },

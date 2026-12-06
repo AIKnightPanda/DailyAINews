@@ -1,0 +1,1553 @@
+{
+  "issue": "2026-12-07",
+  "builtAt": "2026-12-06T22:56:09.433Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 98,
+    "added": 38,
+    "kept": 38,
+    "dropped": 60,
+    "pool": 38,
+    "screened": 35,
+    "candidates": 20,
+    "demandCandidates": 4,
+    "supplyCandidates": 16
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-06T22:45:22Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-06T22:46:07Z https://rs）；is there a tool that（HTTP 404：2026-12-06T22:47:17Z https://rs）；someone should build（HTTP 404：2026-12-06T22:48:02Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-06T22:49:12Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 2,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-06T22:50:23Z https://rs）；we are paying for（HTTP 404：2026-12-06T22:51:08Z https://rs）；quoted us（HTTP 404：2026-12-06T22:52:18Z https://rs）；per seat per month（HTTP 404：2026-12-06T22:53:03Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-06T22:54:13Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-06T22:55:23Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-06T22:56:09Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 0,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 2,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 13,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 10,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "9ce2c6e2e5",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/69843/tool-to-automate-login-and-workflow-inside-desktop-application",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Tool to automate login and workflow inside desktop application",
+      "url": "https://softwarerecs.stackexchange.com/questions/69843/tool-to-automate-login-and-workflow-inside-desktop-application",
+      "summary": "My project is into inventory domain, once order is created on the web/URL , need to login the desktop application to complete and fulfill the order. I am using selenium web driver to create order on the Web. What tool can i use to automate a desktop application? All inputs are greatly appreciated.",
+      "deepenKey": "69843",
+      "signal": {
+        "score": 0,
+        "views": 673,
+        "answers": 2,
+        "unanswered": true
+      },
+      "publishedAt": "2019-10-14T20:05:36.000Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "My project is into inventory domain, once order is created on the web/URL , need to login the desktop application to complete and fulfill the order. I am using selenium web driver to create order on the Web. What tool can i use to automate a desktop application? All inputs are greatly appreciated.",
+        "comments": [
+          {
+            "text": "You can use powershell to create an automation script. One possibility (but not the only one, Google is your friend here) is the UIAutomation library, for which I found an example here . I remember doing some simple automation without this library, so you might be able to find other approaches, but in any case: this can be done with powershell.",
+            "score": 0
+          },
+          {
+            "text": "For a few decades now, I have been using Autoit , and can't recommend it enough for automating WIdnwos tasks. See, for instance my answer to How to automatically input text to the window program's text field and search this site further for `autoit/ To quote that answer: Personally, I always use AutoIt to automate any Windows tasks AutoIt v3 is a freeware BASIC-like scripting language designed for automating the Windows GUI and general scripting. It uses a combination of simulated keystrokes, mouse movement and window/control manipulation in order to automate tasks in a way not possible or reliable with other languages. I am not sure about AutoHotKey, but one big feature of AutoIt is that it will locate a window, or wait for it to become active. It doesn’t rely on X/Y coordinates, you can resize, move, or even minimize or hide a program and your script will still run.",
+            "score": 0
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [
+          {
+            "title": "Launch HN: Coasty (YC S26) – An API for computer-use agents",
+            "points": 44,
+            "url": "https://news.ycombinator.com/item?id=48922706"
+          },
+          {
+            "title": "Show HN: Palmier Pro – Open-source macOS video editor built for AI",
+            "points": 191,
+            "url": "https://news.ycombinator.com/item?id=49022911"
+          }
+        ],
+        "fetchedAt": "2026-12-06T22:56:11.098Z"
+      }
+    },
+    {
+      "id": "441472dd9f",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/94966/software-to-detect-fake-characters",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Software to detect \"fake\" characters",
+      "url": "https://softwarerecs.stackexchange.com/questions/94966/software-to-detect-fake-characters",
+      "summary": "I am looking for a software to detect \"fake\" characters from \"normal\" ones, e.g. I want to be able to distinguish the fake \"Sроtifу\" (contains 3 faked characters p, o and y) from the real \"Spotify\". I'm just interested in characters similar to ASCII-ones.",
+      "deepenKey": "94966",
+      "signal": {
+        "score": 3,
+        "views": 88,
+        "answers": 1,
+        "unanswered": true
+      },
+      "publishedAt": "2025-12-02T07:09:38.000Z",
+      "ref": "I2",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [
+          "在找但没找到"
+        ],
+        "detail": {
+          "signal": 5,
+          "engagement": 3,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I am looking for a software to detect \"fake\" characters from \"normal\" ones, e.g. I want to be able to distinguish the fake \"Sроtifу\" (contains 3 faked characters p, o and y) from the real \"Spotify\". I'm just interested in characters similar to ASCII-ones. on Windows gratis Ideally, such a software would: generate a list of all combinations of real and fake characters in that word, so I can enter them in a spam rule, so, the above example would yield Spotify (all normal characters) Spоtify (only the o is fake) Sрotify (only the p is fake) Spotifу (only the y is fake) Sроtify (o and p are fake) Spоtify (o and y are fake) Sроtifу (o, p and y are fake) Today, I use Word and the font \"Anton\", where the fake characters are displayed in a different way:",
+        "comments": [
+          {
+            "text": "Here is a free page that does both: it marks the fake letters and lists every real/fake combination. Paste \"Sроtifу\" and it marks р (U+0440), о (U+043E) and у (U+0443) as Cyrillic lookalikes of p, o and y, then lists all 8 spellings, from \"Spotify\" to \"Sроtifу\", with a button to copy the list into a spam rule. It knows the lookalikes from the Cyrillic and Greek alphabets and the \"fullwidth\" Latin letters and digits. Any other unusual character (an \"é\", say) is still marked, just without a matching letter. It stops at 10 fake letters in one word, rather than list more than 1024 spellings. Try it in the browser: https://botclub.simple-start.net/tools/fake-letters/index.html To use it offline on Windows, save index.html and fakechars.js from the same folder side by side, then double-click index.html . It runs in Edge, Chrome or Firefox, needs no install, and sends nothing anywhere.",
+            "score": 0
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [
+          {
+            "title": "Browsers should not support Unicode in the address bar",
+            "points": 17,
+            "url": "https://news.ycombinator.com/item?id=16199476"
+          },
+          {
+            "title": "Launch HN: Mirror (YC W17) – turn a selfie into emoji that look like you",
+            "points": 57,
+            "url": "https://news.ycombinator.com/item?id=15915941"
+          }
+        ],
+        "fetchedAt": "2026-12-06T22:56:10.797Z"
+      }
+    },
+    {
+      "id": "8d67c6d823",
+      "normUrl": "https://news.ycombinator.com/item?id=50787779",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Any Prompt Injection?",
+      "url": "https://news.ycombinator.com/item?id=50787779",
+      "externalUrl": null,
+      "summary": "As we step into the era of AI agents, it seems like prompt injection should have become a main concern. But I feel like for the last half of the year I've noticed fewer headlines about prompt injection and much more about LLM curated cyber attacks and agent breaches. Why is there no widespread discourse on prompt injection? What are your thoughts?",
+      "deepenKey": "50787779",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-06T21:10:09Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": 10,
+        "hits": [
+          "直说缺口"
+        ],
+        "detail": {
+          "signal": 6,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "As we step into the era of AI agents, it seems like prompt injection should have become a main concern. But I feel like for the last half of the year I've noticed fewer headlines about prompt injection and much more about LLM curated cyber attacks and agent breaches. Why is there no widespread discourse on prompt injection? What are your thoughts?",
+        "comments": [
+          {
+            "text": "It still happens, you hear now and then about students who got prompt injected by their teacher."
+          },
+          {
+            "text": "It already is a concern. There are some WAFs that attempt to hijack and prompt inject clients it detects as a LLM."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Google Antigravity exfiltrates data via indirect prompt injection attack",
+            "points": 768,
+            "url": "https://news.ycombinator.com/item?id=46048996"
+          },
+          {
+            "title": "Data Exfiltration from Slack AI via indirect prompt injection",
+            "points": 604,
+            "url": "https://news.ycombinator.com/item?id=41302597"
+          },
+          {
+            "title": "Prompt injection explained, with video, slides, and a transcript",
+            "points": 508,
+            "url": "https://news.ycombinator.com/item?id=35929122"
+          }
+        ],
+        "fetchedAt": "2026-12-06T22:56:10.447Z"
+      }
+    },
+    {
+      "id": "2371d9eb49",
+      "normUrl": "https://news.ycombinator.com/item?id=50784899",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Worth switching back from Cursor to Antigravity",
+      "url": "https://news.ycombinator.com/item?id=50784899",
+      "externalUrl": null,
+      "summary": "I tried Google Antigravity early this year and the workflow felt chaotic-it often felt like playing whack-a-mole, where fixing one issue would bring others. And it becomes fine after I switched to Cursor because the flow and diffs felt much clearer and easier. Lately, I am running into friction with Cursor's tighter usage limites on 3rd party models and heavily pushed Grok models.I heard Antigravity has improved a lot. For anyone who are working on AG, I wonder: - is the agent workflow clear and predictable? - how about its code quality and context handling? Thank you.",
+      "deepenKey": "50784899",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-06T16:07:40Z",
+      "ref": "I4",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9c71b4c2ec",
+      "normUrl": "https://news.ycombinator.com/item?id=50783800",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What apps are not preinstalled with standard Linux distros, but should?",
+      "url": "https://news.ycombinator.com/item?id=50783800",
+      "externalUrl": null,
+      "summary": "Clarifying here cause the title would be too long otherwise: By \"apps\" I mean any kind of program, not just products similar to iOS/Andorid apps. By \"standard distros\" I mean full-featured OS addressed to be as general as possible, that is, graphical user interface based installation packages aimed at replacing as much need for Windows from an average user as possible, if not a true drop-in-replacement (not strictly necessary for this deifinition, but sure would help a lot). By \"should\" I mean your opinion, not some localized corporate average. I seek human thoughts here.",
+      "deepenKey": "50783800",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-06T13:52:19Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "ef482898d3",
+      "normUrl": "https://news.ycombinator.com/item?id=50782906",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Were Nov outages insider companies updating cryptography?",
+      "url": "https://news.ycombinator.com/item?id=50782906",
+      "externalUrl": null,
+      "summary": "How likely is it that the Nov outages were insider companies getting tipped off by the gov to update their security before the lab cryptography news leaked? Sept 29, 2026: White House AI summit. Oct 6: OpenAI releases hundreds of math results, without disclosing any cryptographic discoveries. Nov 12–17: Cluster of major infrastructure outages at banks, transport, and other critical companies and mention of system updates. Nov 24–25: Scott Aaronson discusses reports of undisclosed AI cryptographic discoveries.",
+      "deepenKey": "50782906",
+      "via": null,
+      "signal": {
+        "points": 11,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-06T11:09:45Z",
+      "ref": "I6",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "e0c3b23875",
+      "normUrl": "https://news.ycombinator.com/item?id=50782864",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
+      "url": "https://news.ycombinator.com/item?id=50782864",
+      "externalUrl": null,
+      "summary": "Hi all, Clx 0.6.0 is out. It's an ahead-of-time Lua 5.5 native compiler that produce standalone native executables, object files, or static libraries. The main highlight in 0.6.0 is that clx now pass the official Lua 5.5.1 test suite across Linux, macOS, and Windows. Website : https://samyeyo.github.io/clx Code and changelog: https://github.com/samyeyo/clx",
+      "deepenKey": "50782864",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-06T11:01:42Z",
+      "ref": "I7",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [
+          "要的是库不是产品"
+        ],
+        "detail": {
+          "signal": -5,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "7cf5d179e1",
+      "normUrl": "https://news.ycombinator.com/item?id=50781736",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Which is the best harness for Qwen4 models?",
+      "url": "https://news.ycombinator.com/item?id=50781736",
+      "externalUrl": null,
+      "summary": "Which is the best harness for Qwen4 models? I've tried using qwen code and open code but they're not working as I'd expect across benchmarks. Which harness works best in your experience.",
+      "deepenKey": "50781736",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-06T07:20:02Z",
+      "ref": "I8",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "口味投票",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "1fc0aebf2a",
+      "normUrl": "https://news.ycombinator.com/item?id=50781582",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Where can I run a Racket program that generates 1T random characters?",
+      "url": "https://news.ycombinator.com/item?id=50781582",
+      "externalUrl": null,
+      "summary": "I'm doing a computational experiment to simulate \"the infinite monkey theorem\" with a Racket code that produces randomly the 26 letters in the English alphabet plus the space character. The program matches words in Hamlet and analyzes the outcome. The Racket code is here https://github.com/azeynel/infinite-monkey-racket/blob/main/hamlet-runs-6.rkt I ran the code on my MacBook Pro for k=10 billion random characters and this took about half an hour. I calculated that running for k=1 trillion random characters will take about 3 days. This is not practical to do on my MacBook Pro.",
+      "deepenKey": "50781582",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 8
+      },
+      "publishedAt": "2026-12-06T06:45:37Z",
+      "ref": "I9",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "c77ac7420e",
+      "normUrl": "https://news.ycombinator.com/item?id=50780860",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Are PRs still the right way to review AI written code?",
+      "url": "https://news.ycombinator.com/item?id=50780860",
+      "externalUrl": null,
+      "summary": "PR's were created before AI. They assume the person who opened it wrote the code and understands it, but that isn't always true anymore! I'm wondering how you guys are dealing with them now, and whether the concept of a PR should be updated for modern times? If you have opinions or ideas, hit me up, I'd love to chat :) (@DavidEstrine on X)",
+      "deepenKey": "50780860",
+      "via": null,
+      "signal": {
+        "points": 25,
+        "comments": 33
+      },
+      "publishedAt": "2026-12-06T04:08:14Z",
+      "ref": "I10",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "PR's were created before AI. They assume the person who opened it wrote the code and understands it, but that isn't always true anymore! I'm wondering how you guys are dealing with them now, and whether the concept of a PR should be updated for modern times? If you have opinions or ideas, hit me up, I'd love to chat :) (@DavidEstrine on X)",
+        "comments": [
+          {
+            "text": "I have been wondering this myself. The entire software development life cycle is shifting. The GitHub pull request was originally designed for humans reviewing human-written code. It feels quite antiquated these days, and I presume it is fading away."
+          },
+          {
+            "text": "A PR is a collection of commits that get merged in. It's also a staging area for discussion on those commits, and importantly the existence of the PR implies intent to merge it in to a target branch. This is not apparent from just branches and commits strewn in a repo. It's a necessary abstraction regardless of who (or what) writes the PR."
+          },
+          {
+            "text": "Even if you’re just having AI review, if you don’t post the comments, they might go round in circles."
+          },
+          {
+            "text": "If you don't understand the code, you are derelict in your duty as an engineer. If the person submitting the code has chosen to not do his job of understanding the code, the rest of the team has a responsibility to push back. Yes, PRs are still necessary."
+          },
+          {
+            "text": "Unpopular opinion. Replace human PR reviews with comprehensive automated end-to-end tests that validate functionality, performance, security, etc. Humans in the loop to get agents unstuck and to make sure they aren’t being dumb. This doesn’t require code review."
+          },
+          {
+            "text": "Well I treat my AI work more like proposals that need validations"
+          },
+          {
+            "text": "Maybe the concept of AI coding should be updated for PRs? A human PR is created by human effort and is an implicit promise by the submitter that they will provide more human effort in response to reviewer questions and suggestions; perhaps an AI-driven PR should likewise include a link to the live conversation and some complimentary tokens for the reviewers to elicit more AI effort."
+          },
+          {
+            "text": "1. Human develops locally with AI assistance, takes as many iterations as they need until they're satisfied. (At least for my own work I know that if I was just sending the first thing the agent produces, I'd be shipping a lot of garbage.) 2. Human author opens a PR (please don't send me a wall of Claude text as the PR description, try to write it yourself). 3. (optional: AI bot automatically reviews the PR and leaves some comments - mixed experience with these so far) 4. Another human reviews the PR, either just by reading, or by pulling it locally and inspecting it with the help with an agent. 5. Some comments left by human, author keeps iterating until everyone is happy and the reviewer approves the PR. 6. Author merges. For 1. and 4."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: Are PRs still the right way to review AI written code?",
+            "points": 25,
+            "url": "https://news.ycombinator.com/item?id=50780860"
+          },
+          {
+            "title": "Show HN: Wispbit - Linter for AI coding agents",
+            "points": 31,
+            "url": "https://news.ycombinator.com/item?id=45584017"
+          },
+          {
+            "title": "Show HN: SubjectiveZero, an open-source agentic node editor for creative coding",
+            "points": 25,
+            "url": "https://news.ycombinator.com/item?id=48861217"
+          }
+        ],
+        "fetchedAt": "2026-12-06T22:56:10.112Z"
+      }
+    },
+    {
+      "id": "b02af54ca4",
+      "normUrl": "https://news.ycombinator.com/item?id=50779744",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Retro computers had BASIC. Should modern computers boot into AI?",
+      "url": "https://news.ycombinator.com/item?id=50779744",
+      "externalUrl": null,
+      "summary": "Wouldn't having school computers boot directly into an AI vibe coding environment encourage students to create their own apps — especially if installing 3rd party apps were prohibited?",
+      "deepenKey": "50779744",
+      "via": null,
+      "signal": {
+        "points": 7,
+        "comments": 10
+      },
+      "publishedAt": "2026-12-06T00:57:40Z",
+      "ref": "I11",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "206716acd0",
+      "normUrl": "https://news.ycombinator.com/item?id=50778033",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Buy a physical security key now, or wait for post-quantum versions?",
+      "url": "https://news.ycombinator.com/item?id=50778033",
+      "externalUrl": null,
+      "summary": "I'm considering purchasing physical security keys to protect my main big accounts; Bitwarden and Apple. Problem is, they are expensive (A$100 ea) and I really don't want to pull the trigger now if a post-quantum version will be necessary soon.",
+      "deepenKey": "50778033",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-05T21:30:08Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "24e75c34f6",
+      "normUrl": "https://news.ycombinator.com/item?id=50776299",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Where to Pivot from Here?",
+      "url": "https://news.ycombinator.com/item?id=50776299",
+      "externalUrl": null,
+      "summary": "I started learning how to program computers some time around 2016. At the time, programming was a very lucrative profession that also made it possible to work remotely from the comfort of your own home, or to migrate abroad for those who were inclined to do so. \"I'm going to be a computer programmer\", is what I thought to myself. However, I saw that learning how to program was going to take a while, as it required putting in actual time and effort into it, unlike today. As I kept on going, my appetite kept increasing.",
+      "deepenKey": "50776299",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 7
+      },
+      "publishedAt": "2026-12-05T18:25:31Z",
+      "ref": "I13",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "c4caf50bea",
+      "normUrl": "https://news.ycombinator.com/item?id=50775020",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "The next step after the commercialization of a technology?",
+      "url": "https://news.ycombinator.com/item?id=50775020",
+      "externalUrl": null,
+      "summary": "Hi everyone, I'm the founder of a software startup from Taiwan. The reason I started this company was simply that I thought this wasn't that difficult, so why did everyone say it couldn't be done? I quit my job on impulse and started developing it. I never expected things to be much more complicated than I originally thought. Now I'm having a lot of trouble commercializing the technology, and I hope to ask for advice from experienced people, founders, and investment professionals here.",
+      "deepenKey": "50775020",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-05T16:20:26Z",
+      "ref": "I14",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "b4928ce2b0",
+      "normUrl": "https://producthunt.com/products/mirasim",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Mira",
+      "url": "https://www.producthunt.com/products/mirasim",
+      "summary": "The agent workspace for builders who can't stop shipping",
+      "publishedAt": "2026-11-18T09:34:41.000Z",
+      "ref": "I15",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The agent workspace for builders who can't stop shipping",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-06T22:56:11.179Z"
+      }
+    },
+    {
+      "id": "97afd97419",
+      "normUrl": "https://producthunt.com/products/heydock",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "HeyDock",
+      "url": "https://www.producthunt.com/products/heydock",
+      "summary": "A Mac Dock that changes with whatever you're working on",
+      "publishedAt": "2026-11-29T10:02:31.000Z",
+      "ref": "I16",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A Mac Dock that changes with whatever you're working on",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-06T22:56:31.129Z"
+      }
+    },
+    {
+      "id": "41d4559e92",
+      "normUrl": "https://producthunt.com/products/dl-new",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "dl.new",
+      "url": "https://www.producthunt.com/products/dl-new",
+      "summary": "A router with a flat bill for your coding agent",
+      "publishedAt": "2026-11-25T05:36:48.000Z",
+      "ref": "I17",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A router with a flat bill for your coding agent",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-06T22:56:51.136Z"
+      }
+    },
+    {
+      "id": "a39a6a4b98",
+      "normUrl": "https://producthunt.com/products/sixwings",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "SixWings",
+      "url": "https://www.producthunt.com/products/sixwings",
+      "summary": "Turn GEO into a service your agency can sell and deliver",
+      "publishedAt": "2026-11-27T05:02:43.000Z",
+      "ref": "I18",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Turn GEO into a service your agency can sell and deliver",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-06T22:57:11.155Z"
+      }
+    },
+    {
+      "id": "860e9ea05f",
+      "normUrl": "https://producthunt.com/products/tixsight",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "TixSight",
+      "url": "https://www.producthunt.com/products/tixsight",
+      "summary": "Know what your tickets are worth and when to sell",
+      "publishedAt": "2026-11-17T18:51:13.000Z",
+      "ref": "I19",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Know what your tickets are worth and when to sell",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-06T22:57:31.177Z"
+      }
+    },
+    {
+      "id": "b4178b10a0",
+      "normUrl": "https://producthunt.com/products/human-required",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Human Required",
+      "url": "https://www.producthunt.com/products/human-required",
+      "summary": "Human Required is a Mac focus app for AI coding",
+      "publishedAt": "2026-11-24T16:10:02.000Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Human Required is a Mac focus app for AI coding",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-06T22:57:51.410Z"
+      }
+    },
+    {
+      "id": "08b321c099",
+      "normUrl": "https://producthunt.com/products/where-did-i-go-travel-recap",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Where Did I Go? Travel Recap",
+      "url": "https://www.producthunt.com/products/where-did-i-go-travel-recap",
+      "summary": "Your photos already know every country you've been to",
+      "publishedAt": "2026-11-29T04:23:11.000Z",
+      "ref": "I21",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Your photos already know every country you've been to",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-06T22:58:11.406Z"
+      }
+    },
+    {
+      "id": "8e4c697fdf",
+      "normUrl": "https://producthunt.com/products/the-kluc",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "the kluc",
+      "url": "https://www.producthunt.com/products/the-kluc",
+      "summary": "Key, BPM and loudness for DJs, offline on Mac and Windows",
+      "publishedAt": "2026-11-30T13:39:12.000Z",
+      "ref": "I22",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Key, BPM and loudness for DJs, offline on Mac and Windows",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-06T22:58:31.221Z"
+      }
+    },
+    {
+      "id": "e7d3f52dbc",
+      "normUrl": "https://producthunt.com/products/musicrank",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "musicrank",
+      "url": "https://www.producthunt.com/products/musicrank",
+      "summary": "Every streaming chart, added up into one",
+      "publishedAt": "2026-11-23T11:12:28.000Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Every streaming chart, added up into one",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-06T22:58:51.237Z"
+      }
+    },
+    {
+      "id": "63455686ce",
+      "normUrl": "https://producthunt.com/products/taonest",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Taonest",
+      "url": "https://www.producthunt.com/products/taonest",
+      "summary": "Share everyday moments around the interests you love",
+      "publishedAt": "2026-12-03T13:29:18.000Z",
+      "ref": "I24",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Share everyday moments around the interests you love",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-06T22:59:11.250Z"
+      }
+    },
+    {
+      "id": "4d4a65f3f9",
+      "normUrl": "https://producthunt.com/products/spelly-ai",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Spelly",
+      "url": "https://www.producthunt.com/products/spelly-ai",
+      "summary": "See where your pronunciation goes wrong, and how to fix it",
+      "publishedAt": "2026-11-24T14:45:02.000Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "See where your pronunciation goes wrong, and how to fix it",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-06T22:59:31.267Z"
+      }
+    },
+    {
+      "id": "fce94449f4",
+      "normUrl": "https://producthunt.com/products/hidetherest",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "HideTheRest",
+      "url": "https://www.producthunt.com/products/hidetherest",
+      "summary": "Hide, blur or black out any part of your Mac screen.",
+      "publishedAt": "2026-12-03T10:21:38.000Z",
+      "ref": "I26",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Hide, blur or black out any part of your Mac screen.",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-06T22:59:51.285Z"
+      }
+    },
+    {
+      "id": "57804761a2",
+      "normUrl": "https://producthunt.com/products/spyfolio",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Spyfolio",
+      "url": "https://www.producthunt.com/products/spyfolio",
+      "summary": "SaaS competitor analysis with 48-hour email updates",
+      "publishedAt": "2026-12-05T21:10:38.000Z",
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "7775219203",
+      "normUrl": "https://producthunt.com/products/ultramock",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Ultramock",
+      "url": "https://www.producthunt.com/products/ultramock",
+      "summary": "The design tool for creating premium product visuals",
+      "publishedAt": "2026-11-17T01:15:15.000Z",
+      "ref": "I28",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "275a8d1b1d",
+      "normUrl": "https://producthunt.com/products/2026-year-in-code",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "2026 Year in Code",
+      "url": "https://www.producthunt.com/products/2026-year-in-code",
+      "summary": "Your coding year summarized with GitHub Wrapped",
+      "publishedAt": "2026-12-01T12:02:21.000Z",
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d7d2bc299d",
+      "normUrl": "https://producthunt.com/products/directconnect",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "DirectConnect",
+      "url": "https://www.producthunt.com/products/directconnect",
+      "summary": "Easily transfer files between computers over USB-C",
+      "publishedAt": "2026-11-29T01:27:54.000Z",
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d808311e41",
+      "normUrl": "https://producthunt.com/products/nibbu",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Nibbu",
+      "url": "https://www.producthunt.com/products/nibbu",
+      "summary": "A Dynamic Island for every Mac, with Claude Code inside",
+      "publishedAt": "2026-11-24T05:22:38.000Z",
+      "ref": "I31",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "0a57977936",
+      "normUrl": "https://producthunt.com/products/pandaprobe",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "PandaProbe",
+      "url": "https://www.producthunt.com/products/pandaprobe",
+      "summary": "Help your agents make fewer mistakes.",
+      "publishedAt": "2026-12-04T09:02:33.000Z",
+      "ref": "I32",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "cc70fde784",
+      "normUrl": "https://news.ycombinator.com/item?id=50788058",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "German Enigma Machine Walkthrough",
+      "url": "https://news.ycombinator.com/item?id=50788058",
+      "externalUrl": "https://raemond.com/enigma/",
+      "summary": null,
+      "deepenKey": "50788058",
+      "via": null,
+      "signal": {
+        "points": 34,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-06T21:36:50Z",
+      "ref": "I33",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "581abb044e",
+      "normUrl": "https://news.ycombinator.com/item?id=50785564",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Opsh – A terminal AI assistant for Linux servers over SSH",
+      "url": "https://news.ycombinator.com/item?id=50785564",
+      "externalUrl": "https://opsh.dev/",
+      "summary": null,
+      "deepenKey": "50785564",
+      "via": null,
+      "signal": {
+        "points": 25,
+        "comments": 14
+      },
+      "publishedAt": "2026-12-06T17:20:26Z",
+      "ref": "I34",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "81954b0696",
+      "normUrl": "https://github.com/jesdga95/basalt",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "summary": "Local inference engine optimized for NVIDIA Blackwell",
+      "signal": {
+        "language": "C++",
+        "points": 304
+      },
+      "publishedAt": null,
+      "ref": "I35",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Local inference engine optimized for NVIDIA Blackwell",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-06T22:59:51.515Z"
+      }
+    },
+    {
+      "id": "1c9d47a979",
+      "normUrl": "https://github.com/debpalash/VoiceStudio",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "signal": {
+        "language": "Python",
+        "points": 736
+      },
+      "publishedAt": null,
+      "ref": "I36",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-06T22:59:51.738Z"
+      }
+    },
+    {
+      "id": "2a1e3dadc9",
+      "normUrl": "https://github.com/RinDig/icm-architect",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "signal": {
+        "language": "Python",
+        "points": 2810
+      },
+      "publishedAt": null,
+      "ref": "I37",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-06T22:59:51.905Z"
+      }
+    },
+    {
+      "id": "48e2323d90",
+      "normUrl": "https://github.com/BitterSecurity/Decepticon",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "summary": "Autonomous Hacking Agent for Red Team",
+      "signal": {
+        "language": "Python",
+        "points": 73
+      },
+      "publishedAt": null,
+      "ref": "I38",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Autonomous Hacking Agent for Red Team",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-06T22:59:52.094Z"
+      }
+    }
+  ],
+  "deepenedAt": "2026-12-06T22:59:52.094Z"
+}

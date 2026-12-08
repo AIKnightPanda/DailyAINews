@@ -1,0 +1,2096 @@
+{
+  "issue": "2026-12-08",
+  "builtAt": "2026-12-08T05:09:16.340Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 103,
+    "added": 51,
+    "kept": 51,
+    "dropped": 52,
+    "pool": 51,
+    "screened": 46,
+    "candidates": 22,
+    "demandCandidates": 3,
+    "supplyCandidates": 19
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-08T04:58:29Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-08T04:59:14Z https://rs）；is there a tool that（HTTP 404：2026-12-08T05:00:24Z https://rs）；someone should build（HTTP 404：2026-12-08T05:01:09Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-08T05:02:19Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 2,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-08T05:03:05Z https://rs）；we are paying for（HTTP 404：2026-12-08T05:04:15Z https://rs）；quoted us（HTTP 404：2026-12-08T05:05:00Z https://rs）；per seat per month（HTTP 404：2026-12-08T05:06:10Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-08T05:07:20Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-08T05:08:05Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-08T05:09:15Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 0,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 4,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 16,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 10,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "5d8c65f104",
+      "normUrl": "https://news.ycombinator.com/item?id=50801818",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "99.84% browser agent accuracy on WebVoyager (highest to date)",
+      "url": "https://news.ycombinator.com/item?id=50801818",
+      "externalUrl": null,
+      "summary": "Hellooo HN!!! AutoCua (Automatic Computer Use Agent) is an opensource CUA ecosystem. Today we completed our benchmark and scored 99.84% accuracy on WebVoyager the highest recorded to date, (surpassing the previous recorded by browser control + fable model). For this run we used Gemini 4 and for official judge gpt 5.5.",
+      "deepenKey": "50801818",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-07T22:49:08Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "df6248ef9a",
+      "normUrl": "https://news.ycombinator.com/item?id=50799316",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What won't be eaten by AI?",
+      "url": "https://news.ycombinator.com/item?id=50799316",
+      "externalUrl": null,
+      "summary": "Programming, mathematics, and soon it seems biology too. It seems inevitable that for any domain built on systems and information, AI will reach superhuman levels. Will everything just be AI projects in the future? What domains will AI not be able to touch?",
+      "deepenKey": "50799316",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 11
+      },
+      "publishedAt": "2026-12-07T19:25:25Z",
+      "ref": "I2",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "067366d285",
+      "normUrl": "https://news.ycombinator.com/item?id=50798828",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "externalUrl": null,
+      "summary": "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had been away from formal education for 15 years. I took up the study of mathematics as a hobby, without any particular plans to complete a degree. One module led to another and earlier this year I completed my Master's in Mathematics with Distinction.",
+      "deepenKey": "50798828",
+      "via": null,
+      "signal": {
+        "points": 786,
+        "comments": 87
+      },
+      "publishedAt": "2026-12-07T18:46:09Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had been away from formal education for 15 years. I took up the study of mathematics as a hobby, without any particular plans to complete a degree. One module led to another and earlier this year I completed my Master's in Mathematics with Distinction. I've written a blog post about my experience over these six years, including a very high-level overview of the topics I studied: https://susam.net/msc-maths.html Thank you, HN, and in particular @EliRivers, whose comment got me started on what turned out to be a very rewarding six-year hobby project!",
+        "comments": [
+          {
+            "text": "Congratulations. Did you have a choice in those modules? Seems like you could have swapped out, for instance, analytic number theory for algebraic geometry and/or algebraic number theory beyond the galois correspondence."
+          },
+          {
+            "text": "Congratulations! The OU really does transform lives. Now, you should be thinking about that doctorate ..."
+          },
+          {
+            "text": "Just came here to say Congratulations! Good to hear about your experiences. Inspiring!! Have been reading your blog posts, and liked them. I'm also embarking on a journey of research degree after years of professional experience."
+          },
+          {
+            "text": "Didn't know history would have an ironic name for a city."
+          },
+          {
+            "text": "How did exams work? Did you have to go in person to sit for them?"
+          },
+          {
+            "text": "Good for you. I just this weekend took a language exam, and as I was sitting there in the exam hall, I thought to myself \"At least it's not like those brutal three hour long maths exams.\" I recall thinking even then, and that was about ten years ago for my last one, how draining a three hour maths exam was and how physically demanding it was to pay attention and keep thinking all the way through. Definitely a younger person's game (there is a strong link between physical fitness and success in the historically brutal Cambridge maths tripos exams). How were they for you?"
+          },
+          {
+            "text": "Amazing work. Thank you for inspiring us to pursue professional development beyond our initual tertiary education."
+          },
+          {
+            "text": "Massive congrats! Undertaking a mostly remote course requires a lot of hard work and discipline - esp if you do it with other responsibilities like family or full time work; to maintain that over 6 years is tremendous."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Thank You HN: Six Years of Mathematics",
+            "points": 794,
+            "url": "https://news.ycombinator.com/item?id=50798828"
+          },
+          {
+            "title": "Ask HN: How do I stop flip-flopping an important decision?",
+            "points": 12,
+            "url": "https://news.ycombinator.com/item?id=31743452"
+          },
+          {
+            "title": "Ask HN: What to do with a pure mathematics degree?",
+            "points": 10,
+            "url": "https://news.ycombinator.com/item?id=44960778"
+          }
+        ],
+        "fetchedAt": "2026-12-08T05:09:18.684Z"
+      }
+    },
+    {
+      "id": "4119ec1378",
+      "normUrl": "https://news.ycombinator.com/item?id=50798179",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Stop hiding the bloody scroll bar",
+      "url": "https://news.ycombinator.com/item?id=50798179",
+      "externalUrl": null,
+      "summary": "This is one of those \"this really shouldn't have to be said but here we are\" stories you read about in ancient texts. And here we are. The scroll bar... is for scrolling. I use it to scroll. That's what it's for. Stop hiding it. (You may think I'm referring to auto-hiding, which is also stupid and wrong, but merely irritating. Sadly, no. I am referring to a recent trend where several websites have deleted the scrollbar completely. Yes, really.) Thank you for your attention. -- Edit: I don't mean HN itself, of course. HN is of the only sane websites left, as far as HTML goes!",
+      "deepenKey": "50798179",
+      "via": null,
+      "signal": {
+        "points": 10,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-07T17:55:01Z",
+      "ref": "I4",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "86eb71a1d8",
+      "normUrl": "https://news.ycombinator.com/item?id=50797973",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "externalUrl": null,
+      "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could \"clone it with AI\" in 25 minutes.",
+      "deepenKey": "50797973",
+      "via": null,
+      "signal": {
+        "points": 463,
+        "comments": 440
+      },
+      "publishedAt": "2026-12-07T17:37:36Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could \"clone it with AI\" in 25 minutes. They came back 5 minutes later with said clone, and although it was extremely broken and I know from experience that its the last 10% of a project that really takes the most time, it got under my skin. It also just has me thinking now that if AI continues developing at its current pace and _can_ eventually just one shot entire apps in a single day (which by the rate things are going, doesn't seem all that far fetched when looking 5-10 years into the future) what's the point in learning these things? If someone like me is looking to build skills that they hope will be marketable in the future, what are we supposed to focus on now? How are we supposed to know what won't just be made obsolete by a smarter computer? The reason the time tracker I built took me so long is I did things wrong many times and had to go back and rebuild them. I learned about time zones, handling offline + syncing across devices, indexedDB, matching up state across tabs, web locks, lots of cool tech and it was all interesting and fun, but I was also hoping these skills I spent time on would contribute to a career down the road. Now I'm not so sure. And I don't know what to focus on next. I like learning, but I also need to make money to survive. Do I start a poop scooping business or something? How am I supposed to know what to invest my time into career-wise when things are changing so quickly?",
+        "comments": [
+          {
+            "text": "AI can generate code but you still need to know what you’re building and how, or else you can go into a spiral with AI suggestions. When I ask AI about stuff I don’t know, I feel like it keeps suggesting and suggesting until I go into a spiral and need an expert’s opinion at the end of the day. So knowing what to build and having the skills makes you build way faster because you know what you're doing."
+          },
+          {
+            "text": "learning is never a waste. use your brain. skills you learn in one area will pay off in completely unrelated areas you didn't expect. Don't let tech fascists convince you that we need to pay them for thinking-as-a-service"
+          },
+          {
+            "text": "I'm afraid to ask what you think the alternative is, despite everything. Just... know nothing and flop on the ground like a fish? More seriously: Don't let the \"I can do this with AI in five minutes blindfolded\" crowd kill your mood. Only the skillless desire a machine to do the work for them and are unable to see what good craftsmanship looks like."
+          },
+          {
+            "text": "> Is Learning a Waste of Time? No [1]. The person you met is (forgive me, but the term is fair) an asshole who - Didn't learn anything - Didn't make something that worked - Did not make a good impression - Was clearly motivated by spite more than anything else This is not the sort of person you want to emulate; in the time you knew them, they comprehensively failed technically, educationally, and socially. That's a failure of being 'marketable' in every way. They're not going to get hired easily, and they're not even happy. Learning isn't a waste of time because it stops you becoming like them. [1] https://en.wikipedia.org/wiki/Betteridge%27s_law_of_headline..."
+          },
+          {
+            "text": "We can't abandon learning. Doing so will only make us more dependent on AI and the corporations that control it."
+          },
+          {
+            "text": "> How am I supposed to know what to invest my time into career-wise when things are changing so quickly? I think you are a bit behind with that worry. Did you not pay attention to artists' complaints a couple of years ago? There are no answers."
+          },
+          {
+            "text": "I hear a lot about how some software engineers aren't writing code anymore. Some of them aren't even reviewing it. I work at a small business, and funny enough, I don't feel any pressure to use AI to generate code. It's not a software company. So I might be out of the loop with current trends. I can't imagine a future where the people generating the code haven't spent the time to learn (at least some of) the technology. Like you said, the last 10% is where a lot of the energy is spent. If developing software, or solving any kind of technical problem is outsourced to an AI, then we're essentially placing all of our trust in one of a handful of companies? I don't think that's a successful long term business model."
+          },
+          {
+            "text": "Honestly, this timeline is so wild that noone has an answer. I hope to God that it isn't."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: Is learning a waste of time?",
+            "points": 475,
+            "url": "https://news.ycombinator.com/item?id=50797973"
+          },
+          {
+            "title": "Deep reinforcement learning is a waste of time (2019)",
+            "points": 95,
+            "url": "https://news.ycombinator.com/item?id=27794248"
+          },
+          {
+            "title": "Deep Reinforcement Learning is a waste of time",
+            "points": 21,
+            "url": "https://news.ycombinator.com/item?id=21916775"
+          }
+        ],
+        "fetchedAt": "2026-12-08T05:09:19.238Z"
+      }
+    },
+    {
+      "id": "0e8a4cc42d",
+      "normUrl": "https://news.ycombinator.com/item?id=50796567",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Waking up to an AI-sourced spam call from Microsoft",
+      "url": "https://news.ycombinator.com/item?id=50796567",
+      "externalUrl": null,
+      "summary": "6:45 am. I woke up to my phone ringing. An unknown Seattle number, 206 777 4729. I'm sick and NOT an early bird. \"Hello?\" The woman on the other end was hard to understand. She asked if I had 15 minutes to talk about optimizing my Astra usage. Or Azure; I couldn't tell. I do have a Microsoft account, but no 365 subscription, and I haven't used OpenAI models in a year or two. I was concerned! Had someone hacked my account? She had my name right, and said she worked for Microsoft, so I tried to understand why she was calling and what kind of usage she'd seen associated with my account.",
+      "deepenKey": "50796567",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-07T15:44:01Z",
+      "ref": "I6",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "个人设备问题",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "d4327896f5",
+      "normUrl": "https://news.ycombinator.com/item?id=50796504",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "externalUrl": null,
+      "summary": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example). But wikis, graph dbs, project management frameworks, skills etc. don't really tip the scales in terms of final output.",
+      "deepenKey": "50796504",
+      "via": null,
+      "signal": {
+        "points": 241,
+        "comments": 224
+      },
+      "publishedAt": "2026-12-07T15:39:06Z",
+      "ref": "I7",
+      "screen": {
+        "keep": true,
+        "score": 14,
+        "hits": [
+          "有具体人群"
+        ],
+        "detail": {
+          "signal": 3,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example). But wikis, graph dbs, project management frameworks, skills etc. don't really tip the scales in terms of final output. This is not to say workflows don't matter at all but they are kind of personal in terms of how people like to work, tasks they need to repeat a lot, etc. and they are not really able to push output quality past what you get from user domain knowledge and model ability.",
+        "comments": [
+          {
+            "text": "AI is most certainly a domain that has a lot of skill expression. I think part of it is just recognizing where to use AI in the first place. I've seen devs who were already cracked start doing things they wouldn't even have attempted before because of how much time it would've taken. Meanwhile, another equally good dev might use the same model mostly for autocomplete. It's hard for me to look at that gap and say there's no skill involved..."
+          },
+          {
+            "text": "This impression more or less matches what I have observed with how my colleagues use AI. I don't have any direct experience though, as I have decided to abstain from using AI for as long as I'll be able to."
+          },
+          {
+            "text": "It's relevant in the sense that some people don't know what agents are capable of or what to even ask and others are overcomplicating things with unnecessary process, planning, skills, specs and end up wasting time and producing garbage."
+          },
+          {
+            "text": "my opinion: Ai (or LLM's) are tools, like a hammer or a saw. There is benefit in figuring out how to get the most out of a tool. This will evolve, for sure. But as long as a person is still involved in o e way or another, skill will be relevant."
+          },
+          {
+            "text": "> With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example). This caveat does a lot of work here though..."
+          },
+          {
+            "text": "I can vouch for skills that handle UX/UI. it can improve a lot"
+          },
+          {
+            "text": "For general purpose work with frontier models where you don’t care that much about cost or time I mostly agree that it’s a function of model capability and human domain expertise. However, if you want to get good results from weaker models, or you want to be more efficient with time or money, there is still utility in building scaffolding and orchestration. The models benefit from better tools and better workflows the same way a human would, and they often don’t say or don’t know what a better workflow would be like."
+          },
+          {
+            "text": "I think the 'skill' if there is one is knowing how to curate context first (are you actually providing proper context or expecting this thing to read your mind) and second, knowing how to steer around the LLMs bullshit moves-a-plenty. Like you alluded to, that's really just an augmented version of having had knowledge/experience before LLMs."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+            "points": 246,
+            "url": "https://news.ycombinator.com/item?id=50796504"
+          },
+          {
+            "title": "Ask HN: what do you look for in a resume?",
+            "points": 17,
+            "url": "https://news.ycombinator.com/item?id=862461"
+          },
+          {
+            "title": "Ask HN: Older engineers, do you see a future in tech?",
+            "points": 10,
+            "url": "https://news.ycombinator.com/item?id=14070539"
+          }
+        ],
+        "fetchedAt": "2026-12-08T05:09:17.343Z"
+      }
+    },
+    {
+      "id": "63befb9533",
+      "normUrl": "https://news.ycombinator.com/item?id=50796465",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Leonardo de Moura (Lean language author) deserves the Fields Medal",
+      "url": "https://news.ycombinator.com/item?id=50796465",
+      "externalUrl": null,
+      "summary": "This language is involved in all of the most significant mathematical breakthroughs of the recent year. It's the core technology in the AI transformation as it's been used in math and software development to maintain sustainability Without Lean AIs are just mathematical jukeboxes. And we would spend decades to verify all this works, like it has already happened with ABC Conjecture proof by Mochizuki This is extremely important to show appreciation to highlight the direction where the math would go next. And to focus the efforts.",
+      "deepenKey": "50796465",
+      "via": null,
+      "signal": {
+        "points": 7,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-07T15:35:05Z",
+      "ref": "I8",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "59664ff87f",
+      "normUrl": "https://news.ycombinator.com/item?id=50796383",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Apple rejected app and went non-responsive, what to do?",
+      "url": "https://news.ycombinator.com/item?id=50796383",
+      "externalUrl": null,
+      "summary": "We are a small company building invoicing and bill management software for other small companies. We build this for European market, limited to few selected countries. Software is simple. Not going to link here to avoid self promotion. In a nutshell: you can create an invoice or receive a invoice or receipt. We've built companion apps for android and ios. Other than giving users ability to see their content it allows users to take a photo of accounting document that will be processed and uploaded into their account.",
+      "deepenKey": "50796383",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 11
+      },
+      "publishedAt": "2026-12-07T15:28:41Z",
+      "ref": "I9",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "e711cec09e",
+      "normUrl": "https://news.ycombinator.com/item?id=50796130",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Is there a real need for agentic transactions?",
+      "url": "https://news.ycombinator.com/item?id=50796130",
+      "externalUrl": null,
+      "summary": "I'm involved in fintech. A ton of companies makes marketing stunts in line of: \"Our agent fully autonomously bought flip-flops on Amazon!\". Mastercard designs \"Agent Pay\" [1], which is fundamentally signed json passed with authorization to confirm agent transacted within limits assigned by user, while acting on it's own. Google and OpenAI tried with their protocols (ACP/AP2). Yet I find this performative more than practical. IMO all of use cases largely fall within two buckets: 1.",
+      "deepenKey": "50796130",
+      "via": null,
+      "signal": {
+        "points": 16,
+        "comments": 17
+      },
+      "publishedAt": "2026-12-07T15:10:53Z",
+      "ref": "I10",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 6,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "324d3410ef",
+      "normUrl": "https://news.ycombinator.com/item?id=50795780",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Best cloud provider to buy GPU spot instances from?",
+      "url": "https://news.ycombinator.com/item?id=50795780",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50795780",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-07T14:40:47Z",
+      "ref": "I11",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "f7958679a1",
+      "normUrl": "https://news.ycombinator.com/item?id=50795410",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Were you notified by DoorDash about its 274M-account data breach?",
+      "url": "https://news.ycombinator.com/item?id=50795410",
+      "externalUrl": null,
+      "summary": "This morning, I received a notification from Have I Been Pwned that my personal information was exposed in the October 2026 DoorDash data breach. According to HIBP, the compromised data includes names, email addresses, phone numbers and physical addresses. What caught my attention was this statement regarding DoorDash's disclosure: DoorDash advised that they had shut down the unauthorised access and had \"directly notified affected users as required\". I've searched my email history and found no such notification from DoorDash.",
+      "deepenKey": "50795410",
+      "via": null,
+      "signal": {
+        "points": 538,
+        "comments": 157
+      },
+      "publishedAt": "2026-12-07T14:06:55Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "8767f935c2",
+      "normUrl": "https://news.ycombinator.com/item?id=50794556",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why Can't LibreOffice Calc Catchup with MS-Excel in a Month with AI?",
+      "url": "https://news.ycombinator.com/item?id=50794556",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50794556",
+      "via": null,
+      "signal": {
+        "points": 14,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-07T12:41:32Z",
+      "ref": "I13",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [
+          "在用笨办法凑合"
+        ],
+        "detail": {
+          "signal": 4,
+          "engagement": 3,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "a7e02a215c",
+      "normUrl": "https://news.ycombinator.com/item?id=50794492",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Codex is classifying even out of memory bughunts as cybersecurity",
+      "url": "https://news.ycombinator.com/item?id=50794492",
+      "externalUrl": null,
+      "summary": "Hi HN. Last week I had four chats interrupted by Codex, flagging as: > This content can’t be shown We take extra care with some cybersecurity requests. Try Daybreak in Codex for authorized security work. None were cybersecurity related. The closest was fixing a bug inside LLDB. Today, I have an out of memory error on one of my web services. Great logs, useful call stack. Codex is refusing to work on it. Twice. This brings me to six refusals on important work since last Monday.",
+      "deepenKey": "50794492",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-07T12:35:30Z",
+      "ref": "I14",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "61a3a37378",
+      "normUrl": "https://news.ycombinator.com/item?id=50794427",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How do I delete an older HN comment?",
+      "url": "https://news.ycombinator.com/item?id=50794427",
+      "externalUrl": null,
+      "summary": "Ever since I've posted a comment on the \"Who wants to be hired\" thread I am flooded with low effort, no job description, generic and very similar sounding messages. They are mostly coming from gmail addresses. I read on multiple other threads that many others hn'ers have had the same experience. Is there a way to delete my comment from that thread, hoping to at least limit the amount of spam that I receive?",
+      "deepenKey": "50794427",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-07T12:27:27Z",
+      "ref": "I15",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "招聘找人",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "c1d5d9cf1e",
+      "normUrl": "https://news.ycombinator.com/item?id=50793800",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What Are All the Datacenters For?",
+      "url": "https://news.ycombinator.com/item?id=50793800",
+      "externalUrl": null,
+      "summary": "We already have have models capable of solving the most difficult problems known to man. We already have enough compute to satisfy the inference need for all who ask for it. What are the additional datacenters for?",
+      "deepenKey": "50793800",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 8
+      },
+      "publishedAt": "2026-12-07T11:06:33Z",
+      "ref": "I16",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "a13ac90ce7",
+      "normUrl": "https://news.ycombinator.com/item?id=50793390",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Can we add NOAGENTIC/NOVIBE flag to job postings?",
+      "url": "https://news.ycombinator.com/item?id=50793390",
+      "externalUrl": null,
+      "summary": "NOAGENTIC or NOVIBE, which converged to the same thing eventually/unfortunately.",
+      "deepenKey": "50793390",
+      "via": null,
+      "signal": {
+        "points": 9,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-07T10:12:05Z",
+      "ref": "I17",
+      "screen": {
+        "keep": true,
+        "score": 0,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9e61c49c41",
+      "normUrl": "https://news.ycombinator.com/item?id=50791796",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Rewrite Neovim in Rust with new APIs to build plugins easily, worth it?",
+      "url": "https://news.ycombinator.com/item?id=50791796",
+      "externalUrl": null,
+      "summary": "Is it worth rewriting neovim in rust and expose an API that lets you build a lot more diverse set of plugins and build entire ecosystems inside of vim? Essentially all you need to know is vim and you should be able to get everything done. Right now, from my POV, it looks hard with the current implementation afaik.",
+      "deepenKey": "50791796",
+      "via": null,
+      "signal": {
+        "points": 7,
+        "comments": 19
+      },
+      "publishedAt": "2026-12-07T06:21:37Z",
+      "ref": "I18",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 4,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "c50052f652",
+      "normUrl": "https://news.ycombinator.com/item?id=50790942",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What small software purchase was worth it for you?",
+      "url": "https://news.ycombinator.com/item?id=50790942",
+      "externalUrl": null,
+      "summary": "Not subscriptions or big productivity suites. Just small, preferably one-time purchases that quietly made your everyday workflow better. Curious to discover some lesser-known tools.",
+      "deepenKey": "50790942",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-07T04:08:05Z",
+      "ref": "I19",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "1627b983a4",
+      "normUrl": "https://news.ycombinator.com/item?id=50789145",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "If SaaS is dead, what's next?",
+      "url": "https://news.ycombinator.com/item?id=50789145",
+      "externalUrl": null,
+      "summary": "Hey. I’ve been reading a lot online that SaaS is dead. In short, code is cheaper than ever, so anyone can now build a full fledged webapp/mobile app, and monetize it as a SaaS. If this is saturated, and cheap, what’s next? How can someone make tons of money in pure Software, nowadays? And in the future? Or AI has shaped software, in a way, that making crazy money out of it is no longer possible?",
+      "deepenKey": "50789145",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 17
+      },
+      "publishedAt": "2026-12-06T23:45:59Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 4,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "f67820f9b7",
+      "normUrl": "https://news.ycombinator.com/item?id=50788601",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How to get Agents to verify their work on their own?",
+      "url": "https://news.ycombinator.com/item?id=50788601",
+      "externalUrl": null,
+      "summary": "For getting agents to verify their work end 2 end, are you guys using something like Playwright or having it use the actual computer and go through it like a user would?",
+      "deepenKey": "50788601",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 7
+      },
+      "publishedAt": "2026-12-06T22:35:20Z",
+      "ref": "I21",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9553363009",
+      "normUrl": "https://news.ycombinator.com/item?id=50788290",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What Happened to Model Hardware Standard?",
+      "url": "https://news.ycombinator.com/item?id=50788290",
+      "externalUrl": null,
+      "summary": "On 27 August 2026, Anthropic announced that they were developing a Model Hardware Standard[1] (think MCP for hardware). Has anyone heard anything about it since? 1. https://www.anthropic.com/news/model-hardware-standard-research-preview",
+      "deepenKey": "50788290",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-06T22:02:07Z",
+      "ref": "I22",
+      "screen": {
+        "keep": true,
+        "score": -6,
+        "hits": [
+          "要做硬件"
+        ],
+        "detail": {
+          "signal": -8,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "2dc843e017",
+      "normUrl": "https://news.ycombinator.com/item?id=50787312",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "I asked my cgpt for number between 1-100",
+      "url": "https://news.ycombinator.com/item?id=50787312",
+      "externalUrl": null,
+      "summary": "one of the thing that everyone probably know is that llm have some favorite number of this question. but i notice something the number had pattern the number pattern was like this if the past number was over 50 the next number is probably is under 50 and if it was under 50 the next number is probably over 50. idk bro maybe it was just a random thing.",
+      "deepenKey": "50787312",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-06T20:19:54Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9b9b4a4788",
+      "normUrl": "https://producthunt.com/products/featurebase",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Featurebase",
+      "url": "https://www.producthunt.com/products/featurebase",
+      "summary": "All your customer-facing tools in one place",
+      "publishedAt": "2026-12-03T13:00:49.000Z",
+      "ref": "I24",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "All your customer-facing tools in one place",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-08T05:09:19.307Z"
+      }
+    },
+    {
+      "id": "fc41a5641e",
+      "normUrl": "https://producthunt.com/products/subq-savant",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "SubQ Savant",
+      "url": "https://www.producthunt.com/products/subq-savant",
+      "summary": "A 4M-token reasoning model for long documents and code",
+      "publishedAt": "2026-12-02T16:17:14.000Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A 4M-token reasoning model for long documents and code",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "SubQSavant: 4M Context Window LLM",
+            "points": 66,
+            "url": "https://news.ycombinator.com/item?id=50731233"
+          }
+        ],
+        "fetchedAt": "2026-12-08T05:09:39.589Z"
+      }
+    },
+    {
+      "id": "d0321fcadd",
+      "normUrl": "https://producthunt.com/products/xtensio",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Xtensio for Claude and ChatGPT",
+      "url": "https://www.producthunt.com/products/xtensio",
+      "summary": "AI researches, writes, designs. Team edits. Client says yes.",
+      "publishedAt": "2026-12-02T19:17:01.000Z",
+      "ref": "I26",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "AI researches, writes, designs. Team edits. Client says yes.",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-08T05:09:59.625Z"
+      }
+    },
+    {
+      "id": "15a0c7d52f",
+      "normUrl": "https://producthunt.com/products/postproxy",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Postproxy Ads",
+      "url": "https://www.producthunt.com/products/postproxy",
+      "summary": "Boost posts and run ad campaigns via API or your agent",
+      "publishedAt": "2026-12-02T16:08:06.000Z",
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Boost posts and run ad campaigns via API or your agent",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-08T05:10:19.304Z"
+      }
+    },
+    {
+      "id": "cb7522db5f",
+      "normUrl": "https://producthunt.com/products/unite-for-macos",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Index for Mac",
+      "url": "https://www.producthunt.com/products/unite-for-macos",
+      "summary": "A Finder that finds things for you",
+      "publishedAt": "2026-12-06T15:37:59.000Z",
+      "ref": "I28",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A Finder that finds things for you",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-08T05:10:39.310Z"
+      }
+    },
+    {
+      "id": "2da8ac1abd",
+      "normUrl": "https://producthunt.com/products/hippo-3",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "HippO",
+      "url": "https://www.producthunt.com/products/hippo-3",
+      "summary": "Your workstation's AI coding agents, in your pocket",
+      "publishedAt": "2026-12-07T06:03:43.000Z",
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Your workstation's AI coding agents, in your pocket",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-08T05:10:59.312Z"
+      }
+    },
+    {
+      "id": "1b3d47b196",
+      "normUrl": "https://producthunt.com/products/virtual-audio-cable",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Virtual Audio Cable",
+      "url": "https://www.producthunt.com/products/virtual-audio-cable",
+      "summary": "Record, route and mix audio between Windows apps",
+      "publishedAt": "2026-12-06T17:47:18.000Z",
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Record, route and mix audio between Windows apps",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Ask HN: Create audio software akin to physics engines?",
+            "points": 104,
+            "url": "https://news.ycombinator.com/item?id=40725949"
+          }
+        ],
+        "fetchedAt": "2026-12-08T05:11:19.640Z"
+      }
+    },
+    {
+      "id": "8e25c62ff5",
+      "normUrl": "https://producthunt.com/products/openpencil-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "OpenPencil",
+      "url": "https://www.producthunt.com/products/openpencil-2",
+      "summary": "Open-source, self-hostable Figma-compatible design workspace",
+      "publishedAt": "2026-11-29T01:07:16.000Z",
+      "ref": "I31",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Open-source, self-hostable Figma-compatible design workspace",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-08T05:11:39.345Z"
+      }
+    },
+    {
+      "id": "8ec9dda18b",
+      "normUrl": "https://producthunt.com/products/numen-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "numen",
+      "url": "https://www.producthunt.com/products/numen-2",
+      "summary": "A proactive AI assistant without an app",
+      "publishedAt": "2026-12-04T17:37:32.000Z",
+      "ref": "I32",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A proactive AI assistant without an app",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-08T05:11:59.369Z"
+      }
+    },
+    {
+      "id": "51ea625f7c",
+      "normUrl": "https://producthunt.com/products/openbase-by-afterfault",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "OpenBase by Afterfault",
+      "url": "https://www.producthunt.com/products/openbase-by-afterfault",
+      "summary": "Browser infrastructure for AI agents",
+      "publishedAt": "2026-12-06T16:56:30.000Z",
+      "ref": "I33",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Browser infrastructure for AI agents",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-08T05:12:20.241Z"
+      }
+    },
+    {
+      "id": "69ab7fcb00",
+      "normUrl": "https://producthunt.com/products/ante-3",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Ante",
+      "url": "https://www.producthunt.com/products/ante-3",
+      "summary": "The knowledge base for the AI era",
+      "publishedAt": "2026-12-07T07:22:25.000Z",
+      "ref": "I34",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The knowledge base for the AI era",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-08T05:12:39.390Z"
+      }
+    },
+    {
+      "id": "0fb1113674",
+      "normUrl": "https://producthunt.com/products/centaur-video",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Centaur Video",
+      "url": "https://www.producthunt.com/products/centaur-video",
+      "summary": "Create more human videos with help of an AI harness.",
+      "publishedAt": "2026-12-07T07:55:28.000Z",
+      "ref": "I35",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Create more human videos with help of an AI harness.",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Launch HN: Centaur Labs (YC W19) – Labeling Medical Images at Scale",
+            "points": 61,
+            "url": "https://news.ycombinator.com/item?id=19789821"
+          },
+          {
+            "title": "Training Video for Bell Labs' Holmdel Computing Center (1973) [video]",
+            "points": 80,
+            "url": "https://news.ycombinator.com/item?id=36770968"
+          }
+        ],
+        "fetchedAt": "2026-12-08T05:12:59.657Z"
+      }
+    },
+    {
+      "id": "e5b4e4f5bc",
+      "normUrl": "https://producthunt.com/products/cruise-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Cruise",
+      "url": "https://www.producthunt.com/products/cruise-2",
+      "summary": "Open-source software factory: from ticket to reviewed PR",
+      "publishedAt": "2026-12-02T01:21:03.000Z",
+      "ref": "I36",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "7c74fc5dde",
+      "normUrl": "https://producthunt.com/products/rudel",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Opaline",
+      "url": "https://www.producthunt.com/products/rudel",
+      "summary": "Local analytics for Claude Code, Codex and Antigravity",
+      "publishedAt": "2026-12-06T20:27:39.000Z",
+      "ref": "I37",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "f96f85ed75",
+      "normUrl": "https://producthunt.com/products/socialprofiler",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Human Context MCP",
+      "url": "https://www.producthunt.com/products/socialprofiler",
+      "summary": "Insights & icebreakers for every contact from Socialprofiler",
+      "publishedAt": "2026-11-30T03:57:06.000Z",
+      "ref": "I38",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "09320bd546",
+      "normUrl": "https://producthunt.com/products/morrow-5",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Morrow - Company Brain / Company OS",
+      "url": "https://www.producthunt.com/products/morrow-5",
+      "summary": "One brain for your company's people and AI agents",
+      "publishedAt": "2026-12-06T12:03:26.000Z",
+      "ref": "I39",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "96630a7f58",
+      "normUrl": "https://producthunt.com/products/motn-ai",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Motn 2.0",
+      "url": "https://www.producthunt.com/products/motn-ai",
+      "summary": "Make video ads in Claude & ChatGPT, edit them on a canvas",
+      "publishedAt": "2026-12-06T02:20:33.000Z",
+      "ref": "I40",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "263aec4002",
+      "normUrl": "https://producthunt.com/products/helprange",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "HelpRange",
+      "url": "https://www.producthunt.com/products/helprange",
+      "summary": "Let buyers ask their own AI about your data room",
+      "publishedAt": "2026-12-06T09:09:23.000Z",
+      "ref": "I41",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "575f7266c0",
+      "normUrl": "https://news.ycombinator.com/item?id=50803342",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+      "url": "https://news.ycombinator.com/item?id=50803342",
+      "externalUrl": "https://postbirdapp.com/",
+      "summary": null,
+      "deepenKey": "50803342",
+      "via": null,
+      "signal": {
+        "points": 27,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-08T01:55:52Z",
+      "ref": "I42",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 4,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "e1ffd8cf4b",
+      "normUrl": "https://news.ycombinator.com/item?id=50802246",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "url": "https://news.ycombinator.com/item?id=50802246",
+      "externalUrl": "https://getfrostbyte.dev/?via=hn",
+      "summary": "Hi HN! I'm Thomas. I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I've been building Frostbyte to solve my own problem. Most of my code now is written by Claude or Codex. Last year, I kept my plan/vision in local markdown files that were stored in the repo. This worked for a while, but it got confusing for me rather quickly.",
+      "deepenKey": "50802246",
+      "via": null,
+      "signal": {
+        "points": 9,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-07T23:38:36Z",
+      "ref": "I43",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Hi HN! I'm Thomas. I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I've been building Frostbyte to solve my own problem. Most of my code now is written by Claude or Codex. Last year, I kept my plan/vision in local markdown files that were stored in the repo. This worked for a while, but it got confusing for me rather quickly. I couldn't easily corrolate my plan to any product feedback, and I needed something more visual that would update as I worked (I need to review whatever the agent is doing). Frostbyte is a leaner take on Linear and Jira, where your agent works from and manages the product plan alongisde you and anyone else in your team. It connects via MCP, with plugins for Claude Code, Codex, Cursor and other agents. At the start of a session the agent reads any active task, the active release currently in development and any decisions it's made along the way, and update's them as it goes. The biggest improvment I've found over the other platforms is the less complicated approach. I never used most of the features the big tools offer, so Frostbyte railroads you into the three things I think are the most important: - Getting ideas out of my head and into a more detailed plan before I forget them - Planning work in releases, so the first version and any that follow only have what they need - Turning user requests into shipped changes, through a feedback page users can post to You can click around a sample project on the homepage (or the use case pages found in the nav) wihtout an account, and signing up is one click with Google or GitHub. The free plan is one project and 250 tasks to get started and see if Frostbyte works for you. Paid plans start at $19 and $39 a month. Frostbyte never sees your code either. The agent only reads & writes plan data through the MCP tools (unless you connect GitHub to link pull requests and isues), and you can always export or delete your data anytime. I'm building it solo from Adelaide, Australia, and its definitely still evolving.",
+        "comments": [
+          {
+            "text": "Cool ad. But we can all just build our own now."
+          },
+          {
+            "text": "Reusing software is so 2025"
+          },
+          {
+            "text": "Best of luck. Everyone’s saying “roll your own” but we have no idea what 3/4/5 yrs out looks like, who knows?"
+          },
+          {
+            "text": "\"getfrostbyte\" I'm not sure I want frostbite... Minor feedback though... - Can this work with Antigravity? Does it work within the harness subscriptions or API pricing only? - Can the website not be pitch black? The eye strain puts me off. - The product has a feedback portal as a core feature, why is the portal for Frostbyte itself not on the website? - \"I'm 22\", \"building it solo\", \"Priority support, contact us for pricing\" – I think you've got to fake it till you make it a bit more, well done on shipping something, that's awesome, but the support/pricing imply a level of reliability, safety, uptime, data integrity, etc, that are hard to provide with one person. Be careful! Wish you all the best though."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+            "points": 11,
+            "url": "https://news.ycombinator.com/item?id=50802246"
+          }
+        ],
+        "fetchedAt": "2026-12-08T05:13:00.055Z"
+      }
+    },
+    {
+      "id": "fb3ba534a3",
+      "normUrl": "https://news.ycombinator.com/item?id=50799160",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "I found a dead Microsoft URL on a $3 shirt and registered it",
+      "url": "https://news.ycombinator.com/item?id=50799160",
+      "externalUrl": "https://defyallchallenges.com/",
+      "summary": null,
+      "deepenKey": "50799160",
+      "via": null,
+      "signal": {
+        "points": 225,
+        "comments": 54
+      },
+      "publishedAt": "2026-12-07T19:11:24Z",
+      "ref": "I44",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "55b6bd0711",
+      "normUrl": "https://news.ycombinator.com/item?id=50798894",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "A map of where your savings would last a lifetime",
+      "url": "https://news.ycombinator.com/item?id=50798894",
+      "externalUrl": "https://wheretoretire.app",
+      "summary": null,
+      "deepenKey": "50798894",
+      "via": null,
+      "signal": {
+        "points": 89,
+        "comments": 61
+      },
+      "publishedAt": "2026-12-07T18:50:29Z",
+      "ref": "I45",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "20b52029e3",
+      "normUrl": "https://github.com/magnitudedev/magnitude",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "summary": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "signal": {
+        "language": "Rust",
+        "points": 1026
+      },
+      "publishedAt": null,
+      "ref": "I46",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Show HN: Magnitude – open-source, AI-native test framework for web apps",
+            "points": 179,
+            "url": "https://news.ycombinator.com/item?id=43796003"
+          },
+          {
+            "title": "Show HN: Magnitude – Open-source AI browser automation framework",
+            "points": 145,
+            "url": "https://news.ycombinator.com/item?id=44390005"
+          },
+          {
+            "title": "Launch HN: Magnitude (YC S25) – Self-optimizing inference engine for agents",
+            "points": 194,
+            "url": "https://news.ycombinator.com/item?id=49911995"
+          }
+        ],
+        "fetchedAt": "2026-12-08T05:13:00.559Z"
+      }
+    },
+    {
+      "id": "f28817dc1b",
+      "normUrl": "https://github.com/lukasz-madon/awesome-remote-job",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "lukasz-madon/awesome-remote-job",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "summary": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "signal": {
+        "language": null,
+        "points": 1780
+      },
+      "publishedAt": null,
+      "ref": "I47",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Show HN: A curated list of remote jobs",
+            "points": 218,
+            "url": "https://news.ycombinator.com/item?id=8825308"
+          },
+          {
+            "title": "A curated list of remote working resources",
+            "points": 132,
+            "url": "https://news.ycombinator.com/item?id=12795387"
+          },
+          {
+            "title": "Remote Job",
+            "points": 27,
+            "url": "https://news.ycombinator.com/item?id=46549965"
+          }
+        ],
+        "fetchedAt": "2026-12-08T05:13:00.756Z"
+      }
+    },
+    {
+      "id": "7828eee689",
+      "normUrl": "https://github.com/flectar/mail",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "summary": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "signal": {
+        "language": "Rust",
+        "points": 270
+      },
+      "publishedAt": null,
+      "ref": "I48",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-08T05:13:00.952Z"
+      }
+    },
+    {
+      "id": "bcd40df637",
+      "normUrl": "https://github.com/jackwener/OpenCLI",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "summary": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+      "signal": {
+        "language": "JavaScript",
+        "points": 124
+      },
+      "publishedAt": null,
+      "ref": "I49",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-08T05:13:01.234Z"
+      }
+    },
+    {
+      "id": "3d17f5b948",
+      "normUrl": "https://github.com/avelino/awesome-go",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "summary": "A curated list of awesome Go frameworks, libraries and software",
+      "signal": {
+        "language": "Go",
+        "points": 219
+      },
+      "publishedAt": null,
+      "ref": "I50",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A curated list of awesome Go frameworks, libraries and software",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "A curated list of Go frameworks, libraries and software",
+            "points": 158,
+            "url": "https://news.ycombinator.com/item?id=7994703"
+          }
+        ],
+        "fetchedAt": "2026-12-08T05:13:01.428Z"
+      }
+    },
+    {
+      "id": "c9baa337d8",
+      "normUrl": "https://github.com/tt-a1i/archify",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "summary": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "signal": {
+        "language": "JavaScript",
+        "points": 712
+      },
+      "publishedAt": null,
+      "ref": "I51",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-08T05:13:01.428Z"
+      }
+    }
+  ],
+  "deepenedAt": "2026-12-08T05:13:01.428Z"
+}

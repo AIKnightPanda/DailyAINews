@@ -1,0 +1,1755 @@
+{
+  "issue": "2026-12-10",
+  "builtAt": "2026-12-10T06:24:20.588Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 100,
+    "added": 43,
+    "kept": 43,
+    "dropped": 57,
+    "pool": 43,
+    "screened": 39,
+    "candidates": 22,
+    "demandCandidates": 3,
+    "supplyCandidates": 19
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-10T06:13:53Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-10T06:14:18Z https://rs）；is there a tool that（HTTP 404：2026-12-10T06:15:03Z https://rs）；someone should build（HTTP 404：2026-12-10T06:16:14Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-10T06:17:24Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 3,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-10T06:18:09Z https://rs）；we are paying for（HTTP 404：2026-12-10T06:19:19Z https://rs）；quoted us（HTTP 404：2026-12-10T06:20:04Z https://rs）；per seat per month（HTTP 404：2026-12-10T06:21:14Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-10T06:22:24Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-10T06:23:09Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-10T06:24:20Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 3,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 12,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 10,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "7516c35616",
+      "normUrl": "https://news.ycombinator.com/item?id=50830297",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Finally this website is about hacker news",
+      "url": "https://news.ycombinator.com/item?id=50830297",
+      "externalUrl": null,
+      "summary": "...get it? :) Man, what a week though!",
+      "deepenKey": "50830297",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-09T22:50:39Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "0936d11049",
+      "normUrl": "https://news.ycombinator.com/item?id=50830199",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Rejected by Amazon, Google, Microsoft. Started my own startup, it failed",
+      "url": "https://news.ycombinator.com/item?id=50830199",
+      "externalUrl": null,
+      "summary": "Need some serious advice.",
+      "deepenKey": "50830199",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-09T22:42:28Z",
+      "ref": "I2",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "012a7a1d2c",
+      "normUrl": "https://news.ycombinator.com/item?id=50829644",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why do I see so many secure connection warnings?",
+      "url": "https://news.ycombinator.com/item?id=50829644",
+      "externalUrl": null,
+      "summary": "Within the last few months I've started seeing the alerts from Chrome \"This site doesn't support a secure connection\" Is there a reason that this is popping up more frequently? Did whatever checks for security in Chrome recently change?",
+      "deepenKey": "50829644",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-09T22:03:47Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "730ad17190",
+      "normUrl": "https://news.ycombinator.com/item?id=50826155",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Is there is any open source Hacker News alternative?",
+      "url": "https://news.ycombinator.com/item?id=50826155",
+      "externalUrl": null,
+      "summary": "I like Hacker News, but I hate the fact that it's not opensource and I started hating using any single propriety service. Is there is any opensource alternative? Bonus points if it has native Android client.",
+      "deepenKey": "50826155",
+      "via": null,
+      "signal": {
+        "points": 31,
+        "comments": 47
+      },
+      "publishedAt": "2026-12-09T18:07:15Z",
+      "ref": "I4",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I like Hacker News, but I hate the fact that it's not opensource and I started hating using any single propriety service. Is there is any opensource alternative? Bonus points if it has native Android client.",
+        "comments": [
+          {
+            "text": "The value is not the code, the value is the curation and the audience attracted and cultivated."
+          },
+          {
+            "text": "Maybe the closest would be lemmi-lite [1] .. I have never stood it up, probably needs work . As toomuchtodo very accurately stated the value is not the code. Building a site that attracts and builds a good community will determine how much work you will be putting into maintaining it, managing bad actors in a way that does not turn into a game of whack-a-mole and so much more. Over the years I have picked up on some of the subtle techniques that team dang use all very clever and even with all of that I hope they get paid well for what moderation work remains. I would not want to be a moderator here and I say that as someone running a niche anonymous image board. [1] - https://github.com/AndreVallestero/lemmy-lite"
+          },
+          {
+            "text": "Yes, lobste.rs . Not only open source but more transparent in direct response to some critiques of HN. It's invite only but I'm happy to give out invites to interested folk. I have no idea about Android support."
+          },
+          {
+            "text": "antirez was working on a replacement but not sure what came of that https://x.com/antirez/status/2044773715846500531"
+          },
+          {
+            "text": "I'm pretty sure earlier versions of HN written in Arc are open source? Perhaps they just don't want to expose the magic that stop/catches a lot of bad actors/bots, which is maybe why the latest version is not open source."
+          },
+          {
+            "text": "Without the people, the value proposition is different because Hacker News is more community than technology. So I am not sure what you want in an “open source alternative.” I mean many HN’ers value open source and value HN even though it ain’t open source. That’s engineering rather than theory. Good luck."
+          },
+          {
+            "text": "https://github.com/stackernews/stacker.news"
+          },
+          {
+            "text": "Why do you care about a website being open source? You were never going to look at the code, and the code isn't the point of the website in the least. All of the value, 100% of it comes from the people that are on the website. The code underneath is all but irrelevant. You can vibe up your own open source HN replacement if you want, but what does that get you? It's not HN because it doesn't have any community. That's the entire point of the website."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: Is there is any open source Hacker News alternative?",
+            "points": 32,
+            "url": "https://news.ycombinator.com/item?id=50826155"
+          }
+        ],
+        "fetchedAt": "2026-12-10T06:24:21.929Z"
+      }
+    },
+    {
+      "id": "74e2cbe463",
+      "normUrl": "https://news.ycombinator.com/item?id=50825954",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Hargreaves Lansdown has been hacked",
+      "url": "https://news.ycombinator.com/item?id=50825954",
+      "externalUrl": null,
+      "summary": "I received an email a short while ago telling me they'd been hacked. > Personal information such as name, date of birth and National Insurance Number, contact information, and HL account information such as balances of holdings have been obtained. I'm pissed! The hackers have everything they need to open bank accounts in my name now!",
+      "deepenKey": "50825954",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-09T17:54:03Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d724972858",
+      "normUrl": "https://news.ycombinator.com/item?id=50822944",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why are we taking AI executives seriously?",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "externalUrl": null,
+      "summary": "Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regarding listening to corporate executives? When in the history of capitalism in the United States has any capital owner gone all over the media and begged the government to regulate them? Do you actually believe they want the government to regulate them?",
+      "deepenKey": "50822944",
+      "via": null,
+      "signal": {
+        "points": 765,
+        "comments": 723
+      },
+      "publishedAt": "2026-12-09T14:23:33Z",
+      "ref": "I6",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regarding listening to corporate executives? When in the history of capitalism in the United States has any capital owner gone all over the media and begged the government to regulate them? Do you actually believe they want the government to regulate them? No, you knuckleheads: they want regulat Edit: I just realized this cut off my copy and paste. Oops. This is what I get for posting from bed before coffee. My deepest apologies. Hopefully the conversation is good nonetheless! I promise not to do that again and will proofread before posting and falling back asleep. The thought finished with regulatory capture.",
+        "comments": [
+          {
+            "text": "> When in the history of capitalism in the United States has any capital owner gone all over the media and begged the government to regulate them? Do you actually believe they want the government to regulate them? No, you knuckleheads: they want regulat Given none have, has it occurred to you that they might be sincere?"
+          },
+          {
+            "text": "When you realize you have no moat, getting the government to build one for you seems like a good idea."
+          },
+          {
+            "text": "> Why when it comes to AI does it seem literally everyone is under some sort of psychosis? Simple pareto principle: if AI is good enough to make it to 80%, you fire all your juniors and 80% of seniors and have the remainder of the 20% do cleanup behind AI. That is a lot of money that a company can save aka collect from the customer and forward to its shareholders. Unfortunately, we are going to re-discover what Henry f'ing Ford already knew a century ago - for a prospering economy, people need to have employment paying enough that they can actually afford stuff. But..."
+          },
+          {
+            "text": "It takes 10x the effort to refute bullshit than it does to dish it out. When you understand that basic reality, the behavior of the AI bros makes a lot more sense."
+          },
+          {
+            "text": "You might as well ask why the average person votes in their own self interests."
+          },
+          {
+            "text": "At least you see them, who they are, unlike the petrol overlords, bigpharma etc. Shortage of antibotics, or ~10% diesel price change has much bigger impact on your life compared to all the viral videos with cats and fluffy unicorns provided to us by the LLM shops"
+          },
+          {
+            "text": "Many people have been speculating for years, and evidence has begun to bear out, that they are entering the realm of wielding godlike powers. Solving the Riemann hypothesis, must, of course, be recognized as godlike; beyond the realm of humans/mortals. Things only accelerate from here."
+          },
+          {
+            "text": "I haven't read all the comments but i'm sure others have mentioned the concept of regulatory capture. The two major labs want laws in place that certify their models in some way, maybe \"safety\" maybe something else. These labs will consult with lawmakers to make the process as complex and expensive as possible while grandfathering in their existing model. This effectively locks out the competition because businesses and end user will only want to run \"certified safe\" models. edit: it can even go so far as hardware makers like Nvidia having firmware that refuses to run models not signed as \"certified \". That would be a dream come true for the lucky 2 who will have the only certified models."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Why are we taking AI executives seriously?",
+            "points": 766,
+            "url": "https://news.ycombinator.com/item?id=50822944"
+          },
+          {
+            "title": "Forbes.com hacked",
+            "points": 21,
+            "url": "https://news.ycombinator.com/item?id=7261245"
+          }
+        ],
+        "fetchedAt": "2026-12-10T06:24:21.392Z"
+      }
+    },
+    {
+      "id": "bf3be3c52e",
+      "normUrl": "https://news.ycombinator.com/item?id=50821793",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Controlling AI agents at scale: what is the first thing to get right?",
+      "url": "https://news.ycombinator.com/item?id=50821793",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50821793",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-09T12:30:31Z",
+      "ref": "I7",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "b3049690a2",
+      "normUrl": "https://news.ycombinator.com/item?id=50821360",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How would you verify a developer's skills in the age of AI?",
+      "url": "https://news.ycombinator.com/item?id=50821360",
+      "externalUrl": null,
+      "summary": "I built and currently run a job platform, and one problem I'm trying to solve is technical skill verification. Good developers are struggling to find jobs, while employers are overwhelmed with spam applications. Coding tests are easy to pass with AI, and technical interviews are expensive and time-consuming. Is there a better way for developers to prove their skills and experience without repeating technical assessments for every company? Curious to hear from both developers and hiring managers.",
+      "deepenKey": "50821360",
+      "via": null,
+      "signal": {
+        "points": 8,
+        "comments": 9
+      },
+      "publishedAt": "2026-12-09T11:35:32Z",
+      "ref": "I8",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "招聘找人",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "34d2663a43",
+      "normUrl": "https://news.ycombinator.com/item?id=50820868",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What are the best resources/examples for writing well?",
+      "url": "https://news.ycombinator.com/item?id=50820868",
+      "externalUrl": null,
+      "summary": "In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn from, when needing to improve writing technical articles for engineers, stakeholders and other more general readers. Search is no longer useful, assuming it hasn't been replaced with AI already, as many articles and examples are now AI-generated content or people using AI to edit, which poisons them towards the same problems.",
+      "deepenKey": "50820868",
+      "via": null,
+      "signal": {
+        "points": 324,
+        "comments": 215
+      },
+      "publishedAt": "2026-12-09T10:29:58Z",
+      "ref": "I9",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "口味投票",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "c09659a951",
+      "normUrl": "https://news.ycombinator.com/item?id=50819804",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Is Bitbucket just kinda good now?",
+      "url": "https://news.ycombinator.com/item?id=50819804",
+      "externalUrl": null,
+      "summary": "I used bitbucket in 2015 and since then have really only used Github. I have switched our company from github to bitbucket because non-eng people wanted to use Jira to track work. I have found the experience to be largely very good and I really like the more focused approach since they assume you use Jira/Confluence for documentation and ticketing.",
+      "deepenKey": "50819804",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-09T07:51:08Z",
+      "ref": "I10",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "0f604eeeb6",
+      "normUrl": "https://news.ycombinator.com/item?id=50819100",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "The only thing safe in the world is the Epstein files",
+      "url": "https://news.ycombinator.com/item?id=50819100",
+      "externalUrl": null,
+      "summary": "Everything is compromised",
+      "deepenKey": "50819100",
+      "via": null,
+      "signal": {
+        "points": 11,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-09T06:22:49Z",
+      "ref": "I11",
+      "screen": {
+        "keep": true,
+        "score": 0,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9fa3267cfd",
+      "normUrl": "https://news.ycombinator.com/item?id=50814968",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Is anyone else concerned about online banking these days?",
+      "url": "https://news.ycombinator.com/item?id=50814968",
+      "externalUrl": null,
+      "summary": "How is everyone handling banking these days? With the recent NSA cryptography announcement, the widespread outages of many large companies, and large scale LLM hacking attempts, it feels increasingly risky to have a large fraction of your money in one, digitally accessible place. How long until a major bank has a several day outage like Outlook or Allstate? With LLMs able to crawl the internet, fabricate voices, and so on, fraudulent access to your funds seems like a big risk.",
+      "deepenKey": "50814968",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-08T21:37:21Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "5d4f61330b",
+      "normUrl": "https://news.ycombinator.com/item?id=50813847",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What impact will Monero's crash have on dark market vendors?",
+      "url": "https://news.ycombinator.com/item?id=50813847",
+      "externalUrl": null,
+      "summary": "With most DW vendors holding their assets primarily in XMR this 50% in the past month is sure to wipe many of them out.",
+      "deepenKey": "50813847",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-08T20:10:13Z",
+      "ref": "I13",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "024606c146",
+      "normUrl": "https://github.com/QwenLM/Qwen4/issues/15",
+      "sourceId": "gh-requests",
+      "source": "GitHub 高赞功能请求",
+      "sourceHome": "https://github.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "German answers contain Chinese, Russian and English fragments in 5 to 11% of answers, across MLX and vLLM, 4-bit to FP8 (Qwen3.6-35B-A3B: none)",
+      "url": "https://github.com/QwenLM/Qwen4/issues/15",
+      "summary": "### Summary Qwen4-35B-A3B inserts single Chinese words, and less often Russian, English or Spanish words, into German answers. We measured it in about 1,300 German answers across seven setups: two runtimes, four quantizations from 4-bit to the official FP8, two sampling settings, and with and without a system prompt. The rate is the same everywhere: 4 to 10% of answers contain Chinese characters. Thinking mode about doubles it. Qwen3.6-35B-A3B gives 0 of 336 on the same prompts.",
+      "signal": {
+        "thumbsUp": 34,
+        "comments": 54,
+        "repo": "QwenLM/Qwen4"
+      },
+      "publishedAt": "2026-12-04T11:44:52Z",
+      "ref": "I14",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 4,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "### Summary Qwen4-35B-A3B inserts single Chinese words, and less often Russian, English or Spanish words, into German answers. We measured it in about 1,300 German answers across seven setups: two runtimes, four quantizations from 4-bit to the official FP8, two sampling settings, and with and without a system prompt. The rate is the same everywhere: 4 to 10% of answers contain Chinese characters. Thinking mode about doubles it. Qwen3.6-35B-A3B gives 0 of 336 on the same prompts.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-10T06:24:22.112Z"
+      }
+    },
+    {
+      "id": "a7f0bf7b71",
+      "normUrl": "https://producthunt.com/products/solid-3",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Solid",
+      "url": "https://www.producthunt.com/products/solid-3",
+      "summary": "Autonomymaxxing your business.",
+      "publishedAt": "2026-12-08T20:24:48.000Z",
+      "ref": "I15",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Autonomymaxxing your business.",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-10T06:24:22.494Z"
+      }
+    },
+    {
+      "id": "05cb5c057b",
+      "normUrl": "https://producthunt.com/products/career-visibility-report-by-trove",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Career Visibility Report by Trove",
+      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
+      "summary": "See what AI tells people about you for free",
+      "publishedAt": "2026-12-08T15:24:01.000Z",
+      "ref": "I16",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "See what AI tells people about you for free",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-10T06:24:42.772Z"
+      }
+    },
+    {
+      "id": "26d1c3bcda",
+      "normUrl": "https://producthunt.com/products/canva",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Cora by Canva",
+      "url": "https://www.producthunt.com/products/canva",
+      "summary": "Canva's AI agent that builds whole projects, fully editable",
+      "publishedAt": "2026-12-08T21:09:47.000Z",
+      "ref": "I17",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Canva's AI agent that builds whole projects, fully editable",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-10T06:25:02.716Z"
+      }
+    },
+    {
+      "id": "fcd337d774",
+      "normUrl": "https://producthunt.com/products/fencer-intel",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Fencer Intel",
+      "url": "https://www.producthunt.com/products/fencer-intel",
+      "summary": "Find exploited vulnerabilities in your dependencies, free",
+      "publishedAt": "2026-12-08T00:24:10.000Z",
+      "ref": "I18",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Find exploited vulnerabilities in your dependencies, free",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Intel memory ordering, fence instructions, and atomic operations (2009)",
+            "points": 45,
+            "url": "https://news.ycombinator.com/item?id=8217711"
+          },
+          {
+            "title": "Intel memory ordering, fence instructions, and atomic operations (2009)",
+            "points": 11,
+            "url": "https://news.ycombinator.com/item?id=8570471"
+          }
+        ],
+        "fetchedAt": "2026-12-10T06:25:22.753Z"
+      }
+    },
+    {
+      "id": "94bf473032",
+      "normUrl": "https://producthunt.com/products/blutui",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Blutui",
+      "url": "https://www.producthunt.com/products/blutui",
+      "summary": "The all-in-one CMS for every site your agency builds",
+      "publishedAt": "2026-11-30T01:38:42.000Z",
+      "ref": "I19",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The all-in-one CMS for every site your agency builds",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-10T06:25:42.515Z"
+      }
+    },
+    {
+      "id": "392f718dd1",
+      "normUrl": "https://producthunt.com/products/kitvas",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "kitvas",
+      "url": "https://www.producthunt.com/products/kitvas",
+      "summary": "Prototype screens from your own design system in Claude Code",
+      "publishedAt": "2026-11-29T17:28:23.000Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Prototype screens from your own design system in Claude Code",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-10T06:26:02.534Z"
+      }
+    },
+    {
+      "id": "d7f9254d05",
+      "normUrl": "https://producthunt.com/products/statsraven",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "StatsRaven",
+      "url": "https://www.producthunt.com/products/statsraven",
+      "summary": "Self-hosted analytics you can talk to",
+      "publishedAt": "2026-12-07T12:08:41.000Z",
+      "ref": "I21",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Self-hosted analytics you can talk to",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-10T06:26:22.554Z"
+      }
+    },
+    {
+      "id": "cd1c87d848",
+      "normUrl": "https://producthunt.com/products/agent-bridge-3",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "agent-bridge",
+      "url": "https://www.producthunt.com/products/agent-bridge-3",
+      "summary": "Let your AI coding agent use all your computers",
+      "publishedAt": "2026-12-07T17:20:39.000Z",
+      "ref": "I22",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Let your AI coding agent use all your computers",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "AgentBridge: Bridging the gap between AI agents and third-party services",
+            "points": 12,
+            "url": "https://news.ycombinator.com/item?id=43971176"
+          }
+        ],
+        "fetchedAt": "2026-12-10T06:26:42.785Z"
+      }
+    },
+    {
+      "id": "c580559a7b",
+      "normUrl": "https://producthunt.com/products/termi-3",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Termi",
+      "url": "https://www.producthunt.com/products/termi-3",
+      "summary": "A macOS terminal for coding agents",
+      "publishedAt": "2026-12-08T17:51:12.000Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A macOS terminal for coding agents",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-10T06:27:02.586Z"
+      }
+    },
+    {
+      "id": "957d5f01ef",
+      "normUrl": "https://producthunt.com/products/powerlifter-tech",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "powerlifter.tech",
+      "url": "https://www.producthunt.com/products/powerlifter-tech",
+      "summary": "Link in bio for powerlifters: meet results, PRs, links",
+      "publishedAt": "2026-12-08T11:52:21.000Z",
+      "ref": "I24",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Link in bio for powerlifters: meet results, PRs, links",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-10T06:27:22.842Z"
+      }
+    },
+    {
+      "id": "c7485ec8c6",
+      "normUrl": "https://producthunt.com/products/nekomi",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Nekomi",
+      "url": "https://www.producthunt.com/products/nekomi",
+      "summary": "Mixed-language AI subtitles on web, Premiere & Resolve",
+      "publishedAt": "2026-12-06T06:29:38.000Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Mixed-language AI subtitles on web, Premiere & Resolve",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-10T06:27:42.617Z"
+      }
+    },
+    {
+      "id": "17735d2b67",
+      "normUrl": "https://producthunt.com/products/releasebase-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "ReleaseBase",
+      "url": "https://www.producthunt.com/products/releasebase-2",
+      "summary": "Turn commits into polished release notes, then ship them",
+      "publishedAt": "2026-12-05T15:08:51.000Z",
+      "ref": "I26",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Turn commits into polished release notes, then ship them",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-10T06:28:02.639Z"
+      }
+    },
+    {
+      "id": "10f67e4c26",
+      "normUrl": "https://producthunt.com/products/foreverlink",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "ForeverLink",
+      "url": "https://www.producthunt.com/products/foreverlink",
+      "summary": "The MCP for your World of Warcraft character",
+      "publishedAt": "2026-12-08T20:46:17.000Z",
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d8b3b9277e",
+      "normUrl": "https://producthunt.com/products/typist-3",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Typist",
+      "url": "https://www.producthunt.com/products/typist-3",
+      "summary": "Voice keyboard that types Hinglish the way you text",
+      "publishedAt": "2026-12-08T03:56:32.000Z",
+      "ref": "I28",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "a89ebdb2f5",
+      "normUrl": "https://producthunt.com/products/growdesk",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "GrowDesk",
+      "url": "https://www.producthunt.com/products/growdesk",
+      "summary": "See what ChatGPT says about your business, then fix it",
+      "publishedAt": "2026-12-07T19:11:36.000Z",
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "7085654236",
+      "normUrl": "https://producthunt.com/products/mina-meeting-assistant",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Mina 2.0",
+      "url": "https://www.producthunt.com/products/mina-meeting-assistant",
+      "summary": "AI sales teammate that works the whole call with your reps",
+      "publishedAt": "2026-12-04T16:04:31.000Z",
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d1a3ef8449",
+      "normUrl": "https://producthunt.com/products/context-link",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Context Link",
+      "url": "https://www.producthunt.com/products/context-link",
+      "summary": "The AI company brain that works where you work",
+      "publishedAt": "2026-12-04T00:20:28.000Z",
+      "ref": "I31",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "b6e352082d",
+      "normUrl": "https://producthunt.com/products/mistral-7b",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Mistral Crashtral",
+      "url": "https://www.producthunt.com/products/mistral-7b",
+      "summary": "Mistral's physics model for frontal crash simulation",
+      "publishedAt": "2026-12-03T17:38:47.000Z",
+      "ref": "I32",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "028dac9be4",
+      "normUrl": "https://producthunt.com/products/launchbar-6",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Little Snitch 7",
+      "url": "https://www.producthunt.com/products/launchbar-6",
+      "summary": "The #1 network monitor and application firewall for Mac",
+      "publishedAt": "2026-12-08T00:03:41.000Z",
+      "ref": "I33",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "48df62c890",
+      "normUrl": "https://producthunt.com/products/switch-11",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Switch AI",
+      "url": "https://www.producthunt.com/products/switch-11",
+      "summary": "Your AI agents are now teammates in Slack or Teams",
+      "publishedAt": "2026-11-09T19:28:51.000Z",
+      "ref": "I34",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "745c8c46a6",
+      "normUrl": "https://news.ycombinator.com/item?id=50831784",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Canaryfile. Post-quantum E2EE file sending",
+      "url": "https://news.ycombinator.com/item?id=50831784",
+      "externalUrl": "https://canaryfile.com",
+      "summary": "For the curious and the paranoid. Encrypted on your device with AES-256-GCM. Hybrid ML-KEM + X25519 protects the file key.",
+      "deepenKey": "50831784",
+      "via": null,
+      "signal": {
+        "points": 27,
+        "comments": 6
+      },
+      "publishedAt": "2026-12-10T00:56:54Z",
+      "ref": "I35",
+      "screen": {
+        "keep": true,
+        "score": 8,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 4,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "For the curious and the paranoid. Encrypted on your device with AES-256-GCM. Hybrid ML-KEM + X25519 protects the file key.",
+        "comments": [
+          {
+            "text": "Hahaha. Love the little cat in the box"
+          },
+          {
+            "text": "Just from the one line describing this I can tell it's AI slop."
+          },
+          {
+            "text": "Interesting stuff — are you planning to make this into a saas? or is this some tech you want to ship as oss (or both)? I really liked the simplicity of your site (haters gonna hate — you gotta ship)."
+          },
+          {
+            "text": "PSA for the uninitiated: don't fall for marketing tricks like that. Every e2ee scheme is “post-quantum” already, as they rely on symmetric encryption, which, to the best of our knowledge, is not meaningfully threatened by quantum computers. It's asymmetric encryption (with a public and a private key) that requires new schemes to be safe from a sufficiently strong quantum computer (that may or may not exist in just a few years). Also, the recent deprecation of elliptic curve cryptography has moat likely nothing to do with quantum computing (it was known to be vulnerable already), it's just somehow broken with classical computers and since quantum computers are possibly just around the corner, it makes sense to switch directly in favor of a quantum resistant algorithm directly."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Show HN: Canaryfile. Post-quantum E2EE file sending",
+            "points": 27,
+            "url": "https://news.ycombinator.com/item?id=50831784"
+          }
+        ],
+        "fetchedAt": "2026-12-10T06:24:22.451Z"
+      }
+    },
+    {
+      "id": "daaa5d5c54",
+      "normUrl": "https://news.ycombinator.com/item?id=50829555",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "NearAuth – Your phone being next to your laptop is the second factor",
+      "url": "https://news.ycombinator.com/item?id=50829555",
+      "externalUrl": "https://nearauth.ai/continuous-authentication",
+      "summary": null,
+      "deepenKey": "50829555",
+      "via": null,
+      "signal": {
+        "points": 35,
+        "comments": 44
+      },
+      "publishedAt": "2026-12-09T21:57:34Z",
+      "ref": "I36",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "8840122e91",
+      "normUrl": "https://news.ycombinator.com/item?id=50826505",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Shmem – open-source memory for coding agents, shareable with your team",
+      "url": "https://news.ycombinator.com/item?id=50826505",
+      "externalUrl": "https://github.com/second-moment-ai/shmem",
+      "summary": null,
+      "deepenKey": "50826505",
+      "via": null,
+      "signal": {
+        "points": 9,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-09T18:28:11Z",
+      "ref": "I37",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "26124ff4aa",
+      "normUrl": "https://github.com/hindsightai/hindsight",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "summary": "Hindsight: Agent Memory That Learns",
+      "signal": {
+        "language": "Python",
+        "points": 1573
+      },
+      "publishedAt": null,
+      "ref": "I38",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Hindsight: Agent Memory That Learns",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Even more hindsight on Vim, Helix and Kakoune",
+            "points": 163,
+            "url": "https://news.ycombinator.com/item?id=36427267"
+          },
+          {
+            "title": "Hindsight – it's not just for past events (2014)",
+            "points": 19,
+            "url": "https://news.ycombinator.com/item?id=11239519"
+          },
+          {
+            "title": "OpenAI Releases Algorithm That Helps Robots Learn from Hindsight",
+            "points": 18,
+            "url": "https://news.ycombinator.com/item?id=16467016"
+          }
+        ],
+        "fetchedAt": "2026-12-10T06:28:02.893Z"
+      }
+    },
+    {
+      "id": "c4764ac37c",
+      "normUrl": "https://github.com/mksglu/context-mode",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "signal": {
+        "language": "JavaScript",
+        "points": 114
+      },
+      "publishedAt": null,
+      "ref": "I39",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Show HN: Context Mode – 315 KB of MCP output becomes 5.4 KB in Claude Code",
+            "points": 84,
+            "url": "https://news.ycombinator.com/item?id=47148025"
+          },
+          {
+            "title": "MCP server that reduces Claude Code context consumption by 98%",
+            "points": 570,
+            "url": "https://news.ycombinator.com/item?id=47193064"
+          }
+        ],
+        "fetchedAt": "2026-12-10T06:28:03.091Z"
+      }
+    },
+    {
+      "id": "00bd9b477b",
+      "normUrl": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "summary": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "signal": {
+        "language": "TypeScript",
+        "points": 504
+      },
+      "publishedAt": null,
+      "ref": "I40",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-10T06:28:03.298Z"
+      }
+    },
+    {
+      "id": "27841687e7",
+      "normUrl": "https://github.com/langbot-app/LangBot",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "signal": {
+        "language": "Python",
+        "points": 265
+      },
+      "publishedAt": null,
+      "ref": "I41",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Show HN: Virtual Escape Room – Apocalypse No-Code",
+            "points": 11,
+            "url": "https://news.ycombinator.com/item?id=23701964"
+          },
+          {
+            "title": "LingBot-Map: Streaming 3D reconstruction with geometric context transformer",
+            "points": 45,
+            "url": "https://news.ycombinator.com/item?id=47930170"
+          },
+          {
+            "title": "Lingbot-map: A 3D foundation model for reconstructing scenes from streaming data",
+            "points": 26,
+            "url": "https://news.ycombinator.com/item?id=48941908"
+          }
+        ],
+        "fetchedAt": "2026-12-10T06:28:03.475Z"
+      }
+    },
+    {
+      "id": "0f9bbc307b",
+      "normUrl": "https://github.com/ethanplusai/sellbird",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "summary": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "signal": {
+        "language": "Python",
+        "points": 264
+      },
+      "publishedAt": null,
+      "ref": "I42",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-10T06:28:03.674Z"
+      }
+    },
+    {
+      "id": "355f527f24",
+      "normUrl": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "summary": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "signal": {
+        "language": "CSS",
+        "points": 232
+      },
+      "publishedAt": null,
+      "ref": "I43",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-10T06:28:03.904Z"
+      }
+    }
+  ],
+  "deepenedAt": "2026-12-10T06:28:03.904Z"
+}

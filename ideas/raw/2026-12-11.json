@@ -1,0 +1,2052 @@
+{
+  "issue": "2026-12-11",
+  "builtAt": "2026-12-11T08:12:21.422Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 100,
+    "added": 53,
+    "kept": 53,
+    "dropped": 47,
+    "pool": 52,
+    "screened": 46,
+    "candidates": 23,
+    "demandCandidates": 4,
+    "supplyCandidates": 19
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-11T08:01:52Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-11T08:02:17Z https://rs）；is there a tool that（HTTP 404：2026-12-11T08:03:02Z https://rs）；someone should build（HTTP 404：2026-12-11T08:04:13Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-11T08:05:23Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 3,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-11T08:06:08Z https://rs）；we are paying for（HTTP 404：2026-12-11T08:07:19Z https://rs）；quoted us（HTTP 404：2026-12-11T08:08:04Z https://rs）；per seat per month（HTTP 404：2026-12-11T08:09:14Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-11T08:10:00Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-11T08:11:10Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-11T08:12:21Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 3,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 12,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 10,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "441eeeda4e",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/80338/set-a-timed-reminder-from-the-terminal",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Set a timed reminder from the terminal",
+      "url": "https://softwarerecs.stackexchange.com/questions/80338/set-a-timed-reminder-from-the-terminal",
+      "summary": "How can I issue a shell command in my terminal that will alert me with a notification once a given time has passed? To make it a bit more specific, some things I am looking for are: I only need one off alerts, not recurring. For example, systemd timers have such a functionality, but having to create a whole systemd unit and timer every time (and then having to delete it) would be too impractical. A simple CLI, so I can do something like remindme \"3 hours\" \"see if thing x has finished yet\" and not have to do too much complicated shell magic.",
+      "deepenKey": "80338",
+      "signal": {
+        "score": 3,
+        "views": 2115,
+        "answers": 2,
+        "unanswered": true
+      },
+      "publishedAt": "2021-08-25T20:22:22.000Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": 10,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 7,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "How can I issue a shell command in my terminal that will alert me with a notification once a given time has passed? To make it a bit more specific, some things I am looking for are: I only need one off alerts, not recurring. For example, systemd timers have such a functionality, but having to create a whole systemd unit and timer every time (and then having to delete it) would be too impractical. A simple CLI, so I can do something like remindme \"3 hours\" \"see if thing x has finished yet\" and not have to do too much complicated shell magic. Failing that, if it's at least something that can be wrapped in a script, that would be preferable. It's enough if the notification is just a string meant for me to read. Cross-platform: It should at least work on Linux and Mac. The notifications should not require me to leave my shell open. If the notification happens through a GUI, it should at least support Xorg and Macs. I assume this will be something like a balloon popup or dialog box; this should support different DEs and not force me to use Gnome for example. If the notification happens through a terminal, it would be nice if it worked both in the TTY (without Xorg) and in a terminal emulator under X. The notification doesn't have to be right on the dot, for example if I set it to 1 hour, and it actually ends up notifying after 63 mins, that's okay. I shouldn't have to run a command to check notifications, since I will inevitably forget to do so. So for example taskwarrior supports various timed tasks, but I wouldn't see those until I run task next . It shouldn't overshoot my time delay by too much. For example, if I tried to add a checkreminders command to my bashrc it might actually be a long time before I launch a new shell and see the notifications. The same goes for things like alias ls=checkreminders && ls . It should not depend on an external service (eg. webapp or my gmail account). For example, Slack has a reminder bot but I don't want to run Slack all the time on every computer just so I can use the notifications.",
+        "comments": [
+          {
+            "text": "Usage: remindme -t \"3m 1s\" -m \"I have to do homework\" Time can be simply number meaning second, or have suffix s, m, h or d. See man page for GNU sleep. For macOS you need to convert time into seconds or write a function to do so. Solution 1: Using wall. Works on Linux, graphically and non-graphically, should work on macOS, atleast non-graphically. #!/bin/bash while getopts \"t:m:\" optname; do case $optname in t) time=${OPTARG} ;; m) message=${OPTARG} ;; esac done coproc (sleep $time && wall $message) Solution 2.1: Desktop notifiaction for Linux and Windows, require notify-send provided by libnotify #!/bin/bash while getopts \"t:m:\" optname; do case $optname in t) time=${OPTARG} ;; m) message=${OPTARG} ;; esac done coproc (sleep $time && notify-send -a Reminder \"$message\") Solution 2.2: Desktop notification for macOS. Not tested.",
+            "score": 0
+          },
+          {
+            "text": "Example, get a desktop notification + an alert sound, in one hour . sleep 3600 && notify-send \"One hour passed...\" --icon=clock && ffplay ~/Music/alert.mp3 -autoexit -nodisp If not installed, requirements: sudo apt install libnotify-bin ffmpeg Download example alert sound : wget https://cdn.pixabay.com/download/audio/2025/06/02/audio_f91dce208a.mp3 -O ~/Music/alert.mp3",
+            "score": 0
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [
+          {
+            "title": "What the Internet has done for me...",
+            "points": 22,
+            "url": "https://news.ycombinator.com/item?id=3373042"
+          },
+          {
+            "title": "Show HN: Anchor Relay – A faster, easier way to get Let's Encrypt certificates",
+            "points": 80,
+            "url": "https://news.ycombinator.com/item?id=44963226"
+          }
+        ],
+        "fetchedAt": "2026-12-11T08:12:21.941Z"
+      }
+    },
+    {
+      "id": "5a0f96234b",
+      "normUrl": "https://news.ycombinator.com/item?id=50848919",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Should companies pay for their developers' AI token costs?",
+      "url": "https://news.ycombinator.com/item?id=50848919",
+      "externalUrl": null,
+      "summary": "Do you think individuals should pay, since using AI as a tool to boost productivity raises their own value? Or should the company cover at least part of it, since it raises the company's value too?",
+      "deepenKey": "50848919",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 11
+      },
+      "publishedAt": "2026-12-11T05:18:36Z",
+      "ref": "I2",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "加密货币",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "474377bd18",
+      "normUrl": "https://news.ycombinator.com/item?id=50848785",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Feeling impostor syndrome as an agent-era software engineer?",
+      "url": "https://news.ycombinator.com/item?id=50848785",
+      "externalUrl": null,
+      "summary": "I've been writing code for well over a decade, and been a software engineer at a major tech company for nearly a decade now, too. And I always felt like I was pretty decent at my job. I knew the system inside and out. But lately, in our current era of AI agents, I feel that my expectations have grown so much and things have started to move so fast that I don't really know how the code base truly works anymore. It's really stressful because I'm losing my ability to evaluate what output is good and what output is bad.",
+      "deepenKey": "50848785",
+      "via": null,
+      "signal": {
+        "points": 7,
+        "comments": 7
+      },
+      "publishedAt": "2026-12-11T05:00:14Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "fd222ed891",
+      "normUrl": "https://news.ycombinator.com/item?id=50843707",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Kagi Assistant Morphs into Assistant and Playground",
+      "url": "https://news.ycombinator.com/item?id=50843707",
+      "externalUrl": null,
+      "summary": "No write-up from Kagi yet, but it looks like Playground is like the old Assistant, and the new Assistant is able to generate artifacts and offers more agentic functionality.",
+      "deepenKey": "50843707",
+      "via": null,
+      "signal": {
+        "points": 7,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-10T20:12:39Z",
+      "ref": "I4",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "a0bf108789",
+      "normUrl": "https://news.ycombinator.com/item?id=50842911",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What's the most unethical use of AI you've seen that's still 100% legal?",
+      "url": "https://news.ycombinator.com/item?id=50842911",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50842911",
+      "via": null,
+      "signal": {
+        "points": 11,
+        "comments": 7
+      },
+      "publishedAt": "2026-12-10T19:24:20Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": 1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "76c1e479d2",
+      "normUrl": "https://news.ycombinator.com/item?id=50842838",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Separate Tab for AI Moaning?",
+      "url": "https://news.ycombinator.com/item?id=50842838",
+      "externalUrl": null,
+      "summary": "75% of the projects shared on HN have some level of AI content. Regardless of how useful or innovative the project, AI-reluctant curmudgeons will consistently moan about “AI slop” . It’s the latest NPC trend. Were it merely irritating, I would ignore it. But I’ve noticed it’s corroding the community sentiment. AI curmudgeon hive mentality pushes good conversation down. It’s outwardly influential, and mis-represents true AI utility and experience among engineers & technicians. In short, a minority group of curmudgeon cynics is having an outward influence on HN community sentiment .",
+      "deepenKey": "50842838",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-10T19:19:08Z",
+      "ref": "I6",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "c17cd85cba",
+      "normUrl": "https://news.ycombinator.com/item?id=50840975",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "GitHub Issues, Again",
+      "url": "https://news.ycombinator.com/item?id=50840975",
+      "externalUrl": null,
+      "summary": "Github is having issues with actions again, no official reports from them but everything has stopped at my company. EDIT: The status page has been updated",
+      "deepenKey": "50840975",
+      "via": null,
+      "signal": {
+        "points": 55,
+        "comments": 36
+      },
+      "publishedAt": "2026-12-10T17:14:05Z",
+      "ref": "I7",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Github is having issues with actions again, no official reports from them but everything has stopped at my company. EDIT: The status page has been updated",
+        "comments": [
+          {
+            "text": "I haven't had any issues with actions (yet), but creating and commenting on PRs is returning 500 errors. Edit: seems like it is working again for now."
+          },
+          {
+            "text": "Yep. 500 error editing team members for me."
+          },
+          {
+            "text": "I’m starting to feel this daily about Github. https://www.youtube.com/watch?v=V4y1bFKW8OA"
+          },
+          {
+            "text": "Same thing happened to me last week. Seems to be worse on Thursdays and Fridays. Don't expect good service or products from monopolies."
+          },
+          {
+            "text": "GH: \"You are welcome, treasured customer #123456. That'll be 100% of your open-source donation, please.\""
+          },
+          {
+            "text": "Commits aren't showing up in the commit list, instead PRs get a \"Processing updates\" spinner under the PR title, linking to https://blog.github.com/changelog/2023-09-26-more-details-pr... ."
+          },
+          {
+            "text": "Less than 72 hours after this comment [0], it is down again. It is really guaranteed [1] that GitHub will have at least one major incident or outage every week. Self hosting, as I said 6 years ago is still the answer. [0] https://news.ycombinator.com/item?id=50800227 [1] https://news.ycombinator.com/item?id=50731900"
+          },
+          {
+            "text": "Claude, please build me a github clone."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "GitHub Issues, Again",
+            "points": 55,
+            "url": "https://news.ycombinator.com/item?id=50840975"
+          },
+          {
+            "title": "GitHub Having Issues Again",
+            "points": 17,
+            "url": "https://news.ycombinator.com/item?id=23846337"
+          }
+        ],
+        "fetchedAt": "2026-12-11T08:12:22.568Z"
+      }
+    },
+    {
+      "id": "4d5b677c50",
+      "normUrl": "https://news.ycombinator.com/item?id=50840177",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+      "url": "https://news.ycombinator.com/item?id=50840177",
+      "externalUrl": null,
+      "summary": "I wanted to apply again for YC as my startup is not an AI-based project but a pure physical-world problem of workplace hospitality. When I follow YC news or the X handle, everything I hear about AI and even the RFS lists, is mostly AI and even more complex ideas.",
+      "deepenKey": "50840177",
+      "via": null,
+      "signal": {
+        "points": 137,
+        "comments": 137
+      },
+      "publishedAt": "2026-12-10T16:14:23Z",
+      "ref": "I8",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "自推",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "12693eb9fc",
+      "normUrl": "https://news.ycombinator.com/item?id=50839855",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "GitHub – Dec 10th 2026 outage",
+      "url": "https://news.ycombinator.com/item?id=50839855",
+      "externalUrl": null,
+      "summary": "No server is currently available to service your request. Sorry about that. Please try refreshing and contact us if the problem persists.",
+      "deepenKey": "50839855",
+      "via": null,
+      "signal": {
+        "points": 20,
+        "comments": 13
+      },
+      "publishedAt": "2026-12-10T15:50:39Z",
+      "ref": "I9",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 6,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "0ae3b53238",
+      "normUrl": "https://news.ycombinator.com/item?id=50839323",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Is \"automating science via AI\" just code for curing aging?",
+      "url": "https://news.ycombinator.com/item?id=50839323",
+      "externalUrl": null,
+      "summary": "Could it be that some AI startups describe their goal as automating science because they want to be taken seriously and avoid being judged for what really motivates their founders: a personal desire to postpone their own deaths for as long as possible?",
+      "deepenKey": "50839323",
+      "via": null,
+      "signal": {
+        "points": 20,
+        "comments": 34
+      },
+      "publishedAt": "2026-12-10T15:17:24Z",
+      "ref": "I10",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Could it be that some AI startups describe their goal as automating science because they want to be taken seriously and avoid being judged for what really motivates their founders: a personal desire to postpone their own deaths for as long as possible?",
+        "comments": [
+          {
+            "text": "I think a lot of tech people have a default transhumanism goal for the future. The goal is to automate the role of mothers, friends, parents, children, co-workers, biological life on earth, etc. to transcend humanity and become an energy-based being. So yes, I think a lot of startups say what they need to say to further transhumanism, and it's starting to become quite clear whether founders of companies are generally pro human or not. I think this will be a challenge in democracies where most people are not self loathing in this way."
+          },
+          {
+            "text": "I think \"curing aging\" is a much more appealing goal for the general public than \"automating science\", so I'm not sure if that would be such a great idea... but of course, that doesn't mean at least some of them are doing it anyway."
+          },
+          {
+            "text": "F*ck yes. A personal desire? Totally shared. Aging kills tens of millions of people every year, and makes countless other lives absolutely miserable. Curing aging is obviously the end goal of medicine, and could not be otherwise. But of course there's infinitely more to \"science\" than that, and even for medicine, we'll happily take any intermediate result before the final goal."
+          },
+          {
+            "text": "Why wouldn't it be? Obviously yes, of course. Who would want to slowly decay and fall apart, losing function of their brain and body? The only reason we accept it is because we currently have no choice but to accept it. If we could avoid it for free and with no downsides (like increased risk of other health issues), why would every human on Earth not press the \"don't ever age\" button? Eventually everyone will be pressing such a button."
+          },
+          {
+            "text": "Possibly, but unless you’re working on infectious diseases or heritable genetic disorders, essentially all human biology is applicable to aging in one way or another, even if that’s not anyone’s nominal goal. So you can’t really conclude anything from the short description you’ve given. I think their main motivation is naïveté, frankly"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: Is \"automating science via AI\" just code for curing aging?",
+            "points": 20,
+            "url": "https://news.ycombinator.com/item?id=50839323"
+          },
+          {
+            "title": "I love coding, and I am 40. Can I still become a developer – and is it worth it?",
+            "points": 34,
+            "url": "https://news.ycombinator.com/item?id=14127879"
+          },
+          {
+            "title": "Launch HN: Numericcal (YC.S18) – Lifecycle Management for ML Models on the Edge",
+            "points": 49,
+            "url": "https://news.ycombinator.com/item?id=17717848"
+          }
+        ],
+        "fetchedAt": "2026-12-11T08:12:23.399Z"
+      }
+    },
+    {
+      "id": "f54960dc75",
+      "normUrl": "https://news.ycombinator.com/item?id=50837099",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "AI coding tools' co-author lines credit random GitHub users",
+      "url": "https://news.ycombinator.com/item?id=50837099",
+      "externalUrl": null,
+      "summary": "While browsing the contributors of a private repo, I noticed a random user listed even though he has no access to it. His username: OpenCode. It turns out he's credited as co-author on 2 commits. Someone on our team uses the OpenCode harness, which automatically adds a Co-authored-by: OpenCode line to commits, and GitHub links that to whichever account owns the email. It doesn't look like a security issue, since he still can't see the repo. But he shows up in our contributors list, and GitHub even gives him achievements for it.",
+      "deepenKey": "50837099",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-10T12:09:24Z",
+      "ref": "I11",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "有具体人群"
+        ],
+        "detail": {
+          "signal": 3,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "99e0292001",
+      "normUrl": "https://news.ycombinator.com/item?id=50835699",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Where Is the AI Productivity?",
+      "url": "https://news.ycombinator.com/item?id=50835699",
+      "externalUrl": null,
+      "summary": "The main page is filled with negative titles like exploits and cryptography being cracked or people losing their jobs. LLMs are a massive productivity booster in my experience. Where are all the positive cases of productivity improving, things getting cheaper etc?",
+      "deepenKey": "50835699",
+      "via": null,
+      "signal": {
+        "points": 37,
+        "comments": 89
+      },
+      "publishedAt": "2026-12-10T09:25:20Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The main page is filled with negative titles like exploits and cryptography being cracked or people losing their jobs. LLMs are a massive productivity booster in my experience. Where are all the positive cases of productivity improving, things getting cheaper etc?",
+        "comments": [
+          {
+            "text": "I think AI is exposing the fact that a lot of what we currently consider productive work is actually performative, and has little net economic impact. If your real job is to show up to the office between certain hours and attend meetings, then the fact that you’re getting through your TODO list faster due to AI isn’t going to have any macroeconomic impact. David Graeber may have been onto something, I guess. That said, some people must be doing real work, and it does seem strange that their increased productivity isn’t showing up yet."
+          },
+          {
+            "text": "Yeah, I've noticed a lot of industry news is negative about AI, whereas many of the positive experiences are on a more personal level. Here's a thread from a few weeks ago about how a lot of devs are using AI to reignite their enthusiasm for passion projects like home servers: https://news.ycombinator.com/item?id=50660180"
+          },
+          {
+            "text": "There is definitely a lot of productivity gain in the \"fitness world\" due to AI. Just go to forums and subreddit and search for \"i am at deficit but not losing weight\" \"my weight loss is stalled, i've plateaued\" \"no matter how much i eat, i am failing to gain weight, i am stick thin\" And people were left scratching their heads: What is happening? I am dieting but not seeing results. Why? Is it my bad genetics? Sins of my forefather? Do I need supplements? Peptides? Do I need steroids? Countless teens started using peptides and supplements simply due to poor nutritional knowledge! all this is now completely solved problem! so is it not gain in productivity? Don't need to spend a cent on \"fancy diet\", you lose or gain weight per your desire by eating what you already used to eating!"
+          },
+          {
+            "text": "Stories about improving the productivity of average Joes aren’t sexy. I have a fleet of old machines I maintain that do important jobs that no one cares about unless they stop working. AI has been a huge help to me for keeping that fleet quietly on-task and operating. It would be scandalous to admit we have stuff that old doing important work, and that I’m using AI to extend its service-life. I know I’m not alone in this. I’m okay with that being a quiet victory, click-chasing isn’t the mission."
+          },
+          {
+            "text": "> things getting cheaper - they aren't? > productivity improving - being excited about shareholder value increasing?"
+          },
+          {
+            "text": "If you understand how F500 companies adopt technology, how hamstrung they are by security theater and processes etc, how long it took for them to adapt to say cloud computing or web in general i think it’s clear. The frontier is extremely productive but widespread adoption will take time. This is a huge change that might completely disrupt the whole structure of a company, which jobs exist and it takes time and a lot of political fighting from factions who stand to lose."
+          },
+          {
+            "text": "I saw a post from a guy on reddit who landed a dev-job by automating applications with Claude. Which is positive. /s"
+          },
+          {
+            "text": "Nonfarm labor productivity increased 4.9% in the Q3 2026 https://www.bls.gov/news.release/pdf/prod2.pdf"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [],
+        "fetchedAt": "2026-12-11T08:12:25.986Z"
+      }
+    },
+    {
+      "id": "27eede8b80",
+      "normUrl": "https://news.ycombinator.com/item?id=50834907",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Nowadays how do you validate ideas in all the AI jargon",
+      "url": "https://news.ycombinator.com/item?id=50834907",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50834907",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-10T07:40:25Z",
+      "ref": "I13",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "b1905b2c84",
+      "normUrl": "https://news.ycombinator.com/item?id=50833546",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Who owns my AI data",
+      "url": "https://news.ycombinator.com/item?id=50833546",
+      "externalUrl": null,
+      "summary": "There are now widespread usage of AI in just about everything on the internet. So when I interact with AI (coding, analyzing emails, all the other truly dumb things that have AI in them (my TV ...really?)do I own the data that is the queries and results or does the AI company own it? If AI companies are use ALL the interactions to train models, is that just their way of overcoming copyright or privacy legislation. Is this just another way for big tech to screw us",
+      "deepenKey": "50833546",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 7
+      },
+      "publishedAt": "2026-12-10T04:35:13Z",
+      "ref": "I14",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "个人设备问题",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "613751ec74",
+      "normUrl": "https://news.ycombinator.com/item?id=50831808",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Are Hash Algorithms Compromised?",
+      "url": "https://news.ycombinator.com/item?id=50831808",
+      "externalUrl": null,
+      "summary": "With all this talk about AI lowering the effort to compromise encryption and post quantum cryptography does this conversation extend to hash algorithms? For example should we be worried about holes in BLAKE or SHA3? Should we be worried AI will find new collisions?",
+      "deepenKey": "50831808",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-10T00:59:53Z",
+      "ref": "I15",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "8d908f79e4",
+      "normUrl": "https://producthunt.com/products/altertable",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Altertable.ai",
+      "url": "https://www.producthunt.com/products/altertable",
+      "summary": "The agentic platform that puts your company data to work",
+      "publishedAt": "2026-12-01T13:00:38.000Z",
+      "ref": "I16",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The agentic platform that puts your company data to work",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-11T08:12:26.035Z"
+      }
+    },
+    {
+      "id": "52e83026bd",
+      "normUrl": "https://producthunt.com/products/tacit-headphones",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Tacit Headphones",
+      "url": "https://www.producthunt.com/products/tacit-headphones",
+      "summary": "Headphones that turn silently mouthed words into AI prompts",
+      "publishedAt": "2026-12-01T17:04:55.000Z",
+      "ref": "I17",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Headphones that turn silently mouthed words into AI prompts",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Show HN: Tacit, silent speech headphones that work without calibration",
+            "points": 12,
+            "url": "https://news.ycombinator.com/item?id=50762807"
+          }
+        ],
+        "fetchedAt": "2026-12-11T08:12:46.285Z"
+      }
+    },
+    {
+      "id": "bef9de12fd",
+      "normUrl": "https://producthunt.com/products/upcycle",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Upcycle",
+      "url": "https://www.producthunt.com/products/upcycle",
+      "summary": "Turn your Bluetooth exercise bike into a smart trainer",
+      "publishedAt": "2026-12-02T13:16:36.000Z",
+      "ref": "I18",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Turn your Bluetooth exercise bike into a smart trainer",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-11T08:13:06.049Z"
+      }
+    },
+    {
+      "id": "d718f914b8",
+      "normUrl": "https://producthunt.com/products/nitrobase-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Nitrobase",
+      "url": "https://www.producthunt.com/products/nitrobase-2",
+      "summary": "Self-host Supabase, n8n and your apps on your own VPS",
+      "publishedAt": "2026-12-10T02:30:25.000Z",
+      "ref": "I19",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Self-host Supabase, n8n and your apps on your own VPS",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-11T08:13:26.074Z"
+      }
+    },
+    {
+      "id": "51264889be",
+      "normUrl": "https://producthunt.com/products/pane-3",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Pane",
+      "url": "https://www.producthunt.com/products/pane-3",
+      "summary": "Your data, as abstract art: a living wallpaper for Mac",
+      "publishedAt": "2026-12-11T05:13:13.000Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Your data, as abstract art: a living wallpaper for Mac",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-11T08:13:46.087Z"
+      }
+    },
+    {
+      "id": "cc50ad6986",
+      "normUrl": "https://producthunt.com/products/claude-cowork-plugins",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Claude Duet",
+      "url": "https://www.producthunt.com/products/claude-cowork-plugins",
+      "summary": "Your AI coworker that spots what needs attention",
+      "publishedAt": "2026-12-11T03:40:34.000Z",
+      "ref": "I21",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Your AI coworker that spots what needs attention",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Claude Duet",
+            "points": 568,
+            "url": "https://news.ycombinator.com/item?id=50186037"
+          },
+          {
+            "title": "Claude Duet is the first personal-assistant-type harness that feels useful",
+            "points": 126,
+            "url": "https://news.ycombinator.com/item?id=50292727"
+          },
+          {
+            "title": "Claude Duet",
+            "points": 93,
+            "url": "https://news.ycombinator.com/item?id=50186455"
+          }
+        ],
+        "fetchedAt": "2026-12-11T08:14:08.267Z"
+      }
+    },
+    {
+      "id": "3b0730c3cf",
+      "normUrl": "https://producthunt.com/products/brandfetch",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Brandfetch for ChatGPT",
+      "url": "https://www.producthunt.com/products/brandfetch",
+      "summary": "Real logos, colors, and fonts of 50M+ brands, in ChatGPT",
+      "publishedAt": "2026-12-10T20:23:53.000Z",
+      "ref": "I22",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Real logos, colors, and fonts of 50M+ brands, in ChatGPT",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-11T08:14:26.586Z"
+      }
+    },
+    {
+      "id": "23e0a60ef3",
+      "normUrl": "https://producthunt.com/products/vibe-kids",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Vibe Kids",
+      "url": "https://www.producthunt.com/products/vibe-kids",
+      "summary": "Vibe coding for kids: make games & teach AI, 5-12 year olds",
+      "publishedAt": "2026-12-10T20:23:41.000Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Vibe coding for kids: make games & teach AI, 5-12 year olds",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-11T08:14:47.787Z"
+      }
+    },
+    {
+      "id": "1efd4c3988",
+      "normUrl": "https://producthunt.com/products/texthyper",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Texthyper",
+      "url": "https://www.producthunt.com/products/texthyper",
+      "summary": "Open source read-it-later app built around highlights",
+      "publishedAt": "2026-12-10T16:45:30.000Z",
+      "ref": "I24",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Open source read-it-later app built around highlights",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-11T08:15:06.132Z"
+      }
+    },
+    {
+      "id": "c17082bdeb",
+      "normUrl": "https://producthunt.com/products/frugl-3",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "frugl",
+      "url": "https://www.producthunt.com/products/frugl-3",
+      "summary": "Fine-tune every weight of a 1B LLM on a MacBook Air",
+      "publishedAt": "2026-12-10T14:49:42.000Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Fine-tune every weight of a 1B LLM on a MacBook Air",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-11T08:15:26.148Z"
+      }
+    },
+    {
+      "id": "bd58d40f2b",
+      "normUrl": "https://producthunt.com/products/qwen4-max-preview",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Qwen-SVG",
+      "url": "https://www.producthunt.com/products/qwen4-max-preview",
+      "summary": "Unified Vision, Language & Audio Generation Through Code",
+      "publishedAt": "2026-12-10T13:05:29.000Z",
+      "ref": "I26",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Unified Vision, Language & Audio Generation Through Code",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-11T08:15:46.166Z"
+      }
+    },
+    {
+      "id": "31c467e5e0",
+      "normUrl": "https://producthunt.com/products/skywall-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "SKYWALL",
+      "url": "https://www.producthunt.com/products/skywall-2",
+      "summary": "Set digital restrictions. Choose when and where to undo them",
+      "publishedAt": "2026-12-10T12:02:00.000Z",
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Set digital restrictions. Choose when and where to undo them",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-11T08:16:06.195Z"
+      }
+    },
+    {
+      "id": "32360034a7",
+      "normUrl": "https://producthunt.com/products/opennetmeter",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "OpenNetMeter",
+      "url": "https://www.producthunt.com/products/opennetmeter",
+      "summary": "Know exactly which app is eating your data",
+      "publishedAt": "2026-12-10T10:19:53.000Z",
+      "ref": "I28",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "94a37e2bb7",
+      "normUrl": "https://producthunt.com/products/touchbar-layers",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "TouchBar Layers",
+      "url": "https://www.producthunt.com/products/touchbar-layers",
+      "summary": "Your Claude and Codex limits, live on the Touch Bar",
+      "publishedAt": "2026-12-10T08:07:31.000Z",
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "c02dbeacdb",
+      "normUrl": "https://producthunt.com/products/nico-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Nico",
+      "url": "https://www.producthunt.com/products/nico-2",
+      "summary": "AI desktop buddy. Share your screen, talk about anything.",
+      "publishedAt": "2026-12-10T04:15:53.000Z",
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "27e2cf75ef",
+      "normUrl": "https://producthunt.com/products/claude-explore",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Claude Explore",
+      "url": "https://www.producthunt.com/products/claude-explore",
+      "summary": "Find, remix, and share what people make with Claude",
+      "publishedAt": "2026-12-09T20:23:10.000Z",
+      "ref": "I31",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "f6f4373e84",
+      "normUrl": "https://producthunt.com/products/plivo",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Koyal TTS by Plivo",
+      "url": "https://www.producthunt.com/products/plivo",
+      "summary": "TTS for voice agents native in 14+ languages all",
+      "publishedAt": "2026-12-09T04:46:33.000Z",
+      "ref": "I32",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "6b6f427891",
+      "normUrl": "https://producthunt.com/products/sarastus",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Sarastus",
+      "url": "https://www.producthunt.com/products/sarastus",
+      "summary": "Time your light, meals and sleep to beat jet lag",
+      "publishedAt": "2026-12-08T12:01:08.000Z",
+      "ref": "I33",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "ec4951aeb5",
+      "normUrl": "https://producthunt.com/products/solar-mini-4-5-by-upstage",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Solar Mini 4.5 by Upstage",
+      "url": "https://www.producthunt.com/products/solar-mini-4-5-by-upstage",
+      "summary": "A compact AI model for coding and document agents",
+      "publishedAt": "2026-12-01T05:08:15.000Z",
+      "ref": "I34",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "98e1ad80d9",
+      "normUrl": "https://news.ycombinator.com/item?id=50848651",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Underlay, Arch Linux full screen on a Mac without dual booting",
+      "url": "https://news.ycombinator.com/item?id=50848651",
+      "externalUrl": "https://seg6.space/underlay/",
+      "summary": null,
+      "deepenKey": "50848651",
+      "via": null,
+      "signal": {
+        "points": 39,
+        "comments": 12
+      },
+      "publishedAt": "2026-12-11T04:39:47Z",
+      "ref": "I35",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 6,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "a20e026517",
+      "normUrl": "https://news.ycombinator.com/item?id=50846278",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "I built a desktop app for creating and exporting color systems",
+      "url": "https://news.ycombinator.com/item?id=50846278",
+      "externalUrl": "https://colorschemer.com/app",
+      "summary": "Hey folks! I got tired of the \"5 color combo\" websites and wanted to build myself a tool that lets explore color options from every angle and every color space (OKLAB, RYB, HSLuv, HCT, etc). After years of working on the app' looking at it more, and the advent of AI, I thought this products days were over. However, I saw just how big the need is to standardize color systems for agentic build outs, especially now that some of us might skip the design step and just build directly with code.",
+      "deepenKey": "50846278",
+      "via": null,
+      "signal": {
+        "points": 9,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-10T23:30:11Z",
+      "ref": "I36",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "21cd3168ce",
+      "normUrl": "https://news.ycombinator.com/item?id=50843268",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "pistograph - Design and 3D print a pyramid relief",
+      "url": "https://news.ycombinator.com/item?id=50843268",
+      "externalUrl": "https://pistograph.com",
+      "summary": null,
+      "deepenKey": "50843268",
+      "via": null,
+      "signal": {
+        "points": 12,
+        "comments": 9
+      },
+      "publishedAt": "2026-12-10T19:46:33Z",
+      "ref": "I37",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "8805de85d4",
+      "normUrl": "https://github.com/forcedotcom/sf-skills",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "summary": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "signal": {
+        "language": "Python",
+        "points": 6
+      },
+      "publishedAt": null,
+      "ref": "I38",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-11T08:16:09.958Z"
+      }
+    },
+    {
+      "id": "930dd1342c",
+      "normUrl": "https://github.com/NousResearch/hermes-agent",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "summary": "The agent that grows with you",
+      "signal": {
+        "language": "Python",
+        "points": 384
+      },
+      "publishedAt": null,
+      "ref": "I39",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The agent that grows with you",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-11T08:16:07.201Z"
+      }
+    },
+    {
+      "id": "5a38c81d0f",
+      "normUrl": "https://github.com/zed-industries/gpui",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "summary": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "signal": {
+        "language": "Rust",
+        "points": 948
+      },
+      "publishedAt": null,
+      "ref": "I40",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "GPUI is getting its own repository",
+            "points": 391,
+            "url": "https://news.ycombinator.com/item?id=50619103"
+          }
+        ],
+        "fetchedAt": "2026-12-11T08:16:08.212Z"
+      }
+    },
+    {
+      "id": "9d110a9f87",
+      "normUrl": "https://github.com/koala73/worldmonitor",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "signal": {
+        "language": "TypeScript",
+        "points": 239
+      },
+      "publishedAt": null,
+      "ref": "I41",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-11T08:16:08.852Z"
+      }
+    },
+    {
+      "id": "0110eaacb4",
+      "normUrl": "https://github.com/MiniMax-AI/minimax-code",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "summary": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "signal": {
+        "language": "TypeScript",
+        "points": 201
+      },
+      "publishedAt": null,
+      "ref": "I42",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "MiniMax M3 vs. GLM 5.2: Codegen comparison across autonomous coding tasks",
+            "points": 55,
+            "url": "https://news.ycombinator.com/item?id=48600531"
+          }
+        ],
+        "fetchedAt": "2026-12-11T08:16:09.196Z"
+      }
+    },
+    {
+      "id": "50308ccae7",
+      "normUrl": "https://console.dev/out/fimo/XH1irCOSH93L",
+      "sourceId": "consoledev",
+      "source": "Console.dev",
+      "sourceHome": "https://console.dev/",
+      "side": "supply",
+      "pool": true,
+      "title": "Sponsor: Fimo",
+      "url": "https://console.dev/out/fimo/XH1irCOSH93L",
+      "summary": "Build with your coding agent, then hand it over. Fimo adds the CMS, hosting and agents that run it. Visit Fimo",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "ref": "I43",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Build with your coding agent, then hand it over. Fimo adds the CMS, hosting and agents that run it. Visit Fimo",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Coinbase, famously a \"no politics\" company in 2020, sponsors a military parade",
+            "points": 22,
+            "url": "https://news.ycombinator.com/item?id=44280952"
+          },
+          {
+            "title": "HN Meetup Munich: April 2012",
+            "points": 15,
+            "url": "https://news.ycombinator.com/item?id=3813607"
+          },
+          {
+            "title": "Introducing Lanyrd Pro, for companies that speak at and sponsor events",
+            "points": 138,
+            "url": "https://news.ycombinator.com/item?id=5532622"
+          }
+        ],
+        "fetchedAt": "2026-12-11T08:16:06.753Z"
+      }
+    },
+    {
+      "id": "afe7dc6a13",
+      "normUrl": "https://console.dev/out/daemonless/U1D33fSZqD02",
+      "sourceId": "consoledev",
+      "source": "Console.dev",
+      "sourceHome": "https://console.dev/",
+      "side": "supply",
+      "pool": true,
+      "title": "Tool: Daemonless",
+      "url": "https://console.dev/out/daemonless/U1D33fSZqD02",
+      "summary": "FreeBSD-native OCI images. What we like: Standard OCI images that can run in native FreeBSD jails, without VM overhead. Unprivileged by default. Can work with other container management tools e.g. k8s, Podman. Bridge port port forwarding. What we dislike: Host root still required for management. Not enough people use FreeBSD.",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "ref": "I44",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "FreeBSD-native OCI images. What we like: Standard OCI images that can run in native FreeBSD jails, without VM overhead. Unprivileged by default. Can work with other container management tools e.g. k8s, Podman. Bridge port port forwarding. What we dislike: Host root still required for management. Not enough people use FreeBSD.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-11T08:16:06.753Z"
+      }
+    },
+    {
+      "id": "b93c2db44e",
+      "normUrl": "https://console.dev/out/rex/_ccl1WFSFNgs",
+      "sourceId": "consoledev",
+      "source": "Console.dev",
+      "sourceHome": "https://console.dev/",
+      "side": "supply",
+      "pool": true,
+      "title": "Tool: Rex",
+      "url": "https://console.dev/out/rex/_ccl1WFSFNgs",
+      "summary": "Terminal + multiplexer. What we like: Build on libghostty (by the same authors). Custom protocol to manage sessions across devices and servers, including on mobile. Truly native apps. Keyboard-first with theming and customizable shortcuts & configs. Scriptable. Self-hosted server. What we dislike: For those who live in their terminal - is that where the future is, though?",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "ref": "I45",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "fd9c9ec7d7",
+      "normUrl": "https://console.dev/out/magnitude/meHG87MqyG-l",
+      "sourceId": "consoledev",
+      "source": "Console.dev",
+      "sourceHome": "https://console.dev/",
+      "side": "supply",
+      "pool": true,
+      "title": "Beta: Magnitude",
+      "url": "https://console.dev/out/magnitude/meHG87MqyG-l",
+      "summary": "Open source inference engine.",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "ref": "I46",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "53a2f5ddf9",
+      "normUrl": "https://console.dev/out/github/08ozE-0UvXnM",
+      "sourceId": "consoledev",
+      "source": "Console.dev",
+      "sourceHome": "https://console.dev/",
+      "side": "supply",
+      "pool": true,
+      "title": "Beta: TinyBrowser",
+      "url": "https://console.dev/out/github/08ozE-0UvXnM",
+      "summary": "Tiny embeddable web browser.",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "ref": "I47",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "04b3cdfd31",
+      "normUrl": "https://console.dev/out/clianything/0CC7sMcXYnLx",
+      "sourceId": "consoledev",
+      "source": "Console.dev",
+      "sourceHome": "https://console.dev/",
+      "side": "supply",
+      "pool": true,
+      "title": "Beta: CLI Anything",
+      "url": "https://console.dev/out/clianything/0CC7sMcXYnLx",
+      "summary": "Generate CLIs for anything.",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "ref": "I48",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "6ccbaa0f1e",
+      "normUrl": "https://console.dev/out/anneal/6YG8AVdU2sZR",
+      "sourceId": "consoledev",
+      "source": "Console.dev",
+      "sourceHome": "https://console.dev/",
+      "side": "supply",
+      "pool": true,
+      "title": "Beta: Anneal",
+      "url": "https://console.dev/out/anneal/6YG8AVdU2sZR",
+      "summary": "Formal verification for Rust.",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "ref": "I49",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d85e290c02",
+      "normUrl": "https://console.dev/out/raea/x062S-ae6Jjo",
+      "sourceId": "consoledev",
+      "source": "Console.dev",
+      "sourceHome": "https://console.dev/",
+      "side": "supply",
+      "pool": true,
+      "title": "Beta: raea",
+      "url": "https://console.dev/out/raea/x062S-ae6Jjo",
+      "summary": "Rendering engine.",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "ref": "I50",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "1d876d053c",
+      "normUrl": "https://console.dev/out/tanstack/dyZZLjM0r0wh",
+      "sourceId": "consoledev",
+      "source": "Console.dev",
+      "sourceHome": "https://console.dev/",
+      "side": "supply",
+      "pool": true,
+      "title": "Beta: TanStack Oracles",
+      "url": "https://console.dev/out/tanstack/dyZZLjM0r0wh",
+      "summary": "Define how software should behave.",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "ref": "I51",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "2cd65bc474",
+      "normUrl": "https://console.dev/out/github/gb1poxp7X3i2",
+      "sourceId": "consoledev",
+      "source": "Console.dev",
+      "sourceHome": "https://console.dev/",
+      "side": "supply",
+      "pool": true,
+      "title": "Beta: pgrust",
+      "url": "https://console.dev/out/github/gb1poxp7X3i2",
+      "summary": "Postgres rewritten in Rust.",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "ref": "I52",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "dd4b440777",
+      "normUrl": "https://trends.vc/ai-reverse-recruiters-pay-on-hire-fees-ai-doom-loop-unposted-jobs",
+      "sourceId": "trendsvc",
+      "source": "Trends.vc",
+      "sourceHome": "https://trends.vc/",
+      "side": "trend",
+      "pool": false,
+      "title": "AI Reverse Recruiters: Pay-On-Hire Fees, AI Doom Loop, Unposted Jobs",
+      "url": "https://trends.vc/ai-reverse-recruiters-pay-on-hire-fees-ai-doom-loop-unposted-jobs/",
+      "summary": "“Networking is the No. 1 unwritten rule of success in business.” – Sallie Krawcheck Get Full Access to Trends Pro ❓ What You’ll Learn 💎 Why It Matters Recruiters work for employers but job seekers can now hire AI recruiters that work for them. 🔍 Problem You can send 100 job applications and get about … Continue reading AI Reverse Recruiters: Pay-On-Hire Fees, AI Doom Loop, Unposted Jobs → The post AI Reverse Recruiters: Pay-On-Hire Fees, AI Doom Loop, Unposted Jobs appeared first on Trends.vc .",
+      "publishedAt": "2026-12-10T21:13:37.000Z",
+      "ref": "I53",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "附录源，不参与评选",
+        "hits": []
+      },
+      "candidate": false
+    }
+  ],
+  "deepenedAt": "2026-12-11T08:16:09.958Z"
+}

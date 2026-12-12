@@ -1,0 +1,1906 @@
+{
+  "issue": "2026-12-12",
+  "builtAt": "2026-12-12T08:21:09.065Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 102,
+    "added": 47,
+    "kept": 47,
+    "dropped": 55,
+    "pool": 47,
+    "screened": 43,
+    "candidates": 22,
+    "demandCandidates": 3,
+    "supplyCandidates": 19
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-12T08:10:40Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-12T08:11:05Z https://rs）；is there a tool that（HTTP 404：2026-12-12T08:12:15Z https://rs）；someone should build（HTTP 404：2026-12-12T08:13:01Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-12T08:14:11Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 3,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-12T08:15:21Z https://rs）；we are paying for（HTTP 404：2026-12-12T08:16:07Z https://rs）；quoted us（HTTP 404：2026-12-12T08:17:17Z https://rs）；per seat per month（HTTP 404：2026-12-12T08:18:02Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-12T08:19:13Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-12T08:20:23Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-12T08:21:08Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 2,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 15,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 10,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "f36ca1a249",
+      "normUrl": "https://news.ycombinator.com/item?id=50861423",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "I've noticed a sudden uptick in change in privacy policies",
+      "url": "https://news.ycombinator.com/item?id=50861423",
+      "externalUrl": null,
+      "summary": "Hey HN! I've received multiple notices of changes in privacy policies by various organizations I have an account with, ranging from Lyft, PayPal, Peacock, and the New York Public Library among others. It seemed highly unusual that so many orgs are changing their privacy policies together suddenly. So the tinfoil hat wearing version of me is wondering that has anything happened recently that's prompting all this? Claude finally broke cryptography?? NSA asking everyone to add their backdoor?? Voyager probe discovered life outside solar system??",
+      "deepenKey": "50861423",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-12T00:57:05Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [
+          "要的是库不是产品"
+        ],
+        "detail": {
+          "signal": -5,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "3b1a8741b8",
+      "normUrl": "https://news.ycombinator.com/item?id=50859956",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why doesn't Anthropic ship a software factory?",
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "externalUrl": null,
+      "summary": "A lot of enterprises, startups and individuals are building their own version of a software factory. Everyone is re-inventing their own ticket to code system with more or less success. Why doesn’t Anthropic release a software factory subscription? For example a cloud or maybe even local tool that product managers, engineering manager and engineers can use collaboratively to automate the engineering process? They must be working on something like this and they could win a lot of people over. Most companies are already bought into Claude Code with access to all of their data.",
+      "deepenKey": "50859956",
+      "via": null,
+      "signal": {
+        "points": 21,
+        "comments": 20
+      },
+      "publishedAt": "2026-12-11T22:04:24Z",
+      "ref": "I2",
+      "screen": {
+        "keep": true,
+        "score": 10,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 7,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A lot of enterprises, startups and individuals are building their own version of a software factory. Everyone is re-inventing their own ticket to code system with more or less success. Why doesn’t Anthropic release a software factory subscription? For example a cloud or maybe even local tool that product managers, engineering manager and engineers can use collaboratively to automate the engineering process? They must be working on something like this and they could win a lot of people over. Most companies are already bought into Claude Code with access to all of their data. Subscribing to the Claude Factory would be an easy upsell if it works well enough.",
+        "comments": [
+          {
+            "text": "They could, and it would use up shit loads of tokens. But it doesn’t work. That’s why. If it did they’d have built and shipped one."
+          },
+          {
+            "text": "We don't know what the architecture of their \"models\" is. I'm sure there is an underlying model that they call Claude but do we know how they expose it, i.e. with what harness or surrounding software? I would assume they are using more sophisticated things than factories."
+          },
+          {
+            "text": "Because this whole LLM stuff is amazing but does not work as good as they advertise."
+          },
+          {
+            "text": "Hmm ... I think you are on to something What if we take this thinking further. What IF instead of selling \"magical orb tokens\" that totally \"increase productivity\" and \"replace software engineers\" ... they keep these tokens for themselves. And then they use these \"magical tokens\" to build all the worlds software themselves with \"100x productivity TM\", and capture all the profits and productivity for themselves .... surely that should take of care of the $80B of the losses they incur every year ... Wait a minute ??? Why haven't they done this already ... hmmm"
+          },
+          {
+            "text": "For me, it is clear that the final solution will become a global standard and ultimately prevail"
+          },
+          {
+            "text": "Because they'll make a lot of money selling the tokens used to build these \"software factories\", and they can just stick Claude on reading the session logs and pick the best things these companies came up with and productize it later. Call it double-dipping I guess."
+          },
+          {
+            "text": "Because they're the tech equivalent to the guy selling \"how to get rich quick\" courses online."
+          },
+          {
+            "text": "I was CTO of a software factory with real human engineers called Kessel Run. Yes its the same premise, there isn’t anything functionally different about what is being proposed with AI software factories other than who writes the code which was never a bottleneck. I promise nobody is going to be able to create an automated one that produces quality software anytime soon You can watch the talk about it here: https://m.youtube.com/watch?v=gJYzySN4iYo"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+            "points": 21,
+            "url": "https://news.ycombinator.com/item?id=50859956"
+          }
+        ],
+        "fetchedAt": "2026-12-12T08:21:10.209Z"
+      }
+    },
+    {
+      "id": "e8ce42466e",
+      "normUrl": "https://news.ycombinator.com/item?id=50858191",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Can we get an undo vote option?",
+      "url": "https://news.ycombinator.com/item?id=50858191",
+      "externalUrl": null,
+      "summary": "There have been a few times where I changed my mind about either an upvote or a downvote on a comment. But once a vote is cast, there seems to be no way to undo it. Would be awesome if there were.",
+      "deepenKey": "50858191",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-11T19:45:18Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "329b1bb42a",
+      "normUrl": "https://news.ycombinator.com/item?id=50857048",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Are AI code reviews making our codebases worse?",
+      "url": "https://news.ycombinator.com/item?id=50857048",
+      "externalUrl": null,
+      "summary": "I came across an issue in the Codex repository. https://github.com/openai/codex/issues/66717 A team addressed 70 findings across three AI review rounds, introducing additional validation logic and safeguards. Subsequent evaluations revealed that the application was rejecting valid outputs and triggering unnecessary repair loops. The team later removed over 20,000 lines of code as part of a broader simplification, with substantially better evaluation results. It made me wonder how useful are AI code reviewers.",
+      "deepenKey": "50857048",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-11T18:30:47Z",
+      "ref": "I4",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "325ccad194",
+      "normUrl": "https://news.ycombinator.com/item?id=50856923",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Dark Mode for HN (Request)",
+      "url": "https://news.ycombinator.com/item?id=50856923",
+      "externalUrl": null,
+      "summary": "Can we have the dark mode for the HN",
+      "deepenKey": "50856923",
+      "via": null,
+      "signal": {
+        "points": 249,
+        "comments": 127
+      },
+      "publishedAt": "2026-12-11T18:20:53Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "1de5fb7e3d",
+      "normUrl": "https://news.ycombinator.com/item?id=50855370",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Stripe closed our account, keeping $226k we added to Global Payouts",
+      "url": "https://news.ycombinator.com/item?id=50855370",
+      "externalUrl": null,
+      "summary": "TLDR: We contributed $250k of our own business funds to our Stripe Global Payouts account. Stripe shut our account down and has held the $226k balance for 4+ months. -- As a technical cofounder I've long been a huge fan and advocate of Stripe. At our previous startup, we processed tens of millions of dollars through Stripe Connect. We loved it. Well designed APIs, great documentation, excellent customer service... it was a great partnership and I would recommend Stripe to anyone that would listen. It's been several years since then.",
+      "deepenKey": "50855370",
+      "via": null,
+      "signal": {
+        "points": 47,
+        "comments": 15
+      },
+      "publishedAt": "2026-12-11T16:34:39Z",
+      "ref": "I6",
+      "screen": {
+        "keep": true,
+        "score": 16,
+        "hits": [
+          "提到了具体金额"
+        ],
+        "detail": {
+          "signal": 5,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "TLDR: We contributed $250k of our own business funds to our Stripe Global Payouts account. Stripe shut our account down and has held the $226k balance for 4+ months. -- As a technical cofounder I've long been a huge fan and advocate of Stripe. At our previous startup, we processed tens of millions of dollars through Stripe Connect. We loved it. Well designed APIs, great documentation, excellent customer service... it was a great partnership and I would recommend Stripe to anyone that would listen. It's been several years since then. In our latest business, we needed a secure way to make ACH/Wire payouts. Stripe Global Payouts seemed like the perfect fit. We signed up, jumped through the KYC hoops, and implemented our integration with Global Payouts. We contributed $250k to our Stripe Balance and started making payouts. Then we got the notice, with no detail given, that they were terminating our account due to \"unacceptable level of risk\". It was very disappointing that there was no way to further appeal or talk to a human. But we figured we'd move on and implement another solution. That was 4 months ago, and Stripe has refused to return our $226k in funds that WE added to our own Stripe balance. It appears Stripe no longer has great customer service. Now responses seem to be AI generated nonsense. We appear to be stuck in some sort of AI purgatory where the AI keeps responding as if we are using Stripe Payments (rather than Stripe Global Payouts) and refers to refunding customer payments when we ask about payouts. The most painful part is that our case is as vanilla as it's gets for \"Global Payouts\". We're US citizens doing domestic ACH transfers. We could have literally just used our own bank portal, but we made the mistake of going with Stripe for a more integrated solution. If anyone has any suggestion on getting to a human at Stripe, we'd be incredibly grateful.",
+        "comments": [
+          {
+            "text": "What did your lawyer tell you?"
+          },
+          {
+            "text": "This just a source of dealing with automated systems. This would continue to happen until you actually verify in advance if there is a human on the other end before moving your business there and you can actually talk (with a real phone number to call in case of emergencies like this) to and who will advocate for your issues (aka assigned account manager)."
+          },
+          {
+            "text": "getting to a human This is a reason to pay more to use a bank. Bankers are invested in building and maintaining business relationships because that’s how bankers make money over the long term. API’s don’t have self interest."
+          },
+          {
+            "text": "I used stripe for a variety of things. One was issuing clients invoices. Some invoices clients paid directly through stripe, others the clients wired straight to my bank account (bypassing stripe). Despite their documentation stating explicitly otherwise stripe charged me their percent for the invoices that customers didn't pay me through Stripe. They charged me thousands of dollars for something I could have easily made in word, and broke their contract with me. I raised this with them, and went through AI purgatory hell with them wasting many hours of my time on calls and emailing me every few days \"we are working on it\" for months. Eventually I gave up and moved all my companies off stripe. They have since lost 100x revenue from me than they made by stealing from me."
+          },
+          {
+            "text": "Has your lawyer already reached out to them? If so, let the lawyer handle it."
+          },
+          {
+            "text": "Don't know the details here, but how I keep seeing articles like this over the years from Paypal and others really blows my mind. You'd think having a certain balance or transaction volume history would get you put on a priority list to speak to a human being and trigger someone reaching out. Same with YouTube, Instagram, and the like that shut down accounts for people whose livelihood depends on their platform and that were driving engagement before violating (or not) some unknown rule"
+          },
+          {
+            "text": "If having your lawyer contact your legal department didn't resolve this immediately, then there's something you're not telling us. Also, why would you reach out to customer service to resolve what is clearly a legal matter? Resolving disputes is what lawyers are for. Also...why are you asking us for a human contact if you hired a lawyer? The human contact would be the person in the legal department at Stripe. If there's a resolvable issue, Legal always prefers to resolve it without a lawsuit because lawsuits are expensive and eat up the holiday party budget."
+          },
+          {
+            "text": "I can guess what is happening. Your account is flagged by an authority for financial crime investigation. Once that happens, nobody is allowed to tell the customers what is happening. You cannot tell a customer that they are being investigated for financial crimes. An employee who tells customers about financial crime investigation will get into troubles themselves. They will not move any money until the authority gives a green flag. Your only option is lawyers."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Tell HN: Stripe closed our account, keeping $226k we added to Global Payouts",
+            "points": 47,
+            "url": "https://news.ycombinator.com/item?id=50855370"
+          }
+        ],
+        "fetchedAt": "2026-12-12T08:21:09.736Z"
+      }
+    },
+    {
+      "id": "e8a8d6e5ec",
+      "normUrl": "https://news.ycombinator.com/item?id=50855241",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Are any chipmakers developing general-purpose reversible computers?",
+      "url": "https://news.ycombinator.com/item?id=50855241",
+      "externalUrl": null,
+      "summary": "As the title says, is anyone aware of any (public) info as to if current major chipmakers (TSMC/Intel/GF/Samsung) are actively pursuing or attempting to produce true reversible-computing chips (Fredkin/Quantum based)?",
+      "deepenKey": "50855241",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-11T16:26:00Z",
+      "ref": "I7",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "76cf2a922e",
+      "normUrl": "https://news.ycombinator.com/item?id=50854831",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "externalUrl": null,
+      "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!",
+      "deepenKey": "50854831",
+      "via": null,
+      "signal": {
+        "points": 200,
+        "comments": 95
+      },
+      "publishedAt": "2026-12-11T15:57:15Z",
+      "ref": "I8",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!",
+        "comments": [
+          {
+            "text": "The Welch Labs Illustrated Guide to AI https://www.welchlabs.com/store Great YouTube channel. Good book. Not affiliated with them. Just buy their stuff"
+          },
+          {
+            "text": "I think an often overlooked fact about “the mathematical details of deep learning” is that surprisingly, there aren’t that many. It’s not a field of deep mathematical insights—I once heard it described half-jokingly as “a blue collar job”. I think it’s a good analogy. Imagine being an electrician: the basic idea of electricity is pretty simple, all of the complexity of the job is around details of how to actually make the simple idea work well in the real world, and not be a fire hazard. With that said I recommend Sebastian Raschka’s books!"
+          },
+          {
+            "text": "Neural networks from Scratch in Python https://nnfs.io/ Good technical nitty gritty. Hands on with python. Good youtube channel. Not affiliated with author/book"
+          },
+          {
+            "text": "Sebastian Raschka has a good book on this for learning about LLMs: https://www.manning.com/books/build-a-large-language-model-f..."
+          },
+          {
+            "text": "Crickets... I guess the Bitter Lesson here is that any technique that we have now to make AI do what we want will be obsoleted by the next generation of models. The process of publishing a decent book is too long to have the book available to the public during a long enough timeframe to be helpful. Meta-advice about AI, i.e.: advice that transcends model generations, does not exist yet, or is too scarce to fill a book. I would love to read such a book though."
+          },
+          {
+            "text": "What aspect of AI are you interested in? It's a big field!"
+          },
+          {
+            "text": "Reinforcement Learning from Human Feeback from Nathan Lambert"
+          },
+          {
+            "text": "The deep learning book by Goodfellow et al. Reinforcement learning: an introduction by Sutton and Barto Start from the deep learning book and move to the RL book afterwards."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: Technical books for learning AI?",
+            "points": 202,
+            "url": "https://news.ycombinator.com/item?id=50854831"
+          },
+          {
+            "title": "Ask HN: How to stop thinking about work and software engineering on the weekend?",
+            "points": 94,
+            "url": "https://news.ycombinator.com/item?id=30398085"
+          },
+          {
+            "title": "Technical Book on Deep Learning",
+            "points": 190,
+            "url": "https://news.ycombinator.com/item?id=15191859"
+          }
+        ],
+        "fetchedAt": "2026-12-12T08:21:10.767Z"
+      }
+    },
+    {
+      "id": "ff2255a667",
+      "normUrl": "https://news.ycombinator.com/item?id=50854458",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Ask HN We can't slow down AI dev, because 'they' wont slow down. Who are 'they'?",
+      "url": "https://news.ycombinator.com/item?id=50854458",
+      "externalUrl": null,
+      "summary": "It is often argued that we cannot slow or stop AI development because \"they will continue developing it anyway\". 1) Who are \"they\"? (and for that matter, who are \"we\"?) 2) What are the risks of \"them\" continuing to develop AI while \"we\" pause or slow down? Answering these 2 questions require defining the actual risks and benefits: 3) What are the risks of continuing AI development at its current speed? 4) What are the benefits of slowing or stopping AI development? We, as individuals, will continue to argue past each other if we dont begin by actually agreeing on the premise.",
+      "deepenKey": "50854458",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-11T15:32:56Z",
+      "ref": "I9",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "3340a8b7d6",
+      "normUrl": "https://news.ycombinator.com/item?id=50852567",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Parents of HN, how do you guide your kids into digital life?",
+      "url": "https://news.ycombinator.com/item?id=50852567",
+      "externalUrl": null,
+      "summary": "Beyond delaying the first device as much as possible, what's your approach? I am less interested in technical advice. It tends to change frequently.",
+      "deepenKey": "50852567",
+      "via": null,
+      "signal": {
+        "points": 14,
+        "comments": 13
+      },
+      "publishedAt": "2026-12-11T13:25:02Z",
+      "ref": "I10",
+      "screen": {
+        "keep": true,
+        "score": -2,
+        "hits": [
+          "要做硬件"
+        ],
+        "detail": {
+          "signal": -8,
+          "engagement": 5,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "b77cc99bcd",
+      "normUrl": "https://news.ycombinator.com/item?id=50852200",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How do you deal with \"goal drift\" among agents?",
+      "url": "https://news.ycombinator.com/item?id=50852200",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50852200",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-11T12:49:10Z",
+      "ref": "I11",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "心理求助",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "71f16481b2",
+      "normUrl": "https://news.ycombinator.com/item?id=50852169",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Has anyone here ever configured MCP or agents for Microsoft Copilot?",
+      "url": "https://news.ycombinator.com/item?id=50852169",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50852169",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-11T12:46:01Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "0cc9293f1d",
+      "normUrl": "https://news.ycombinator.com/item?id=50851366",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Control-freak developers; how do you deal with the AI reality?",
+      "url": "https://news.ycombinator.com/item?id=50851366",
+      "externalUrl": null,
+      "summary": "I have always been a very strict developer (pedantic one might say); not allowing warnings when committing, very strict directory structures, naming conventions, etcetera. With this new reality where AI writes the code and one just prompts and reviews, I feel at times stressed about letting go of control and I am scrabling to make all kind of harnasses. It feels like a constant battle between structure and chaos. I still have hope though that structure will win with enough harnasses in place, if I would not have that hope, I could truly not do this work anymore.",
+      "deepenKey": "50851366",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-11T11:05:01Z",
+      "ref": "I13",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "心理求助",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "3278107682",
+      "normUrl": "https://news.ycombinator.com/item?id=50849832",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "HCP/Terraform Cloud is still down",
+      "url": "https://news.ycombinator.com/item?id=50849832",
+      "externalUrl": null,
+      "summary": "Do you plan to move from HCP Cloud? What are the best options for a self-hosted alternative?",
+      "deepenKey": "50849832",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-11T07:40:11Z",
+      "ref": "I14",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "40a0290e38",
+      "normUrl": "https://news.ycombinator.com/item?id=50849389",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Safest file encryption tool for Linux CLI",
+      "url": "https://news.ycombinator.com/item?id=50849389",
+      "externalUrl": null,
+      "summary": "Hi folks, Like many of you, we've been following the news around AI-driven encryption vulnerabilities. We have a server where we store some database dumps for long-term archival purposes. We currently zip and encrypt these dump files using 7z with its built-in AES-256 algorithm. We're wondering if a) AES-256 is still regarded as reasonably safe, and b) whether there is a better cli command alternative we could use via our bash script. For what it's worth, we're not worried about nation-state attacks.",
+      "deepenKey": "50849389",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-11T06:28:50Z",
+      "ref": "I15",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "4a0c01ee94",
+      "normUrl": "https://news.ycombinator.com/item?id=50847327",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Are AI cybersecurity restrictions doing more harm than good?",
+      "url": "https://news.ycombinator.com/item?id=50847327",
+      "externalUrl": null,
+      "summary": "Attackers aren't going to stop using AI because of restrictions. Why make it harder for defenders to use it? Wouldn't it be safer to let people use AI to build systems that can defend against AI-powered attacks?",
+      "deepenKey": "50847327",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-11T01:23:08Z",
+      "ref": "I16",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "597feaa2f0",
+      "normUrl": "https://news.ycombinator.com/item?id=50843208",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Will next-gen models need to RL on theory of mind of other models",
+      "url": "https://news.ycombinator.com/item?id=50843208",
+      "externalUrl": null,
+      "summary": "I feel like as we keep climbing the meta layer ladder we start needing agents to manage agents on agents. But do today’s models excel at predicting the results, and outcomes from managing other models over long horizons. I’ve tried these workflows in Claude Code but I feel Opus 5.5 struggles to get predictable results from delegating to multiple other sessions. Could this be an RL issue and a lack of theory of mind of the other models in multiplayer work environments. Should benchmarks be targeting this specific skill set more and more in the future?",
+      "deepenKey": "50843208",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-10T19:42:45Z",
+      "ref": "I17",
+      "screen": {
+        "keep": true,
+        "score": 8,
+        "hits": [
+          "在用笨办法凑合"
+        ],
+        "detail": {
+          "signal": 4,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "c6b64163b6",
+      "normUrl": "https://news.ycombinator.com/item?id=50840629",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "I Did Sales at Cursor, MongoDB, Rubrik – AMA",
+      "url": "https://news.ycombinator.com/item?id=50840629",
+      "externalUrl": null,
+      "summary": "Former founder and also did enterprise sales for 10+ years. AMA about sales as a founder or for established products.",
+      "deepenKey": "50840629",
+      "via": null,
+      "signal": {
+        "points": 51,
+        "comments": 22
+      },
+      "publishedAt": "2026-12-10T16:47:58Z",
+      "ref": "I18",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "57a8f82064",
+      "normUrl": "https://producthunt.com/products/screenride-for-tesla",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "ScreenRide for Tesla",
+      "url": "https://www.producthunt.com/products/screenride-for-tesla",
+      "summary": "Your Tesla's touchscreen as a Mac display and iPhone mirror",
+      "publishedAt": "2026-12-08T01:59:27.000Z",
+      "ref": "I19",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Your Tesla's touchscreen as a Mac display and iPhone mirror",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-12T08:21:11.038Z"
+      }
+    },
+    {
+      "id": "c70e9f4491",
+      "normUrl": "https://producthunt.com/products/openai",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "GPT-6.3 Astra",
+      "url": "https://www.producthunt.com/products/openai",
+      "summary": "OpenAI's new flagship that sees, hears and works for hours",
+      "publishedAt": "2026-12-11T21:25:35.000Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "OpenAI's new flagship that sees, hears and works for hours",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-12T08:21:30.809Z"
+      }
+    },
+    {
+      "id": "34b2bfe25f",
+      "normUrl": "https://producthunt.com/products/echoes-4",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Echoes",
+      "url": "https://www.producthunt.com/products/echoes-4",
+      "summary": "Call anyone, in any language, in a voice like yours",
+      "publishedAt": "2026-12-07T21:04:51.000Z",
+      "ref": "I21",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Call anyone, in any language, in a voice like yours",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-12T08:21:50.825Z"
+      }
+    },
+    {
+      "id": "59d8879055",
+      "normUrl": "https://producthunt.com/products/zetdva",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Zetdva",
+      "url": "https://www.producthunt.com/products/zetdva",
+      "summary": "Heart rate zones on the iPhone Lock Screen, no watch needed",
+      "publishedAt": "2026-12-07T15:08:51.000Z",
+      "ref": "I22",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Heart rate zones on the iPhone Lock Screen, no watch needed",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-12T08:22:10.840Z"
+      }
+    },
+    {
+      "id": "b44e03c637",
+      "normUrl": "https://producthunt.com/products/floodlight",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Floodlight",
+      "url": "https://www.producthunt.com/products/floodlight",
+      "summary": "Free, on-device photo and video search",
+      "publishedAt": "2026-12-06T19:31:19.000Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Free, on-device photo and video search",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-12T08:22:30.855Z"
+      }
+    },
+    {
+      "id": "f516f307fb",
+      "normUrl": "https://producthunt.com/products/athletica-3",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Athletica",
+      "url": "https://www.producthunt.com/products/athletica-3",
+      "summary": "Recovery and training for hybrid athletes",
+      "publishedAt": "2026-12-03T13:46:29.000Z",
+      "ref": "I24",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Recovery and training for hybrid athletes",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-12T08:22:50.871Z"
+      }
+    },
+    {
+      "id": "7e2a9e2f8a",
+      "normUrl": "https://producthunt.com/products/amazon-trainium3sr",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Amazon Trainium3SR",
+      "url": "https://www.producthunt.com/products/amazon-trainium3sr",
+      "summary": "AWS's two-chip inference system for faster token output",
+      "publishedAt": "2026-12-02T18:04:17.000Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "AWS's two-chip inference system for faster token output",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-12T08:23:11.297Z"
+      }
+    },
+    {
+      "id": "a603bffd14",
+      "normUrl": "https://producthunt.com/products/tappla",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Tappla",
+      "url": "https://www.producthunt.com/products/tappla",
+      "summary": "Your own TV apps from the video you already have",
+      "publishedAt": "2026-11-26T11:26:33.000Z",
+      "ref": "I26",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Your own TV apps from the video you already have",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-12T08:23:30.889Z"
+      }
+    },
+    {
+      "id": "4ece0e62dd",
+      "normUrl": "https://producthunt.com/products/weaver-5",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Weaver",
+      "url": "https://www.producthunt.com/products/weaver-5",
+      "summary": "Your proactive AI agent for email and message",
+      "publishedAt": "2026-12-11T01:56:00.000Z",
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Your proactive AI agent for email and message",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-12T08:23:50.895Z"
+      }
+    },
+    {
+      "id": "044bdc4254",
+      "normUrl": "https://producthunt.com/products/pocket-clear-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Pocket Clear",
+      "url": "https://www.producthunt.com/products/pocket-clear-2",
+      "summary": "The 5-second expense tracker",
+      "publishedAt": "2026-12-08T18:38:47.000Z",
+      "ref": "I28",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The 5-second expense tracker",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-12T08:24:11.157Z"
+      }
+    },
+    {
+      "id": "400de99fd2",
+      "normUrl": "https://producthunt.com/products/roma-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Roma",
+      "url": "https://www.producthunt.com/products/roma-2",
+      "summary": "The to-do list for your AI agents",
+      "publishedAt": "2026-12-11T15:47:27.000Z",
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The to-do list for your AI agents",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-12T08:24:30.927Z"
+      }
+    },
+    {
+      "id": "df6e85166c",
+      "normUrl": "https://producthunt.com/products/pdfmaker",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "PdfMaker",
+      "url": "https://www.producthunt.com/products/pdfmaker",
+      "summary": "Turn HTML and CSS into print-ready CMYK PDF/X files",
+      "publishedAt": "2026-12-07T23:15:06.000Z",
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Turn HTML and CSS into print-ready CMYK PDF/X files",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-12T08:24:50.944Z"
+      }
+    },
+    {
+      "id": "45f6f2b77f",
+      "normUrl": "https://producthunt.com/products/veinote",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Veinote",
+      "url": "https://www.producthunt.com/products/veinote",
+      "summary": "Write, record and co-write your songs in one place",
+      "publishedAt": "2026-11-25T03:48:08.000Z",
+      "ref": "I31",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "59705f1838",
+      "normUrl": "https://producthunt.com/products/tabifai",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Tabifai",
+      "url": "https://www.producthunt.com/products/tabifai",
+      "summary": "AI builds and repairs your web scrapers",
+      "publishedAt": "2026-10-29T11:23:20.000Z",
+      "ref": "I32",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "e96fe12215",
+      "normUrl": "https://producthunt.com/products/snapdraw",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "SnapDraw 2.0",
+      "url": "https://www.producthunt.com/products/snapdraw",
+      "summary": "Pin a screenshot on top and paste its path into your agent",
+      "publishedAt": "2026-12-05T14:59:08.000Z",
+      "ref": "I33",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "de034dd9c0",
+      "normUrl": "https://producthunt.com/products/bugsnap-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "BugSnap",
+      "url": "https://www.producthunt.com/products/bugsnap-2",
+      "summary": "Invisible 18 KB bug widget with auto privacy masking",
+      "publishedAt": "2026-12-05T05:08:14.000Z",
+      "ref": "I34",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "517fa3ed6e",
+      "normUrl": "https://producthunt.com/products/wenya",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Wenya",
+      "url": "https://www.producthunt.com/products/wenya",
+      "summary": "Find a time that works for everyone, right in the chat",
+      "publishedAt": "2026-12-04T18:36:53.000Z",
+      "ref": "I35",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "3a2a87e368",
+      "normUrl": "https://producthunt.com/products/sidepulse",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "SidePulse",
+      "url": "https://www.producthunt.com/products/sidepulse",
+      "summary": "Ambient display for the MacBook Pro SD Card slot",
+      "publishedAt": "2026-10-16T09:12:46.000Z",
+      "ref": "I36",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "1c877f4a84",
+      "normUrl": "https://producthunt.com/products/hipshot",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Hipshot",
+      "url": "https://www.producthunt.com/products/hipshot",
+      "summary": "A waist-level camera for iPhone Duo",
+      "publishedAt": "2026-12-07T05:59:50.000Z",
+      "ref": "I37",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "c88233e874",
+      "normUrl": "https://producthunt.com/products/tickabee",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Tickabee",
+      "url": "https://www.producthunt.com/products/tickabee",
+      "summary": "Schedule social media inside ChatGPT and Claude",
+      "publishedAt": "2026-11-10T17:48:26.000Z",
+      "ref": "I38",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "6cb5d42f4f",
+      "normUrl": "https://news.ycombinator.com/item?id=50861666",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://news.ycombinator.com/item?id=50861666",
+      "externalUrl": "https://eraofai.org/",
+      "summary": null,
+      "deepenKey": "50861666",
+      "via": null,
+      "signal": {
+        "points": 54,
+        "comments": 20
+      },
+      "publishedAt": "2026-12-12T01:34:36Z",
+      "ref": "I39",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "5913918d56",
+      "normUrl": "https://news.ycombinator.com/item?id=50856791",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Local agent memory that learns from agent trajectories, in Rust",
+      "url": "https://news.ycombinator.com/item?id=50856791",
+      "externalUrl": "https://github.com/A79-ai/ampup-memory",
+      "summary": "Hi, Hacker News. This is Rahul Goel, a co-founder at Ampup. We have been thinking about how to make agents improve themselves, just like humans do. Skill files and Claude.md files are popular for this use case, but they're hard to maintain, and Agents/Claude often ignore them. Memory naturally ends up being the place to store user feedback for agents. So we built Ampup Memory, which not only stores facts, but learns from trajectories. After each user turn and at the end of sessions, the runs get judged via implicit or explicit signals, and what went well becomes short advice notes.",
+      "deepenKey": "50856791",
+      "via": null,
+      "signal": {
+        "points": 12,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-11T18:12:12Z",
+      "ref": "I40",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Hi, Hacker News. This is Rahul Goel, a co-founder at Ampup. We have been thinking about how to make agents improve themselves, just like humans do. Skill files and Claude.md files are popular for this use case, but they're hard to maintain, and Agents/Claude often ignore them. Memory naturally ends up being the place to store user feedback for agents. So we built Ampup Memory, which not only stores facts, but learns from trajectories. After each user turn and at the end of sessions, the runs get judged via implicit or explicit signals, and what went well becomes short advice notes. When a similar task starts, a decision model picks the relevant note and inserts it into the agent's context. We have validated this idea against benchmarks across a variety of domains, including customer support, sales, coding, and SRE workloads. And debugging is where we see the largest lift. On Orca bench, an SRE benchmark, AmpUp Memory increased the accuracy of Claude Haiku from less than 7% to over 35% using these notes, while also decreasing the costs by 25%. We are also SOTA (beating Fable) on it when used with Sonnet models. All of this work is in the open-source repo, including per-task scores and benchmarks where it didn't help much. It is built for agents that need to get better at the work they repeat, and not just retrieval. The repository (Apache-2.0) is a single Rust binary that stores everything as Iceberg tables in your bucket. It also works on a laptop with the local command. If you use Claude Code, an index command will index all the sessions in the last 30 days and find the things which have been repeated, which could be interesting. We have a hosted version as well, but everything in this post runs locally! website: ampup.ai Happy to answer any questions.",
+        "comments": [
+          {
+            "text": "Curious how your system handles outdated memories, I have typically seen other systems not perform super well on this front. btw congrats on the launch!"
+          },
+          {
+            "text": "This is a really neat tool. Memory is one of the big unsolved problems for agent usage at scale. Cool to see you tackling this."
+          },
+          {
+            "text": "this seems pretty cool. I will try out."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
+            "points": 12,
+            "url": "https://news.ycombinator.com/item?id=50856791"
+          }
+        ],
+        "fetchedAt": "2026-12-12T08:24:51.501Z"
+      }
+    },
+    {
+      "id": "6426decba2",
+      "normUrl": "https://github.com/cloudflare/security-audit-skill",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "signal": {
+        "language": "JavaScript",
+        "points": 462
+      },
+      "publishedAt": null,
+      "ref": "I41",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Cloudflare/Security-Audit-Skill",
+            "points": 213,
+            "url": "https://news.ycombinator.com/item?id=49736466"
+          },
+          {
+            "title": "Show HN: peerd – AI agent harness that runs entirely in your browser",
+            "points": 75,
+            "url": "https://news.ycombinator.com/item?id=48646165"
+          }
+        ],
+        "fetchedAt": "2026-12-12T08:24:51.753Z"
+      }
+    },
+    {
+      "id": "f6c93cd515",
+      "normUrl": "https://github.com/KKKKhazix/khazix-skills",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "summary": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "signal": {
+        "language": "Python",
+        "points": 178
+      },
+      "publishedAt": null,
+      "ref": "I42",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-12T08:24:51.952Z"
+      }
+    },
+    {
+      "id": "63376e6880",
+      "normUrl": "https://github.com/MervinPraison/PraisonAI",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "summary": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "signal": {
+        "language": "Python",
+        "points": 24
+      },
+      "publishedAt": null,
+      "ref": "I43",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-12T08:24:52.940Z"
+      }
+    },
+    {
+      "id": "dbd5adafc4",
+      "normUrl": "https://github.com/DietrichGebert/ponytail",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "signal": {
+        "language": "JavaScript",
+        "points": 643
+      },
+      "publishedAt": null,
+      "ref": "I44",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Ponytail – make your AI agent think like the laziest senior dev in the room",
+            "points": 98,
+            "url": "https://news.ycombinator.com/item?id=48527946"
+          }
+        ],
+        "fetchedAt": "2026-12-12T08:24:52.157Z"
+      }
+    },
+    {
+      "id": "2a34e58a55",
+      "normUrl": "https://github.com/weave-os/router",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "weave-os/router",
+      "url": "https://github.com/weave-os/router",
+      "summary": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "signal": {
+        "language": "Go",
+        "points": 33
+      },
+      "publishedAt": null,
+      "ref": "I45",
+      "screen": {
+        "keep": true,
+        "score": 8,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 4,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Show HN: Smart model routing directly in Claude, Codex and Cursor",
+            "points": 216,
+            "url": "https://news.ycombinator.com/item?id=48688700"
+          },
+          {
+            "title": "Show HN: Open-source model routing for coding agents at Astra-level performance",
+            "points": 123,
+            "url": "https://news.ycombinator.com/item?id=49911500"
+          }
+        ],
+        "fetchedAt": "2026-12-12T08:24:52.629Z"
+      }
+    },
+    {
+      "id": "e4eed50166",
+      "normUrl": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "summary": null,
+      "signal": {
+        "language": "Lua",
+        "points": 17
+      },
+      "publishedAt": null,
+      "ref": "I46",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "ef2434ebe8",
+      "normUrl": "https://github.com/xtool-org/xtool",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "xtool-org/xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "summary": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "signal": {
+        "language": "Swift",
+        "points": 530
+      },
+      "publishedAt": null,
+      "ref": "I47",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "XTool – Cross-platform Xcode replacement",
+            "points": 195,
+            "url": "https://news.ycombinator.com/item?id=44011515"
+          },
+          {
+            "title": "Build an iOS app on Linux or Windows",
+            "points": 168,
+            "url": "https://news.ycombinator.com/item?id=44372881"
+          }
+        ],
+        "fetchedAt": "2026-12-12T08:24:52.358Z"
+      }
+    }
+  ],
+  "deepenedAt": "2026-12-12T08:24:52.940Z"
+}

@@ -1,0 +1,1368 @@
+{
+  "issue": "2026-12-13",
+  "builtAt": "2026-12-13T06:33:19.352Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 100,
+    "added": 31,
+    "kept": 31,
+    "dropped": 69,
+    "pool": 31,
+    "screened": 26,
+    "candidates": 12,
+    "demandCandidates": 3,
+    "supplyCandidates": 9
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-13T06:22:50Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-13T06:23:16Z https://rs）；is there a tool that（HTTP 404：2026-12-13T06:24:01Z https://rs）；someone should build（HTTP 404：2026-12-13T06:25:11Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-13T06:26:21Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 2,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-13T06:27:07Z https://rs）；we are paying for（HTTP 404：2026-12-13T06:28:17Z https://rs）；quoted us（HTTP 404：2026-12-13T06:29:02Z https://rs）；per seat per month（HTTP 404：2026-12-13T06:30:13Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-13T06:31:23Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-13T06:32:08Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-13T06:33:18Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 0,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 5,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 12,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 10,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "d9f55bf907",
+      "normUrl": "https://news.ycombinator.com/item?id=50872798",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What Are You Optimistic About?",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "externalUrl": null,
+      "summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about)",
+      "deepenKey": "50872798",
+      "via": null,
+      "signal": {
+        "points": 11,
+        "comments": 10
+      },
+      "publishedAt": "2026-12-13T04:16:47Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 4,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "cc32804c69",
+      "normUrl": "https://news.ycombinator.com/item?id=50872431",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Wouldn't removing all people from all jobs solve corruption though?",
+      "url": "https://news.ycombinator.com/item?id=50872431",
+      "externalUrl": null,
+      "summary": "A lot of people don't want AI to replace all jobs, but wouldn't this solve corruption? (as long as the AI itself were AI-created using some aligned process, rather than run by a select, specific corrupt small clique?)",
+      "deepenKey": "50872431",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-13T03:04:16Z",
+      "ref": "I2",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "235f051814",
+      "normUrl": "https://news.ycombinator.com/item?id=50870618",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why did Anthropic loose touch?",
+      "url": "https://news.ycombinator.com/item?id=50870618",
+      "externalUrl": null,
+      "summary": "Anthropic used to do honourable things, e.g. open-source their sandbox https://github.com/anthropics/sandbox-runtime for general usage. But since going public they seem to care no more. 180+ PRs pending and last update 3 weeks ago. Any ideas? Come on, the company with the most powerful coding AI cannot support their community better?",
+      "deepenKey": "50870618",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-12T22:43:05Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "53d586cf7c",
+      "normUrl": "https://news.ycombinator.com/item?id=50869932",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How unsafe are old devices?",
+      "url": "https://news.ycombinator.com/item?id=50869932",
+      "externalUrl": null,
+      "summary": "I read a news article that was quite sensationalist about \"the hackpocalypse\" urging us to throwaway our old routers and start hoarding toilet paper. But I made me wonder: my kids have hand me down android phones to play games on. I'm order to install things from the play store I had to log in to them under my own account. They don't browse the net, they really only play free games that chuck ads at them every other minute. Is there a security risk here, and how much of one?",
+      "deepenKey": "50869932",
+      "via": null,
+      "signal": {
+        "points": 49,
+        "comments": 52
+      },
+      "publishedAt": "2026-12-12T21:36:41Z",
+      "ref": "I4",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "自推",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "493ed85ad1",
+      "normUrl": "https://news.ycombinator.com/item?id=50869595",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What's Going on with ChatGPT MCP, Plugins, Apps, etc.?",
+      "url": "https://news.ycombinator.com/item?id=50869595",
+      "externalUrl": null,
+      "summary": "I wrote a little recipe app for fun. I thought it'd be nice to have ChatGPT help me upload and organize my recipes. After an hour or two of frustration, I've given up on that. I didn't really want to install or run an MCP server - I was hoping it could work without having to install anything. I don't really understand why installing an MCP is often a command line step or something buried deep in the desktop app settings. That quickly became a dead end. Apparently ChatGPT doesn't have access to my website (? it has to be crawled first?). So I whipped up an MCP.",
+      "deepenKey": "50869595",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-12T21:06:02Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "16829662e3",
+      "normUrl": "https://news.ycombinator.com/item?id=50869529",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Would knowing the interview process upfront change where you apply?",
+      "url": "https://news.ycombinator.com/item?id=50869529",
+      "externalUrl": null,
+      "summary": "Some companies have 2 rounds of interview, others have 4 or 5. And some companies ask to complete an AI Interview. You often don't know until you've already applied. How about showing interview rounds, live coding, take-home assignments and onboarding requirements? Is it helpful to know these things before applying? What else would you want to know?",
+      "deepenKey": "50869529",
+      "via": null,
+      "signal": {
+        "points": 13,
+        "comments": 15
+      },
+      "publishedAt": "2026-12-12T20:58:24Z",
+      "ref": "I6",
+      "screen": {
+        "keep": true,
+        "score": 8,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Some companies have 2 rounds of interview, others have 4 or 5. And some companies ask to complete an AI Interview. You often don't know until you've already applied. How about showing interview rounds, live coding, take-home assignments and onboarding requirements? Is it helpful to know these things before applying? What else would you want to know?",
+        "comments": [
+          {
+            "text": "Yes, it would. AI has changed the way things are done, and most companies haven't kept up. They still do live coding interviews when they should be doing live architecture interviews, followed by a take-home assignment to implement that architecture with an AI. Writing code live breaks your design flow by forcing you to write code before you've had enough careful thought. Add to that the stress of the interview process and you're not going to get a proper reading of the candidate. Also, writing code by hand is too slow. I've written two major projects this year using AI that would have taken me 5+ years (each) without it. So yeah, I've had a lot of my time wasted by interviews that are still done with the equivalent of stone knives and bearskins."
+          },
+          {
+            "text": "If you’re considering building something for this I don’t recommend it, and customer willingness to pay wasn’t the problem. I spent some time a few years ago working on a product that answered this question. It was very difficult to sell back then, when hiring was impossible and before AI was a thing. Only companies that are absolutely desperate to hire will be interested. Of the interested companies, one or two are willing to take the time and effort to work with you. Of those one or two, all will have their legal department nix the project because they’re paranoid about giving out this information."
+          },
+          {
+            "text": "I have built job platform already. Have new 50 users every day. But paid conversion rate is low. In paid membership, user can get ATS score and tailor resume. I'm looking for a way to improve paid conversion rate. For it, going to add show detail information about interview/onboarding process."
+          },
+          {
+            "text": "Yeah, because if a company wants attempt an AI video interview I’ll just close it. They already used a sketch application system and filtered people with AI on resumes or whatever; if they can’t be bothered to have some human interaction with all that extra time they “saved” they can GDIAF as a company? I guess…"
+          },
+          {
+            "text": "Yes. I was interviewing with a company, and they wanted me to do a bunch of coding assessments online with my screen recorded at a senior eng / staff role. I'd rather you give me a home assessment and let me run with it."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: Would knowing the interview process upfront change where you apply?",
+            "points": 13,
+            "url": "https://news.ycombinator.com/item?id=50869529"
+          },
+          {
+            "title": "Ask HN: Tips on (mind) hacking programming interviews?",
+            "points": 11,
+            "url": "https://news.ycombinator.com/item?id=1793616"
+          }
+        ],
+        "fetchedAt": "2026-12-13T06:33:20.531Z"
+      }
+    },
+    {
+      "id": "0a514bf2a2",
+      "normUrl": "https://news.ycombinator.com/item?id=50868997",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Can't wait for teleportation and interstellar travel",
+      "url": "https://news.ycombinator.com/item?id=50868997",
+      "externalUrl": null,
+      "summary": "Now that so many math problems have been solved, when should we expect important physical problems to be solved?",
+      "deepenKey": "50868997",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-12T20:02:29Z",
+      "ref": "I7",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "ff5ce480b4",
+      "normUrl": "https://news.ycombinator.com/item?id=50867909",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Soma Is SOcial MediA",
+      "url": "https://news.ycombinator.com/item?id=50867909",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50867909",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-12T18:14:15Z",
+      "ref": "I8",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "27918425f1",
+      "normUrl": "https://news.ycombinator.com/item?id=50867372",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What is missing with AI? AI sucks",
+      "url": "https://news.ycombinator.com/item?id=50867372",
+      "externalUrl": null,
+      "summary": "We have agents that can work around the clock, self hosted, cloud, local inference, cloud inference, but adoption of AI is not easy. It always takes a human at one end telling the agent what he/she needs. I am not an advocate for AI taking jobs, but even with immense model capabilities, why can they not just take over some stuff entirely? Email sorting, those kind of things either need separate SaaS, or you have a flaky, error prone agent that you built doing it. What is the solution?",
+      "deepenKey": "50867372",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-12T17:21:07Z",
+      "ref": "I9",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "4fbeb8e5d1",
+      "normUrl": "https://news.ycombinator.com/item?id=50866559",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Stationary Waymos Do Not Supply Data To Google Maps Journey Times",
+      "url": "https://news.ycombinator.com/item?id=50866559",
+      "externalUrl": null,
+      "summary": "Not a rant, just an observation. Last night i dropped some friends off in downtown SF. It being a Friday night, traffic was relatively heavy so I used Google Maps to avoid traffic. It suggested a faster route that saved 4 minutes to get me to the Embarcadero BART station. I accepted it and glanced at the route and it should clear blue route markings all the way. Except when I took the route it was backed up on a couple of blocks because stationary Waymo vehicles were blocking the lane. And without a person with a phone in the Waymo, Google Maps can't update traffic volumes.",
+      "deepenKey": "50866559",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-12T15:52:20Z",
+      "ref": "I10",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d5561582b0",
+      "normUrl": "https://news.ycombinator.com/item?id=50866437",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How do you even read through the plan generated by LLMs?",
+      "url": "https://news.ycombinator.com/item?id=50866437",
+      "externalUrl": null,
+      "summary": "LLMs generate mountains of text, without a coherent flow. The sentences read like instructions list. The terminology it uses makes me question my judgement. How do you go about approving the plan? Do you discuss beforehand, and again afterwards? Do you just discuss once, either before or after and the let it rip? How do you make sure that it generates what it plans, and even more importantly that it plans to generate what you want? Curious how you are managing this, what has worked well for you?",
+      "deepenKey": "50866437",
+      "via": null,
+      "signal": {
+        "points": 6,
+        "comments": 6
+      },
+      "publishedAt": "2026-12-12T15:39:03Z",
+      "ref": "I11",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d4d833ce19",
+      "normUrl": "https://news.ycombinator.com/item?id=50866431",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Can I have your IP address please?",
+      "url": "https://news.ycombinator.com/item?id=50866431",
+      "externalUrl": null,
+      "summary": "I would like to share with you some of my softwares, but I have locked down my server with firewalld rejecting any IP address except mine and my friend's whose app I host. So if you want to access my links, I will need to add your IP to my whitelist. It occurs to me, that his opens up different possibilities in the \"new ways to internet\" arena. A different sort of \"create an account\". Would you give me your IP address to see my Newspeak implementation of lodev's Raycasting tutorial? I will whitelist the first five folks who post theirs in the replies. Is that dangerous you think?",
+      "deepenKey": "50866431",
+      "via": null,
+      "signal": {
+        "points": 13,
+        "comments": 18
+      },
+      "publishedAt": "2026-12-12T15:38:41Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": 8,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I would like to share with you some of my softwares, but I have locked down my server with firewalld rejecting any IP address except mine and my friend's whose app I host. So if you want to access my links, I will need to add your IP to my whitelist. It occurs to me, that his opens up different possibilities in the \"new ways to internet\" arena. A different sort of \"create an account\". Would you give me your IP address to see my Newspeak implementation of lodev's Raycasting tutorial? I will whitelist the first five folks who post theirs in the replies. Is that dangerous you think? https://chalculator.com/BasementGame.html",
+        "comments": [
+          {
+            "text": "Sure, it is totally safe to tell you that my IP address is 192.168.1.154."
+          },
+          {
+            "text": "188.129.83.41 You know people used to put home address in email signature :)"
+          },
+          {
+            "text": "What if it's a commercial VPN egress?"
+          },
+          {
+            "text": "Sharing an IP address may look like a security risk, but as long as we browse the internet we already leave our trace everywhere. So I don't think it's really a hole. Home routers usually come with all incoming ports closed anyway. I'd like to try it, my IP: 88.252.3.27"
+          },
+          {
+            "text": "Why don't you use a system like ZeroTier? Only the IPs you authorize can connect to your system."
+          },
+          {
+            "text": "I don't get the concept of trying to share something but in the same time blocking access... If the issue is handling the load, I would recommend using a WAF and setup some rate-limit."
+          },
+          {
+            "text": "I'm unclear what your goals are here. Share it, don't share it, why do I care? If you choose not to share it, by blocking my ip address, then no worries. There are plenty other places on the internet for me to go... So, I guess, it would be helpful to understand your motivations in the first place."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: Can I have your IP address please?",
+            "points": 13,
+            "url": "https://news.ycombinator.com/item?id=50866431"
+          },
+          {
+            "title": "Show HN: Second-Chance Pool",
+            "points": 543,
+            "url": "https://news.ycombinator.com/item?id=26998308"
+          }
+        ],
+        "fetchedAt": "2026-12-13T06:33:21.182Z"
+      }
+    },
+    {
+      "id": "9fd97606d3",
+      "normUrl": "https://news.ycombinator.com/item?id=50866351",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Fixing bugs in AI era",
+      "url": "https://news.ycombinator.com/item?id=50866351",
+      "externalUrl": null,
+      "summary": "You have some code. You ask Neon for a review. It finds bugs. You repeat with Astra and Opus. Then, you ask Neon again for bugs and the cycle repeats endlessly. Either the bugs aren't real or the AI introduced other bugs while fixing the first ones. How do you approach this? Do you have a threshold for acceptable low level bugs? Do you have a method to fix the bugs with AI in a way that another agent won't find more bugs?",
+      "deepenKey": "50866351",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-12T15:28:20Z",
+      "ref": "I13",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9594c49245",
+      "normUrl": "https://news.ycombinator.com/item?id=50866101",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Programmers who learnt math later, how did you do it?",
+      "url": "https://news.ycombinator.com/item?id=50866101",
+      "externalUrl": null,
+      "summary": "First of all, why did you feel the urge to learn more math. Which books or courses did you use for self study?",
+      "deepenKey": "50866101",
+      "via": null,
+      "signal": {
+        "points": 15,
+        "comments": 9
+      },
+      "publishedAt": "2026-12-12T14:56:21Z",
+      "ref": "I14",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 4,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "302e6d368a",
+      "normUrl": "https://news.ycombinator.com/item?id=50865757",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What are your favorite niche books?",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "externalUrl": null,
+      "summary": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing) A few that I like other than the ones above are Pan by Knut Hamsun - fiction/philosohy Emilia Galotti - Play/fiction Main criteria is overlooked and extremely interesting.",
+      "deepenKey": "50865757",
+      "via": null,
+      "signal": {
+        "points": 335,
+        "comments": 404
+      },
+      "publishedAt": "2026-12-12T14:19:14Z",
+      "ref": "I15",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "口味投票",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "c37594930d",
+      "normUrl": "https://news.ycombinator.com/item?id=50865535",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Nitter.click operator: Elon found a way to shut down all Nitter servers for now",
+      "url": "https://news.ycombinator.com/item?id=50865535",
+      "externalUrl": null,
+      "summary": "\"Website operator here. The FBI hasn't actually taken the server or the domain, but while Elon's found a way to shut down all Nitter servers for now I thought this little stunt would draw some attention to the fact he's destroying free speech. You weren't going to get anything except a 429 block page anyway. As I'm just running the server and have no idea how the code actually works, it will be down until someone else works out how to fix it.",
+      "deepenKey": "50865535",
+      "via": null,
+      "signal": {
+        "points": 10,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-12T13:50:56Z",
+      "ref": "I16",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "58bff439e9",
+      "normUrl": "https://news.ycombinator.com/item?id=50865303",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Darkmatter",
+      "url": "https://news.ycombinator.com/item?id=50865303",
+      "externalUrl": null,
+      "summary": "Introducing Darkmatter. https://youtu.be/W18x8oClXEk?is=OXyW3L-SUHWzlBV1 We set out to give software engineers the ability to explore software as a physical object. Rotate it. Look inside. Examine how its components interact. Then we added a fourth dimension. Time. See what your AI agents built together. https://decapodlabs.ai/darkmatter/",
+      "deepenKey": "50865303",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-12T13:10:19Z",
+      "ref": "I17",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "8825550c6a",
+      "normUrl": "https://news.ycombinator.com/item?id=50864537",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Nearly 1k job applications and zero interviews. What should I change?",
+      "url": "https://news.ycombinator.com/item?id=50864537",
+      "externalUrl": null,
+      "summary": "I've applied to nearly 1k jobs and haven’t heard back. I’m trying to figure out why before I send another batch of applications. I’m looking for full-stack in EMEA area or remote and I have 5 years of experience. If you’ve been through this, what was the first change that got you interviews? If you’ve reviewed applications for similar roles, what would you check first to figure out where I’m getting filtered out?",
+      "deepenKey": "50864537",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 25
+      },
+      "publishedAt": "2026-12-12T10:58:07Z",
+      "ref": "I18",
+      "screen": {
+        "keep": true,
+        "score": 8,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I've applied to nearly 1k jobs and haven’t heard back. I’m trying to figure out why before I send another batch of applications. I’m looking for full-stack in EMEA area or remote and I have 5 years of experience. If you’ve been through this, what was the first change that got you interviews? If you’ve reviewed applications for similar roles, what would you check first to figure out where I’m getting filtered out?",
+        "comments": [
+          {
+            "text": "With so little to go by in your description, hard to guess. Career? Country? Edit: with that extra info, I'd say rewrite the CV with something new and cliché at the top. Show how down with the latest trends are, something something AI agentic claude code machine learning some side project. Plus show off skills in whatever the locally important language is, because a lot of business people will now be regarding \"English\" as a pointless middle-man of languages. \"Why play a game of telephone with a human\", I suspect they think, \"when the AI can misunderstand me for less?\""
+          },
+          {
+            "text": "If you've sent out 1k applications, then I'm curious to know how you did so ? over what timeframe ? manually ? adapted CV and intro letter to each role ? automated ? AI-driven ? in general, spray-and-pray approaches tend to yield few results. Tell us something more."
+          },
+          {
+            "text": "Why would you expect an interview after 1k application given you have just 5 year experience? Is there anything notable about your applications that makes this unexpected? Most development roles these days are getting several hundred applicants. To get anywhere near the top of that application list you'd realistically need 10-20 years of relevant experience – and even then you'd have maybe a 1 in 100 chance to actually get an interview and 1 in ~400 chance to get the job. You're modelling the world wrong imo. You should assess this before you continue to take actions in the world. Bad models of the world result in random and undesirable outcomes. Good models allow you to stir your future. If you're doing anything wrong it's that you're taking actions that are not resulting in expected outcomes and you should try to understand why this is."
+          },
+          {
+            "text": "Are you getting interviews at all? Or are you getting interviews but not passing them? I run a job board. With AI these days, it's getting harder to tell good candidates apart. I'd build something you're proud of and show it to employers."
+          },
+          {
+            "text": "Ok, so you’re failing the creativity test. The industry has changed so trying to go through the front door with all the other low skill and low creativity people it the problem. The very say significantly easy workflow you’re employing every other person that’s trying to get in to companies. 1. You’re kind of being beaten up by your region, people in the US have an advantage. You’re being filtered by that so, focus on remote roles or search specifically for roles in EMEA. 2. Stop trying to automate your way into a job, it’s lazy dude. If an AI writes your resume you are too lazy to work with because you are trying to remove yourself from the equation. 3. The recruiters are the answer. They hold the jobs, what you need is relationships with recruiters. They know which jobs exist, who is hiring and can with ease add you to open roles. 4."
+          },
+          {
+            "text": "Use your network. Recruiting is basically broken. You need to give people a reason to trust you, and people who can vouch for you are the best. Try messaging all your LinkedIn contacts, former colleagues, etc."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: Why don't hiring managers provide feedback?",
+            "points": 18,
+            "url": "https://news.ycombinator.com/item?id=43411738"
+          }
+        ],
+        "fetchedAt": "2026-12-13T06:33:21.726Z"
+      }
+    },
+    {
+      "id": "eaae64db61",
+      "normUrl": "https://news.ycombinator.com/item?id=50864361",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "One-shot fifteen minute game creation as an AI benchmark",
+      "url": "https://news.ycombinator.com/item?id=50864361",
+      "externalUrl": null,
+      "summary": "Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game is fully procedural. I was heavily inspired by Shikhar's Emberwick [2] except in their case it was Fable 5.2 + fal MCP + one day. Simon Willison started this with pelicans, but I thought this would be a great way to benchmark an AI model and avoid benchmaxxing. Some rules: * Bounded budget, e.g. 15 minutes * Must be purely procedural, i.e.",
+      "deepenKey": "50864361",
+      "via": null,
+      "signal": {
+        "points": 35,
+        "comments": 23
+      },
+      "publishedAt": "2026-12-12T10:19:00Z",
+      "ref": "I19",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "自推",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "c163b3c52c",
+      "normUrl": "https://news.ycombinator.com/item?id=50863889",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Run AI locally on PCs with limited RAM, even without a dedicated GPU",
+      "url": "https://news.ycombinator.com/item?id=50863889",
+      "externalUrl": null,
+      "summary": "Bloat Engine v1.0.0 is out for Windows. Run AI locally on PCs with limited RAM, even without a dedicated GPU. The installer is just 10.7 MiB and supports CPU and Vulkan inference.https://qvinfor.com/",
+      "deepenKey": "50863889",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-12T09:00:42Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "c27971e437",
+      "normUrl": "https://producthunt.com/products/screenfit",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "ScreenFit",
+      "url": "https://www.producthunt.com/products/screenfit",
+      "summary": "Make your shared screen readable in every meeting",
+      "publishedAt": "2026-11-17T07:43:04.000Z",
+      "ref": "I21",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Make your shared screen readable in every meeting",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-13T06:33:22.246Z"
+      }
+    },
+    {
+      "id": "1112d0ca2a",
+      "normUrl": "https://producthunt.com/products/soloriff",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "SoloRiff",
+      "url": "https://www.producthunt.com/products/soloriff",
+      "summary": "Proactive AI sales agent finds leads, runs demos, wins deals",
+      "publishedAt": "2026-12-11T15:43:21.000Z",
+      "ref": "I22",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Proactive AI sales agent finds leads, runs demos, wins deals",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-13T06:33:42.257Z"
+      }
+    },
+    {
+      "id": "b5900f6db3",
+      "normUrl": "https://producthunt.com/products/plooi",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Plooi",
+      "url": "https://www.producthunt.com/products/plooi",
+      "summary": "SFTP, SSH, SQL, sync & backups for every server you manage",
+      "publishedAt": "2026-12-02T20:04:57.000Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "SFTP, SSH, SQL, sync & backups for every server you manage",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-13T06:34:02.273Z"
+      }
+    },
+    {
+      "id": "e8e145d917",
+      "normUrl": "https://news.ycombinator.com/item?id=50872399",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Local Git hook for active code review (Help needed)",
+      "url": "https://news.ycombinator.com/item?id=50872399",
+      "externalUrl": "https://afonsopaiva.github.io/kanko/",
+      "summary": "Hello I made this tool that basically works around pre-commits, and detects when I make some sensitive changes in my code, changes in sensitive paths like /auth /migration, when i make large changes or with risky words etc. and then it requires me to explain the changes i made before committing it. The system that evaluates me works around AST so search what was changed, it does not use AI at all, so it is not 100% certain that the code verification will be correct... So abt the part I need help with...",
+      "deepenKey": "50872399",
+      "via": null,
+      "signal": {
+        "points": 11,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-13T02:58:12Z",
+      "ref": "I24",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Hello I made this tool that basically works around pre-commits, and detects when I make some sensitive changes in my code, changes in sensitive paths like /auth /migration, when i make large changes or with risky words etc. and then it requires me to explain the changes i made before committing it. The system that evaluates me works around AST so search what was changed, it does not use AI at all, so it is not 100% certain that the code verification will be correct... So abt the part I need help with... Basically before posting this in here I posted in some small subs in Reddit, i talked abt the project like in here but there I never got constructive opinions at all, every comment was something abt reinventing the whell, that this was completely useless and the most voted comment was just some guys saying it was just some AI slop (without me even mentioning AI excluding the part that this tool does not use it), I must say that I was really depressed and even cried for a long time, thinking that my 3 years o bachelor's + a lot of projects + some internships were just for nothing, just so some guy could say that I made vibecoded crap and everyone around him would applaud, I mean this project is very small but I think the idea is really good... So I just hope for constructive opinions or ideas for some things I might improve in here and if this seems that could be useful for some of u guys. Sorry for my english",
+        "comments": [],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Show HN: Local Git hook for active code review (Help needed)",
+            "points": 11,
+            "url": "https://news.ycombinator.com/item?id=50872399"
+          },
+          {
+            "title": "Launch HN: HyperProbe (YC S26) – Agents that do read-only debugging in prod",
+            "points": 69,
+            "url": "https://news.ycombinator.com/item?id=49185389"
+          }
+        ],
+        "fetchedAt": "2026-12-13T06:34:02.707Z"
+      }
+    },
+    {
+      "id": "48db9997f9",
+      "normUrl": "https://news.ycombinator.com/item?id=50868825",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Kennelbench – Which language is the most token-efficient for CRUD apps?",
+      "url": "https://news.ycombinator.com/item?id=50868825",
+      "externalUrl": "https://www.kennelbench.pet/",
+      "summary": "Everyone keeps saying that Rust is the perfect LLM language for software engineering. I wanted to know if that is true. To find out I setup a series of 18 OpenAPI specs, each building on the next. Then I told agentic harnesses to implement the spec, one session per API, followed by integration-tests which validates the implementation + benchmarks to ensure it's fast enough. For Claude Code, it's keeping memory etc, to give a fair view of how good the harness itself is at the language. The prompts to implement the spce is kept very minimal to not bias the implementation. The result?",
+      "deepenKey": "50868825",
+      "via": null,
+      "signal": {
+        "points": 9,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-12T19:43:17Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Everyone keeps saying that Rust is the perfect LLM language for software engineering. I wanted to know if that is true. To find out I setup a series of 18 OpenAPI specs, each building on the next. Then I told agentic harnesses to implement the spec, one session per API, followed by integration-tests which validates the implementation + benchmarks to ensure it's fast enough. For Claude Code, it's keeping memory etc, to give a fair view of how good the harness itself is at the language. The prompts to implement the spce is kept very minimal to not bias the implementation. The result? Out of Java, Go, Rust and Typescript, Typescript is the most token-efficient for CRUD apps/software engineering, being the most cost-efficient in agent build CPU, Tokens and runtime CPU. Go and Rust are practically the same in quality, but Rust comes with the big downside of having magnitudes higher compilation time, resulting in slower iteration and higher demands on the agent sandbox. The downside of the benchmark is that the solutions only reach 4-5k LoC, anything more would take too long to run and cost too much to get a result. But it still reflects the SDLC of microservice in a production-like environment. Source for benchmark is here: https://github.com/baalimago/kennelbench",
+        "comments": [
+          {
+            "text": "Typescript with Effect is very good and coding agents work really well with it, but I think if you scale to larger applications, especially with multi-threading, Go is going to beat out TS. Rust to me is almost always worse than Go. Costs so much in build times, slowing down development a lot, and I have found only rarely beats Go speed meaningfully."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [],
+        "fetchedAt": "2026-12-13T06:34:03.165Z"
+      }
+    },
+    {
+      "id": "77a8f46a00",
+      "normUrl": "https://news.ycombinator.com/item?id=50868786",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Lightweight glTF Exports of Microsoft's Rocketbox Avatars for Three.js",
+      "url": "https://news.ycombinator.com/item?id=50868786",
+      "externalUrl": "https://github.com/ch-bas/rocketbox-threejs",
+      "summary": null,
+      "deepenKey": "50868786",
+      "via": null,
+      "signal": {
+        "points": 34,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-12T19:38:48Z",
+      "ref": "I26",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "caefc784c3",
+      "normUrl": "https://news.ycombinator.com/item?id=50868442",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "OiaPeda, a tiny jukebox on your home WiFi",
+      "url": "https://news.ycombinator.com/item?id=50868442",
+      "externalUrl": "https://github.com/victorcarrico/oiapeda",
+      "summary": "Just a one-prompt vibecoded script that I'm using with my wife as we work in the same room. edit: junkbox -> jukebox lol",
+      "deepenKey": "50868442",
+      "via": null,
+      "signal": {
+        "points": 19,
+        "comments": 13
+      },
+      "publishedAt": "2026-12-12T19:07:04Z",
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 8,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 4,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Just a one-prompt vibecoded script that I'm using with my wife as we work in the same room. edit: junkbox -> jukebox lol",
+        "comments": [
+          {
+            "text": "You know you're old when ... YouTube is the last place you go to listen to music. (And the first place is your precious local music file collection)"
+          },
+          {
+            "text": "The big problem is often maintaining sync if multiple devices are playing at once."
+          },
+          {
+            "text": "\"Cabeça de gelo fazendo a galera debochar legal\" Loved the reference, great job."
+          },
+          {
+            "text": "I'm assuming this was developed in collaboration with Cleiton Rasta"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Show HN: OiaPeda, a tiny jukebox on your home WiFi",
+            "points": 20,
+            "url": "https://news.ycombinator.com/item?id=50868442"
+          }
+        ],
+        "fetchedAt": "2026-12-13T06:33:22.210Z"
+      }
+    },
+    {
+      "id": "12d2159edb",
+      "normUrl": "https://news.ycombinator.com/item?id=50868134",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "url": "https://news.ycombinator.com/item?id=50868134",
+      "externalUrl": "https://github.com/tuct/alpstuga-esphome",
+      "summary": null,
+      "deepenKey": "50868134",
+      "via": null,
+      "signal": {
+        "points": 98,
+        "comments": 32
+      },
+      "publishedAt": "2026-12-12T18:35:46Z",
+      "ref": "I28",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "315b1944e6",
+      "normUrl": "https://github.com/BaaRai/ARTEX",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "signal": {
+        "language": "Go",
+        "points": 1090
+      },
+      "publishedAt": null,
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Artex: AI autonomous penetration testing system",
+            "points": 211,
+            "url": "https://news.ycombinator.com/item?id=50846892"
+          }
+        ],
+        "fetchedAt": "2026-12-13T06:34:03.414Z"
+      }
+    },
+    {
+      "id": "0876c9c2b3",
+      "normUrl": "https://github.com/CopilotKit/OpenBot",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "summary": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "signal": {
+        "language": "TypeScript",
+        "points": 229
+      },
+      "publishedAt": null,
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Show HN: Open Bot – an open-source Grok Bot that works with any agent harness",
+            "points": 12,
+            "url": "https://news.ycombinator.com/item?id=49365575"
+          },
+          {
+            "title": "OpenTag: An open-source alternative to Claude in Slack",
+            "points": 15,
+            "url": "https://news.ycombinator.com/item?id=48692614"
+          }
+        ],
+        "fetchedAt": "2026-12-13T06:34:03.639Z"
+      }
+    },
+    {
+      "id": "36963d006f",
+      "normUrl": "https://github.com/twobirdsfly/Hentai-Park",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "signal": {
+        "language": "TypeScript",
+        "points": 1618
+      },
+      "publishedAt": null,
+      "ref": "I31",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-13T06:34:03.845Z"
+      }
+    }
+  ],
+  "deepenedAt": "2026-12-13T06:34:03.845Z"
+}

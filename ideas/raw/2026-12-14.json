@@ -1,0 +1,1774 @@
+{
+  "issue": "2026-12-14",
+  "builtAt": "2026-12-14T06:33:03.379Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 96,
+    "added": 43,
+    "kept": 43,
+    "dropped": 53,
+    "pool": 43,
+    "screened": 39,
+    "candidates": 22,
+    "demandCandidates": 5,
+    "supplyCandidates": 17
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-14T06:22:14Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-14T06:23:25Z https://rs）；is there a tool that（HTTP 404：2026-12-14T06:24:10Z https://rs）；someone should build（HTTP 404：2026-12-14T06:25:20Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-14T06:26:05Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 2,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-14T06:27:16Z https://rs）；we are paying for（HTTP 404：2026-12-14T06:28:01Z https://rs）；quoted us（HTTP 404：2026-12-14T06:29:11Z https://rs）；per seat per month（HTTP 404：2026-12-14T06:30:22Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-14T06:31:07Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-14T06:32:17Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-14T06:33:02Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 0,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 1,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 12,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 10,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "1ea810c479",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/86641/is-there-an-application-that-will-track-profits-on-reselling",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Is there an application that will track profits on reselling?",
+      "url": "https://softwarerecs.stackexchange.com/questions/86641/is-there-an-application-that-will-track-profits-on-reselling",
+      "summary": "I am looking for an application that will allow me to track profits from reselling. The basics are simple, buy something for one price and sell it for a different price. Profit = Sell Price - Purchase Price - Shipping But I also have groups of things I've purchased, like a bag of books for $1 and I sell the books individually. Profit = Sell Price - (Purchase Price / # of Books) - Shipping I'm unsure if that is a good formula it's just an example. I am looking to keep track of several things other than just profits.",
+      "deepenKey": "86641",
+      "signal": {
+        "score": 3,
+        "views": 623,
+        "answers": 3,
+        "unanswered": true
+      },
+      "publishedAt": "2023-03-23T17:52:58.000Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": 13,
+        "hits": [
+          "在找但没找到"
+        ],
+        "detail": {
+          "signal": 5,
+          "engagement": 5,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I am looking for an application that will allow me to track profits from reselling. The basics are simple, buy something for one price and sell it for a different price. Profit = Sell Price - Purchase Price - Shipping But I also have groups of things I've purchased, like a bag of books for $1 and I sell the books individually. Profit = Sell Price - (Purchase Price / # of Books) - Shipping I'm unsure if that is a good formula it's just an example. I am looking to keep track of several things other than just profits. I want to track data like: Date Purchased Place Purchased From Description of Purchased Item Number of Items purchased if in a group or lot Purchased Price Sell Price Profit Place Sold / App Sold On Shipping Cost Date Sold App Paid",
+        "comments": [
+          {
+            "text": "As mentioned in comments above, to summarise: You could probably use software for financial stocks/shares for this purpose, since can track profits that way. If so, you would have to treat your items like \"stocks\". There are a couple of suggestions from my previous answer - see Open-Source Investment \"Management\" Portfolio Tracker (Linux Desktop)",
+            "score": 0
+          },
+          {
+            "text": "It seems to me that you are looking for a standard accounting program. Almost any will probably do what you want. These are the ones I have used recently waveapps is cloud based and free to use. They make their money on payments to you (if made by credit card). I found it really easy to use. However I decided that I wanted all my data on my desktop, so I switched. Track your income and expenses, painlessly Tax season doesn't have to suck. Track your income and expenses, easily and for free, with Wave’s accounting software. Cashbook Complete is not free, but cheap to purchase. Although it is targeted to NZ, it will work for you. It has advanced features for its price, but the UI would be considered outdated by many people. Is Your Accounting Software Too Complicated to Use? For most small business owners, bookkeeping is a chore.",
+            "score": 0
+          },
+          {
+            "text": "I do not see anything there that is not in the realm of a quickbooks account. You could do it easily with an excel/sheets/calc spreadsheet too, but it would require some spreadsheet knowledge. Assuming all the information has to be entered not imported form some other source, small business accounting sounds like the goal, and there is just about no entry level easier than QB online. https://quickbooks.intuit.com/online/",
+            "score": 0
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [
+          {
+            "title": "Ask Y Combinator: Notification information for W2010?",
+            "points": 10,
+            "url": "https://news.ycombinator.com/item?id=922669"
+          }
+        ],
+        "fetchedAt": "2026-12-14T06:33:05.404Z"
+      }
+    },
+    {
+      "id": "19f177977a",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/11911/c-library-for-windows-store-apps-to-display-ppt-xls",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "C# library for Windows store apps, to display .ppt .xls",
+      "url": "https://softwarerecs.stackexchange.com/questions/11911/c-library-for-windows-store-apps-to-display-ppt-xls",
+      "summary": "Im searching for a library that allows the viewing of powerpoint files(.ppt) and Excel files(.xls) is there anything of sorts in windows store apps?",
+      "deepenKey": "11911",
+      "signal": {
+        "score": 1,
+        "views": 210,
+        "answers": 0,
+        "unanswered": true
+      },
+      "publishedAt": "2014-10-03T11:15:13.000Z",
+      "ref": "I2",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [
+          "在用笨办法凑合",
+          "要的是库不是产品"
+        ],
+        "detail": {
+          "signal": -1,
+          "engagement": 4,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "11deb53765",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/34106/web-based-email-client-that-works-with-microsoft-exchange",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Web-based email client that works with Microsoft Exchange",
+      "url": "https://softwarerecs.stackexchange.com/questions/34106/web-based-email-client-that-works-with-microsoft-exchange",
+      "summary": "I'm currently working abroad and the internet connection I use blocks direct access to the Microsoft Exchange server that my company uses. Does anyone know of a web-based client that I could use with my company's existing Microsoft Exchange server? This seems like the easiest workaround. I know Gmail allows POP3 but only the applications can be setup for Exchange server.",
+      "deepenKey": "34106",
+      "signal": {
+        "score": 1,
+        "views": 1192,
+        "answers": 3,
+        "unanswered": true
+      },
+      "publishedAt": "2016-06-23T06:01:59.000Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": 15,
+        "hits": [
+          "在找但没找到"
+        ],
+        "detail": {
+          "signal": 5,
+          "engagement": 7,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I'm currently working abroad and the internet connection I use blocks direct access to the Microsoft Exchange server that my company uses. Does anyone know of a web-based client that I could use with my company's existing Microsoft Exchange server? This seems like the easiest workaround. I know Gmail allows POP3 but only the applications can be setup for Exchange server.",
+        "comments": [
+          {
+            "text": "It looks like the Outlook-Web-App needs to be hosted on the exchange server and isn't actually just a web client. When you search for it you usually find links that are company specific. The only generic one I could find was https://outlook.office365.com/ but it appears your organization needs affiliated with it. I'm just looking for a strict web-client that will access an existing exchange server without having to host or create anything on my own.",
+            "score": 0
+          },
+          {
+            "text": "Not to steal anyone's thunder, but what about temporarily forwarding your email from your exchange server to another email address that can be opened on a web based client? For web-based clients, check out \"roundcube\" or for more secure means \"mailpile\" The only problem you may have is actually configuring your gmail so it works in a way that you are able to send emails as if it was yourself answering from the exchange server. 1) Go to your gmail and login in. Upon opening in the right corner, there should be a gear icon. 2) Click the gear in the top right . 3) Select Settings. 4) Click the Accounts and Import tab. 5) Under Send mail as, click Add another email address. 6) In the 'Email address' field, enter your name and alternate email address you own. 7) Enter the SMTP server (e.g. smtp.domain.com), your username on that domain, and your password for that account.",
+            "score": 0
+          },
+          {
+            "text": "A solution to the problem is to use (say) TeamViewer to connect to a PC in your office. I have to do this when I am in China (for other issues). Another solution is to use a VPN.",
+            "score": 0
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [
+          {
+            "title": "Ask HN: What is your productivity setup?",
+            "points": 14,
+            "url": "https://news.ycombinator.com/item?id=1281198"
+          },
+          {
+            "title": "Show HN: Non-intrusive AI agent to automate email driven workflows",
+            "points": 44,
+            "url": "https://news.ycombinator.com/item?id=44107856"
+          }
+        ],
+        "fetchedAt": "2026-12-14T06:33:04.483Z"
+      }
+    },
+    {
+      "id": "ef6c28ab64",
+      "normUrl": "https://news.ycombinator.com/item?id=50885448",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "MicroGPT.c",
+      "url": "https://news.ycombinator.com/item?id=50885448",
+      "externalUrl": null,
+      "summary": "https://github.com/Tauseefexe/microgpt-c A complete GPT — autograd, transformer, training & inference — in pure C. Zero dependencies. OS-native optimized builds for Linux, macOS & Windows. Created by Tauseef Ahmad Umar.",
+      "deepenKey": "50885448",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-14T04:57:52Z",
+      "ref": "I4",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "c9900c6374",
+      "normUrl": "https://news.ycombinator.com/item?id=50884249",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What did you change your mind about AI in the last 12 months?",
+      "url": "https://news.ycombinator.com/item?id=50884249",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50884249",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-14T02:26:11Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "44745dc919",
+      "normUrl": "https://news.ycombinator.com/item?id=50883318",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What IDE are you using?",
+      "url": "https://news.ycombinator.com/item?id=50883318",
+      "externalUrl": null,
+      "summary": "I've been using visual studio code for a long time, but lately I've been venturing dark hole of choosing new IDE to increase the speed of my directory navigation or code review. Been looking through terminal like ghostty and WezTerm, and Emacs vs Neovim. But curious about other alternatives. also I'm trying to switch my entire tech stack to open source software, since software are putting unreasonable paywall these days.",
+      "deepenKey": "50883318",
+      "via": null,
+      "signal": {
+        "points": 34,
+        "comments": 68
+      },
+      "publishedAt": "2026-12-14T00:24:34Z",
+      "ref": "I6",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I've been using visual studio code for a long time, but lately I've been venturing dark hole of choosing new IDE to increase the speed of my directory navigation or code review. Been looking through terminal like ghostty and WezTerm, and Emacs vs Neovim. But curious about other alternatives. also I'm trying to switch my entire tech stack to open source software, since software are putting unreasonable paywall these days.",
+        "comments": [
+          {
+            "text": "Emacs, mine [1], vscode [1] https://coalton-lang.github.io/mine/"
+          },
+          {
+            "text": "https://herdr.dev/ I stopped using vscode about a year ago, and Zed about 6+ months ago. I review diffs with Hunk https://github.com/modem-dev/hunk and don't manually code anymore."
+          },
+          {
+            "text": "Zed, it's fast and more than good enough for reviews."
+          },
+          {
+            "text": "I'm using Helix. Wrote about it here: https://severinbucher.com/posts/a-practical-terminal-based-d..."
+          },
+          {
+            "text": "It's not abnormal for me to not even open an IDE/editor these days, I'm mostly just using a coding harness(es) in a terminal. VS Code when I need to read files or diffs"
+          },
+          {
+            "text": "vscode, and JetBrains IDEs"
+          },
+          {
+            "text": "Any IDE from Jetbrains. Their git/GitHub client is superb. I use PHPstorm mainly for reviewing code my agents wrote."
+          },
+          {
+            "text": "I made my own web-based Claude Code harness and just use that. It shows me the diffs I need and I can coordinate agents at will."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [],
+        "fetchedAt": "2026-12-14T06:33:07.589Z"
+      }
+    },
+    {
+      "id": "aa02a4b9ce",
+      "normUrl": "https://news.ycombinator.com/item?id=50883203",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What are you working on without AI? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50883203",
+      "externalUrl": null,
+      "summary": "I understand the battle is lost, but for those uninspired by an enormous list of AI powered hobby projects and new agentic coding platforms, what are you building by hand for humans?",
+      "deepenKey": "50883203",
+      "via": null,
+      "signal": {
+        "points": 7,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-14T00:12:15Z",
+      "ref": "I7",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "在用笨办法凑合"
+        ],
+        "detail": {
+          "signal": 4,
+          "engagement": 2,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "6ab54ffba4",
+      "normUrl": "https://news.ycombinator.com/item?id=50881090",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Should I switch Cursor plans?",
+      "url": "https://news.ycombinator.com/item?id=50881090",
+      "externalUrl": null,
+      "summary": "The Auto agent setting in Cursor (now Grok Build, ugh) has become remarkably powerful since the Grok/SpaceX merger, and that's because most Auto jobs are being routed through Grok 4.6 or 4.7. It's not Opus 5.5, but the economics of having supposedly \"any agent will do\" tasks performed by models that are in the same ballpark as Opus are remarkably good for people at the $200/month tier. Yesterday, they started trying to actively get me to voluntarily ditch my grandfathered plan and go all-in on a new Grok Ultra plan, and it's clear that this is a one-way trip.",
+      "deepenKey": "50881090",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-13T20:53:42Z",
+      "ref": "I8",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [
+          "提到了具体金额"
+        ],
+        "detail": {
+          "signal": 5,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "bb13d0d0b7",
+      "normUrl": "https://news.ycombinator.com/item?id=50879366",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How do you use LLMs to write code without losing your mental model?",
+      "url": "https://news.ycombinator.com/item?id=50879366",
+      "externalUrl": null,
+      "summary": "Which LLM-assisted workflows have you found to work best in terms of both precisely implementing human intent and leaving the author with a clear mental model of the system’s behaviour (as close as possible to the mental model they would have had if they had written the code manually) including both the what and the how",
+      "deepenKey": "50879366",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 10
+      },
+      "publishedAt": "2026-12-13T18:15:20Z",
+      "ref": "I9",
+      "screen": {
+        "keep": true,
+        "score": 10,
+        "hits": [
+          "在用笨办法凑合"
+        ],
+        "detail": {
+          "signal": 4,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Which LLM-assisted workflows have you found to work best in terms of both precisely implementing human intent and leaving the author with a clear mental model of the system’s behaviour (as close as possible to the mental model they would have had if they had written the code manually) including both the what and the how",
+        "comments": [
+          {
+            "text": "I start with short precise instructions. And then I, uh, continue giving short precise instructions! It just works. Most likely, because I’m one of these people who pause mid sentence to pick the exact word. I also notice that most people struggle a lot with verbal precision. Probably they emit part of the meaning non-verbally, but I happen to struggle with that, so, wouldn’t know for sure."
+          },
+          {
+            "text": "I'm trying to figure out the same problem. As soon as AI starts spitting out huge PRs, I'm lost. No, asking AI to explain doesn't help much. It helps as much as reading about swimming helps one swim. What I've found works for me is to use AI to brain storm the spec of what I'm trying to build (Matt Pocock's grill-me skill). Then use that to brainstorm the architecture in terms of modules, classes, function signatures. Then create those files and class/function stubs manually. Typing out those characters by hand is vital for it to stick in my brain. I then use AI to implement each function, or a module if its simple/routine enough, one by one, reading each line of code to ensure it fits my taste. Often AI will introduce me to standard library functions that are new to me. Models are notoriously bad at naming things in the way I like, or the way the code flows/reads."
+          },
+          {
+            "text": "have a look at some of my recent PRs on https://github.com/verdverm/veg things to note - I have multiple implementation attempts, sometimes fused on top of one - I have multiple reviews that I skim and have fused with guidance - I make manual reviews, changes, and comments I spend the time to read, write, and understand, it is a choice"
+          },
+          {
+            "text": "I'm building my own specialist tools to assist with the work I'm doing. For instance, I like Jev AI but I'd like to use a local LLM model instead for privacy and business reasons. Therefore, I built Playmaker[1,2] as part of larger ensemble of tools I find useful for specific tasks. Not sure if it helps answering your main question though. -- 1- https://github.com/weblixir/playmaker-ai 2- https://news.ycombinator.com/item?id=50880592"
+          },
+          {
+            "text": "hah, I posted a similar question just a couple hours ago (link below if you're interested). it seems this is a common issue most of us are experiencing. I quit my job just over a year ago to do my own thing and when I did, I committed to not writing my own code. soon, that translated to not reviewing code. I instead focused on designing the specs (in an overly massive waterfall like way - weeks long context dumps having AI help me shape it into something cohesive, delivering specs and designs) and then spent just as much time (often more) designing the tests and evals to determine quality + intent mapping. a big thing that helped was ensuring there were intermittent checkpoints where there'd have to be a packagable/deployable version that allowed me to get hands-on confirmation things were working the way I expected."
+          },
+          {
+            "text": "Increasingly I'm doubting if this is important at all. I'd be interested to know why you think it is? I used to love digging deep and enjoyed understanding the nuances of how systems worked... Modelling and understanding complex systems was the thing I loved about software engineering. These days I just try to understand things at a very high level and try to ignore details as much as possible (which has been quite hard for me). Ultimately no one seems to care anymore, and as much as I dislike it, I think that's probably right. Humans are just too slow. There's a huge productivity cost in us understanding things these days. In the past a development team's productivity came from understanding. Today it comes from not worrying too much and trusting the models to get it right."
+          },
+          {
+            "text": "Allocating more time to creating a commit/sign-off gated agreement about system architecture improved my outcomes. Adding specific gates for .md commits and even requiring a password at times stops both me and the agent from drifting."
+          },
+          {
+            "text": "At any time during my workflow I get confused by the agent or my mental model even becomes remotely overwhelmed? I often like to use the \"/wait-what?\", which is a skill by Matt pocock ( https://github.com/mattpocock/skills ). It makes the AI explain again with more context and in simple English and I've yet I've been unable to continue all my work after that - always set my mental model straight. Sometimes it could be as simple as having confidence and a concept or a mental model by saying, \" Please explain wherever you are and where we're going in an easy to understand example with a real world explanation\" It seems like opus loves to reference a kitchen anaology, but I seem to get it every time haha."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "I'm going back to coding by hand",
+            "points": 62,
+            "url": "https://news.ycombinator.com/item?id=49622554"
+          }
+        ],
+        "fetchedAt": "2026-12-14T06:33:10.269Z"
+      }
+    },
+    {
+      "id": "c018e046d4",
+      "normUrl": "https://news.ycombinator.com/item?id=50879332",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "AI Engineers, how do you deal with overwhelm?",
+      "url": "https://news.ycombinator.com/item?id=50879332",
+      "externalUrl": null,
+      "summary": "this has been happening to me for a long time now, but I'm curious if others are dealing with the sense of being out ran by your own work, and never being able to stay afloat. I've felt like I can do too much and then every two or so weeks I like... cognitively molt and need to reset by taking a beat and cataloging everything I've done, seeing if I left anything behind by accident, figuring out what I need to refocus on, etc. the work itself can be mentally exhausting, too, since all I'm doing is designing or reviewing new systems, making decisions and judgements, etc.",
+      "deepenKey": "50879332",
+      "via": null,
+      "signal": {
+        "points": 24,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-13T18:11:13Z",
+      "ref": "I10",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "心理求助",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "73bc0266c2",
+      "normUrl": "https://news.ycombinator.com/item?id=50878976",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50878976",
+      "externalUrl": null,
+      "summary": "It is a very broad question to ask, however it is December 2026 and it is almost the end of the year. What do you expect to see next year—what is going to change in technology, society, etc.? I asked my friends and family the same question and got some opinions. However, they may be biased. Here they are: - We are seeing some decline in proprietary software. - Slow death of crypto (all my friends are already out of it). - More security breaches (offense is always 1-2 steps ahead of defense) due to AI.",
+      "deepenKey": "50878976",
+      "via": null,
+      "signal": {
+        "points": 14,
+        "comments": 12
+      },
+      "publishedAt": "2026-12-13T17:35:02Z",
+      "ref": "I11",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "加密货币",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "f74778a0dc",
+      "normUrl": "https://news.ycombinator.com/item?id=50877765",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Would you trust a vibe coder with zero coding experience to build your app?",
+      "url": "https://news.ycombinator.com/item?id=50877765",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50877765",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-13T15:48:00Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d4e00e74d3",
+      "normUrl": "https://news.ycombinator.com/item?id=50876719",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Has anyone written a complex software system with Claude?",
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "externalUrl": null,
+      "summary": "has anyone written a complex software system with Claude? does it work? how do you know the output is correct? Claude has (in my opinion) fallen off a cliff since that IPO - the hallucinations are becoming endemic and catastrophic - the only ai danger is its sheer incompetence and inability to do anything correctly",
+      "deepenKey": "50876719",
+      "via": null,
+      "signal": {
+        "points": 40,
+        "comments": 73
+      },
+      "publishedAt": "2026-12-13T14:22:07Z",
+      "ref": "I13",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "has anyone written a complex software system with Claude? does it work? how do you know the output is correct? Claude has (in my opinion) fallen off a cliff since that IPO - the hallucinations are becoming endemic and catastrophic - the only ai danger is its sheer incompetence and inability to do anything correctly",
+        "comments": [
+          {
+            "text": "Yes, many things. I verify it via testing and users, the same as anything really. It does great. How are you measuring Claude since the IPO? I've noticed anything, and this sentiment doesn't appear to be common."
+          },
+          {
+            "text": "Yes and it works. I test with unit tests and also use some modular approach to be able to test each small steps. Building a pipeline, then machine learning, then visualization steps. What do you define as claude? What are your model settings?"
+          },
+          {
+            "text": "sure. does it work? still trying to figure that out. but yes, Claude model quality has absolutely been hypernerfed since the IPO."
+          },
+          {
+            "text": "All the time. No issues apart from usual system iterations."
+          },
+          {
+            "text": "Yes I did. First and foremost, good architecture. Then, unit tests as executable documentation. And last but not least, useful comments and commit/PR messages."
+          },
+          {
+            "text": "Haven’t noticed the falloff. It depends to which extent you are using it, for in the loop code generation where i am still deciding how the code is written i find it to work fine. It can reduce several hours of work to an hour. I dont hand off because i believe in skill atrophy and would like to continue to develop my skills even whilst using agents. I only use agents for research gathering and drudgery in coding, i still try to make sure im using my problem solving muscles. If you were getting more from agents and noticed a falloff then maybe you were handing off too much anyway."
+          },
+          {
+            "text": "I have written a spreadsheet app … as a deliberate departure from Excel traditions and more of a developer angle (strongly typed, columnar data, Polars / Apache Arrow storage, plain text for ease of GH/AI integration. https://omasheet.org . It has taken a couple of months and I like to use a lot of test and openspec. Claude has been fine although I prefer Sonnet to Fable since it appears less ambitious and I tend to stay away from planning mode. Sometimes, in odd corners, it gets things wrong as you would expect so I tend to incrementally develop and check as I go."
+          },
+          {
+            "text": "Yes. A bespoke crawler that is highly optimised for throughput. Has a lot of test corpus, auditing, segmentation, reporting logic beyond the crawler itself. Have found: 1. An automated offline test corpus and fixtures important for signal or logic changes and regression testing. 2. Automated tests wired into Claude hooks are critical, memories or claude.md are useless at scale, it skims them and ignores them. Hooks force it to fix issues it introduces whilst it writes. 3. Have gotten into the flow of having Claude check for performance gains, reactors or readability issues whenever it touches code, so it's not just bolting on more code but integrating it properly. The speed of iteration is crazy but so is the architecture drift that can come with it."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: Has anyone written a complex software system with Claude?",
+            "points": 40,
+            "url": "https://news.ycombinator.com/item?id=50876719"
+          },
+          {
+            "title": "Launch HN: Epsilon3 (YC S21) – Software for spacecraft and complex operations",
+            "points": 149,
+            "url": "https://news.ycombinator.com/item?id=27906787"
+          }
+        ],
+        "fetchedAt": "2026-12-14T06:33:08.995Z"
+      }
+    },
+    {
+      "id": "3b69687c43",
+      "normUrl": "https://news.ycombinator.com/item?id=50876124",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Best podcasts of 2026?",
+      "url": "https://news.ycombinator.com/item?id=50876124",
+      "externalUrl": null,
+      "summary": "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint",
+      "deepenKey": "50876124",
+      "via": null,
+      "signal": {
+        "points": 291,
+        "comments": 364
+      },
+      "publishedAt": "2026-12-13T13:22:22Z",
+      "ref": "I14",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "5d9c06fdaf",
+      "normUrl": "https://news.ycombinator.com/item?id=50875584",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What Mac Mini (or MacBook Pro?) do I buy for local LLMs?",
+      "url": "https://news.ycombinator.com/item?id=50875584",
+      "externalUrl": null,
+      "summary": "i keep seeing people talk about local llms as the future. if i have some extra budget now to spend, what's the best rec that's gonna be great for the next few years/>>",
+      "deepenKey": "50875584",
+      "via": null,
+      "signal": {
+        "points": 6,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-13T12:21:54Z",
+      "ref": "I15",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "b64b7b2ec1",
+      "normUrl": "https://news.ycombinator.com/item?id=50874373",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How to measure what a token-saving tool saves?",
+      "url": "https://news.ycombinator.com/item?id=50874373",
+      "externalUrl": null,
+      "summary": "i've been working on what the title says. i think what llm optimization repos are missing is a way for users to track what they're actually saving, so they can check that the tool is doing anything, instead of every now and then doing two runs (one without the tool and one with it) to see if it still works. i've been trying this on the following repo: https://github.com/nmayp/carpool, but my results have not been the best. if this problem interests you, i wrote up what i've achieved in here: https://github.com/nmayp/carpool/blob/main/bench/optimizer_lab/FINDINGS-session-savings.md",
+      "deepenKey": "50874373",
+      "via": null,
+      "signal": {
+        "points": 20,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-13T09:36:49Z",
+      "ref": "I16",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "加密货币",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "7ec0cbc60e",
+      "normUrl": "https://news.ycombinator.com/item?id=50874241",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How are you doing UI/UX with AI/LLMs?",
+      "url": "https://news.ycombinator.com/item?id=50874241",
+      "externalUrl": null,
+      "summary": "Put it simply, how are you doing UI/UX in this era (especially with LLMs)? There is a whole load of new frameworks now that I'm lost in this sea of slop and can't decide on something to even give a try And how do you prevent it from looking vibecoded slop?",
+      "deepenKey": "50874241",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-13T09:16:59Z",
+      "ref": "I17",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "f2ca7789de",
+      "normUrl": "https://news.ycombinator.com/item?id=50872722",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "A better way to monitor kids screen behaviour",
+      "url": "https://news.ycombinator.com/item?id=50872722",
+      "externalUrl": null,
+      "summary": "## The problem There are too many context switching on our devices (desktop, mobile phone, browser, apps), we can start with MacOS and iPhone, especially for kids, when they study and do homework, they do need to use apps and browser on their devices, somehow they can't focus long (10+ minutes), e.g.: they study on math in browser for 5 minutes, then switch to another tab to play games, or switch to discord to chat. As a parent, I can't side aside and star at their screen all the time, so I need a monitor to warn me and them when abstracting behaviours happen.",
+      "deepenKey": "50872722",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-13T04:02:13Z",
+      "ref": "I18",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "16715667fa",
+      "normUrl": "https://producthunt.com/products/brewping",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "BrewPing",
+      "url": "https://www.producthunt.com/products/brewping",
+      "summary": "Control coding agents from your phone over your LAN",
+      "publishedAt": "2026-12-07T06:07:32.000Z",
+      "ref": "I19",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Control coding agents from your phone over your LAN",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-14T06:33:10.312Z"
+      }
+    },
+    {
+      "id": "f3b7968877",
+      "normUrl": "https://producthunt.com/products/vorp",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "VORP",
+      "url": "https://www.producthunt.com/products/vorp",
+      "summary": "Send files to friends directly, ready before you click",
+      "publishedAt": "2026-12-04T05:09:52.000Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Send files to friends directly, ready before you click",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-14T06:33:30.317Z"
+      }
+    },
+    {
+      "id": "d1c52a840c",
+      "normUrl": "https://producthunt.com/products/oriancy-stackguard",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Oriancy StackGuard",
+      "url": "https://www.producthunt.com/products/oriancy-stackguard",
+      "summary": "Offline AST security linter + Auto-Fix for MCP & Docker",
+      "publishedAt": "2026-12-11T16:56:59.000Z",
+      "ref": "I21",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Offline AST security linter + Auto-Fix for MCP & Docker",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-14T06:33:50.662Z"
+      }
+    },
+    {
+      "id": "ec1f6c19c2",
+      "normUrl": "https://producthunt.com/products/bloop-gentle-weight-tracker",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Bloop: Gentle Weight Tracker",
+      "url": "https://www.producthunt.com/products/bloop-gentle-weight-tracker",
+      "summary": "A calm weight tracker with a small group that cheers you on",
+      "publishedAt": "2026-12-03T17:59:59.000Z",
+      "ref": "I22",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A calm weight tracker with a small group that cheers you on",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-14T06:34:10.616Z"
+      }
+    },
+    {
+      "id": "338f28cf7a",
+      "normUrl": "https://producthunt.com/products/termphin",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Termphin",
+      "url": "https://www.producthunt.com/products/termphin",
+      "summary": "SSH sessions that survive anything, on every device",
+      "publishedAt": "2026-11-30T20:30:25.000Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "SSH sessions that survive anything, on every device",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-14T06:34:30.359Z"
+      }
+    },
+    {
+      "id": "3eb24029b7",
+      "normUrl": "https://producthunt.com/products/yprompt",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "yPrompt",
+      "url": "https://www.producthunt.com/products/yprompt",
+      "summary": "Read your script right next to the camera",
+      "publishedAt": "2026-12-07T19:38:17.000Z",
+      "ref": "I24",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Read your script right next to the camera",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-14T06:34:50.377Z"
+      }
+    },
+    {
+      "id": "333573304c",
+      "normUrl": "https://producthunt.com/products/nimbra",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Nimbra",
+      "url": "https://www.producthunt.com/products/nimbra",
+      "summary": "A fast, native email client for Mac, Windows and Linux",
+      "publishedAt": "2026-11-29T13:27:41.000Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A fast, native email client for Mac, Windows and Linux",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-14T06:35:10.398Z"
+      }
+    },
+    {
+      "id": "2113b68b04",
+      "normUrl": "https://producthunt.com/products/matter-mail",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Matter Mail",
+      "url": "https://www.producthunt.com/products/matter-mail",
+      "summary": "Swipe through new mail and keep ongoing emails together",
+      "publishedAt": "2026-12-07T22:59:33.000Z",
+      "ref": "I26",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Swipe through new mail and keep ongoing emails together",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Ask HN: Why are OOO autoreplies ever marked as junk?",
+            "points": 11,
+            "url": "https://news.ycombinator.com/item?id=29745622"
+          }
+        ],
+        "fetchedAt": "2026-12-14T06:35:30.665Z"
+      }
+    },
+    {
+      "id": "b62cd15e8c",
+      "normUrl": "https://producthunt.com/products/satellite-4",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Satellite",
+      "url": "https://www.producthunt.com/products/satellite-4",
+      "summary": "The development environment for coding agents",
+      "publishedAt": "2026-12-11T09:34:58.000Z",
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The development environment for coding agents",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-14T06:35:50.423Z"
+      }
+    },
+    {
+      "id": "02f781a148",
+      "normUrl": "https://producthunt.com/products/softsync",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "SoftSync",
+      "url": "https://www.producthunt.com/products/softsync",
+      "summary": "The all-in-one AI CRM for growth",
+      "publishedAt": "2026-11-08T21:40:23.000Z",
+      "ref": "I28",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The all-in-one AI CRM for growth",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-14T06:36:10.442Z"
+      }
+    },
+    {
+      "id": "556cb993f0",
+      "normUrl": "https://producthunt.com/products/treehouse-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Treehouse",
+      "url": "https://www.producthunt.com/products/treehouse-2",
+      "summary": "A shared folder for your team and your AI agents",
+      "publishedAt": "2026-11-27T21:12:58.000Z",
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A shared folder for your team and your AI agents",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-14T06:36:30.444Z"
+      }
+    },
+    {
+      "id": "a22b673bdf",
+      "normUrl": "https://producthunt.com/products/collections-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Collections",
+      "url": "https://www.producthunt.com/products/collections-2",
+      "summary": "A private media library that makes zero network requests",
+      "publishedAt": "2026-11-18T01:47:16.000Z",
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A private media library that makes zero network requests",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-14T06:36:50.462Z"
+      }
+    },
+    {
+      "id": "ffefaa1656",
+      "normUrl": "https://producthunt.com/products/kotodayori",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "kotodayori",
+      "url": "https://www.producthunt.com/products/kotodayori",
+      "summary": "Type-safe webhook routing for every runtime",
+      "publishedAt": "2026-11-16T14:57:25.000Z",
+      "ref": "I31",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "80f6550e76",
+      "normUrl": "https://producthunt.com/products/sitepeel",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Sitepeel",
+      "url": "https://www.producthunt.com/products/sitepeel",
+      "summary": "Copy any website's design, fonts, colors and assets",
+      "publishedAt": "2026-09-26T10:18:52.000Z",
+      "ref": "I32",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d45aeac428",
+      "normUrl": "https://producthunt.com/products/trash-day-3",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Trash Day",
+      "url": "https://www.producthunt.com/products/trash-day-3",
+      "summary": "Weekly trash pickup for your Mac",
+      "publishedAt": "2026-12-01T19:11:40.000Z",
+      "ref": "I33",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "60be0e1299",
+      "normUrl": "https://producthunt.com/products/rigvane",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Rigvane",
+      "url": "https://www.producthunt.com/products/rigvane",
+      "summary": "Your PC's vitals in one small transparent Windows widget",
+      "publishedAt": "2026-12-07T14:51:06.000Z",
+      "ref": "I34",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "a77ec95d13",
+      "normUrl": "https://producthunt.com/products/lockview",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "LockView",
+      "url": "https://www.producthunt.com/products/lockview",
+      "summary": "Guided Access for your Mac.",
+      "publishedAt": "2026-12-11T02:05:37.000Z",
+      "ref": "I35",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "cee568e48d",
+      "normUrl": "https://producthunt.com/products/agent-by-tarrasmart",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Agent+ by Tarrasmart",
+      "url": "https://www.producthunt.com/products/agent-by-tarrasmart",
+      "summary": "Every missed chat in one inbox, plus tools to sell",
+      "publishedAt": "2026-12-06T11:18:55.000Z",
+      "ref": "I36",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "31ba90854f",
+      "normUrl": "https://producthunt.com/products/localbrief",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "LocalBrief",
+      "url": "https://www.producthunt.com/products/localbrief",
+      "summary": "100% offline AI meeting recorder & studio for iPhone & Mac",
+      "publishedAt": "2026-12-08T02:13:44.000Z",
+      "ref": "I37",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9da886cf4b",
+      "normUrl": "https://news.ycombinator.com/item?id=50884028",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "A robot that physically operate an iPhone",
+      "url": "https://news.ycombinator.com/item?id=50884028",
+      "externalUrl": "https://github.com/physiclaw/PhysiClaw",
+      "summary": null,
+      "deepenKey": "50884028",
+      "via": null,
+      "signal": {
+        "points": 15,
+        "comments": 8
+      },
+      "publishedAt": "2026-12-14T01:54:29Z",
+      "ref": "I38",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "1a01afe6b1",
+      "normUrl": "https://github.com/KeygraphHQ/shannon",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "signal": {
+        "language": "TypeScript",
+        "points": 83
+      },
+      "publishedAt": null,
+      "ref": "I39",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-14T06:36:50.702Z"
+      }
+    },
+    {
+      "id": "9eb0b2fa15",
+      "normUrl": "https://github.com/AlexsJones/llmfit",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "summary": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "signal": {
+        "language": "Rust",
+        "points": 202
+      },
+      "publishedAt": null,
+      "ref": "I40",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Right-sizes LLM models to your system's RAM, CPU, and GPU",
+            "points": 301,
+            "url": "https://news.ycombinator.com/item?id=47211830"
+          }
+        ],
+        "fetchedAt": "2026-12-14T06:36:50.930Z"
+      }
+    },
+    {
+      "id": "a16249fcac",
+      "normUrl": "https://github.com/shiyu-coder/Kronos",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "summary": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "signal": {
+        "language": "Python",
+        "points": 67
+      },
+      "publishedAt": null,
+      "ref": "I41",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Kronos: A Foundation Model for the Language of Financial Markets",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-14T06:36:51.152Z"
+      }
+    },
+    {
+      "id": "e27a28e5dc",
+      "normUrl": "https://github.com/antoniaci/blackbird",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "antoniaci/blackbird",
+      "url": "https://github.com/antoniaci/blackbird",
+      "summary": "An OSINT tool to search for accounts by username and email in social networks.",
+      "signal": {
+        "language": "Python",
+        "points": 67
+      },
+      "publishedAt": null,
+      "ref": "I42",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "An OSINT tool to search for accounts by username and email in social networks.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-14T06:36:51.405Z"
+      }
+    },
+    {
+      "id": "b3fef23eb7",
+      "normUrl": "https://github.com/abhinavxd/libredesk",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "summary": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "signal": {
+        "language": "Go",
+        "points": 134
+      },
+      "publishedAt": null,
+      "ref": "I43",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Show HN: Libredesk – Open-source customer support desk. Single binary app",
+            "points": 376,
+            "url": "https://news.ycombinator.com/item?id=43158166"
+          }
+        ],
+        "fetchedAt": "2026-12-14T06:36:51.671Z"
+      }
+    }
+  ],
+  "deepenedAt": "2026-12-14T06:36:51.671Z"
+}

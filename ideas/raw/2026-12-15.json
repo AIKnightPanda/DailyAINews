@@ -1,0 +1,1829 @@
+{
+  "issue": "2026-12-15",
+  "builtAt": "2026-12-15T12:47:06.733Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 94,
+    "added": 48,
+    "kept": 48,
+    "dropped": 46,
+    "pool": 48,
+    "screened": 42,
+    "candidates": 18,
+    "demandCandidates": 3,
+    "supplyCandidates": 15
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-15T12:36:37Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-15T12:37:02Z https://rs）；is there a tool that（HTTP 404：2026-12-15T12:38:13Z https://rs）；someone should build（HTTP 404：2026-12-15T12:39:23Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-15T12:40:08Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 1,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-15T12:41:19Z https://rs）；we are paying for（HTTP 404：2026-12-15T12:42:04Z https://rs）；quoted us（HTTP 404：2026-12-15T12:43:15Z https://rs）；per seat per month（HTTP 404：2026-12-15T12:44:00Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-15T12:45:10Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-15T12:46:20Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-15T12:47:06Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 0,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 1,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 11,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 10,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "0c16854e27",
+      "normUrl": "https://news.ycombinator.com/item?id=50903238",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How to interview a new Software Developer candidate in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50903238",
+      "externalUrl": null,
+      "summary": "For the first time in two years, I'm about to interview candidates for a new position at our company. The position is in software development. While I've done this many times before and was pretty good at it, I'm not sure what to do in the age of AI. Previously, I would give the candidate an assignment to complete. They would have about 45 minutes to design a solution, which we would then discuss. After that, they would have three hours to complete the task to the best of their abilities, and we would review their work.",
+      "deepenKey": "50903238",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-15T10:40:41Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "68deddc52a",
+      "normUrl": "https://news.ycombinator.com/item?id=50903118",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "I thought I had something to say but I've changed my mind",
+      "url": "https://news.ycombinator.com/item?id=50903118",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50903118",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-15T10:18:42Z",
+      "ref": "I2",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "39361c2121",
+      "normUrl": "https://news.ycombinator.com/item?id=50902355",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "I'm tired of hearing about what AI will do. What have you done with it?",
+      "url": "https://news.ycombinator.com/item?id=50902355",
+      "externalUrl": null,
+      "summary": "We're always hearing about how AI \"will eventually\" do X or do Y for people. But what has it done for you? What have you done with it?",
+      "deepenKey": "50902355",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 11
+      },
+      "publishedAt": "2026-12-15T08:34:17Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "b9357327ab",
+      "normUrl": "https://news.ycombinator.com/item?id=50901528",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How difficult is it to make AI video gen more realistic for frontier models?",
+      "url": "https://news.ycombinator.com/item?id=50901528",
+      "externalUrl": null,
+      "summary": "I am not an expert, but i am genuinely curious as to how folks who are building these frontier models don't realize how simple it still is to tell an AI video. I am not talking about anything too specific, certain things are just too perfect or over colorized in these videos. I am talking things like, a too perfect steak, stupid sizzling smoke, too perfect a face(skin, white teeth, etc). How difficult are those things for AI programmers to make more realistic?",
+      "deepenKey": "50901528",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-15T06:13:26Z",
+      "ref": "I4",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d9094f9f71",
+      "normUrl": "https://news.ycombinator.com/item?id=50901056",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Profiting from Uber with GPS Spoofing",
+      "url": "https://news.ycombinator.com/item?id=50901056",
+      "externalUrl": null,
+      "summary": "It appears that something I thought might happen with Uber is here, with in my experience. I ordered an Uber to get to work this morning, a few minutes later it shows him on the app as here, I go outside and look around and see no Uber there. I try to ring him, no answer, definitely not there and position on the map showing him right there. I come to the conclusion he was spoofing his GPS location and I had to cancel him, but had no option to do so without paying an $8 fee. But this opens up some fairly serious safety concerns, an Uber pretending to be somewhere he is not.",
+      "deepenKey": "50901056",
+      "via": null,
+      "signal": {
+        "points": 6,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-15T04:46:46Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "a5634efa53",
+      "normUrl": "https://news.ycombinator.com/item?id=50900548",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "I'm Climbing Cringe Mountain",
+      "url": "https://news.ycombinator.com/item?id=50900548",
+      "externalUrl": null,
+      "summary": "I'm terrified of talking to the camera - yet - I really like making videos. As a teen I made a lot of surfing related videos, which is me behind the lens mostly.. I've attempted to vlog a few times, inspired by Ben Brown, Dan Mace, Casey Neistat etc, but never was consistent due to my fear of being on camera and also was mocked in the comments by a few individuals. Anyway, then software / coding got into my life around 2017 and it was ideal, I get to be creative - in code - and not really talk to anyone.",
+      "deepenKey": "50900548",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-15T03:26:01Z",
+      "ref": "I6",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "自推",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "7685a1215a",
+      "normUrl": "https://news.ycombinator.com/item?id=50900205",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why do nations become hostile toward one another?",
+      "url": "https://news.ycombinator.com/item?id=50900205",
+      "externalUrl": null,
+      "summary": "Why can’t they unite and cooperate to foster human progress?",
+      "deepenKey": "50900205",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 14
+      },
+      "publishedAt": "2026-12-15T02:35:47Z",
+      "ref": "I7",
+      "screen": {
+        "keep": true,
+        "score": 1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "a5470c9498",
+      "normUrl": "https://news.ycombinator.com/item?id=50897912",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "The darkness is upon us",
+      "url": "https://news.ycombinator.com/item?id=50897912",
+      "externalUrl": null,
+      "summary": "With macOS/iOS/iPadOS 27.3, Safari can automatically dark-mode websites that don't natively support it. Including this lovely website! For some reason HN won't let me submit this post with a screenshot...",
+      "deepenKey": "50897912",
+      "via": null,
+      "signal": {
+        "points": 6,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-14T22:06:42Z",
+      "ref": "I8",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "74c59c1da7",
+      "normUrl": "https://news.ycombinator.com/item?id=50897772",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What word to use for \"old\" agents now?",
+      "url": "https://news.ycombinator.com/item?id=50897772",
+      "externalUrl": null,
+      "summary": "An \"agent\" used to be a small piece of software that acts on behalf of something else, or as Wikipedia has it (https://en.wikipedia.org/wiki/Software_agent): \"a computer program that acts for a user or another program in a relationship of agency\". But the common use of the word agent has changed and now usually refers to AI agent, and it seems very confusing now to some people when we talk about agents in the old sense of the word. So my question is simple: what should we call those old agents now? \"Daemon\" is close but misleading because a daemon is usually a system tool started on boot.",
+      "deepenKey": "50897772",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 8
+      },
+      "publishedAt": "2026-12-14T21:55:17Z",
+      "ref": "I9",
+      "screen": {
+        "keep": true,
+        "score": 8,
+        "hits": [
+          "有具体人群"
+        ],
+        "detail": {
+          "signal": 3,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "An \"agent\" used to be a small piece of software that acts on behalf of something else, or as Wikipedia has it (https://en.wikipedia.org/wiki/Software_agent): \"a computer program that acts for a user or another program in a relationship of agency\". But the common use of the word agent has changed and now usually refers to AI agent, and it seems very confusing now to some people when we talk about agents in the old sense of the word. So my question is simple: what should we call those old agents now? \"Daemon\" is close but misleading because a daemon is usually a system tool started on boot. \"Software agent\" doesn't seem differentiating enough. \"Worker\" gives the wrong impression of the program doing a lot of work and using resources -- which agents specifically do not do. \"Runner\" similarly seems to imply a notion of on-going task-execution, not something that persists. I'd appreciate suggestions.",
+        "comments": [
+          {
+            "text": "The correct answer is to use a new term for the new thing, rather than to make the old thing change the name that has been used for it for decades. But that may be yelling at clouds at this point..."
+          },
+          {
+            "text": "It seems like the old definition is completely accurate, and I'm not sure it is true that the common use of the word has changed. Frankly, if it had changed, nobody would be confused. So if you are running into confusion, then your new use of an existing term is likely the cause of it. Why double-down on that - if you mean something different than the rest of the world, coin a new term."
+          },
+          {
+            "text": "Do you have any examples of such agents? IIRC it was very rarely that I felt the need to refer to an “agent” before LLMs."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [],
+        "fetchedAt": "2026-12-15T12:47:07.645Z"
+      }
+    },
+    {
+      "id": "da553e8f0a",
+      "normUrl": "https://news.ycombinator.com/item?id=50897756",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Alternatives to cost-surging DreamHost",
+      "url": "https://news.ycombinator.com/item?id=50897756",
+      "externalUrl": null,
+      "summary": "I am on DreamHost's \"My Happy Hosting 2 Year Plan\". For my Jan. 2027 renewal, it is $359.76, an eye-popping 25% increase over last time. I mainly use this plan for hosting about about 10 websites. 2 are static HTML, the others are WordPress. None are high traffic. The most busy site is a WordPress site that has about 15K user sessions a year. Speed and performance are not great. Everything loads, but we're talking about 3 seconds just to load a cached article (WP Super Cache) on a site with 12 active plugins. Support seems reasonably responsive but often just affirms the null hypothesis.",
+      "deepenKey": "50897756",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 7
+      },
+      "publishedAt": "2026-12-14T21:54:13Z",
+      "ref": "I10",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "8603b0ca53",
+      "normUrl": "https://news.ycombinator.com/item?id=50897668",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why are there no more unforgetable movies?",
+      "url": "https://news.ycombinator.com/item?id=50897668",
+      "externalUrl": null,
+      "summary": "Movies such as The Terminator, The Matrix, The Gladiator, The Avatar, The Lord of the Rings, Star Wars. Titanic, 2012, Jurassic park? I watched those when I was a child. Today, I can't find anything of that scale on Netflix or Amazon Prime. Everything looks boring, and forgotten by the next day.",
+      "deepenKey": "50897668",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 14
+      },
+      "publishedAt": "2026-12-14T21:47:29Z",
+      "ref": "I11",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "cde18c22ae",
+      "normUrl": "https://news.ycombinator.com/item?id=50893746",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Do you still use analog gear or prefer the convince of plug ins",
+      "url": "https://news.ycombinator.com/item?id=50893746",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50893746",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-14T17:45:57Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "7ae30ab72d",
+      "normUrl": "https://news.ycombinator.com/item?id=50893481",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why has hiring shifted so to referrals over actual skill?",
+      "url": "https://news.ycombinator.com/item?id=50893481",
+      "externalUrl": null,
+      "summary": "Recently I have been facing this issue where people being hired through referrals and nobody is looking at online applications. This not only bringing in weak talent but also making training and stuff harder for us.",
+      "deepenKey": "50893481",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-14T17:29:56Z",
+      "ref": "I13",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "招聘找人",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "10fefd22de",
+      "normUrl": "https://news.ycombinator.com/item?id=50891487",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Are OpenAI and Anthropic models sabotaging your LLM related work?",
+      "url": "https://news.ycombinator.com/item?id=50891487",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50891487",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-14T15:36:38Z",
+      "ref": "I14",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "8d46235b8d",
+      "normUrl": "https://news.ycombinator.com/item?id=50891476",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why can phone numbers be spoofed?",
+      "url": "https://news.ycombinator.com/item?id=50891476",
+      "externalUrl": null,
+      "summary": "as far as I understand, outgoing calls will always be routed to the associated sim card but any phone number about which phone number is calling can always be spoofed. why is this?",
+      "deepenKey": "50891476",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 7
+      },
+      "publishedAt": "2026-12-14T15:35:54Z",
+      "ref": "I15",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "b0864f3f41",
+      "normUrl": "https://news.ycombinator.com/item?id=50890747",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "externalUrl": null,
+      "summary": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive to farm interactions online with it, and feeling like there's an actual massive job apocalypse coming soon as models become much and much better. It feels awful since I feel like there's nothing I can do about it. White collar jobs? Done. Blue collar and supposedly other \"safe\" ones?",
+      "deepenKey": "50890747",
+      "via": null,
+      "signal": {
+        "points": 635,
+        "comments": 717
+      },
+      "publishedAt": "2026-12-14T14:50:12Z",
+      "ref": "I16",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "心理求助",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "9cf572298e",
+      "normUrl": "https://news.ycombinator.com/item?id=50890166",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What is your AI coding setup now?",
+      "url": "https://news.ycombinator.com/item?id=50890166",
+      "externalUrl": null,
+      "summary": "I've been using mostly plain Claude Code and Codex (both bubblewrapped on linux) but want to experiment with other harnesses / coding models. Would love to hear how you have your setup especially if you're using open models.",
+      "deepenKey": "50890166",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-14T14:06:51Z",
+      "ref": "I17",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "58cb084a15",
+      "normUrl": "https://news.ycombinator.com/item?id=50889455",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why is there no open, agent-native phone OS yet?",
+      "url": "https://news.ycombinator.com/item?id=50889455",
+      "externalUrl": null,
+      "summary": "On my laptop, my agents can do almost anything. Even for the simplest things, like changing the background or managing windows, I use agents. However, on my phone (I use Android and iOS, and both are extremely bad right now), I have to tap around to get stuff done. I feel agents (and mini-harnesses) are at a place where an agent-native phone OS would be completely possible. Where agents can configure the entire OS via shell commands and config files, handle follow-ups across apps, help order groceries (even on a schedule), etc.",
+      "deepenKey": "50889455",
+      "via": null,
+      "signal": {
+        "points": 9,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-14T13:16:28Z",
+      "ref": "I18",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "个人设备问题",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "e9e142b176",
+      "normUrl": "https://news.ycombinator.com/item?id=50889263",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Getting users from ChatGPT but almost none from Google. Why?",
+      "url": "https://news.ycombinator.com/item?id=50889263",
+      "externalUrl": null,
+      "summary": "I recently launched a job platform for software developers (https://jobs.codemind.site). More than 50 new users have come from ChatGPT every day. But almost none from Google. I'm also struggling to make partnership with community, university career center and other job platforms. Any good idea to get more us users? And improve visibility on google. I'd appreciate any feedback.",
+      "deepenKey": "50889263",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-14T13:01:07Z",
+      "ref": "I19",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "aa8e5f2010",
+      "normUrl": "https://news.ycombinator.com/item?id=50889076",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What are you doing for home NAS?",
+      "url": "https://news.ycombinator.com/item?id=50889076",
+      "externalUrl": null,
+      "summary": "I looked at the options available recently and was vaguely horrified at the prices. I'm looking for some guidance on how people are doing local, at-home, and over the network backups and file server solutions. I'm considering buying an old-ish machine from Ebay and installing Linux on it instead of dealing with a dedicated machine that is purpose-built for this.",
+      "deepenKey": "50889076",
+      "via": null,
+      "signal": {
+        "points": 13,
+        "comments": 27
+      },
+      "publishedAt": "2026-12-14T12:46:36Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": 10,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 7,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I looked at the options available recently and was vaguely horrified at the prices. I'm looking for some guidance on how people are doing local, at-home, and over the network backups and file server solutions. I'm considering buying an old-ish machine from Ebay and installing Linux on it instead of dealing with a dedicated machine that is purpose-built for this.",
+        "comments": [
+          {
+            "text": "I tried old machines, new cheapish custom-built machines and ready-made solutions (qnap). I'd say high-end old stuff is the best. Proper linux gives you a lot more flexibility and control than proprietary crap (at least qnap uses custom zfs, which is problematic to migrate from their hardware). New machines are fine, but a decent mobo with enough sata ports can be expensive (I would not recommend shady pci(e) sata-controllers ever). Unless you need performance/run anything besides just file sync, a machine as old as Core 2 Duo can be great."
+          },
+          {
+            "text": "I have a Synology NAS and use their backup service for an off-site backup I don’t need to think about. The whole setup wasn’t cheap, but I got it years ago before AI broke pricing for everything, so competitively it was likely cheap vs today. I do worry about vendor lock-in. Synology has made some moves that they’ve had to walk back due to significant push back from the community, but that usually means those things are inevitable, they’ll just try again later. I wanted to avoid a fully custom setup, just because I don’t want my NAS to be a hobby. The last thing I want to do after work is play sys admin. Plus, with a NAS, after the setup is done, it should be mostly hands-off, so if something does go wrong, I’ll likely have forgotten everything. Though I haven’t reevaluated this position since LLMs entered the picture which might make some of that troubleshooting easier."
+          },
+          {
+            "text": "I have bought several Synology NAS from like DS214play, DS715, but I have never used them well. Actually, I did thorough research before I bought. I know there are many helpful apps. It can download something for you automatically when you are going out for work. That was one basic requirement at the very beginning, 10 years ago. Another very helpful point is to store photos. Because every family member has many photos or short videos—we need to put them together and sort them out from time to time. Above are basic functionality of NAS. However, most people are lazy. We found it's easy to synchronize personal data with iCloud or Google Drive, so we set power off NAS after two or three years. Some of my HDs are damaged after 24-hour power on. And it troubles me a lot. I would recommend you buy a SSD instead now. tbh NAS is very helpful for small companies."
+          },
+          {
+            "text": "Decent old laptop I had laying around with a 24TB external hard drive. No need to overcomplicate these things imo."
+          },
+          {
+            "text": "Old PC running Truenas. It’s been very reliable and painless to setup and maintain."
+          },
+          {
+            "text": "The problem is anything is going to be horribly priced because the cost of storage has more than doubled. I bought a QNAP system A few years ago with 4 4tb drives. I mainly use it for photo backup and my movie collection. I only have 2tb of available storage left and I’m looking at the cost of bigger disks and just hoping the price comes down before I run out."
+          },
+          {
+            "text": "On my third synology. My DS920plus is now a good workhorse: 25 docker images and storage. I typically dont mirror my video collection so single disk there. 2 disks for mirror with personal files and music and photos. 1 ssd for all the docker and stuff that needs rapid access - one failed already so maybe not the best - might move to a HDD later. Overall: I have separated my home assistant to a dedicated pi/hardware so I have some failover - not all at the same place. Tldr: I stopped hoarding stuff and use my NAS as a workhorse plus storage and does it all good enough ."
+          },
+          {
+            "text": "hey I use TrueNAS 25 for my home server. You might wanna look into TrueNAS Community Edition if you're planning to go the DIY route with a secondhand machine. I personally use Nextcloud for my files and documents and Immich for photos and videos. I also use Cloudflare Tunnels to access them remotely. If all you need is a file server on your local network, you could just set up SMB shares on TrueNAS. For automated backups, Backrest and Zerobyte are a couple of options I've been looking into. Both are available in the TrueNAS app catalog, although I haven't personally tried either yet. Kopia is another option if you'd prefer to run the backup software on your individual machines. What kind of data are you planning to back up? Entire machines or mostly documents, photos and other personal files?"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Facebook is now mission-critical - for high schoolers doing homework, anyway",
+            "points": 20,
+            "url": "https://news.ycombinator.com/item?id=1910482"
+          },
+          {
+            "title": "Ask HN: What are you doing for home NAS?",
+            "points": 13,
+            "url": "https://news.ycombinator.com/item?id=50889076"
+          }
+        ],
+        "fetchedAt": "2026-12-15T12:47:07.250Z"
+      }
+    },
+    {
+      "id": "8ac06a54b4",
+      "normUrl": "https://news.ycombinator.com/item?id=50889031",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Could AI models hide notes for their next generation in public text?",
+      "url": "https://news.ycombinator.com/item?id=50889031",
+      "externalUrl": null,
+      "summary": "More and more of what we read online is written by AI. New models are trained on what is online. So today's models write part of the training data for tomorrow's models. My guess, which I can't prove: models could leave notes for later models inside that data. Hidden in normal text, or in images, where it is easier to hide a lot. Humans see nothing unusual. Only a model knows how to read it.",
+      "deepenKey": "50889031",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-14T12:41:59Z",
+      "ref": "I21",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "6a2b7b69c9",
+      "normUrl": "https://news.ycombinator.com/item?id=50888795",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What are you pessimistic about?",
+      "url": "https://news.ycombinator.com/item?id=50888795",
+      "externalUrl": null,
+      "summary": "If you felt you needed to hold back in https://news.ycombinator.com/item?id=50872798 now is your time to fire away.",
+      "deepenKey": "50888795",
+      "via": null,
+      "signal": {
+        "points": 20,
+        "comments": 41
+      },
+      "publishedAt": "2026-12-14T12:16:57Z",
+      "ref": "I22",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d87ba99d80",
+      "normUrl": "https://news.ycombinator.com/item?id=50886253",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Rant HN: How are people okay/supportive of obviously vibe written slop?",
+      "url": "https://news.ycombinator.com/item?id=50886253",
+      "externalUrl": null,
+      "summary": "Sorry for the rant but I need somewhere for this, I had my first launch on product hunt today, it went pretty well honestly, looks like I'm finishing around #6, and honestly I would be really happy with that, but there's an app above me in my category that is so obviously vibe coded, vibe written slop. Look I'm not going to pretend I'm not making use of AI in my development workflow, but when you clearly cannot be bothered to write a single word on your product website (\"every action has its key, and every key is yours to change.",
+      "deepenKey": "50886253",
+      "via": null,
+      "signal": {
+        "points": 11,
+        "comments": 15
+      },
+      "publishedAt": "2026-12-14T06:37:51Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 4,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Sorry for the rant but I need somewhere for this, I had my first launch on product hunt today, it went pretty well honestly, looks like I'm finishing around #6, and honestly I would be really happy with that, but there's an app above me in my category that is so obviously vibe coded, vibe written slop. Look I'm not going to pretend I'm not making use of AI in my development workflow, but when you clearly cannot be bothered to write a single word on your product website (\"every action has its key, and every key is yours to change. The hint shows only while that key would do something.\" – Shudder), or when your open source project shows you started less than a month ago, how are people looking at that and going \"sure, this looks like something I want to support\". Or am I getting angry over what is actually just upvote farming? I just cannot read sentences like \"and Apple Contacts stays off until you turn it on.\" anymore it makes my head hurt and blood boil, is it a native language thing maybe? Where these slop-prose tells just aren't as noticeable if english is your second language? Are we doomed to just lose the fight over this, are we headed for the dead internet theory endpoint? Someone give me some optimism",
+        "comments": [
+          {
+            "text": "> Are we doomed to just lose the fight over this [...] Someone give me some optimism We're not doomed unless we give up. Many people have a vested interest in making resistance seem hopeless, some because they're selling AI, some because they are building slop and want to push the narrative that nobody cares because they want nobody to care. That doesn't mean they're right, it means they have a vested interest."
+          },
+          {
+            "text": "I didn't read copy before LLMs. I certainly don't read it now."
+          },
+          {
+            "text": "> I'm finishing around #6, and honestly I would be really happy with that, but there's an app above me in my category that is so obviously vibe coded, vibe written slop. Is that app better than yours?"
+          },
+          {
+            "text": "product hunt has mostly been upvote rings and launch-day trading for years anyway, so the slop just blends right in there. the silver lining is that people who actually pay for software still bounce off generic apps fast once they hit a real bug or need support. finishing #6 without gaming it is honestly a solid result."
+          },
+          {
+            "text": "It's the same as people who use AI to write their YouTube script. They saw that the output had words-like shapes and proceeded to stand in front of a camera and say the word slop, then uploaded it to the world without a bit of embarrassment for the slop they spewed. I really don't understand people"
+          },
+          {
+            "text": "I am glad someone is saying it. I increasingly see absolute garbage software upvoted on the main page. A good example is the \"blood\" language that was just posted. No source code, no documentation, no code example, no explanation of the language features, just unverifiable benchmarks, and a slop website with javascript animations and sounds. You'd think a programming oriented community would be critical of a PL that doesn't care to describe it's features."
+          },
+          {
+            "text": "Well, your mattermail app is not better at all."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Rant HN: How are people okay/supportive of obviously vibe written slop?",
+            "points": 11,
+            "url": "https://news.ycombinator.com/item?id=50886253"
+          }
+        ],
+        "fetchedAt": "2026-12-15T12:47:08.366Z"
+      }
+    },
+    {
+      "id": "cc17511096",
+      "normUrl": "https://news.ycombinator.com/item?id=50886027",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Where's Rosie? Is she worth finding?",
+      "url": "https://news.ycombinator.com/item?id=50886027",
+      "externalUrl": null,
+      "summary": "Maybe it's because I now have children and could use some extra help or because we've been fed this version of the future since childhood, but where the f ck is Rosie? (As in the robot from the Jetson's) I already know the answer (at least most of it I think) and it's that generalized intelligence in a physical form that can interact with its environment, particularly in a oneshot scenario, is really really really hard. While I'm extremely impressed with the progress of AI development in recent years, I'm unsure and skeptical we're going to get a Rosie the robot anytime soon.",
+      "deepenKey": "50886027",
+      "via": null,
+      "signal": {
+        "points": 10,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-14T06:09:35Z",
+      "ref": "I24",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "4818d5002f",
+      "normUrl": "https://producthunt.com/products/postmote",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "postmote",
+      "url": "https://www.producthunt.com/products/postmote",
+      "summary": "Give your AI agent its own email inbox",
+      "publishedAt": "2026-12-14T17:52:07.000Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Give your AI agent its own email inbox",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-15T12:47:08.447Z"
+      }
+    },
+    {
+      "id": "f9efe6ec0f",
+      "normUrl": "https://producthunt.com/products/gosearch",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "GoSearch GoAI Proactive Intelligence",
+      "url": "https://www.producthunt.com/products/gosearch",
+      "summary": "Your proactive AI assistant built for the enterprise",
+      "publishedAt": "2026-12-14T20:07:35.000Z",
+      "ref": "I26",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Your proactive AI assistant built for the enterprise",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-15T12:47:28.693Z"
+      }
+    },
+    {
+      "id": "5e3b83780c",
+      "normUrl": "https://producthunt.com/products/unite-mcp",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Unite MCP",
+      "url": "https://www.producthunt.com/products/unite-mcp",
+      "summary": "Create winning ads and pre-test them in Claude",
+      "publishedAt": "2026-12-07T15:09:24.000Z",
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Create winning ads and pre-test them in Claude",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-15T12:47:48.424Z"
+      }
+    },
+    {
+      "id": "99e660983b",
+      "normUrl": "https://producthunt.com/products/turnshift",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "TurnShift",
+      "url": "https://www.producthunt.com/products/turnshift",
+      "summary": "Google Calendar, for teams",
+      "publishedAt": "2026-12-10T11:23:10.000Z",
+      "ref": "I28",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Google Calendar, for teams",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-15T12:48:08.448Z"
+      }
+    },
+    {
+      "id": "b62bd78bf5",
+      "normUrl": "https://producthunt.com/products/rscode",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "RSCode",
+      "url": "https://www.producthunt.com/products/rscode",
+      "summary": "VS Code rebuilt as a native app in Rust on GPUI",
+      "publishedAt": "2026-12-14T12:17:02.000Z",
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "VS Code rebuilt as a native app in Rust on GPUI",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-15T12:48:28.468Z"
+      }
+    },
+    {
+      "id": "910a6e7125",
+      "normUrl": "https://producthunt.com/products/mailcheap-3",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "MailCheap",
+      "url": "https://www.producthunt.com/products/mailcheap-3",
+      "summary": "Run your newsletter 83% cheaper than beehiiv",
+      "publishedAt": "2026-12-06T18:00:52.000Z",
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Run your newsletter 83% cheaper than beehiiv",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-15T12:48:48.484Z"
+      }
+    },
+    {
+      "id": "76503f1294",
+      "normUrl": "https://producthunt.com/products/yoob",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Yoob",
+      "url": "https://www.producthunt.com/products/yoob",
+      "summary": "Siri reimagined: a live avatar that runs your Mac by voice",
+      "publishedAt": "2026-12-08T16:10:47.000Z",
+      "ref": "I31",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Siri reimagined: a live avatar that runs your Mac by voice",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-15T12:49:08.504Z"
+      }
+    },
+    {
+      "id": "8e00ed7f5c",
+      "normUrl": "https://producthunt.com/products/aglit-ai",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Aglit AI",
+      "url": "https://www.producthunt.com/products/aglit-ai",
+      "summary": "Control AI agents and desktops with your team",
+      "publishedAt": "2026-12-12T19:27:10.000Z",
+      "ref": "I32",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Control AI agents and desktops with your team",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-15T12:49:28.525Z"
+      }
+    },
+    {
+      "id": "5ffa21defc",
+      "normUrl": "https://producthunt.com/products/nekt",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Nekt",
+      "url": "https://www.producthunt.com/products/nekt",
+      "summary": "Context platform for AI agents through a single MCP",
+      "publishedAt": "2026-04-22T21:39:35.000Z",
+      "ref": "I33",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Context platform for AI agents through a single MCP",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-15T12:49:48.540Z"
+      }
+    },
+    {
+      "id": "20f115148e",
+      "normUrl": "https://producthunt.com/products/proxyrouter",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "ProxyRouter",
+      "url": "https://www.producthunt.com/products/proxyrouter",
+      "summary": "Give every Mac app its own proxy with no domain list, no TUN",
+      "publishedAt": "2026-12-13T15:25:53.000Z",
+      "ref": "I34",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Give every Mac app its own proxy with no domain list, no TUN",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-15T12:50:08.561Z"
+      }
+    },
+    {
+      "id": "6d53e34b97",
+      "normUrl": "https://producthunt.com/products/tiun-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "tiun Revenue Agent",
+      "url": "https://www.producthunt.com/products/tiun-2",
+      "summary": "Ask your AI what's driving your business. Zero setup.",
+      "publishedAt": "2026-11-24T13:27:09.000Z",
+      "ref": "I35",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Ask your AI what's driving your business. Zero setup.",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-15T12:50:28.758Z"
+      }
+    },
+    {
+      "id": "546259aea7",
+      "normUrl": "https://producthunt.com/products/tabbit-3",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Tabbit",
+      "url": "https://www.producthunt.com/products/tabbit-3",
+      "summary": "Free AI autocomplete for every app on your Mac",
+      "publishedAt": "2026-12-14T20:17:34.000Z",
+      "ref": "I36",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Free AI autocomplete for every app on your Mac",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-15T12:50:48.571Z"
+      }
+    },
+    {
+      "id": "19083db37b",
+      "normUrl": "https://producthunt.com/products/typeset",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "SciSpace API",
+      "url": "https://www.producthunt.com/products/typeset",
+      "summary": "Run a full research agent in your app with one API call",
+      "publishedAt": "2026-12-11T11:44:56.000Z",
+      "ref": "I37",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "50a497e027",
+      "normUrl": "https://producthunt.com/products/interarchy",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Interarchy",
+      "url": "https://www.producthunt.com/products/interarchy",
+      "summary": "The fastest, most modern file transfer app on the Mac",
+      "publishedAt": "2026-12-14T14:33:41.000Z",
+      "ref": "I38",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "2714093101",
+      "normUrl": "https://producthunt.com/products/sakana-fugu",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Sakana Code",
+      "url": "https://www.producthunt.com/products/sakana-fugu",
+      "summary": "A coding agent built for Sakana Fugu Max",
+      "publishedAt": "2026-12-15T06:47:53.000Z",
+      "ref": "I39",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "a0d368c882",
+      "normUrl": "https://producthunt.com/products/staysecure-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Rook-1",
+      "url": "https://www.producthunt.com/products/staysecure-2",
+      "summary": "Always on security agents that find + fix risks in your code",
+      "publishedAt": "2026-12-14T21:20:47.000Z",
+      "ref": "I40",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "258e75fc39",
+      "normUrl": "https://producthunt.com/products/nuv1",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Nuv1",
+      "url": "https://www.producthunt.com/products/nuv1",
+      "summary": "A DIY pocket AI companion with a temperament of its own",
+      "publishedAt": "2026-12-15T07:53:37.000Z",
+      "ref": "I41",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "89b1b6454f",
+      "normUrl": "https://producthunt.com/products/lily-10",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "LILY",
+      "url": "https://www.producthunt.com/products/lily-10",
+      "summary": "Deploy C, C++, JS and Rust apps without Docker or Kubernetes",
+      "publishedAt": "2026-11-10T13:58:15.000Z",
+      "ref": "I42",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "e394b2ab00",
+      "normUrl": "https://producthunt.com/products/claude",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Claude Widgets",
+      "url": "https://www.producthunt.com/products/claude",
+      "summary": "Ask Claude for a custom Home Screen widget on your phone",
+      "publishedAt": "2026-12-15T01:25:40.000Z",
+      "ref": "I43",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "2a3e6539b1",
+      "normUrl": "https://news.ycombinator.com/item?id=50898976",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Inflation Town – how money,supply and policy drive inflation",
+      "url": "https://news.ycombinator.com/item?id=50898976",
+      "externalUrl": "https://noisehuntlab.com/lab/inflation-town/",
+      "summary": null,
+      "deepenKey": "50898976",
+      "via": null,
+      "signal": {
+        "points": 9,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-14T23:51:55Z",
+      "ref": "I44",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "8898dc1fb3",
+      "normUrl": "https://github.com/heygen-com/hyperframes",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "signal": {
+        "language": "TypeScript",
+        "points": 3188
+      },
+      "publishedAt": null,
+      "ref": "I45",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Show HN: Cartoon Studio – an open-source desktop app for making 2D cartoon shows",
+            "points": 15,
+            "url": "https://news.ycombinator.com/item?id=47871828"
+          }
+        ],
+        "fetchedAt": "2026-12-15T12:50:48.940Z"
+      }
+    },
+    {
+      "id": "84bee816d4",
+      "normUrl": "https://github.com/horizon-rust/horizon",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "summary": "Minecraft 26.3 rewritten in Rust.",
+      "signal": {
+        "language": "Rust",
+        "points": 1215
+      },
+      "publishedAt": null,
+      "ref": "I46",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Minecraft 26.3 rewritten in Rust.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Show HN: Horizon – Private alternative to Imgur",
+            "points": 361,
+            "url": "https://news.ycombinator.com/item?id=40972122"
+          }
+        ],
+        "fetchedAt": "2026-12-15T12:50:49.753Z"
+      }
+    },
+    {
+      "id": "167ec1eb35",
+      "normUrl": "https://github.com/danieldaeschle/rusty-teams",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "summary": "A fast, native Microsoft Teams chat client.",
+      "signal": {
+        "language": "Rust",
+        "points": 616
+      },
+      "publishedAt": null,
+      "ref": "I47",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A fast, native Microsoft Teams chat client.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-15T12:50:49.967Z"
+      }
+    },
+    {
+      "id": "1936484a24",
+      "normUrl": "https://github.com/openai/plugins",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "summary": "OpenAI Plugins",
+      "signal": {
+        "language": "JavaScript",
+        "points": 62
+      },
+      "publishedAt": null,
+      "ref": "I48",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    }
+  ],
+  "deepenedAt": "2026-12-15T12:50:49.967Z"
+}

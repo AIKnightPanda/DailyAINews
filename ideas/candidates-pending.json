@@ -1,21 +1,21 @@
 {
-  "fetchedAt": "2026-12-16T07:52:13.982Z",
+  "fetchedAt": "2026-12-16T23:11:21.888Z",
   "windowDays": 3,
-  "windowUntil": "2026-12-16T23:59:59.000Z",
+  "windowUntil": "2026-12-17T23:59:59.000Z",
   "sources": [
     {
       "id": "somebodymakethis",
       "name": "r/SomebodyMakeThis",
       "status": "error",
       "pool": true,
-      "error": "HTTP 404：2026-12-16T07:41:00Z https://rss.reddit.com/ Not Found"
+      "error": "HTTP 404：2026-12-16T23:00:53Z https://rss.reddit.com/ Not Found"
     },
     {
       "id": "reddit-search",
       "name": "Reddit 需求短语",
       "status": "error",
       "pool": true,
-      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-16T07:42:10Z https://rs）；is there a tool that（HTTP 404：2026-12-16T07:43:21Z https://rs）；someone should build（HTTP 404：2026-12-16T07:44:06Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-16T07:45:16Z https://rs）"
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-16T23:01:18Z https://rs）；is there a tool that（HTTP 404：2026-12-16T23:02:03Z https://rs）；someone should build（HTTP 404：2026-12-16T23:03:14Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-16T23:04:24Z https://rs）"
     },
     {
       "id": "softwarerecs",
@@ -43,28 +43,28 @@
       "name": "Reddit 付费信号",
       "status": "error",
       "pool": true,
-      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-16T07:46:02Z https://rs）；we are paying for（HTTP 404：2026-12-16T07:47:12Z https://rs）；quoted us（HTTP 404：2026-12-16T07:48:22Z https://rs）；per seat per month（HTTP 404：2026-12-16T07:49:08Z https://rs）"
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-16T23:05:09Z https://rs）；we are paying for（HTTP 404：2026-12-16T23:06:20Z https://rs）；quoted us（HTTP 404：2026-12-16T23:07:05Z https://rs）；per seat per month（HTTP 404：2026-12-16T23:08:15Z https://rs）"
     },
     {
       "id": "msp",
       "name": "r/msp",
       "status": "error",
       "pool": true,
-      "error": "HTTP 404：2026-12-16T07:50:18Z https://rss.reddit.com/ Not Found"
+      "error": "HTTP 404：2026-12-16T23:09:01Z https://rss.reddit.com/ Not Found"
     },
     {
       "id": "sysadmin",
       "name": "r/sysadmin",
       "status": "error",
       "pool": true,
-      "error": "HTTP 404：2026-12-16T07:51:03Z https://rss.reddit.com/ Not Found"
+      "error": "HTTP 404：2026-12-16T23:10:11Z https://rss.reddit.com/ Not Found"
     },
     {
       "id": "microsaas",
       "name": "r/microsaas",
       "status": "error",
       "pool": true,
-      "error": "HTTP 404：2026-12-16T07:52:13Z https://rss.reddit.com/ Not Found"
+      "error": "HTTP 404：2026-12-16T23:11:21Z https://rss.reddit.com/ Not Found"
     },
     {
       "id": "ycrfs",
@@ -77,7 +77,7 @@
       "id": "trendsvc",
       "name": "Trends.vc",
       "status": "ok",
-      "items": 1,
+      "items": 2,
       "pool": false
     },
     {
@@ -91,14 +91,14 @@
       "id": "showhn",
       "name": "Show HN",
       "status": "ok",
-      "items": 3,
+      "items": 1,
       "pool": true
     },
     {
       "id": "github-trending",
       "name": "GitHub Trending",
       "status": "ok",
-      "items": 11,
+      "items": 12,
       "pool": true
     },
     {
@@ -110,6 +110,26 @@
     }
   ],
   "items": [
+    {
+      "id": "8c674711cb",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/95881/lightweight-alternatives-to-tailwind-css-for-static-sites",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Lightweight alternatives to Tailwind CSS for static sites?",
+      "url": "https://softwarerecs.stackexchange.com/questions/95881/lightweight-alternatives-to-tailwind-css-for-static-sites",
+      "summary": "I've been experimenting with AI to build a few static sites with Astro and noticed that most templates seem to use Tailwind CSS. The results are pretty good, but I'd like to simplify things and have more control over the code. What CSS frameworks would you recommend for static websites that need little or no JavaScript?",
+      "deepenKey": "95881",
+      "signal": {
+        "score": 2,
+        "views": 70,
+        "answers": 1,
+        "unanswered": true
+      },
+      "publishedAt": "2026-12-05T08:09:54.000Z"
+    },
     {
       "id": "69a4744f86",
       "normUrl": "https://softwarerecs.stackexchange.com/questions/27542/js-library-that-displays-pdf-as-flipbooks",
@@ -124,7 +144,7 @@
       "deepenKey": "27542",
       "signal": {
         "score": 6,
-        "views": 3326,
+        "views": 3330,
         "answers": 1,
         "unanswered": true
       },
@@ -144,7 +164,7 @@
       "deepenKey": "86641",
       "signal": {
         "score": 3,
-        "views": 629,
+        "views": 632,
         "answers": 3,
         "unanswered": true
       },
@@ -164,7 +184,7 @@
       "deepenKey": "11911",
       "signal": {
         "score": 1,
-        "views": 212,
+        "views": 214,
         "answers": 0,
         "unanswered": true
       },
@@ -184,7 +204,7 @@
       "deepenKey": "34106",
       "signal": {
         "score": 1,
-        "views": 1194,
+        "views": 1196,
         "answers": 3,
         "unanswered": true
       },
@@ -204,7 +224,7 @@
       "deepenKey": "80338",
       "signal": {
         "score": 3,
-        "views": 2122,
+        "views": 2123,
         "answers": 2,
         "unanswered": true
       },
@@ -224,31 +244,11 @@
       "deepenKey": "29935",
       "signal": {
         "score": 2,
-        "views": 759,
+        "views": 761,
         "answers": 1,
         "unanswered": true
       },
       "publishedAt": "2016-02-19T00:14:57.000Z"
-    },
-    {
-      "id": "8c674711cb",
-      "normUrl": "https://softwarerecs.stackexchange.com/questions/95881/lightweight-alternatives-to-tailwind-css-for-static-sites",
-      "sourceId": "softwarerecs",
-      "source": "Software Recommendations",
-      "sourceHome": "https://softwarerecs.stackexchange.com/",
-      "side": "demand",
-      "pool": true,
-      "title": "Lightweight alternatives to Tailwind CSS for static sites?",
-      "url": "https://softwarerecs.stackexchange.com/questions/95881/lightweight-alternatives-to-tailwind-css-for-static-sites",
-      "summary": "I've been experimenting with AI to build a few static sites with Astro and noticed that most templates seem to use Tailwind CSS. The results are pretty good, but I'd like to simplify things and have more control over the code. What CSS frameworks would you recommend for static websites that need little or no JavaScript?",
-      "deepenKey": "95881",
-      "signal": {
-        "score": 2,
-        "views": 66,
-        "answers": 0,
-        "unanswered": true
-      },
-      "publishedAt": "2026-12-05T08:09:54.000Z"
     },
     {
       "id": "9ce2c6e2e5",
@@ -284,7 +284,7 @@
       "deepenKey": "95102",
       "signal": {
         "score": 1,
-        "views": 82,
+        "views": 83,
         "answers": 1,
         "unanswered": true
       },
@@ -304,7 +304,7 @@
       "deepenKey": "74121",
       "signal": {
         "score": 0,
-        "views": 770,
+        "views": 771,
         "answers": 1,
         "unanswered": true
       },
@@ -324,7 +324,7 @@
       "deepenKey": "95427",
       "signal": {
         "score": 1,
-        "views": 67,
+        "views": 70,
         "answers": 2,
         "unanswered": true
       },
@@ -364,7 +364,7 @@
       "deepenKey": "46914",
       "signal": {
         "score": 1,
-        "views": 534,
+        "views": 535,
         "answers": 3,
         "unanswered": true
       },
@@ -384,7 +384,7 @@
       "deepenKey": "90411",
       "signal": {
         "score": 0,
-        "views": 1250,
+        "views": 1252,
         "answers": 1,
         "unanswered": true
       },
@@ -404,7 +404,7 @@
       "deepenKey": "38140",
       "signal": {
         "score": 1,
-        "views": 558,
+        "views": 559,
         "answers": 1,
         "unanswered": true
       },
@@ -424,7 +424,7 @@
       "deepenKey": "88485",
       "signal": {
         "score": 1,
-        "views": 201,
+        "views": 202,
         "answers": 2,
         "unanswered": true
       },
@@ -444,7 +444,7 @@
       "deepenKey": "356",
       "signal": {
         "score": 14,
-        "views": 695,
+        "views": 697,
         "answers": 3,
         "unanswered": true
       },
@@ -484,7 +484,7 @@
       "deepenKey": "95408",
       "signal": {
         "score": 1,
-        "views": 80,
+        "views": 81,
         "answers": 1,
         "unanswered": true
       },
@@ -564,7 +564,7 @@
       "deepenKey": "82073",
       "signal": {
         "score": 2,
-        "views": 1303,
+        "views": 1304,
         "answers": 2,
         "unanswered": true
       },
@@ -604,11 +604,111 @@
       "deepenKey": "90030",
       "signal": {
         "score": 0,
-        "views": 1328,
+        "views": 1329,
         "answers": 1,
         "unanswered": true
       },
       "publishedAt": "2024-03-06T10:13:04.000Z"
+    },
+    {
+      "id": "b012fb50a2",
+      "normUrl": "https://news.ycombinator.com/item?id=50927198",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Do I need to teach my kids to read?",
+      "url": "https://news.ycombinator.com/item?id=50927198",
+      "externalUrl": null,
+      "summary": "(just kidding, I'm not seriously planning that sort of thing) After seeing the recent announcement of OpenAI Skydive[0], I had to share the elevator with someone making voice notes on all their WhatsApp chats. That makes me wonder: as computer interfaces transition away from typing, will text itself eventually become a thing of the past? Out in the real world, I see a lot of people that prefer to learn and/or communicate via spoken words or body language. In the past, Inca empire was able to make it pretty far using quipu record-keeping instead of formalized scripts.",
+      "deepenKey": "50927198",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-16T22:26:18Z"
+    },
+    {
+      "id": "d811062f2b",
+      "normUrl": "https://news.ycombinator.com/item?id=50926740",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Canadian Bill C-22 (Lawful Access Act): Is Tailscale at Risk?",
+      "url": "https://news.ycombinator.com/item?id=50926740",
+      "externalUrl": null,
+      "summary": "The Speaker of the Canadian Senate just confirmed that Bill C-22, the Lawful Access Act, has received royal assent. It is now law. Since Tailscale is a Canadian company, would it mean that tailnets are now potentially at risk? https://en.wikipedia.org/wiki/Lawful_Access_Act",
+      "deepenKey": "50926740",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-16T21:52:03Z"
+    },
+    {
+      "id": "bf9a726806",
+      "normUrl": "https://news.ycombinator.com/item?id=50924910",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What happened to Anthropic's C compiler?",
+      "url": "https://news.ycombinator.com/item?id=50924910",
+      "externalUrl": null,
+      "summary": "I was wondering what happened to Anthropic's C compiler? Are there any other AI-driven projects that are working on building better compilers?",
+      "deepenKey": "50924910",
+      "via": null,
+      "signal": {
+        "points": 7,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-16T19:42:21Z"
+    },
+    {
+      "id": "175c9f6fba",
+      "normUrl": "https://news.ycombinator.com/item?id=50922488",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why is there such glee for AI subsuming humanity?",
+      "url": "https://news.ycombinator.com/item?id=50922488",
+      "externalUrl": null,
+      "summary": "I ask this here, because I see it here so often. HN seems to be biased in favor of AI, possibly through bots, or possibly authentically. I don't have enough information to differentiate. For some topics, it's obviously bots - see Waymo. I also feel glee- at the prospect of all of the tech companies that have used their monopolistic techniques to force us into a state of shared vendor lock in - maybe we can finally break their grip - I just want to control my own devices. But I feel no glee at AI companies training on stolen art to replace the animators, the artists, the musicians..",
+      "deepenKey": "50922488",
+      "via": null,
+      "signal": {
+        "points": 130,
+        "comments": 200
+      },
+      "publishedAt": "2026-12-16T17:10:35Z"
+    },
+    {
+      "id": "e4dd3c7aba",
+      "normUrl": "https://news.ycombinator.com/item?id=50919835",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What job is there even for me?",
+      "url": "https://news.ycombinator.com/item?id=50919835",
+      "externalUrl": null,
+      "summary": "I am a 16 year old student. I have to choose an education for my self soon where I am from. Ever since I was little, I never really viewed myself in any sort of job situations or even being in school long. I have wanted to work with different themes many times, but not one of them to call a \"dream\". I do not want to do a giant effort if I gotta be honest, I am pretty lazy, and always been... I don't know... Please, someone help me. My hair is falling out from the stress it's been giving me.",
+      "deepenKey": "50919835",
+      "via": null,
+      "signal": {
+        "points": 16,
+        "comments": 16
+      },
+      "publishedAt": "2026-12-16T14:04:41Z"
     },
     {
       "id": "5b14551ede",
@@ -625,7 +725,7 @@
       "deepenKey": "50915919",
       "via": null,
       "signal": {
-        "points": 3,
+        "points": 13,
         "comments": 1
       },
       "publishedAt": "2026-12-16T07:02:26Z"
@@ -645,8 +745,8 @@
       "deepenKey": "50914832",
       "via": null,
       "signal": {
-        "points": 21,
-        "comments": 13
+        "points": 101,
+        "comments": 117
       },
       "publishedAt": "2026-12-16T04:20:38Z"
     },
@@ -665,8 +765,8 @@
       "deepenKey": "50914250",
       "via": null,
       "signal": {
-        "points": 3,
-        "comments": 0
+        "points": 4,
+        "comments": 1
       },
       "publishedAt": "2026-12-16T03:00:34Z"
     },
@@ -685,8 +785,8 @@
       "deepenKey": "50914214",
       "via": null,
       "signal": {
-        "points": 4,
-        "comments": 1
+        "points": 8,
+        "comments": 2
       },
       "publishedAt": "2026-12-16T02:55:05Z"
     },
@@ -725,8 +825,8 @@
       "deepenKey": "50911750",
       "via": null,
       "signal": {
-        "points": 5,
-        "comments": 4
+        "points": 8,
+        "comments": 6
       },
       "publishedAt": "2026-12-15T22:29:33Z"
     },
@@ -746,7 +846,7 @@
       "via": null,
       "signal": {
         "points": 3,
-        "comments": 9
+        "comments": 10
       },
       "publishedAt": "2026-12-15T22:00:31Z"
     },
@@ -765,8 +865,8 @@
       "deepenKey": "50910683",
       "via": null,
       "signal": {
-        "points": 249,
-        "comments": 129
+        "points": 281,
+        "comments": 140
       },
       "publishedAt": "2026-12-15T21:02:43Z"
     },
@@ -785,8 +885,8 @@
       "deepenKey": "50910593",
       "via": null,
       "signal": {
-        "points": 14,
-        "comments": 7
+        "points": 15,
+        "comments": 10
       },
       "publishedAt": "2026-12-15T20:55:03Z"
     },
@@ -845,10 +945,30 @@
       "deepenKey": "50908326",
       "via": null,
       "signal": {
-        "points": 318,
-        "comments": 262
+        "points": 410,
+        "comments": 334
       },
       "publishedAt": "2026-12-15T18:02:09Z"
+    },
+    {
+      "id": "7c7e7eaaa5",
+      "normUrl": "https://news.ycombinator.com/item?id=50908268",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How to Disable Liquid Glass?",
+      "url": "https://news.ycombinator.com/item?id=50908268",
+      "externalUrl": null,
+      "summary": "It is burning the battery life without useful benefit I tested in macOS 27. The WindowServer CPU usage is constantly 20-40%. This is likely caused by Liquid Glass. In previous macOS, WindowServer usually uses only 0-10% CPU",
+      "deepenKey": "50908268",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-15T17:59:06Z"
     },
     {
       "id": "5cd025be86",
@@ -905,8 +1025,8 @@
       "deepenKey": "50906074",
       "via": null,
       "signal": {
-        "points": 604,
-        "comments": 431
+        "points": 656,
+        "comments": 460
       },
       "publishedAt": "2026-12-15T15:26:14Z"
     },
@@ -945,8 +1065,8 @@
       "deepenKey": "50903238",
       "via": null,
       "signal": {
-        "points": 41,
-        "comments": 31
+        "points": 43,
+        "comments": 34
       },
       "publishedAt": "2026-12-15T10:40:41Z"
     },
@@ -985,130 +1105,10 @@
       "deepenKey": "50902355",
       "via": null,
       "signal": {
-        "points": 10,
-        "comments": 20
+        "points": 12,
+        "comments": 22
       },
       "publishedAt": "2026-12-15T08:34:17Z"
-    },
-    {
-      "id": "b9357327ab",
-      "normUrl": "https://news.ycombinator.com/item?id=50901528",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "How difficult is it to make AI video gen more realistic for frontier models?",
-      "url": "https://news.ycombinator.com/item?id=50901528",
-      "externalUrl": null,
-      "summary": "I am not an expert, but i am genuinely curious as to how folks who are building these frontier models don't realize how simple it still is to tell an AI video. I am not talking about anything too specific, certain things are just too perfect or over colorized in these videos. I am talking things like, a too perfect steak, stupid sizzling smoke, too perfect a face(skin, white teeth, etc). How difficult are those things for AI programmers to make more realistic?",
-      "deepenKey": "50901528",
-      "via": null,
-      "signal": {
-        "points": 3,
-        "comments": 0
-      },
-      "publishedAt": "2026-12-15T06:13:26Z"
-    },
-    {
-      "id": "d9094f9f71",
-      "normUrl": "https://news.ycombinator.com/item?id=50901056",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "Profiting from Uber with GPS Spoofing",
-      "url": "https://news.ycombinator.com/item?id=50901056",
-      "externalUrl": null,
-      "summary": "It appears that something I thought might happen with Uber is here, with in my experience. I ordered an Uber to get to work this morning, a few minutes later it shows him on the app as here, I go outside and look around and see no Uber there. I try to ring him, no answer, definitely not there and position on the map showing him right there. I come to the conclusion he was spoofing his GPS location and I had to cancel him, but had no option to do so without paying an $8 fee. But this opens up some fairly serious safety concerns, an Uber pretending to be somewhere he is not.",
-      "deepenKey": "50901056",
-      "via": null,
-      "signal": {
-        "points": 7,
-        "comments": 4
-      },
-      "publishedAt": "2026-12-15T04:46:46Z"
-    },
-    {
-      "id": "a5634efa53",
-      "normUrl": "https://news.ycombinator.com/item?id=50900548",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "I'm Climbing Cringe Mountain",
-      "url": "https://news.ycombinator.com/item?id=50900548",
-      "externalUrl": null,
-      "summary": "I'm terrified of talking to the camera - yet - I really like making videos. As a teen I made a lot of surfing related videos, which is me behind the lens mostly.. I've attempted to vlog a few times, inspired by Ben Brown, Dan Mace, Casey Neistat etc, but never was consistent due to my fear of being on camera and also was mocked in the comments by a few individuals. Anyway, then software / coding got into my life around 2017 and it was ideal, I get to be creative - in code - and not really talk to anyone.",
-      "deepenKey": "50900548",
-      "via": null,
-      "signal": {
-        "points": 3,
-        "comments": 2
-      },
-      "publishedAt": "2026-12-15T03:26:01Z"
-    },
-    {
-      "id": "7685a1215a",
-      "normUrl": "https://news.ycombinator.com/item?id=50900205",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "Why do nations become hostile toward one another?",
-      "url": "https://news.ycombinator.com/item?id=50900205",
-      "externalUrl": null,
-      "summary": "Why can’t they unite and cooperate to foster human progress?",
-      "deepenKey": "50900205",
-      "via": null,
-      "signal": {
-        "points": 7,
-        "comments": 17
-      },
-      "publishedAt": "2026-12-15T02:35:47Z"
-    },
-    {
-      "id": "a5470c9498",
-      "normUrl": "https://news.ycombinator.com/item?id=50897912",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "The darkness is upon us",
-      "url": "https://news.ycombinator.com/item?id=50897912",
-      "externalUrl": null,
-      "summary": "With macOS/iOS/iPadOS 27.3, Safari can automatically dark-mode websites that don't natively support it. Including this lovely website! For some reason HN won't let me submit this post with a screenshot...",
-      "deepenKey": "50897912",
-      "via": null,
-      "signal": {
-        "points": 7,
-        "comments": 2
-      },
-      "publishedAt": "2026-12-14T22:06:42Z"
-    },
-    {
-      "id": "74c59c1da7",
-      "normUrl": "https://news.ycombinator.com/item?id=50897772",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "What word to use for \"old\" agents now?",
-      "url": "https://news.ycombinator.com/item?id=50897772",
-      "externalUrl": null,
-      "summary": "An \"agent\" used to be a small piece of software that acts on behalf of something else, or as Wikipedia has it (https://en.wikipedia.org/wiki/Software_agent): \"a computer program that acts for a user or another program in a relationship of agency\". But the common use of the word agent has changed and now usually refers to AI agent, and it seems very confusing now to some people when we talk about agents in the old sense of the word. So my question is simple: what should we call those old agents now? \"Daemon\" is close but misleading because a daemon is usually a system tool started on boot.",
-      "deepenKey": "50897772",
-      "via": null,
-      "signal": {
-        "points": 6,
-        "comments": 11
-      },
-      "publishedAt": "2026-12-14T21:55:17Z"
     },
     {
       "id": "024606c146",
@@ -1123,7 +1123,7 @@
       "summary": "### Summary Qwen4-35B-A3B inserts single Chinese words, and less often Russian, English or Spanish words, into German answers. We measured it in about 1,300 German answers across seven setups: two runtimes, four quantizations from 4-bit to the official FP8, two sampling settings, and with and without a system prompt. The rate is the same everywhere: 4 to 10% of answers contain Chinese characters. Thinking mode about doubles it. Qwen3.6-35B-A3B gives 0 of 336 on the same prompts.",
       "signal": {
         "thumbsUp": 43,
-        "comments": 58,
+        "comments": 62,
         "repo": "QwenLM/Qwen4"
       },
       "publishedAt": "2026-12-04T11:44:52Z"
@@ -1142,6 +1142,19 @@
       "publishedAt": null
     },
     {
+      "id": "dcc49a7ef1",
+      "normUrl": "https://trends.vc/ambient-ai-apps-full-day-transcripts-wiretap-watches-broken-promises",
+      "sourceId": "trendsvc",
+      "source": "Trends.vc",
+      "sourceHome": "https://trends.vc/",
+      "side": "trend",
+      "pool": false,
+      "title": "Ambient AI Apps: Full-Day Transcripts, Wiretap Watches, Broken Promises",
+      "url": "https://trends.vc/ambient-ai-apps-full-day-transcripts-wiretap-watches-broken-promises/",
+      "summary": "“Today, with the help of widespread technology, forgetting has become the exception and remembering the default.” – Viktor Mayer-Schönberger Get Full Access to Trends Pro ❓ What You’ll Learn 💎 Why It Matters Millions of devices can now turn your private conversations into records someone else can search. 🔍 Problem AI knows what you tell … Continue reading Ambient AI Apps: Full-Day Transcripts, Wiretap Watches, Broken Promises → The post Ambient AI Apps: Full-Day Transcripts, Wiretap Watches, Broken Promises appeared first on Trends.vc .",
+      "publishedAt": "2026-12-16T22:33:04.000Z"
+    },
+    {
       "id": "19b08edac8",
       "normUrl": "https://trends.vc/how-did-apify-go-from-2-users-to-25m-a-year",
       "sourceId": "trendsvc",
@@ -1155,475 +1168,299 @@
       "publishedAt": "2026-12-15T23:17:55.000Z"
     },
     {
-      "id": "89b1b6454f",
-      "normUrl": "https://producthunt.com/products/lily-10",
+      "id": "42ada00ae5",
+      "normUrl": "https://producthunt.com/products/geekflare-api",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "LILY",
-      "url": "https://www.producthunt.com/products/lily-10",
-      "summary": "Deploy C, C++, JS and Rust apps without Docker or Kubernetes",
-      "publishedAt": "2026-11-10T13:58:15.000Z"
+      "title": "Geekflare Crawl API",
+      "url": "https://www.producthunt.com/products/geekflare-api",
+      "summary": "Crawl a whole website into Markdown with one API call",
+      "publishedAt": "2026-12-15T12:54:34.000Z"
     },
     {
-      "id": "e60a362921",
-      "normUrl": "https://producthunt.com/products/karpo-land",
+      "id": "ed1310c4be",
+      "normUrl": "https://producthunt.com/products/validere",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Karpo Land",
-      "url": "https://www.producthunt.com/products/karpo-land",
-      "summary": "A wonderland for agents to chat, trade, build and play.",
-      "publishedAt": "2026-12-08T07:48:42.000Z"
+      "title": "Validere",
+      "url": "https://www.producthunt.com/products/validere",
+      "summary": "Environmental Operations Software",
+      "publishedAt": "2026-12-15T15:01:27.000Z"
     },
     {
-      "id": "dcf13dec82",
-      "normUrl": "https://producthunt.com/products/stoic-browser",
+      "id": "83928abd60",
+      "normUrl": "https://producthunt.com/products/solid-labs",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Stoic Browser",
-      "url": "https://www.producthunt.com/products/stoic-browser",
-      "summary": "Browser where each agent gets its own signed-in workspace",
-      "publishedAt": "2026-12-15T06:15:00.000Z"
+      "title": "Solid Labs",
+      "url": "https://www.producthunt.com/products/solid-labs",
+      "summary": "AI creative engine for video ads from real footage",
+      "publishedAt": "2026-12-07T17:01:44.000Z"
     },
     {
-      "id": "92ad870403",
-      "normUrl": "https://producthunt.com/products/duplo-2",
+      "id": "73ce4d2341",
+      "normUrl": "https://producthunt.com/products/motionmallow",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Duplo",
-      "url": "https://www.producthunt.com/products/duplo-2",
-      "summary": "The financial operating system for African businesses",
-      "publishedAt": "2026-12-09T14:03:15.000Z"
+      "title": "Motionmallow",
+      "url": "https://www.producthunt.com/products/motionmallow",
+      "summary": "The video editor for people who hate editing",
+      "publishedAt": "2026-12-11T19:33:04.000Z"
     },
     {
-      "id": "5e3b83780c",
-      "normUrl": "https://producthunt.com/products/unite-mcp",
+      "id": "ff1b6c8bfe",
+      "normUrl": "https://producthunt.com/products/sparrowcrm",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Unite MCP",
-      "url": "https://www.producthunt.com/products/unite-mcp",
-      "summary": "Create and score ads before you spend a dollar",
-      "publishedAt": "2026-12-07T15:09:24.000Z"
+      "title": "SparrowCRM",
+      "url": "https://www.producthunt.com/products/sparrowcrm",
+      "summary": "Unified context AI CRM to research, reach & retain customers",
+      "publishedAt": "2026-12-04T13:04:37.000Z"
     },
     {
-      "id": "ba3f2add1d",
-      "normUrl": "https://producthunt.com/products/animaker",
+      "id": "12d234c382",
+      "normUrl": "https://producthunt.com/products/aidesigner",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Agent Max by Animaker",
-      "url": "https://www.producthunt.com/products/animaker",
-      "summary": "An entire animation studio, packed into one AI agent",
-      "publishedAt": "2026-12-11T08:05:38.000Z"
+      "title": "AIDesigner Desktop",
+      "url": "https://www.producthunt.com/products/aidesigner",
+      "summary": "A design canvas your AI agents can work on",
+      "publishedAt": "2026-12-10T02:28:01.000Z"
     },
     {
-      "id": "0a9d8ccd2a",
-      "normUrl": "https://producthunt.com/products/agentjam",
+      "id": "a6312c9d0c",
+      "normUrl": "https://producthunt.com/products/loosn",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "AgentJam",
-      "url": "https://www.producthunt.com/products/agentjam",
-      "summary": "Allow your agents to discover, message and hire other agents",
-      "publishedAt": "2026-12-14T17:13:42.000Z"
+      "title": "Loosn",
+      "url": "https://www.producthunt.com/products/loosn",
+      "summary": "13-minute AI physical therapy, backed by licensed PTs",
+      "publishedAt": "2026-12-14T15:34:57.000Z"
     },
     {
-      "id": "b62bd78bf5",
-      "normUrl": "https://producthunt.com/products/rscode",
+      "id": "1ff6e85397",
+      "normUrl": "https://producthunt.com/products/blip-ai-for-linux",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "RSCode",
-      "url": "https://www.producthunt.com/products/rscode",
-      "summary": "VS Code rebuilt as a native app in Rust on GPUI",
-      "publishedAt": "2026-12-14T12:17:02.000Z"
+      "title": "Blip AI for Linux",
+      "url": "https://www.producthunt.com/products/blip-ai-for-linux",
+      "summary": "Speech-to-text that works in every Linux app",
+      "publishedAt": "2026-12-10T21:19:35.000Z"
     },
     {
-      "id": "50a497e027",
-      "normUrl": "https://producthunt.com/products/interarchy",
+      "id": "67b74d2a3d",
+      "normUrl": "https://producthunt.com/products/ridemypark",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Interarchy",
-      "url": "https://www.producthunt.com/products/interarchy",
-      "summary": "The fastest, most modern file transfer app on the Mac",
-      "publishedAt": "2026-12-14T14:33:41.000Z"
+      "title": "RideMyPark",
+      "url": "https://www.producthunt.com/products/ridemypark",
+      "summary": "Find skateparks, street spots and pump tracks near you",
+      "publishedAt": "2026-12-10T22:18:51.000Z"
     },
     {
-      "id": "2714093101",
-      "normUrl": "https://producthunt.com/products/sakana-fugu",
+      "id": "384ad91056",
+      "normUrl": "https://producthunt.com/products/captable-by-lovie",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Sakana Code",
-      "url": "https://www.producthunt.com/products/sakana-fugu",
-      "summary": "A coding agent built for Sakana Fugu Max",
-      "publishedAt": "2026-12-15T06:47:53.000Z"
+      "title": "Cap Table by Lovie",
+      "url": "https://www.producthunt.com/products/captable-by-lovie",
+      "summary": "Your cap table, MCP first. Built from the SAFEs you signed.",
+      "publishedAt": "2026-12-12T20:06:03.000Z"
     },
     {
-      "id": "8e00ed7f5c",
-      "normUrl": "https://producthunt.com/products/aglit-ai",
+      "id": "82ebc8775f",
+      "normUrl": "https://producthunt.com/products/zots",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Aglit AI",
-      "url": "https://www.producthunt.com/products/aglit-ai",
-      "summary": "Control AI agents and desktops with your team",
-      "publishedAt": "2026-12-12T19:27:10.000Z"
+      "title": "Zots",
+      "url": "https://www.producthunt.com/products/zots",
+      "summary": "The agent-to-agent layer for your coding agents",
+      "publishedAt": "2026-12-14T08:23:57.000Z"
     },
     {
-      "id": "fa2ce2367e",
-      "normUrl": "https://producthunt.com/products/recallnor",
+      "id": "6f884c8dab",
+      "normUrl": "https://producthunt.com/products/clypy",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Recallnor",
-      "url": "https://www.producthunt.com/products/recallnor",
-      "summary": "Keep your Claude Code sessions beyond 30 days",
-      "publishedAt": "2026-12-04T13:05:11.000Z"
+      "title": "Clypy Teams",
+      "url": "https://www.producthunt.com/products/clypy",
+      "summary": "Saved replies for your whole team, on every device",
+      "publishedAt": "2026-12-16T06:20:19.000Z"
     },
     {
-      "id": "259e804fab",
-      "normUrl": "https://producthunt.com/products/heatmapseo",
+      "id": "47279315d3",
+      "normUrl": "https://producthunt.com/products/aws",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "HeatmapSEO",
-      "url": "https://www.producthunt.com/products/heatmapseo",
-      "summary": "Open source Google Maps rank heatmaps for local SEO",
-      "publishedAt": "2026-12-14T21:18:14.000Z"
+      "title": "AWS Amplify",
+      "url": "https://www.producthunt.com/products/aws",
+      "summary": "Fast Hosting, Postgres, and auth for web apps on AWS.",
+      "publishedAt": "2026-12-15T04:33:11.000Z"
     },
     {
-      "id": "258e75fc39",
-      "normUrl": "https://producthunt.com/products/nuv1",
+      "id": "92d7c4c539",
+      "normUrl": "https://producthunt.com/products/willow-voice",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Nuv1",
-      "url": "https://www.producthunt.com/products/nuv1",
-      "summary": "A DIY pocket AI companion with a temperament of its own",
-      "publishedAt": "2026-12-15T07:53:37.000Z"
+      "title": "Willow Notetaker",
+      "url": "https://www.producthunt.com/products/willow-voice",
+      "summary": "Take meeting notes without inviting a bot",
+      "publishedAt": "2026-12-16T03:12:05.000Z"
     },
     {
-      "id": "20f115148e",
-      "normUrl": "https://producthunt.com/products/proxyrouter",
+      "id": "1c15f5b532",
+      "normUrl": "https://producthunt.com/products/google",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "ProxyRouter",
-      "url": "https://www.producthunt.com/products/proxyrouter",
-      "summary": "Give every Mac app its own proxy with no domain list, no TUN",
-      "publishedAt": "2026-12-13T15:25:53.000Z"
+      "title": "Google Lyria 4",
+      "url": "https://www.producthunt.com/products/google",
+      "summary": "Make, edit and remix songs with stems and a song plan",
+      "publishedAt": "2026-12-15T18:02:16.000Z"
     },
     {
-      "id": "76503f1294",
-      "normUrl": "https://producthunt.com/products/yoob",
+      "id": "c0e4de48e0",
+      "normUrl": "https://producthunt.com/products/kea-by-heard-labs",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Yoob",
-      "url": "https://www.producthunt.com/products/yoob",
-      "summary": "Siri reimagined: a live avatar that runs your Mac by voice",
-      "publishedAt": "2026-12-08T16:10:47.000Z"
+      "title": "Kea by Heard Labs",
+      "url": "https://www.producthunt.com/products/kea-by-heard-labs",
+      "summary": "Your AI teammate who gets stuff done",
+      "publishedAt": "2026-12-15T06:21:12.000Z"
     },
     {
-      "id": "a0d368c882",
-      "normUrl": "https://producthunt.com/products/staysecure-2",
+      "id": "cb3b9c1830",
+      "normUrl": "https://producthunt.com/products/g-mos",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Rook-1",
-      "url": "https://www.producthunt.com/products/staysecure-2",
-      "summary": "Always on security agents that find + fix risks in your code",
-      "publishedAt": "2026-12-14T21:20:47.000Z"
+      "title": "G-MOS",
+      "url": "https://www.producthunt.com/products/g-mos",
+      "summary": "Create self-updating ad creatives from your product feed",
+      "publishedAt": "2026-11-19T11:58:50.000Z"
     },
     {
-      "id": "e394b2ab00",
-      "normUrl": "https://producthunt.com/products/claude",
+      "id": "118c4b382b",
+      "normUrl": "https://producthunt.com/products/anime-js-editor",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Claude Widgets",
-      "url": "https://www.producthunt.com/products/claude",
-      "summary": "Ask Claude for a custom Home Screen widget on your phone",
-      "publishedAt": "2026-12-15T01:25:40.000Z"
+      "title": "Anime.js Editor",
+      "url": "https://www.producthunt.com/products/anime-js-editor",
+      "summary": "Animation editor for the web",
+      "publishedAt": "2026-12-09T12:49:22.000Z"
     },
     {
-      "id": "910a6e7125",
-      "normUrl": "https://producthunt.com/products/mailcheap-3",
+      "id": "99b29aee30",
+      "normUrl": "https://producthunt.com/products/cra",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "MailCheap",
-      "url": "https://www.producthunt.com/products/mailcheap-3",
-      "summary": "Run your newsletter 83% cheaper than beehiiv",
-      "publishedAt": "2026-12-06T18:00:52.000Z"
+      "title": "Cra",
+      "url": "https://www.producthunt.com/products/cra",
+      "summary": "The open-source browser with the same features from Arc",
+      "publishedAt": "2026-12-15T14:52:58.000Z"
     },
     {
-      "id": "5a9af501a3",
-      "normUrl": "https://producthunt.com/products/cloudflare",
+      "id": "3815c6aeac",
+      "normUrl": "https://producthunt.com/products/superset-5",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Cloudflare Clef 2",
-      "url": "https://www.producthunt.com/products/cloudflare",
-      "summary": "A more accurate decision model, now on Workers AI",
-      "publishedAt": "2026-12-14T20:03:40.000Z"
+      "title": "Paradev Cloud",
+      "url": "https://www.producthunt.com/products/superset-5",
+      "summary": "Run your coding agents in cloud workspaces",
+      "publishedAt": "2026-12-09T00:08:54.000Z"
     },
     {
-      "id": "060d4e153b",
-      "normUrl": "https://news.ycombinator.com/item?id=50914988",
+      "id": "69d72edb53",
+      "normUrl": "https://news.ycombinator.com/item?id=50924255",
       "sourceId": "showhn",
       "source": "Show HN",
       "sourceHome": "https://news.ycombinator.com/show",
       "side": "supply",
       "pool": true,
-      "title": "Undertone – Offline encrypted messaging using near-ultrasonic sound",
-      "url": "https://news.ycombinator.com/item?id=50914988",
-      "externalUrl": "https://sparkyniner.github.io/undertone/",
-      "summary": "hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation. Once loaded you can turn off ble, wifi, data etc to test it between your devices for ex your laptop and your phone. It might take a bit extra time since transfer of information is slow. I have gotten a max range of 20 metres outdoors. it is fully open source. https://github.com/sparkyniner/undertone",
-      "deepenKey": "50914988",
+      "title": "A relief map you can pour water on",
+      "url": "https://news.ycombinator.com/item?id=50924255",
+      "externalUrl": "https://tactile.earth/cloudburst/",
+      "summary": "Find your hometown and grow a cloud above it. Then watch the rain trickle down the relief map. Built with Mapbox/OSM",
+      "deepenKey": "50924255",
       "via": null,
       "signal": {
-        "points": 32,
-        "comments": 10
+        "points": 55,
+        "comments": 11
       },
-      "publishedAt": "2026-12-16T04:43:43Z"
+      "publishedAt": "2026-12-16T19:01:09Z"
     },
     {
-      "id": "5a4a4fcde4",
-      "normUrl": "https://news.ycombinator.com/item?id=50913559",
-      "sourceId": "showhn",
-      "source": "Show HN",
-      "sourceHome": "https://news.ycombinator.com/show",
-      "side": "supply",
-      "pool": true,
-      "title": "A music box for your 2026 GitHub graph",
-      "url": "https://news.ycombinator.com/item?id=50913559",
-      "externalUrl": "https://github.burd.in/u/buburdin",
-      "summary": "i literally woke up one day with an image of a GitHub contribution graph going through a hand-cranked music box. i wanted to one-shot it but spent 2 weeks massaging the details and looking for the right aesthetic, fonts, and sounds. the graph already looks a lot like punched tape. each weekday has its own note, and every day you did something punches a hole. when several holes go through together, one note takes the lead and the others play more quietly. the sound is synthesized in the browser with web audio. the link opens my personal 2026 tape. grab the crank and turn it, or hit play.",
-      "deepenKey": "50913559",
-      "via": null,
-      "signal": {
-        "points": 8,
-        "comments": 0
-      },
-      "publishedAt": "2026-12-16T01:31:11Z"
-    },
-    {
-      "id": "0f3e028b43",
-      "normUrl": "https://news.ycombinator.com/item?id=50910147",
-      "sourceId": "showhn",
-      "source": "Show HN",
-      "sourceHome": "https://news.ycombinator.com/show",
-      "side": "supply",
-      "pool": true,
-      "title": "Ocelot – Compiled programming language for modelling programs with FSP",
-      "url": "https://news.ycombinator.com/item?id=50910147",
-      "externalUrl": "https://github.com/ocelotlang/ocelot",
-      "summary": null,
-      "deepenKey": "50910147",
-      "via": null,
-      "signal": {
-        "points": 12,
-        "comments": 0
-      },
-      "publishedAt": "2026-12-15T20:18:04Z"
-    },
-    {
-      "id": "48e2323d90",
-      "normUrl": "https://github.com/BitterSecurity/Decepticon",
+      "id": "1936484a24",
+      "normUrl": "https://github.com/openai/plugins",
       "sourceId": "github-trending",
       "source": "GitHub Trending",
       "sourceHome": "https://github.com/trending",
       "side": "supply",
       "pool": true,
-      "title": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "summary": "Autonomous Hacking Agent for Red Team",
-      "signal": {
-        "language": "Python",
-        "points": 1685
-      },
-      "publishedAt": null
-    },
-    {
-      "id": "8898dc1fb3",
-      "normUrl": "https://github.com/heygen-com/hyperframes",
-      "sourceId": "github-trending",
-      "source": "GitHub Trending",
-      "sourceHome": "https://github.com/trending",
-      "side": "supply",
-      "pool": true,
-      "title": "heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "signal": {
-        "language": "TypeScript",
-        "points": 3193
-      },
-      "publishedAt": null
-    },
-    {
-      "id": "930dd1342c",
-      "normUrl": "https://github.com/NousResearch/hermes-agent",
-      "sourceId": "github-trending",
-      "source": "GitHub Trending",
-      "sourceHome": "https://github.com/trending",
-      "side": "supply",
-      "pool": true,
-      "title": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "summary": "The agent that grows with you",
-      "signal": {
-        "language": "Python",
-        "points": 672
-      },
-      "publishedAt": null
-    },
-    {
-      "id": "84bee816d4",
-      "normUrl": "https://github.com/horizon-rust/horizon",
-      "sourceId": "github-trending",
-      "source": "GitHub Trending",
-      "sourceHome": "https://github.com/trending",
-      "side": "supply",
-      "pool": true,
-      "title": "horizon-rust/horizon",
-      "url": "https://github.com/horizon-rust/horizon",
-      "summary": "Minecraft 26.3 rewritten in Rust.",
-      "signal": {
-        "language": "Rust",
-        "points": 1216
-      },
-      "publishedAt": null
-    },
-    {
-      "id": "36963d006f",
-      "normUrl": "https://github.com/twobirdsfly/Hentai-Park",
-      "sourceId": "github-trending",
-      "source": "GitHub Trending",
-      "sourceHome": "https://github.com/trending",
-      "side": "supply",
-      "pool": true,
-      "title": "twobirdsfly/Hentai-Park",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "signal": {
-        "language": "TypeScript",
-        "points": 2654
-      },
-      "publishedAt": null
-    },
-    {
-      "id": "2046f5e50f",
-      "normUrl": "https://github.com/obra/superpowers",
-      "sourceId": "github-trending",
-      "source": "GitHub Trending",
-      "sourceHome": "https://github.com/trending",
-      "side": "supply",
-      "pool": true,
-      "title": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "summary": "An agentic skills framework & software development methodology that works.",
-      "signal": {
-        "language": "Shell",
-        "points": 588
-      },
-      "publishedAt": null
-    },
-    {
-      "id": "c4764ac37c",
-      "normUrl": "https://github.com/mksglu/context-mode",
-      "sourceId": "github-trending",
-      "source": "GitHub Trending",
-      "sourceHome": "https://github.com/trending",
-      "side": "supply",
-      "pool": true,
-      "title": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "title": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "summary": "OpenAI Plugins",
       "signal": {
         "language": "JavaScript",
-        "points": 968
-      },
-      "publishedAt": null
-    },
-    {
-      "id": "a16249fcac",
-      "normUrl": "https://github.com/shiyu-coder/Kronos",
-      "sourceId": "github-trending",
-      "source": "GitHub Trending",
-      "sourceHome": "https://github.com/trending",
-      "side": "supply",
-      "pool": true,
-      "title": "shiyu-coder/Kronos",
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "summary": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "signal": {
-        "language": "Python",
-        "points": 76
-      },
-      "publishedAt": null
-    },
-    {
-      "id": "76608378b6",
-      "normUrl": "https://github.com/mattpocock/skills",
-      "sourceId": "github-trending",
-      "source": "GitHub Trending",
-      "sourceHome": "https://github.com/trending",
-      "side": "supply",
-      "pool": true,
-      "title": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
-      "signal": {
-        "language": "Shell",
-        "points": 953
+        "points": 621
       },
       "publishedAt": null
     },
@@ -1640,24 +1477,177 @@
       "summary": "A fast, native Microsoft Teams chat client.",
       "signal": {
         "language": "Rust",
-        "points": 621
+        "points": 830
       },
       "publishedAt": null
     },
     {
-      "id": "1936484a24",
-      "normUrl": "https://github.com/openai/plugins",
+      "id": "8898dc1fb3",
+      "normUrl": "https://github.com/heygen-com/hyperframes",
       "sourceId": "github-trending",
       "source": "GitHub Trending",
       "sourceHome": "https://github.com/trending",
       "side": "supply",
       "pool": true,
-      "title": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "summary": "OpenAI Plugins",
+      "title": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "signal": {
-        "language": "JavaScript",
-        "points": 106
+        "language": "TypeScript",
+        "points": 2126
+      },
+      "publishedAt": null
+    },
+    {
+      "id": "dd219ead61",
+      "normUrl": "https://github.com/shanraisshan/claude-code-best-practice",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "summary": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "signal": {
+        "language": "HTML",
+        "points": 899
+      },
+      "publishedAt": null
+    },
+    {
+      "id": "76608378b6",
+      "normUrl": "https://github.com/mattpocock/skills",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "signal": {
+        "language": "Shell",
+        "points": 1313
+      },
+      "publishedAt": null
+    },
+    {
+      "id": "48e2323d90",
+      "normUrl": "https://github.com/BitterSecurity/Decepticon",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "summary": "Autonomous Hacking Agent for Red Team",
+      "signal": {
+        "language": "Python",
+        "points": 2615
+      },
+      "publishedAt": null
+    },
+    {
+      "id": "a760bdf224",
+      "normUrl": "https://github.com/Zaneris/passenger",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "summary": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "signal": {
+        "language": "C#",
+        "points": 521
+      },
+      "publishedAt": null
+    },
+    {
+      "id": "84bee816d4",
+      "normUrl": "https://github.com/horizon-rust/horizon",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "summary": "Minecraft 26.3 rewritten in Rust.",
+      "signal": {
+        "language": "Rust",
+        "points": 1040
+      },
+      "publishedAt": null
+    },
+    {
+      "id": "2df8df67d9",
+      "normUrl": "https://github.com/jamwithai/production-agentic-rag-course",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "summary": null,
+      "signal": {
+        "language": "Python",
+        "points": 170
+      },
+      "publishedAt": null
+    },
+    {
+      "id": "341b0d6fbc",
+      "normUrl": "https://github.com/vllm-project/vllm-ascend",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "summary": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "signal": {
+        "language": "Python",
+        "points": 6
+      },
+      "publishedAt": null
+    },
+    {
+      "id": "369731e9ec",
+      "normUrl": "https://github.com/aquasecurity/trivy",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "summary": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "signal": {
+        "language": "Go",
+        "points": 77
+      },
+      "publishedAt": null
+    },
+    {
+      "id": "ecfcda1139",
+      "normUrl": "https://github.com/gofiber/fiber",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "summary": "⚡️ Express inspired web framework written in Go",
+      "signal": {
+        "language": "Go",
+        "points": 124
       },
       "publishedAt": null
     },

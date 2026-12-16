@@ -1,0 +1,1385 @@
+{
+  "issue": "2026-12-17",
+  "builtAt": "2026-12-16T23:11:22.310Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 97,
+    "added": 32,
+    "kept": 32,
+    "dropped": 65,
+    "pool": 31,
+    "screened": 30,
+    "candidates": 20,
+    "demandCandidates": 2,
+    "supplyCandidates": 18
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-16T23:00:53Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-16T23:01:18Z https://rs）；is there a tool that（HTTP 404：2026-12-16T23:02:03Z https://rs）；someone should build（HTTP 404：2026-12-16T23:03:14Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-16T23:04:24Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 1,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-16T23:05:09Z https://rs）；we are paying for（HTTP 404：2026-12-16T23:06:20Z https://rs）；quoted us（HTTP 404：2026-12-16T23:07:05Z https://rs）；per seat per month（HTTP 404：2026-12-16T23:08:15Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-16T23:09:01Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-16T23:10:11Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-16T23:11:21Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 2,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 1,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 12,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 10,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "b012fb50a2",
+      "normUrl": "https://news.ycombinator.com/item?id=50927198",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Do I need to teach my kids to read?",
+      "url": "https://news.ycombinator.com/item?id=50927198",
+      "externalUrl": null,
+      "summary": "(just kidding, I'm not seriously planning that sort of thing) After seeing the recent announcement of OpenAI Skydive[0], I had to share the elevator with someone making voice notes on all their WhatsApp chats. That makes me wonder: as computer interfaces transition away from typing, will text itself eventually become a thing of the past? Out in the real world, I see a lot of people that prefer to learn and/or communicate via spoken words or body language. In the past, Inca empire was able to make it pretty far using quipu record-keeping instead of formalized scripts.",
+      "deepenKey": "50927198",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-16T22:26:18Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d811062f2b",
+      "normUrl": "https://news.ycombinator.com/item?id=50926740",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Canadian Bill C-22 (Lawful Access Act): Is Tailscale at Risk?",
+      "url": "https://news.ycombinator.com/item?id=50926740",
+      "externalUrl": null,
+      "summary": "The Speaker of the Canadian Senate just confirmed that Bill C-22, the Lawful Access Act, has received royal assent. It is now law. Since Tailscale is a Canadian company, would it mean that tailnets are now potentially at risk? https://en.wikipedia.org/wiki/Lawful_Access_Act",
+      "deepenKey": "50926740",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-16T21:52:03Z",
+      "ref": "I2",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "bf9a726806",
+      "normUrl": "https://news.ycombinator.com/item?id=50924910",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What happened to Anthropic's C compiler?",
+      "url": "https://news.ycombinator.com/item?id=50924910",
+      "externalUrl": null,
+      "summary": "I was wondering what happened to Anthropic's C compiler? Are there any other AI-driven projects that are working on building better compilers?",
+      "deepenKey": "50924910",
+      "via": null,
+      "signal": {
+        "points": 7,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-16T19:42:21Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "175c9f6fba",
+      "normUrl": "https://news.ycombinator.com/item?id=50922488",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why is there such glee for AI subsuming humanity?",
+      "url": "https://news.ycombinator.com/item?id=50922488",
+      "externalUrl": null,
+      "summary": "I ask this here, because I see it here so often. HN seems to be biased in favor of AI, possibly through bots, or possibly authentically. I don't have enough information to differentiate. For some topics, it's obviously bots - see Waymo. I also feel glee- at the prospect of all of the tech companies that have used their monopolistic techniques to force us into a state of shared vendor lock in - maybe we can finally break their grip - I just want to control my own devices. But I feel no glee at AI companies training on stolen art to replace the animators, the artists, the musicians..",
+      "deepenKey": "50922488",
+      "via": null,
+      "signal": {
+        "points": 130,
+        "comments": 200
+      },
+      "publishedAt": "2026-12-16T17:10:35Z",
+      "ref": "I4",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I ask this here, because I see it here so often. HN seems to be biased in favor of AI, possibly through bots, or possibly authentically. I don't have enough information to differentiate. For some topics, it's obviously bots - see Waymo. I also feel glee- at the prospect of all of the tech companies that have used their monopolistic techniques to force us into a state of shared vendor lock in - maybe we can finally break their grip - I just want to control my own devices. But I feel no glee at AI companies training on stolen art to replace the animators, the artists, the musicians.. I feel no glee at mathematics becoming a product of money, rather than thought. But the internet definitely does. It feels like people don't value an original contribution, or the work required to arrive at an original contribution. All I feel is sadness, and maybe betrayal. What is so great about an AI being able to do an animation in the style of some famous animator? If you feel glee for this- why?",
+        "comments": [
+          {
+            "text": "I want to add one addendum. I think, if the AIs were trained on non-copyright material- from 100 years ago - I'd have no problem. It's not that they create copies - it's that they create copies of living work."
+          },
+          {
+            "text": "Software is full of neurodivergent (ND) people. The ND experience is noticing deep underlying patterns and inefficiencies that neurotypical (NT) seemingly refuse to entertain or address because doing so undermines some braindead social norm. Then we get AI and company executives desperately AI-maxxing their orgs because they know market forces from AI-first competitors will eat their lunch for not being shackled to a completely outdated way of working. These corporate AI efforts are not just coming from the top down, executives are actually paying close attention. The reason you see so much glee and excitement is because all of the idiotic things ND folks have been pointing out will also be exposed by AI."
+          },
+          {
+            "text": "I suppose if you are downtrodden and un-accomplished, and/or otherwise filled with ressentiment and/or destructive envy, then AI being a Great Equalizer could be a source of comfort (provided you neglect to consider that, insofar as it equalizes, it could also concentrate power so profoundly as to undermine any social gains that come from that equalization)."
+          },
+          {
+            "text": "I think it’s possible to be both pro AI and pro human. I’ve personally been exploring how to have both human flourishing along with being pro AI when it comes to engineering here: https://codinginparadise.org/humanistic-ai"
+          },
+          {
+            "text": "It's paradoxically good marketing for Anthropic and OpenAI, especially their present situation."
+          },
+          {
+            "text": "A lot of my LinkedIn feed is mediocre hustlers celebrating the fact that experts don't matter anymore."
+          },
+          {
+            "text": "Misanthropic people on the spectrum getting an influx of power and money."
+          },
+          {
+            "text": "Its due to the superiority economy of the internet: no one wants anyone to be \"better\" than them If an artist is really talented that is a way they are better than the internet commenters whereas AI levels that out, they can feel like they are smarter for not doing it the hard way Also part of it is just the continuation of tech workers smugness at their own power, there is a lot of superiority to be gained in being like \"I am so powerful with my skills that I can automate your job\""
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+            "points": 132,
+            "url": "https://news.ycombinator.com/item?id=50922488"
+          }
+        ],
+        "fetchedAt": "2026-12-16T23:11:23.316Z"
+      }
+    },
+    {
+      "id": "e4dd3c7aba",
+      "normUrl": "https://news.ycombinator.com/item?id=50919835",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What job is there even for me?",
+      "url": "https://news.ycombinator.com/item?id=50919835",
+      "externalUrl": null,
+      "summary": "I am a 16 year old student. I have to choose an education for my self soon where I am from. Ever since I was little, I never really viewed myself in any sort of job situations or even being in school long. I have wanted to work with different themes many times, but not one of them to call a \"dream\". I do not want to do a giant effort if I gotta be honest, I am pretty lazy, and always been... I don't know... Please, someone help me. My hair is falling out from the stress it's been giving me.",
+      "deepenKey": "50919835",
+      "via": null,
+      "signal": {
+        "points": 16,
+        "comments": 16
+      },
+      "publishedAt": "2026-12-16T14:04:41Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": 8,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I am a 16 year old student. I have to choose an education for my self soon where I am from. Ever since I was little, I never really viewed myself in any sort of job situations or even being in school long. I have wanted to work with different themes many times, but not one of them to call a \"dream\". I do not want to do a giant effort if I gotta be honest, I am pretty lazy, and always been... I don't know... Please, someone help me. My hair is falling out from the stress it's been giving me.",
+        "comments": [
+          {
+            "text": "> I do not want to do a giant effort if I gotta be honest, I am pretty lazy, and always been... I don't know... Please, someone help me. You have to put in the effort as there are millions like yourself competing for different roles, places and jobs who are in the same position as yourself. Learn a trade and find what you like doing very early, otherwise it will get tougher from here."
+          },
+          {
+            "text": "You are 16. Don't worry about being lazy - almost everyone is at 16. Just worry about taking one step at a time and continuing to learn. As you learn more, you'll branch out and find something that interests you. Then you'll find that you want to put in some work to achieve more in life (such as not living with parents forever), so you'll find more intrinsic motivation. Don't worry about not being a fully functional adult at 16. That will come together over time. Maybe at 18, maybe at 25, but some time in the future. You have time."
+          },
+          {
+            "text": "Do something that is fairly boring, requires little work, but has some job security. Often this involves a government job like mailman or post office worker. But it can also be stuff like insurance, accounting, etc."
+          },
+          {
+            "text": "Don’t stress!! No one here I think knew what there dream is at 16. Believe me everyone was and is lazy at that age and even later… no stress! Try different things what you may like as a hobby and you will see what you really like. But you don’t need to figure this out now! You have so many years ahead of you so just take a breath and go with the flow ;-)"
+          },
+          {
+            "text": "If you are only 16 you still have a few years before going into the job market. Now it is actually the right moment to ponder that million dollar question. Since you don't really have a strong preference, I'd recommend two roads: - If you are not much into universities, go into a trade. Try to find references from your parents and friends' parents so that you have a smoother transition after school; - If you are into universities, and if you want to have a better employment opportunity, I'd say find a STEM program with a coop option. Also, maybe more important, stay healthy, and workout as often as possible. Everything depends on your health."
+          },
+          {
+            "text": "Being lazy is tough. Life feels more competitive then it was a generation ago, but that's probably more vibes than reality. Remember, life is, and always has been survival of the fittest. It is a competition, regardless of how easy human civilization makes it for us to survive. It's ok to be lazy. I'm lazy. But you can find a cross section of something you don't hate that you can put effort into and something that makes money. Put some effort into that thing. The nice thing about being lazy is you will find the simplest and easiest path to success, but you still have to overcome the laziness when it matters Meet as many people as you can IRL. Enjoy life. We're all here temporarily, find what makes your time here worth it"
+          },
+          {
+            "text": "The best advice I can think of is that it is important to realise you have a whole life ahead of you. You are ONLY 16. You do not need to find the perfect job, the perfect partner, the perfect life. You need to start living, experiencing things, trying things, get to know people, be amazed. And life has a way to help you realise what it is you will become passionate about. It will come to you, just be open to it. And do not worry about it, not a single moment. That truly is a waste of time at your age (yeah, I am much older :-) )"
+          },
+          {
+            "text": "Everyone is lazy to some degree. Or they have a stick up their ass. Don't worry about that. If you can't decide, put a few things that you like doing or could see yourself doing in a hat, draw one and go for it. That approach got me a 20-year career, even though I was concerned at the time I hadn't picked the 'right' career. In the end, I think I would have been happy with any that I'd put in the hat. It's almost inevitable that you will work several jobs during your working life. So, if it turns out that your first choice isn't good for you, move on to the next. Just make sure to begin saving as soon as you can, and don't forget to put some cash away with each paycheque. Like, that's really important and will become apparent as you get older. Good luck dude!"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "“No, I'm the ex-CEO of Reddit because eventually there was too much bullshit.”",
+            "points": 204,
+            "url": "https://news.ycombinator.com/item?id=12778299"
+          },
+          {
+            "title": "Work Hard You'll Get There Eventually (hint: no you won't)",
+            "points": 146,
+            "url": "https://news.ycombinator.com/item?id=7577370"
+          },
+          {
+            "title": "What job is there even for me?",
+            "points": 16,
+            "url": "https://news.ycombinator.com/item?id=50919835"
+          }
+        ],
+        "fetchedAt": "2026-12-16T23:11:23.691Z"
+      }
+    },
+    {
+      "id": "7c7e7eaaa5",
+      "normUrl": "https://news.ycombinator.com/item?id=50908268",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How to Disable Liquid Glass?",
+      "url": "https://news.ycombinator.com/item?id=50908268",
+      "externalUrl": null,
+      "summary": "It is burning the battery life without useful benefit I tested in macOS 27. The WindowServer CPU usage is constantly 20-40%. This is likely caused by Liquid Glass. In previous macOS, WindowServer usually uses only 0-10% CPU",
+      "deepenKey": "50908268",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-15T17:59:06Z",
+      "ref": "I6",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "42ada00ae5",
+      "normUrl": "https://producthunt.com/products/geekflare-api",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Geekflare Crawl API",
+      "url": "https://www.producthunt.com/products/geekflare-api",
+      "summary": "Crawl a whole website into Markdown with one API call",
+      "publishedAt": "2026-12-15T12:54:34.000Z",
+      "ref": "I7",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Crawl a whole website into Markdown with one API call",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-16T23:11:24.322Z"
+      }
+    },
+    {
+      "id": "ed1310c4be",
+      "normUrl": "https://producthunt.com/products/validere",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Validere",
+      "url": "https://www.producthunt.com/products/validere",
+      "summary": "Environmental Operations Software",
+      "publishedAt": "2026-12-15T15:01:27.000Z",
+      "ref": "I8",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Environmental Operations Software",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-16T23:11:44.089Z"
+      }
+    },
+    {
+      "id": "83928abd60",
+      "normUrl": "https://producthunt.com/products/solid-labs",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Solid Labs",
+      "url": "https://www.producthunt.com/products/solid-labs",
+      "summary": "AI creative engine for video ads from real footage",
+      "publishedAt": "2026-12-07T17:01:44.000Z",
+      "ref": "I9",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "AI creative engine for video ads from real footage",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Donut Lab's 'solid-state' battery exposed as regular li-ion in investigation",
+            "points": 83,
+            "url": "https://news.ycombinator.com/item?id=48451404"
+          },
+          {
+            "title": "Donut Lab's solid-state battery claim debunked by Ziroth",
+            "points": 16,
+            "url": "https://news.ycombinator.com/item?id=48467245"
+          }
+        ],
+        "fetchedAt": "2026-12-16T23:12:04.483Z"
+      }
+    },
+    {
+      "id": "73ce4d2341",
+      "normUrl": "https://producthunt.com/products/motionmallow",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Motionmallow",
+      "url": "https://www.producthunt.com/products/motionmallow",
+      "summary": "The video editor for people who hate editing",
+      "publishedAt": "2026-12-11T19:33:04.000Z",
+      "ref": "I10",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The video editor for people who hate editing",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-16T23:12:24.108Z"
+      }
+    },
+    {
+      "id": "ff1b6c8bfe",
+      "normUrl": "https://producthunt.com/products/sparrowcrm",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "SparrowCRM",
+      "url": "https://www.producthunt.com/products/sparrowcrm",
+      "summary": "Unified context AI CRM to research, reach & retain customers",
+      "publishedAt": "2026-12-04T13:04:37.000Z",
+      "ref": "I11",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Unified context AI CRM to research, reach & retain customers",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-16T23:12:44.133Z"
+      }
+    },
+    {
+      "id": "12d234c382",
+      "normUrl": "https://producthunt.com/products/aidesigner",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "AIDesigner Desktop",
+      "url": "https://www.producthunt.com/products/aidesigner",
+      "summary": "A design canvas your AI agents can work on",
+      "publishedAt": "2026-12-10T02:28:01.000Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A design canvas your AI agents can work on",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-16T23:13:04.661Z"
+      }
+    },
+    {
+      "id": "a6312c9d0c",
+      "normUrl": "https://producthunt.com/products/loosn",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Loosn",
+      "url": "https://www.producthunt.com/products/loosn",
+      "summary": "13-minute AI physical therapy, backed by licensed PTs",
+      "publishedAt": "2026-12-14T15:34:57.000Z",
+      "ref": "I13",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "13-minute AI physical therapy, backed by licensed PTs",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-16T23:13:24.166Z"
+      }
+    },
+    {
+      "id": "1ff6e85397",
+      "normUrl": "https://producthunt.com/products/blip-ai-for-linux",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Blip AI for Linux",
+      "url": "https://www.producthunt.com/products/blip-ai-for-linux",
+      "summary": "Speech-to-text that works in every Linux app",
+      "publishedAt": "2026-12-10T21:19:35.000Z",
+      "ref": "I14",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Speech-to-text that works in every Linux app",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Why Desktop Linux (Still) Sucks. And What We Can Do To Fix It.",
+            "points": 73,
+            "url": "https://news.ycombinator.com/item?id=1296892"
+          }
+        ],
+        "fetchedAt": "2026-12-16T23:13:44.556Z"
+      }
+    },
+    {
+      "id": "67b74d2a3d",
+      "normUrl": "https://producthunt.com/products/ridemypark",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "RideMyPark",
+      "url": "https://www.producthunt.com/products/ridemypark",
+      "summary": "Find skateparks, street spots and pump tracks near you",
+      "publishedAt": "2026-12-10T22:18:51.000Z",
+      "ref": "I15",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Find skateparks, street spots and pump tracks near you",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-16T23:14:04.203Z"
+      }
+    },
+    {
+      "id": "384ad91056",
+      "normUrl": "https://producthunt.com/products/captable-by-lovie",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Cap Table by Lovie",
+      "url": "https://www.producthunt.com/products/captable-by-lovie",
+      "summary": "Your cap table, MCP first. Built from the SAFEs you signed.",
+      "publishedAt": "2026-12-12T20:06:03.000Z",
+      "ref": "I16",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Your cap table, MCP first. Built from the SAFEs you signed.",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Show HN: Trench – Open-source analytics infrastructure",
+            "points": 155,
+            "url": "https://news.ycombinator.com/item?id=41945458"
+          },
+          {
+            "title": "I stopped worrying and learned to love denormalized tables",
+            "points": 108,
+            "url": "https://news.ycombinator.com/item?id=35924259"
+          },
+          {
+            "title": "Ask HN: How do you deal with mental illness?",
+            "points": 52,
+            "url": "https://news.ycombinator.com/item?id=407555"
+          }
+        ],
+        "fetchedAt": "2026-12-16T23:14:25.206Z"
+      }
+    },
+    {
+      "id": "82ebc8775f",
+      "normUrl": "https://producthunt.com/products/zots",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Zots",
+      "url": "https://www.producthunt.com/products/zots",
+      "summary": "The agent-to-agent layer for your coding agents",
+      "publishedAt": "2026-12-14T08:23:57.000Z",
+      "ref": "I17",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The agent-to-agent layer for your coding agents",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-16T23:14:44.236Z"
+      }
+    },
+    {
+      "id": "6f884c8dab",
+      "normUrl": "https://producthunt.com/products/clypy",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Clypy Teams",
+      "url": "https://www.producthunt.com/products/clypy",
+      "summary": "Saved replies for your whole team, on every device",
+      "publishedAt": "2026-12-16T06:20:19.000Z",
+      "ref": "I18",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Saved replies for your whole team, on every device",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-16T23:15:04.789Z"
+      }
+    },
+    {
+      "id": "47279315d3",
+      "normUrl": "https://producthunt.com/products/aws",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "AWS Amplify",
+      "url": "https://www.producthunt.com/products/aws",
+      "summary": "Fast Hosting, Postgres, and auth for web apps on AWS.",
+      "publishedAt": "2026-12-15T04:33:11.000Z",
+      "ref": "I19",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "c0e4de48e0",
+      "normUrl": "https://producthunt.com/products/kea-by-heard-labs",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Kea by Heard Labs",
+      "url": "https://www.producthunt.com/products/kea-by-heard-labs",
+      "summary": "Your AI teammate who gets stuff done",
+      "publishedAt": "2026-12-15T06:21:12.000Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "cb3b9c1830",
+      "normUrl": "https://producthunt.com/products/g-mos",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "G-MOS",
+      "url": "https://www.producthunt.com/products/g-mos",
+      "summary": "Create self-updating ad creatives from your product feed",
+      "publishedAt": "2026-11-19T11:58:50.000Z",
+      "ref": "I21",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "118c4b382b",
+      "normUrl": "https://producthunt.com/products/anime-js-editor",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Anime.js Editor",
+      "url": "https://www.producthunt.com/products/anime-js-editor",
+      "summary": "Animation editor for the web",
+      "publishedAt": "2026-12-09T12:49:22.000Z",
+      "ref": "I22",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "99b29aee30",
+      "normUrl": "https://producthunt.com/products/cra",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Cra",
+      "url": "https://www.producthunt.com/products/cra",
+      "summary": "The open-source browser with the same features from Arc",
+      "publishedAt": "2026-12-15T14:52:58.000Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "3815c6aeac",
+      "normUrl": "https://producthunt.com/products/superset-5",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Paradev Cloud",
+      "url": "https://www.producthunt.com/products/superset-5",
+      "summary": "Run your coding agents in cloud workspaces",
+      "publishedAt": "2026-12-09T00:08:54.000Z",
+      "ref": "I24",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "69d72edb53",
+      "normUrl": "https://news.ycombinator.com/item?id=50924255",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "A relief map you can pour water on",
+      "url": "https://news.ycombinator.com/item?id=50924255",
+      "externalUrl": "https://tactile.earth/cloudburst/",
+      "summary": "Find your hometown and grow a cloud above it. Then watch the rain trickle down the relief map. Built with Mapbox/OSM",
+      "deepenKey": "50924255",
+      "via": null,
+      "signal": {
+        "points": 55,
+        "comments": 11
+      },
+      "publishedAt": "2026-12-16T19:01:09Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Find your hometown and grow a cloud above it. Then watch the rain trickle down the relief map. Built with Mapbox/OSM",
+        "comments": [
+          {
+            "text": "Former google maps designer here, now I just make maps for fun. This is an interactive art project called Cloudburst to see what happens when realistic water sloshes around on a relief map. It doesn't know about storm drains, absorption, etc, it's just an art project. But it did help me understand the geography of my hometown better!"
+          },
+          {
+            "text": "This is fantastic. And very accurate."
+          },
+          {
+            "text": "I enjoyed flooding the flood zones of my town."
+          },
+          {
+            "text": "Cool! I had AI build something similar based on an old university project: https://spoerri.dev/terrain_erosion/ 13 years ago it required multi-threading in C++ ( https://github.com/karhu/terrain-erosion ) . Now it runs in the browser."
+          },
+          {
+            "text": "nice. interesting to see if a property might be prone to flooding"
+          },
+          {
+            "text": "I noticed some surprising behavior: When you zoom the map, the visible edge seems to become a cliff from the perspective of the water simulation, leading for example water that was collected in a basin to fall off the edge like it's a waterfall"
+          },
+          {
+            "text": "Very cool. I like that you can simulate your local topography. I believe that if the local lake overflows it won't head my way and your site agrees[1]. [1] I know it isn't intended as an accurate simulation."
+          },
+          {
+            "text": "Love it. I live in the Netherlands so basically I'm just creating puddles..."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Show HN: A relief map you can pour water on",
+            "points": 56,
+            "url": "https://news.ycombinator.com/item?id=50924255"
+          }
+        ],
+        "fetchedAt": "2026-12-16T23:11:24.039Z"
+      }
+    },
+    {
+      "id": "dd219ead61",
+      "normUrl": "https://github.com/shanraisshan/claude-code-best-practice",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "summary": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "signal": {
+        "language": "HTML",
+        "points": 899
+      },
+      "publishedAt": null,
+      "ref": "I26",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-16T23:15:05.145Z"
+      }
+    },
+    {
+      "id": "a760bdf224",
+      "normUrl": "https://github.com/Zaneris/passenger",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "summary": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "signal": {
+        "language": "C#",
+        "points": 521
+      },
+      "publishedAt": null,
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-16T23:15:06.304Z"
+      }
+    },
+    {
+      "id": "2df8df67d9",
+      "normUrl": "https://github.com/jamwithai/production-agentic-rag-course",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "summary": null,
+      "signal": {
+        "language": "Python",
+        "points": 170
+      },
+      "publishedAt": null,
+      "ref": "I28",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "341b0d6fbc",
+      "normUrl": "https://github.com/vllm-project/vllm-ascend",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "summary": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "signal": {
+        "language": "Python",
+        "points": 6
+      },
+      "publishedAt": null,
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-16T23:15:08.674Z"
+      }
+    },
+    {
+      "id": "369731e9ec",
+      "normUrl": "https://github.com/aquasecurity/trivy",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "summary": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "signal": {
+        "language": "Go",
+        "points": 77
+      },
+      "publishedAt": null,
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Aquasecurity/Trivy GitHub Repository and Homebrew Cask Compromised (again)",
+            "points": 16,
+            "url": "https://news.ycombinator.com/item?id=47449498"
+          },
+          {
+            "title": "Trivy ecosystem supply chain temporarily compromised",
+            "points": 102,
+            "url": "https://news.ycombinator.com/item?id=47450142"
+          }
+        ],
+        "fetchedAt": "2026-12-16T23:15:07.980Z"
+      }
+    },
+    {
+      "id": "ecfcda1139",
+      "normUrl": "https://github.com/gofiber/fiber",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "summary": "⚡️ Express inspired web framework written in Go",
+      "signal": {
+        "language": "Go",
+        "points": 124
+      },
+      "publishedAt": null,
+      "ref": "I31",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "⚡️ Express inspired web framework written in Go",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-16T23:15:08.323Z"
+      }
+    },
+    {
+      "id": "dcc49a7ef1",
+      "normUrl": "https://trends.vc/ambient-ai-apps-full-day-transcripts-wiretap-watches-broken-promises",
+      "sourceId": "trendsvc",
+      "source": "Trends.vc",
+      "sourceHome": "https://trends.vc/",
+      "side": "trend",
+      "pool": false,
+      "title": "Ambient AI Apps: Full-Day Transcripts, Wiretap Watches, Broken Promises",
+      "url": "https://trends.vc/ambient-ai-apps-full-day-transcripts-wiretap-watches-broken-promises/",
+      "summary": "“Today, with the help of widespread technology, forgetting has become the exception and remembering the default.” – Viktor Mayer-Schönberger Get Full Access to Trends Pro ❓ What You’ll Learn 💎 Why It Matters Millions of devices can now turn your private conversations into records someone else can search. 🔍 Problem AI knows what you tell … Continue reading Ambient AI Apps: Full-Day Transcripts, Wiretap Watches, Broken Promises → The post Ambient AI Apps: Full-Day Transcripts, Wiretap Watches, Broken Promises appeared first on Trends.vc .",
+      "publishedAt": "2026-12-16T22:33:04.000Z",
+      "ref": "I32",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "附录源，不参与评选",
+        "hits": []
+      },
+      "candidate": false
+    }
+  ],
+  "deepenedAt": "2026-12-16T23:15:08.675Z"
+}

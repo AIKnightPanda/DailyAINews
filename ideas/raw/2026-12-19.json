@@ -1,0 +1,2127 @@
+{
+  "issue": "2026-12-19",
+  "builtAt": "2026-12-18T20:39:18.683Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 97,
+    "added": 53,
+    "kept": 53,
+    "dropped": 44,
+    "pool": 53,
+    "screened": 50,
+    "candidates": 25,
+    "demandCandidates": 9,
+    "supplyCandidates": 16
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-18T20:28:31Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-18T20:29:16Z https://rs）；is there a tool that（HTTP 404：2026-12-18T20:30:01Z https://rs）；someone should build（HTTP 404：2026-12-18T20:31:11Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-18T20:32:21Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 3,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-18T20:33:07Z https://rs）；we are paying for（HTTP 404：2026-12-18T20:34:17Z https://rs）；quoted us（HTTP 404：2026-12-18T20:35:02Z https://rs）；per seat per month（HTTP 404：2026-12-18T20:36:12Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-18T20:37:22Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-18T20:38:08Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-18T20:39:18Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 0,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 0,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 13,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 10,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "1dae2fa628",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/17023/is-there-a-linux-music-player-which-has-nestable-smart-playlists-and-syncs-with",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Is there a Linux music player which has nestable smart playlists AND syncs with Android?",
+      "url": "https://softwarerecs.stackexchange.com/questions/17023/is-there-a-linux-music-player-which-has-nestable-smart-playlists-and-syncs-with",
+      "summary": "Background: I'm abandoning OS X for Linux and I've been totally dependent on iTunes for over a decade (since I abandoned Windows for OS X!). My absolute must-have features, which iTunes and an OS-X-plus-Android app known as iSyncr provide are: Nestable smart playlists: e.g., I can make a smart playlist (perhaps from 3 'dumb' playlists and some criteria), and then I can make smart playlists which contain other smart playlists.",
+      "deepenKey": "17023",
+      "signal": {
+        "score": 9,
+        "views": 1940,
+        "answers": 1,
+        "unanswered": true
+      },
+      "publishedAt": "2015-02-08T00:21:31.000Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": 10,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 7,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Background: I'm abandoning OS X for Linux and I've been totally dependent on iTunes for over a decade (since I abandoned Windows for OS X!). My absolute must-have features, which iTunes and an OS-X-plus-Android app known as iSyncr provide are: Nestable smart playlists: e.g., I can make a smart playlist (perhaps from 3 'dumb' playlists and some criteria), and then I can make smart playlists which contain other smart playlists. I've used this, along with song ratings, to craft my own genre-based \"biased shuffle\" playlists that make sure I get the most out of my music - I hear the songs I want to hear once a year about once a year, and those I want to hear once a week about once a week. Sync to Android devices including play counts, last-played and last-skipped times. My smart playlists include criteria based on play count and last-played/last-skipped times, so playing and skipping songs on the Android device must update this data in the player software. iSyncr provides that bridge for me with iTunes. It would also be extremely nice to be able to import this data from iTunes. It'd be really nice if the software were cross-platform, not Linux-only, so I can avoid more painful migrations in the future. The last time I searched for something like this was about 5 years ago and nothing even came close. Has the landscape changed, or am I gonna be running iTunes in a VM? :(",
+        "comments": [
+          {
+            "text": "As of Nov 2016, I know of no open source program that features nested smart playlists. MediaMonkey (MM) is the most complete solution, but alas it is Windows with no open source. They supposedly have a Linux version in work . I got MM4 to run in Debian under Wine, but playback 'jitters' when transitioning between tracks. The closest program (that works well in Linux )and has smart playlists, is Clementine. It does not have nested. Perhaps contributors could add a nested smart playlist feature. IMHO, the best nested feature is the ability to select a smart playlist as a filter within a new smart playlist. MM has this in its \"Gold\" version (which I have on a Windows box).",
+            "score": 0
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [],
+        "fetchedAt": "2026-12-18T20:39:20.300Z"
+      }
+    },
+    {
+      "id": "127806d9e5",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/95926/flutter-vs-qt-vs-other-frameworks-for-a-high-performance-cross-platform-note-ta",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Flutter vs Qt vs Other Frameworks for a High-Performance, Cross-Platform Note-Taking App?",
+      "url": "https://softwarerecs.stackexchange.com/questions/95926/flutter-vs-qt-vs-other-frameworks-for-a-high-performance-cross-platform-note-ta",
+      "summary": "I'm planning to develop an open-source note-taking application inspired by Notion and Obsidian, and I'm trying to decide which framework and architecture would be the best fit for a project of this scale. My long-term goal is to support as many features found in applications like Notion and Obsidian as possible, including: Rich-text editing and custom blocks: A flexible editor with support for different content types and the ability to create custom blocks. Canvas-like workspace: A freeform environment where users can arrange notes, connect ideas, and interact with content visually.",
+      "deepenKey": "95926",
+      "signal": {
+        "score": 0,
+        "views": 5,
+        "answers": 0,
+        "unanswered": true
+      },
+      "publishedAt": "2026-12-18T16:42:51.000Z",
+      "ref": "I2",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I'm planning to develop an open-source note-taking application inspired by Notion and Obsidian, and I'm trying to decide which framework and architecture would be the best fit for a project of this scale. My long-term goal is to support as many features found in applications like Notion and Obsidian as possible, including: Rich-text editing and custom blocks: A flexible editor with support for different content types and the ability to create custom blocks. Canvas-like workspace: A freeform environment where users can arrange notes, connect ideas, and interact with content visually. Plugin system: An extensible architecture that allows users and third-party developers to add functionality. Cross-platform support: Windows, Linux, mobile devices, and the web. Customization and extensibility: The ability to introduce new features over time without having to redesign the entire application. Performance is particularly important to me. I want the application to remain responsive when working with large documents, complex layouts, and canvas workspaces containing many objects. I'm also willing to invest considerable time in development if that leads to a better long-term result. I'm currently considering Flutter, but I'm also interested in Qt and other frameworks. If I go with Qt, I'm unsure whether Qt Widgets or Qt Quick/QML would be the better choice for this kind of application. I'm also wondering whether it would make sense to use different technologies for different platforms rather than trying to build everything with one framework. Another possibility I've considered is implementing the Windows version using the Win32 API and Direct2D to have greater control over rendering and performance. However, I'm concerned that this could substantially increase development and maintenance costs, especially if I eventually want to support Linux, mobile devices, and the web. I'm also wondering whether the choice of rendering technology could make a significant difference. For example, would using a GPU-accelerated renderer such as OpenGL, or a rendering engine such as Skia, offer meaningful performance improvements over CPU-based rendering for a custom editor and canvas?",
+        "comments": [],
+        "source": "stackexchange",
+        "priorArt": [],
+        "fetchedAt": "2026-12-18T20:39:21.937Z"
+      }
+    },
+    {
+      "id": "4f2d5c8488",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/86572/desktop-sharing-to-work-from-another-computer",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Desktop Sharing to work from another computer",
+      "url": "https://softwarerecs.stackexchange.com/questions/86572/desktop-sharing-to-work-from-another-computer",
+      "summary": "Context: I have my personal laptop and my work laptop (both Linux) but I'm tired of the hassle of plugging cables whenever I'm going to use one or the other. So, I want LAN access to my work laptop i.e. share it with my personal one. Btw, I'm a programmer so I'll only be coding, compiling, listening to music, having meetings, and manipulating windows, and I just want a smooth experience. I won't be using very heavy software like Blender, for example. Because I intend to use this for commercial purposes, I can't use Teamviewer, NoMachine, Parsec, or similar.",
+      "deepenKey": "86572",
+      "signal": {
+        "score": 3,
+        "views": 934,
+        "answers": 1,
+        "unanswered": true
+      },
+      "publishedAt": "2023-03-15T18:12:28.000Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 6,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Context: I have my personal laptop and my work laptop (both Linux) but I'm tired of the hassle of plugging cables whenever I'm going to use one or the other. So, I want LAN access to my work laptop i.e. share it with my personal one. Btw, I'm a programmer so I'll only be coding, compiling, listening to music, having meetings, and manipulating windows, and I just want a smooth experience. I won't be using very heavy software like Blender, for example. Because I intend to use this for commercial purposes, I can't use Teamviewer, NoMachine, Parsec, or similar. I took a look at the current alternatives, tested a few ones, and would like your second opinion/suggestion as well (because I don't want to overthink/overtest stuff even more): Gnome's Desktop Sharing looks to work just fine. A coworker of mine uses it but in my case, I use KDE, so I would have to figure out a way of installing it for other DEs or using something else. KRDC is super laggy so no, thank you. Chrome Remote Desktop works pretty well from what I tested. I read about XRDP, TigerVNC, and Apache Guacamole. They might work but I haven't tested them yet. Moonlight looks cool and all but because I have an AMD GPU and an Intel Graphics I'd have to use Sunshine (apparently) so I'll try to fix it later. OpenNX, X2Go, and FreeRDP look like alternatives as well but I haven't really read what they're about, yet.",
+        "comments": [
+          {
+            "text": "So the biggest factor here is whether you are running KDE via KWin (X11) or KWayland (Wayland) . For X11 (KWin): You have a couple different options here: TigerVNC - If you want all windows on the remote machine to appear as one window on the local machine, using TigerVNC is a no-brainer. SSH Tunnel - If you are going to set it up so that each window on the remote machine appears as a separate window on the local machine, you can just Forward X11 over SSH as explained here . NOTE: This will work for graphics, but if you want to forward the sound you will need to use PipeWire's pulse-tunnel module and PipeWire's zeroconf-discover module . For Wayland (KWayland): VNC - VNC does not currently work natively with KWayland . You could run it on top of XWayland , but in order to run it natively you would have to switch compositors.",
+            "score": 0
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [],
+        "fetchedAt": "2026-12-18T20:39:20.619Z"
+      }
+    },
+    {
+      "id": "de83794e5b",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/91847/windows-app-to-translate-text-inside-comics-jpeg-files",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Windows app to translate text inside comics JPEG files",
+      "url": "https://softwarerecs.stackexchange.com/questions/91847/windows-app-to-translate-text-inside-comics-jpeg-files",
+      "summary": "I am looking for Windows app to translate jpeg files or cbr files. So I can point the application to folder and it translate all the files in a folder. It is enough for the app to have French and English.",
+      "deepenKey": "91847",
+      "signal": {
+        "score": 3,
+        "views": 112,
+        "answers": 0,
+        "unanswered": true
+      },
+      "publishedAt": "2025-01-26T13:35:58.000Z",
+      "ref": "I4",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "60392bd3de",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/50976/is-there-any-app-for-ios-to-translate-any-screen-in-any-app",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Is there any app for iOS to translate any screen in any app?",
+      "url": "https://softwarerecs.stackexchange.com/questions/50976/is-there-any-app-for-ios-to-translate-any-screen-in-any-app",
+      "summary": "Is there any app for iOS to translate any screen in any app, or any arbitrary screen of the iOS general. On Android it exists, I have used it before. I don't remember whether I found the feature on Google Translate or on Pleco, on Android that is. If you are unaware of what I am referring to, one could google for something as what goes by the name \"Google Tap to Translate\". https://www.cnet.com/news/google-now-on-tap-can-now-translate-text-from-any-app-or-screen/ On apple iOS, it does not exist? Free would be preferred.",
+      "deepenKey": "50976",
+      "signal": {
+        "score": 1,
+        "views": 76,
+        "answers": 0,
+        "unanswered": true
+      },
+      "publishedAt": "2018-07-05T10:56:10.000Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Is there any app for iOS to translate any screen in any app, or any arbitrary screen of the iOS general. On Android it exists, I have used it before. I don't remember whether I found the feature on Google Translate or on Pleco, on Android that is. If you are unaware of what I am referring to, one could google for something as what goes by the name \"Google Tap to Translate\". https://www.cnet.com/news/google-now-on-tap-can-now-translate-text-from-any-app-or-screen/ On apple iOS, it does not exist? Free would be preferred.",
+        "comments": [],
+        "source": "stackexchange",
+        "priorArt": [
+          {
+            "title": "Launch HN: Nextmv (YC W20) – Developer-friendly logistics algorithms",
+            "points": 142,
+            "url": "https://news.ycombinator.com/item?id=22630426"
+          },
+          {
+            "title": "Show HN: Connecting an IBM 3151 terminal to a mainframe [video]",
+            "points": 127,
+            "url": "https://news.ycombinator.com/item?id=43621007"
+          }
+        ],
+        "fetchedAt": "2026-12-18T20:39:22.211Z"
+      }
+    },
+    {
+      "id": "2c83879fe6",
+      "normUrl": "https://news.ycombinator.com/item?id=50954715",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "LOL – Latest DeepSeek tried to 'grap' my codebase",
+      "url": "https://news.ycombinator.com/item?id=50954715",
+      "externalUrl": null,
+      "summary": "bash: line 1: grap: command not found I guess machines make typos, too?",
+      "deepenKey": "50954715",
+      "via": null,
+      "signal": {
+        "points": 6,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-18T17:42:19Z",
+      "ref": "I6",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "fddb1fea5d",
+      "normUrl": "https://news.ycombinator.com/item?id=50954030",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What is the point of LICENCE in AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "externalUrl": null,
+      "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more?",
+      "deepenKey": "50954030",
+      "via": null,
+      "signal": {
+        "points": 82,
+        "comments": 123
+      },
+      "publishedAt": "2026-12-18T16:59:32Z",
+      "ref": "I7",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more?",
+        "comments": [
+          {
+            "text": "if (affordLawyer) ignore() else obey()"
+          },
+          {
+            "text": "I'd say it's not a OSS only problem. Entire copyright law was defective even before the age of AI in which it favors monopolies that can afford lawyers."
+          },
+          {
+            "text": "Someone else getting away with a crime (or a sue-able offense) doesn't mean you will. It reminds me of the adage that locks only keep honest people out. We just found out (or had it confirmed for the millionth time) that corporations do not behave \"honestly\""
+          },
+          {
+            "text": "Indeed, we are seeing the valiant and seemingly unstoppable return of \"information wants to be free\". However, I imagine the AIs will be directed towards new IP regimes -- coming soon."
+          },
+          {
+            "text": "Copyright — and hence licensing of copyrighted work — isn’t about knowledge, it’s about the specific form of expression, e.g. for software the specific source code or binary. Using knowledge gained from reading copyrighted work to produce new work based on that knowledge without a license is legal [0]. Licensing has the purpose to save you from having to do that work yourself. Now that AI has made such work significantly easier, licenses may have reduced value (you’ll be the judge of that). There is a risk of plagiarization when using AI, but it seems that AI has advanced enough that they generally use their own sufficiently distinct form of expression. [0] An exception is patents, but you didn’t seem to specifically allude to patented work."
+          },
+          {
+            "text": "No value at all. Everything became MIT basically, even those that are GPL - just ask AI to rewrite it to another lang and back. Even worser, if you release only binaries - it means it became open source with permissive license. So Stallman won, but not in the way he expected."
+          },
+          {
+            "text": "The legal mechanism for license enforcement is copyright law. In principle, you can have your license say you agree to paying 1 billion dollars if downloaded by agents. You'll then need to hire a lawyer willing to bring civil action against someone you suspect of violating the license. For this to work, you'll also need to host the repo on your own server so you can provide your lawyer and the courts IP logs to bring the case forward."
+          },
+          {
+            "text": "It had little point even before AI. Many software engineers think that if a LICENSE says you can't steal the code and sell it for commercial use, then nobody will do that. As if licenses were some magic shield. The truth is, many people could -and did- just steal the code and resell it and in many cases the authors of the code didn't notice and others continued to profit off it. Furthermore, if they stole the code, changed it a bit so it looks different, then made sure nobody else could see it because their own \"source code\" is private, then nobody could prove they stole. And even if someone had conclusive, undeniable evidence, that they stole it, it doesn't mean they will face consequences."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: What is the point of LICENCE in AI age?",
+            "points": 82,
+            "url": "https://news.ycombinator.com/item?id=50954030"
+          },
+          {
+            "title": "Ask HN: HN censoring Facebook licencing controversy?",
+            "points": 79,
+            "url": "https://news.ycombinator.com/item?id=15053297"
+          },
+          {
+            "title": "What if the FSF situation is a coup?",
+            "points": 21,
+            "url": "https://news.ycombinator.com/item?id=26633391"
+          }
+        ],
+        "fetchedAt": "2026-12-18T20:39:21.298Z"
+      }
+    },
+    {
+      "id": "ede0c63c33",
+      "normUrl": "https://news.ycombinator.com/item?id=50953666",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Are PRs Pointless Now?",
+      "url": "https://news.ycombinator.com/item?id=50953666",
+      "externalUrl": null,
+      "summary": "Genuinely curious, does anyone read them anymore? Have you fully automated PRs and if so, how did that go?",
+      "deepenKey": "50953666",
+      "via": null,
+      "signal": {
+        "points": 6,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-18T16:38:36Z",
+      "ref": "I8",
+      "screen": {
+        "keep": true,
+        "score": 0,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "ad67aa4b82",
+      "normUrl": "https://news.ycombinator.com/item?id=50953555",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Intentional Typos on HN?",
+      "url": "https://news.ycombinator.com/item?id=50953555",
+      "externalUrl": null,
+      "summary": "Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or errors due to adjacent letters on a QWERTY keyboard. Recently, I've come across typos where the first letter is missing, a doubling of the first letter, or a doubling of the second letter with the first letter missing. Which to me are odd spelling mistakes. Perhaps there are a non-trivial number of users that are intentionally placing a typo in their comment to prove authenticity.",
+      "deepenKey": "50953555",
+      "via": null,
+      "signal": {
+        "points": 18,
+        "comments": 48
+      },
+      "publishedAt": "2026-12-18T16:31:04Z",
+      "ref": "I9",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or errors due to adjacent letters on a QWERTY keyboard. Recently, I've come across typos where the first letter is missing, a doubling of the first letter, or a doubling of the second letter with the first letter missing. Which to me are odd spelling mistakes. Perhaps there are a non-trivial number of users that are intentionally placing a typo in their comment to prove authenticity. This in theory could be the result of prompting the llm to include a spelling error (and the llm is bad at making 'good' typos), a manual edit after taking an output from an llm, or a comment that was not llm output but the commenter deliberately put a typo to show authenticity. This is completely unscientific and I could be totally wrong. Also, I don't mean to be accusatory at all. The only issue would be if there are bots posting which means the comment isn't an idea connected to a real person at all.",
+        "comments": [
+          {
+            "text": "A common AI solution when asked to “Make it seem like a human wrote this” is to insert a few random misspellings. It’s probably that"
+          },
+          {
+            "text": "Another theory, which I pose as an additional explanation, rather than a strict alternative: users of this site are spending a lot of time typing prompts to LLMs, and LLMs will generally work just as well with a few minor typos, so their typo discipline is decreasing."
+          },
+          {
+            "text": "I find it's not so much that I'm intentionally adding typos, but I do find myself intentionally not correcting my typos. I now view typos as little signatures of hand-crafted content. It's a bit like comparing assymetric home-baked cookies to perfectly identical store ones. I don't know if that's related to what you're seeing but it made me think of it."
+          },
+          {
+            "text": "I make mistakes when typing, sometimes I see a mistake and don't correc tit."
+          },
+          {
+            "text": "As more typo gets into the training data, it will be hard to distinguish human-written text from LLM-generated. Extrapolating the same stream of thought, what if there is a dataset of typos that the language models are RL-ed on? Full Black Mirror vibes."
+          },
+          {
+            "text": "I'm dogfooding my own keyboarf, so there are definitely typos from that, that I may or may not catch and edit (because I don'tproofread before submittung). Typos intentionally left in."
+          },
+          {
+            "text": "I find that I leave out entire words quite a bit, so maybe I've been poisoning their training data for years without realizing it."
+          },
+          {
+            "text": "I've found that since interacting with LLMs more, I'm making way more spelling mistakes and typos. I used to be quite careful about typing, but LLMs gloss over so much that I hadn't realised how lazy I'd got."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: Intentional Typos on HN?",
+            "points": 18,
+            "url": "https://news.ycombinator.com/item?id=50953555"
+          },
+          {
+            "title": "Ask HN: Where to Report Scam Webshops?",
+            "points": 17,
+            "url": "https://news.ycombinator.com/item?id=40790823"
+          }
+        ],
+        "fetchedAt": "2026-12-18T20:39:19.360Z"
+      }
+    },
+    {
+      "id": "ff24359b85",
+      "normUrl": "https://news.ycombinator.com/item?id=50953552",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "If you could put the AI genie back in the bottle would you?",
+      "url": "https://news.ycombinator.com/item?id=50953552",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50953552",
+      "via": null,
+      "signal": {
+        "points": 6,
+        "comments": 13
+      },
+      "publishedAt": "2026-12-18T16:30:54Z",
+      "ref": "I10",
+      "screen": {
+        "keep": true,
+        "score": 1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "c77f4fc015",
+      "normUrl": "https://news.ycombinator.com/item?id=50953072",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Gemini Helium Is Out",
+      "url": "https://news.ycombinator.com/item?id=50953072",
+      "externalUrl": null,
+      "summary": "It is available on Gemini site and app, Hydrogen successor model",
+      "deepenKey": "50953072",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-18T15:55:07Z",
+      "ref": "I11",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "7680c0f604",
+      "normUrl": "https://news.ycombinator.com/item?id=50952282",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How is everyone safeguarding their finances?",
+      "url": "https://news.ycombinator.com/item?id=50952282",
+      "externalUrl": null,
+      "summary": "Beyond basic steps like strong passwords and MFA, how is everyone thinking about the security over their investments and finances these days? • Stuff it under the mattress? • Spread risk across lots of institutions? • Go all in and consolidate eggs in one trusted basket? • Are there certain financial institutions you trust more/less than others? I'm by no means a doomer and think by and large things will settle down but just curious what the community feels and if you've made any changes to protect your savings and investments.",
+      "deepenKey": "50952282",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-18T14:51:37Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "e80417ac4d",
+      "normUrl": "https://news.ycombinator.com/item?id=50951096",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Anyone nervous about the future of software engineering?",
+      "url": "https://news.ycombinator.com/item?id=50951096",
+      "externalUrl": null,
+      "summary": "I spent my whole life thinking about how software should be made and taking pride in keeping my codebase and architecture clean. Now when I open X.com I get into this panic because things are moving so incredibly fast, and I feel anytime I spend on traditional coding is now a snail pace to what I could do with vibe coding alone. I feel like a lot of people are happy about this because they mostly just sticky taped other people's libraries together inside a prescriptive framework.",
+      "deepenKey": "50951096",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-18T13:21:56Z",
+      "ref": "I13",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [
+          "要的是库不是产品"
+        ],
+        "detail": {
+          "signal": -5,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "6f878a2664",
+      "normUrl": "https://news.ycombinator.com/item?id=50950472",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Should HN have its own /meet page?",
+      "url": "https://news.ycombinator.com/item?id=50950472",
+      "externalUrl": null,
+      "summary": "meet.hn creator here. With meet.hn trending again ( https://news.ycombinator.com/item?id=50947153 ), I'd like to discuss adding /meet to HN itself again. When I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\". This was important to me then and it's even more important now imho. With the AI boom, ideas matter more than ever and the stimulation that comes from interacting with others is key to finding good ones. Meeting new, interesting people is part of that. I seriously think the world is missing out just because HN doesn't have /meet.",
+      "deepenKey": "50950472",
+      "via": null,
+      "signal": {
+        "points": 261,
+        "comments": 124
+      },
+      "publishedAt": "2026-12-18T12:25:18Z",
+      "ref": "I14",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "meet.hn creator here. With meet.hn trending again ( https://news.ycombinator.com/item?id=50947153 ), I'd like to discuss adding /meet to HN itself again. When I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\". This was important to me then and it's even more important now imho. With the AI boom, ideas matter more than ever and the stimulation that comes from interacting with others is key to finding good ones. Meeting new, interesting people is part of that. I seriously think the world is missing out just because HN doesn't have /meet. For example, here is a comment where Zapier co-founders mention meeting through a website similar to meet.hn: https://news.ycombinator.com/item?id=41544105 I'm not aware of every meetup but I'm sure there are plenty more examples.",
+        "comments": [
+          {
+            "text": "Yes. Resounding yes. Some of the most impactful friendships and life opportunities I have had, came from meeting internet strangers. It's so hard to find genuine interactions these days. There is Meetup/Lumo, but I've gone to dozens of them and it's difficult to find the gems out of the sea of superficial ones. I would love to have a place where I can contact other interesting locals, or let people contact me."
+          },
+          {
+            "text": "Can people just stop trying to change HN? It’s perfect."
+          },
+          {
+            "text": "> With the AI boom, ideas matter more than ever and the stimulation that comes from interacting with others is key to finding good ones. Meeting new, interesting people is part of that. I'd argue that with AI, people are becoming more and more replaceable than ever and people are much more likely to turn to AI rather than a person to share ideas. I wouldn't call it an AI boom. I'd call it an \"AI disaster\"."
+          },
+          {
+            "text": "Although it's fun to know there are others from my region here, I'm not here to meet or get into contact with people. I'm here to read news."
+          },
+          {
+            "text": "Yes, I think it would be nice."
+          },
+          {
+            "text": "Yes. It would be an incredible asset to the tech community."
+          },
+          {
+            "text": "A /avoid would be better. Based on the comments I never want to meet most people here."
+          },
+          {
+            "text": "I think a middle ground would be to have a private dm feature, it's costly in terms of implementation, hosting and moderation of course, and it can already be worked around somewhat by having your email in your profile, but that's not a perfect solution, especially with regards to spam. I'd evaluate having working dms before meet up functionality built into the site."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: Should HN have its own /meet page?",
+            "points": 267,
+            "url": "https://news.ycombinator.com/item?id=50950472"
+          },
+          {
+            "title": "Tell HN: Beware Stripe's “Minimum Fee Commitment”",
+            "points": 119,
+            "url": "https://news.ycombinator.com/item?id=35809687"
+          }
+        ],
+        "fetchedAt": "2026-12-18T20:39:19.942Z"
+      }
+    },
+    {
+      "id": "c985bd4843",
+      "normUrl": "https://news.ycombinator.com/item?id=50948887",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "The why of Bill C-22",
+      "url": "https://news.ycombinator.com/item?id=50948887",
+      "externalUrl": null,
+      "summary": "There's been a lot of discussion about C-22. Yet I feel that there hasn't been a correct discussion about the why of this bill. I want to make clear, that discussing why does not indicate support. In fact, the first step to dissuading or preventing such legislation, is to root out the 'why', and remove that as a motivation. So we must examine the why, and not simply hand wave it away. And any bill such as C-22 can be written to address a why correctly, or have flaws. And I agree it does have flaws.",
+      "deepenKey": "50948887",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-18T09:14:36Z",
+      "ref": "I15",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "心理求助",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "7c95b80d9d",
+      "normUrl": "https://news.ycombinator.com/item?id=50948807",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What is AI not good at?",
+      "url": "https://news.ycombinator.com/item?id=50948807",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50948807",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 15
+      },
+      "publishedAt": "2026-12-18T09:04:18Z",
+      "ref": "I16",
+      "screen": {
+        "keep": true,
+        "score": 1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9397aa5601",
+      "normUrl": "https://news.ycombinator.com/item?id=50947925",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Roast my workflow: I force my frontier models to work with local models",
+      "url": "https://news.ycombinator.com/item?id=50947925",
+      "externalUrl": null,
+      "summary": "As the title suggests, Yes I force my frontier models (GPT and Claude) to work with the local models installed on my device. for the context, I have a device with 8gb VRAM (RTX 5070), so there aren't many (heavy) models which I can install and use locally.",
+      "deepenKey": "50947925",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-18T07:06:31Z",
+      "ref": "I17",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "求反馈",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "7ff1deb0fc",
+      "normUrl": "https://news.ycombinator.com/item?id=50947345",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What diagrams are good for TUI?",
+      "url": "https://news.ycombinator.com/item?id=50947345",
+      "externalUrl": null,
+      "summary": "I really love diagrams, specially in agents' output. Other than ASCII and mermaid format, what other diagrams agents are good at to explain any concept in TUI?",
+      "deepenKey": "50947345",
+      "via": null,
+      "signal": {
+        "points": 10,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-18T05:27:43Z",
+      "ref": "I18",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "b07fd1187f",
+      "normUrl": "https://news.ycombinator.com/item?id=50947176",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Prepping?",
+      "url": "https://news.ycombinator.com/item?id=50947176",
+      "externalUrl": null,
+      "summary": "So it looks like this cybersecurity thing is going to get pretty ugly. I’m not looking to buy a house in the woods, but there’s probably some things I should be doing now. What is your plan B?",
+      "deepenKey": "50947176",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 7
+      },
+      "publishedAt": "2026-12-18T04:59:04Z",
+      "ref": "I19",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d299350480",
+      "normUrl": "https://news.ycombinator.com/item?id=50947039",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Halucination is still golden in SOTA LLMs",
+      "url": "https://news.ycombinator.com/item?id=50947039",
+      "externalUrl": null,
+      "summary": "Quite a few people keep telling me hallucination is a kind of solved problem when I keep pushing back, they said try latest version of XYZ but here is the reality, majority of the world is either on free version or on the basic plan. I ran a super simple experiment to see how LLMS are handling queries, I was originally looking to build a AIO/AEO optimization workflow that I can share with others.",
+      "deepenKey": "50947039",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-18T04:37:53Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "249bea0b68",
+      "normUrl": "https://news.ycombinator.com/item?id=50946368",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Reddit now forcing authentication on desktop browser",
+      "url": "https://news.ycombinator.com/item?id=50946368",
+      "externalUrl": null,
+      "summary": "When I pull up Reddit in my browser, I can move around for about fifteen seconds before I get a \"Join the most real place on the internet\" popover that prompts me to log in. I'm not surprised—Reddit has been doing this on mobile browsers for a while, and they sunsetted logged-out browsing on old.reddit.com months ago—but it is annoying to see \"the front page of the internet\" requiring a login.",
+      "deepenKey": "50946368",
+      "via": null,
+      "signal": {
+        "points": 6,
+        "comments": 7
+      },
+      "publishedAt": "2026-12-18T02:59:03Z",
+      "ref": "I21",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "80f4c199ff",
+      "normUrl": "https://news.ycombinator.com/item?id=50944201",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How did you get your first 10 customers and how long did it take?",
+      "url": "https://news.ycombinator.com/item?id=50944201",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50944201",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-17T22:54:47Z",
+      "ref": "I22",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "36924bb692",
+      "normUrl": "https://news.ycombinator.com/item?id=50943808",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Pipedream Workflows will not be restored",
+      "url": "https://news.ycombinator.com/item?id=50943808",
+      "externalUrl": null,
+      "summary": "Received a few minutes ago in my email: ———————— Pipedream Workflows Deprecation Thank you for being a Pipedream customer and for your patience during the downtime of Workflows. We wanted to reach out to let you know that unfortunately, Pipedream Workflows will not be coming back online. We have been able to restore the Workflow export tool so you can transition your workflows. Pipedream Workflows was previously scheduled to sunset on March 31, 2027, and we know many of you were hoping for more time to migrate. We're very sorry for the disruption this causes.",
+      "deepenKey": "50943808",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-17T22:24:27Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9e60c79f6d",
+      "normUrl": "https://news.ycombinator.com/item?id=50943361",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Is Cloudflare Broken?",
+      "url": "https://news.ycombinator.com/item?id=50943361",
+      "externalUrl": null,
+      "summary": "Probably all of you know that Cloudflare CAPTCHA with the white text on black background. It has a spinning wheel, does some checks and proof of work then redirects back at the page. Starting today this process is broken. After the spinning wheel, it presents me a checkbox with \"I'm not a robot\" text, however if I click it, the whole process just starts over in an endless loop. This basically stops me from visiting lots and lots of websites. Does anyone else experience the same issue?",
+      "deepenKey": "50943361",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 10
+      },
+      "publishedAt": "2026-12-17T21:55:25Z",
+      "ref": "I24",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d16f0e58ac",
+      "normUrl": "https://news.ycombinator.com/item?id=50942900",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Can't get past the 3rd of page of Google search results without signing in",
+      "url": "https://news.ycombinator.com/item?id=50942900",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50942900",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-17T21:20:54Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "e0adc4a971",
+      "normUrl": "https://news.ycombinator.com/item?id=50941756",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "The Google lockout horror show continues. What's the answer?",
+      "url": "https://news.ycombinator.com/item?id=50941756",
+      "externalUrl": null,
+      "summary": "We're constantly hearing what people getting locked out of their Google account. People who have had one for over 10 years or more. Your Google login is needed for everything and it manages all of your devices and all of your email. What is the alternative? I really genuinely want to know given we are in the era of AI, surely there is a good solution. One that we can adopt widely as opposed to just in small numbers. I'm reminisced to think about the days of SSL certificates before let's encrypt.",
+      "deepenKey": "50941756",
+      "via": null,
+      "signal": {
+        "points": 8,
+        "comments": 10
+      },
+      "publishedAt": "2026-12-17T20:06:40Z",
+      "ref": "I26",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "a27d08d03a",
+      "normUrl": "https://github.com/Koimsurai/Arke/issues/65",
+      "sourceId": "gh-requests",
+      "source": "GitHub 高赞功能请求",
+      "sourceHome": "https://github.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Linux support / Linux 版",
+      "url": "https://github.com/Koimsurai/Arke/issues/65",
+      "summary": "Arke is Windows-only for now. This issue tracks interest in a Linux version. It isn't just a matter of compiling for Linux. A lot of what Arke does is built on Windows: the NTFS master file table behind whole-PC search, taking over File Explorer and Win+E, the isolated shell context menu, OneDrive status. Linux desktops also have their own conventions (GNOME, KDE and others), so a Linux version would need its own design to feel native there, not the Windows app moved over as is. `arke-core` stays platform-independent so this remains possible.",
+      "signal": {
+        "thumbsUp": 43,
+        "comments": 17,
+        "repo": "Koimsurai/Arke"
+      },
+      "publishedAt": "2026-11-14T15:12:40Z",
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 8,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Arke is Windows-only for now. This issue tracks interest in a Linux version. It isn't just a matter of compiling for Linux. A lot of what Arke does is built on Windows: the NTFS master file table behind whole-PC search, taking over File Explorer and Win+E, the isolated shell context menu, OneDrive status. Linux desktops also have their own conventions (GNOME, KDE and others), so a Linux version would need its own design to feel native there, not the Windows app moved over as is. `arke-core` stays platform-independent so this remains possible.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Linux support is coming to Snapdragon X2 series",
+            "points": 625,
+            "url": "https://news.ycombinator.com/item?id=49823582"
+          },
+          {
+            "title": "10 years since Google said to “hang tight” about Linux support for Google Drive",
+            "points": 520,
+            "url": "https://news.ycombinator.com/item?id=31145709"
+          },
+          {
+            "title": "Same-day upstream Linux support for Snapdragon 8 Elite Gen 5",
+            "points": 451,
+            "url": "https://news.ycombinator.com/item?id=46070668"
+          }
+        ],
+        "fetchedAt": "2026-12-18T20:39:21.482Z"
+      }
+    },
+    {
+      "id": "4a7afebb99",
+      "normUrl": "https://github.com/anthropics/claude-code/issues/112408",
+      "sourceId": "gh-requests",
+      "source": "GitHub 高赞功能请求",
+      "sourceHome": "https://github.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "[FEATURE] Report the resume command with OSC 7577 (Program Resume Protocol)",
+      "url": "https://github.com/anthropics/claude-code/issues/112408",
+      "summary": "Terminals such as Rex restart their server for updates. That ends every `claude` process, and each pane comes back as a plain shell. Rex supports the Program Resume Protocol (OSC 7577, rev 0.5): https://www.superlogical.com/rex/docs/build/program-resume. A program reports its resume command, and the terminal runs it after a restart. Claude Code already reports program status with OSC 7501. Please also report OSC 7577 when `OSC7577_TOKEN` is set: - On session start, on `/resume` and on `/clear`: `argv` = `claude --resume <session id>`, plus `cwd`.",
+      "signal": {
+        "thumbsUp": 42,
+        "comments": 5,
+        "repo": "anthropics/claude-code"
+      },
+      "publishedAt": "2026-11-26T05:31:53Z",
+      "ref": "I28",
+      "screen": {
+        "keep": true,
+        "score": 8,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Terminals such as Rex restart their server for updates. That ends every `claude` process, and each pane comes back as a plain shell. Rex supports the Program Resume Protocol (OSC 7577, rev 0.5): https://www.superlogical.com/rex/docs/build/program-resume. A program reports its resume command, and the terminal runs it after a restart. Claude Code already reports program status with OSC 7501. Please also report OSC 7577 when `OSC7577_TOKEN` is set: - On session start, on `/resume` and on `/clear`: `argv` = `claude --resume <session id>`, plus `cwd`.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-18T20:39:21.700Z"
+      }
+    },
+    {
+      "id": "26adb6965c",
+      "normUrl": "https://producthunt.com/products/revternal",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Revternal",
+      "url": "https://www.producthunt.com/products/revternal",
+      "summary": "Turn your product demo into a list of potential customers",
+      "publishedAt": "2026-12-12T18:05:19.000Z",
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Turn your product demo into a list of potential customers",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-18T20:39:22.272Z"
+      }
+    },
+    {
+      "id": "a8809108f7",
+      "normUrl": "https://producthunt.com/products/revolte",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Revolte 2.0",
+      "url": "https://www.producthunt.com/products/revolte",
+      "summary": "Your always-on software factory. You approve what ships.",
+      "publishedAt": "2026-12-18T02:10:14.000Z",
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Your always-on software factory. You approve what ships.",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-18T20:39:42.254Z"
+      }
+    },
+    {
+      "id": "5975bc2162",
+      "normUrl": "https://producthunt.com/products/rtrvr-ai",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Habit Spatial",
+      "url": "https://www.producthunt.com/products/rtrvr-ai",
+      "summary": "RL environments that train AI on 3D CAD and real physics",
+      "publishedAt": "2026-12-16T22:02:53.000Z",
+      "ref": "I31",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "RL environments that train AI on 3D CAD and real physics",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-18T20:40:02.800Z"
+      }
+    },
+    {
+      "id": "317fc42b78",
+      "normUrl": "https://producthunt.com/products/copostr",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Copostr",
+      "url": "https://www.producthunt.com/products/copostr",
+      "summary": "Get a ton of content scheduled, from one AI interview",
+      "publishedAt": "2026-11-16T19:38:58.000Z",
+      "ref": "I32",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Get a ton of content scheduled, from one AI interview",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-18T20:40:22.282Z"
+      }
+    },
+    {
+      "id": "94d2e9545a",
+      "normUrl": "https://producthunt.com/products/snap-by-brila",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Snap by Brila",
+      "url": "https://www.producthunt.com/products/snap-by-brila",
+      "summary": "Build a website from a single video of your business",
+      "publishedAt": "2026-12-17T19:11:12.000Z",
+      "ref": "I33",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Build a website from a single video of your business",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Snapchat Founders’ Grip Tightened After a Spat with an Early Investor",
+            "points": 111,
+            "url": "https://news.ycombinator.com/item?id=13721450"
+          }
+        ],
+        "fetchedAt": "2026-12-18T20:40:42.786Z"
+      }
+    },
+    {
+      "id": "de8f650b34",
+      "normUrl": "https://producthunt.com/products/wandeo",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Wandeo",
+      "url": "https://www.producthunt.com/products/wandeo",
+      "summary": "Your end-to-end AI director for product videos",
+      "publishedAt": "2026-12-15T02:46:41.000Z",
+      "ref": "I34",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Your end-to-end AI director for product videos",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-18T20:41:02.313Z"
+      }
+    },
+    {
+      "id": "a8e6c53283",
+      "normUrl": "https://producthunt.com/products/agentcall-3",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Agentcall",
+      "url": "https://www.producthunt.com/products/agentcall-3",
+      "summary": "Your AI agents join meetings and speak 90+ languages",
+      "publishedAt": "2026-12-11T08:59:36.000Z",
+      "ref": "I35",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Your AI agents join meetings and speak 90+ languages",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-18T20:41:22.326Z"
+      }
+    },
+    {
+      "id": "3f0b998b45",
+      "normUrl": "https://producthunt.com/products/meridian-16",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Inflow AI",
+      "url": "https://www.producthunt.com/products/meridian-16",
+      "summary": "Bring AI to every text field for context aware output",
+      "publishedAt": "2026-12-17T13:48:13.000Z",
+      "ref": "I36",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Bring AI to every text field for context aware output",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-18T20:41:42.345Z"
+      }
+    },
+    {
+      "id": "bf21db0de1",
+      "normUrl": "https://producthunt.com/products/tinysearch",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "TinySearch",
+      "url": "https://www.producthunt.com/products/tinysearch",
+      "summary": "Web search API built for agents",
+      "publishedAt": "2026-12-18T05:44:34.000Z",
+      "ref": "I37",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Web search API built for agents",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-18T20:42:02.377Z"
+      }
+    },
+    {
+      "id": "a75685739a",
+      "normUrl": "https://producthunt.com/products/findmeprofit",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "FindMeProfit",
+      "url": "https://www.producthunt.com/products/findmeprofit",
+      "summary": "Your second set of eyes at every garage sale.",
+      "publishedAt": "2026-12-18T03:03:11.000Z",
+      "ref": "I38",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Your second set of eyes at every garage sale.",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-18T20:42:22.372Z"
+      }
+    },
+    {
+      "id": "7f98b9bc31",
+      "normUrl": "https://producthunt.com/products/yakatale",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Yakatale",
+      "url": "https://www.producthunt.com/products/yakatale",
+      "summary": "Build-A-Bear for your kid's Yoto card icons",
+      "publishedAt": "2026-12-17T20:56:12.000Z",
+      "ref": "I39",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Build-A-Bear for your kid's Yoto card icons",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-18T20:42:42.393Z"
+      }
+    },
+    {
+      "id": "7a2c7a8b91",
+      "normUrl": "https://producthunt.com/products/heedeo",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "summary": "Stop free trial abuse without asking users for a card",
+      "publishedAt": "2026-12-03T06:36:02.000Z",
+      "ref": "I40",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Stop free trial abuse without asking users for a card",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-18T20:43:02.411Z"
+      }
+    },
+    {
+      "id": "60a80f8ead",
+      "normUrl": "https://producthunt.com/products/stepinside",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "stepinside",
+      "url": "https://www.producthunt.com/products/stepinside",
+      "summary": "Turn a real estate listing into a walkable 3D home tour",
+      "publishedAt": "2026-12-17T19:22:40.000Z",
+      "ref": "I41",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d8be237bcd",
+      "normUrl": "https://producthunt.com/products/sprocket-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Sprocket",
+      "url": "https://www.producthunt.com/products/sprocket-2",
+      "summary": "AI agent for building hardware products",
+      "publishedAt": "2026-12-17T16:57:41.000Z",
+      "ref": "I42",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d157d9656e",
+      "normUrl": "https://producthunt.com/products/purrsuit-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Purrsuit",
+      "url": "https://www.producthunt.com/products/purrsuit-2",
+      "summary": "A cozy 3D cat-petting game you can play with friends",
+      "publishedAt": "2026-12-18T07:42:38.000Z",
+      "ref": "I43",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "0ede3506f5",
+      "normUrl": "https://producthunt.com/products/b8grid",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "B8Grid",
+      "url": "https://www.producthunt.com/products/b8grid",
+      "summary": "Source control for parallel AI coding agents",
+      "publishedAt": "2026-12-16T04:57:09.000Z",
+      "ref": "I44",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "6821cd0f9f",
+      "normUrl": "https://producthunt.com/products/murshid-browser",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Murshid Browser",
+      "url": "https://www.producthunt.com/products/murshid-browser",
+      "summary": "An open-source Arc alternative with WebBrain AI in ⌘T",
+      "publishedAt": "2026-12-17T08:47:04.000Z",
+      "ref": "I45",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "4da83c7cb8",
+      "normUrl": "https://producthunt.com/products/openqodex",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "OpenQodex",
+      "url": "https://www.producthunt.com/products/openqodex",
+      "summary": "Open source AI code review with your own AI subscription",
+      "publishedAt": "2026-12-17T07:37:07.000Z",
+      "ref": "I46",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "52fb0e1068",
+      "normUrl": "https://producthunt.com/products/tinytoken",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "tinytoken",
+      "url": "https://www.producthunt.com/products/tinytoken",
+      "summary": "Track AI agent usage & resume chats from your Mac menu bar",
+      "publishedAt": "2026-12-18T00:45:21.000Z",
+      "ref": "I47",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "79ddfe3fc4",
+      "normUrl": "https://producthunt.com/products/tandem-for-mac",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Tandem for Mac",
+      "url": "https://www.producthunt.com/products/tandem-for-mac",
+      "summary": "Open-source Skydive alternative: a voice agent for your Mac",
+      "publishedAt": "2026-12-16T14:28:30.000Z",
+      "ref": "I48",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "fc105bbed3",
+      "normUrl": "https://github.com/Leonxlnx/cinetic",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "signal": {
+        "language": "TypeScript",
+        "points": 768
+      },
+      "publishedAt": null,
+      "ref": "I49",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-18T20:43:02.965Z"
+      }
+    },
+    {
+      "id": "e03273627d",
+      "normUrl": "https://github.com/php/php-src",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "php/php-src",
+      "url": "https://github.com/php/php-src",
+      "summary": "The PHP Interpreter",
+      "signal": {
+        "language": "C",
+        "points": 41
+      },
+      "publishedAt": null,
+      "ref": "I50",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "6505bcb40f",
+      "normUrl": "https://github.com/unitycatalog/unitycatalog",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "unitycatalog/unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "summary": "Open, Multi-modal Catalog for Data & AI",
+      "signal": {
+        "language": "Java",
+        "points": 112
+      },
+      "publishedAt": null,
+      "ref": "I51",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Open, Multi-modal Catalog for Data & AI",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Unity Catalog: Open, Multi-Modal Catalog for Data and AI",
+            "points": 17,
+            "url": "https://news.ycombinator.com/item?id=40674590"
+          },
+          {
+            "title": "Databricks Unity Catalog",
+            "points": 41,
+            "url": "https://news.ycombinator.com/item?id=27300580"
+          },
+          {
+            "title": "Why Did Databricks Open-Source Unity Catalog?",
+            "points": 19,
+            "url": "https://news.ycombinator.com/item?id=41370644"
+          }
+        ],
+        "fetchedAt": "2026-12-18T20:43:03.259Z"
+      }
+    },
+    {
+      "id": "f333460f88",
+      "normUrl": "https://github.com/fastrepl/anarlog",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "signal": {
+        "language": "Rust",
+        "points": 16
+      },
+      "publishedAt": null,
+      "ref": "I52",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-18T20:43:03.665Z"
+      }
+    },
+    {
+      "id": "2e785fd10f",
+      "normUrl": "https://github.com/NVIDIA/physicsnemo",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "summary": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "signal": {
+        "language": "Python",
+        "points": 37
+      },
+      "publishedAt": null,
+      "ref": "I53",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-18T20:43:03.473Z"
+      }
+    }
+  ],
+  "deepenedAt": "2026-12-18T20:43:03.665Z"
+}

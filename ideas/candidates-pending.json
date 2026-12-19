@@ -1,21 +1,21 @@
 {
-  "fetchedAt": "2026-12-18T20:39:18.293Z",
+  "fetchedAt": "2026-12-19T19:58:24.191Z",
   "windowDays": 3,
-  "windowUntil": "2026-12-19T23:59:59.000Z",
+  "windowUntil": "2026-12-20T23:59:59.000Z",
   "sources": [
     {
       "id": "somebodymakethis",
       "name": "r/SomebodyMakeThis",
       "status": "error",
       "pool": true,
-      "error": "HTTP 404：2026-12-18T20:28:31Z https://rss.reddit.com/ Not Found"
+      "error": "HTTP 404：2026-12-19T19:47:10Z https://rss.reddit.com/ Not Found"
     },
     {
       "id": "reddit-search",
       "name": "Reddit 需求短语",
       "status": "error",
       "pool": true,
-      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-18T20:29:16Z https://rs）；is there a tool that（HTTP 404：2026-12-18T20:30:01Z https://rs）；someone should build（HTTP 404：2026-12-18T20:31:11Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-18T20:32:21Z https://rs）"
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-19T19:48:20Z https://rs）；is there a tool that（HTTP 404：2026-12-19T19:49:05Z https://rs）；someone should build（HTTP 404：2026-12-19T19:50:16Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-19T19:51:01Z https://rs）"
     },
     {
       "id": "softwarerecs",
@@ -35,7 +35,7 @@
       "id": "gh-requests",
       "name": "GitHub 高赞功能请求",
       "status": "ok",
-      "items": 3,
+      "items": 4,
       "pool": true
     },
     {
@@ -43,28 +43,28 @@
       "name": "Reddit 付费信号",
       "status": "error",
       "pool": true,
-      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-18T20:33:07Z https://rs）；we are paying for（HTTP 404：2026-12-18T20:34:17Z https://rs）；quoted us（HTTP 404：2026-12-18T20:35:02Z https://rs）；per seat per month（HTTP 404：2026-12-18T20:36:12Z https://rs）"
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-19T19:52:12Z https://rs）；we are paying for（HTTP 404：2026-12-19T19:53:22Z https://rs）；quoted us（HTTP 404：2026-12-19T19:54:07Z https://rs）；per seat per month（HTTP 404：2026-12-19T19:55:18Z https://rs）"
     },
     {
       "id": "msp",
       "name": "r/msp",
       "status": "error",
       "pool": true,
-      "error": "HTTP 404：2026-12-18T20:37:22Z https://rss.reddit.com/ Not Found"
+      "error": "HTTP 404：2026-12-19T19:56:03Z https://rss.reddit.com/ Not Found"
     },
     {
       "id": "sysadmin",
       "name": "r/sysadmin",
       "status": "error",
       "pool": true,
-      "error": "HTTP 404：2026-12-18T20:38:08Z https://rss.reddit.com/ Not Found"
+      "error": "HTTP 404：2026-12-19T19:57:13Z https://rss.reddit.com/ Not Found"
     },
     {
       "id": "microsaas",
       "name": "r/microsaas",
       "status": "error",
       "pool": true,
-      "error": "HTTP 404：2026-12-18T20:39:18Z https://rss.reddit.com/ Not Found"
+      "error": "HTTP 404：2026-12-19T19:58:24Z https://rss.reddit.com/ Not Found"
     },
     {
       "id": "ycrfs",
@@ -91,14 +91,14 @@
       "id": "showhn",
       "name": "Show HN",
       "status": "ok",
-      "items": 0,
+      "items": 1,
       "pool": true
     },
     {
       "id": "github-trending",
       "name": "GitHub Trending",
       "status": "ok",
-      "items": 13,
+      "items": 14,
       "pool": true
     },
     {
@@ -110,6 +110,106 @@
     }
   ],
   "items": [
+    {
+      "id": "8c674711cb",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/95881/lightweight-alternatives-to-tailwind-css-for-static-sites",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Lightweight alternatives to Tailwind CSS for static sites?",
+      "url": "https://softwarerecs.stackexchange.com/questions/95881/lightweight-alternatives-to-tailwind-css-for-static-sites",
+      "summary": "I've been experimenting with AI to build a few static sites with Astro and noticed that most templates seem to use Tailwind CSS. The results are pretty good, but I'd like to simplify things and have more control over the code. What CSS frameworks would you recommend for static websites that need little or no JavaScript?",
+      "deepenKey": "95881",
+      "signal": {
+        "score": 2,
+        "views": 88,
+        "answers": 2,
+        "unanswered": true
+      },
+      "publishedAt": "2026-12-05T08:09:54.000Z"
+    },
+    {
+      "id": "b5ebb3cc38",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/83344/usb-driver-for-asus-rog-strix-x570-f-gaming-motherboard",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "USB Driver for ASUS ROG Strix X570-F Gaming motherboard",
+      "url": "https://softwarerecs.stackexchange.com/questions/83344/usb-driver-for-asus-rog-strix-x570-f-gaming-motherboard",
+      "summary": "I'd like to use USB 3.0 drivers on a Windows 7 install onto an ASUS ROG Strix X570-F Gaming motherboard. But, ASUS doesn't provide USB 3.0 drivers for this motherboard, and I don't find any information telling what is the chipset/controller that is in use. I found some drivers that works, from Riolin Limited (never heard of them), but these come from \"strange\" sources and I don't find the original source of these drivers. Could you tell me where I can find USB 3.0 drivers that are designed for this motherboard, from a secured genuine source ?",
+      "deepenKey": "83344",
+      "signal": {
+        "score": 0,
+        "views": 850,
+        "answers": 1,
+        "unanswered": true
+      },
+      "publishedAt": "2022-06-26T02:48:13.000Z"
+    },
+    {
+      "id": "0d5d9bd160",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/88915/how-do-i-download-audio-from-instagram-reels",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "How do I download audio from Instagram Reels?",
+      "url": "https://softwarerecs.stackexchange.com/questions/88915/how-do-i-download-audio-from-instagram-reels",
+      "summary": "How can I efficiently download audio tracks from Instagram Reels for various purposes, such as creating content, personal projects, or simply for entertainment? I'm interested in exploring ways to extract audio clips from Reels without violating any copyright regulations. Are there any reputable third-party apps or online tools that offer this functionality while ensuring compliance with Instagram's terms of service? Additionally, I'm curious about any step-by-step guides or tutorials that can assist me in navigating this process effectively.",
+      "deepenKey": "88915",
+      "signal": {
+        "score": 3,
+        "views": 2037,
+        "answers": 2,
+        "unanswered": true
+      },
+      "publishedAt": "2024-02-18T10:29:00.000Z"
+    },
+    {
+      "id": "f30b6a751b",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/54685/open-source-audio-visualization",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Open-source audio visualization?",
+      "url": "https://softwarerecs.stackexchange.com/questions/54685/open-source-audio-visualization",
+      "summary": "Is there some open-source (or simply free) solution to add audio visualization (frequency bands/fourier viz/generic scripting) to music in order to produce a simple music video from mp3? Linux/Windows would be preferable. Since there are quite a few JNI bindings for OpenGL/video stuff in Java, I'm thinking about writing something in Java and using OpenGL shaders.",
+      "deepenKey": "54685",
+      "signal": {
+        "score": 2,
+        "views": 85,
+        "answers": 0,
+        "unanswered": true
+      },
+      "publishedAt": "2019-01-12T19:10:53.000Z"
+    },
+    {
+      "id": "60392bd3de",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/50976/is-there-any-app-for-ios-to-translate-any-screen-in-any-app",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Is there any app for iOS to translate any screen in any app?",
+      "url": "https://softwarerecs.stackexchange.com/questions/50976/is-there-any-app-for-ios-to-translate-any-screen-in-any-app",
+      "summary": "Is there any app for iOS to translate any screen in any app, or any arbitrary screen of the iOS general. On Android it exists, I have used it before. I don't remember whether I found the feature on Google Translate or on Pleco, on Android that is. If you are unaware of what I am referring to, one could google for something as what goes by the name \"Google Tap to Translate\". https://www.cnet.com/news/google-now-on-tap-can-now-translate-text-from-any-app-or-screen/ On apple iOS, it does not exist? Free would be preferred.",
+      "deepenKey": "50976",
+      "signal": {
+        "score": 1,
+        "views": 79,
+        "answers": 1,
+        "unanswered": true
+      },
+      "publishedAt": "2018-07-05T10:56:10.000Z"
+    },
     {
       "id": "1dae2fa628",
       "normUrl": "https://softwarerecs.stackexchange.com/questions/17023/is-there-a-linux-music-player-which-has-nestable-smart-playlists-and-syncs-with",
@@ -124,7 +224,7 @@
       "deepenKey": "17023",
       "signal": {
         "score": 9,
-        "views": 1940,
+        "views": 1942,
         "answers": 1,
         "unanswered": true
       },
@@ -144,31 +244,11 @@
       "deepenKey": "95926",
       "signal": {
         "score": 0,
-        "views": 5,
+        "views": 13,
         "answers": 0,
         "unanswered": true
       },
       "publishedAt": "2026-12-18T16:42:51.000Z"
-    },
-    {
-      "id": "8c674711cb",
-      "normUrl": "https://softwarerecs.stackexchange.com/questions/95881/lightweight-alternatives-to-tailwind-css-for-static-sites",
-      "sourceId": "softwarerecs",
-      "source": "Software Recommendations",
-      "sourceHome": "https://softwarerecs.stackexchange.com/",
-      "side": "demand",
-      "pool": true,
-      "title": "Lightweight alternatives to Tailwind CSS for static sites?",
-      "url": "https://softwarerecs.stackexchange.com/questions/95881/lightweight-alternatives-to-tailwind-css-for-static-sites",
-      "summary": "I've been experimenting with AI to build a few static sites with Astro and noticed that most templates seem to use Tailwind CSS. The results are pretty good, but I'd like to simplify things and have more control over the code. What CSS frameworks would you recommend for static websites that need little or no JavaScript?",
-      "deepenKey": "95881",
-      "signal": {
-        "score": 2,
-        "views": 83,
-        "answers": 2,
-        "unanswered": true
-      },
-      "publishedAt": "2026-12-05T08:09:54.000Z"
     },
     {
       "id": "54fc984cf0",
@@ -184,7 +264,7 @@
       "deepenKey": "95785",
       "signal": {
         "score": 0,
-        "views": 67,
+        "views": 70,
         "answers": 0,
         "unanswered": true
       },
@@ -204,7 +284,7 @@
       "deepenKey": "95913",
       "signal": {
         "score": 1,
-        "views": 18,
+        "views": 28,
         "answers": 0,
         "unanswered": true
       },
@@ -224,7 +304,7 @@
       "deepenKey": "86572",
       "signal": {
         "score": 3,
-        "views": 934,
+        "views": 936,
         "answers": 1,
         "unanswered": true
       },
@@ -244,31 +324,11 @@
       "deepenKey": "91847",
       "signal": {
         "score": 3,
-        "views": 112,
+        "views": 114,
         "answers": 0,
         "unanswered": true
       },
       "publishedAt": "2025-01-26T13:35:58.000Z"
-    },
-    {
-      "id": "60392bd3de",
-      "normUrl": "https://softwarerecs.stackexchange.com/questions/50976/is-there-any-app-for-ios-to-translate-any-screen-in-any-app",
-      "sourceId": "softwarerecs",
-      "source": "Software Recommendations",
-      "sourceHome": "https://softwarerecs.stackexchange.com/",
-      "side": "demand",
-      "pool": true,
-      "title": "Is there any app for iOS to translate any screen in any app?",
-      "url": "https://softwarerecs.stackexchange.com/questions/50976/is-there-any-app-for-ios-to-translate-any-screen-in-any-app",
-      "summary": "Is there any app for iOS to translate any screen in any app, or any arbitrary screen of the iOS general. On Android it exists, I have used it before. I don't remember whether I found the feature on Google Translate or on Pleco, on Android that is. If you are unaware of what I am referring to, one could google for something as what goes by the name \"Google Tap to Translate\". https://www.cnet.com/news/google-now-on-tap-can-now-translate-text-from-any-app-or-screen/ On apple iOS, it does not exist? Free would be preferred.",
-      "deepenKey": "50976",
-      "signal": {
-        "score": 1,
-        "views": 76,
-        "answers": 0,
-        "unanswered": true
-      },
-      "publishedAt": "2018-07-05T10:56:10.000Z"
     },
     {
       "id": "7e9f896de6",
@@ -304,7 +364,7 @@
       "deepenKey": "91113",
       "signal": {
         "score": 3,
-        "views": 181,
+        "views": 183,
         "answers": 1,
         "unanswered": true
       },
@@ -324,7 +384,7 @@
       "deepenKey": "88115",
       "signal": {
         "score": 1,
-        "views": 519,
+        "views": 520,
         "answers": 1,
         "unanswered": true
       },
@@ -364,7 +424,7 @@
       "deepenKey": "86641",
       "signal": {
         "score": 3,
-        "views": 633,
+        "views": 635,
         "answers": 3,
         "unanswered": true
       },
@@ -404,7 +464,7 @@
       "deepenKey": "34106",
       "signal": {
         "score": 1,
-        "views": 1196,
+        "views": 1198,
         "answers": 3,
         "unanswered": true
       },
@@ -551,64 +611,244 @@
       "publishedAt": "2015-01-07T04:29:33.000Z"
     },
     {
-      "id": "08de9bb497",
-      "normUrl": "https://softwarerecs.stackexchange.com/questions/46914/alternative-to-whereisit-for-mac",
-      "sourceId": "softwarerecs",
-      "source": "Software Recommendations",
-      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "id": "d28a5b66f5",
+      "normUrl": "https://news.ycombinator.com/item?id=50968901",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
       "side": "demand",
       "pool": true,
-      "title": "Alternative to Whereisit for Mac",
-      "url": "https://softwarerecs.stackexchange.com/questions/46914/alternative-to-whereisit-for-mac",
-      "summary": "I'm looking for an alternative to Whereisit on Windows to index my files and folders to a filetype and be able to browse the snapshot of the indexed files later. Please could someone suggest an alternative to Whereisit for Mac? Whereisit allows indexing drives and saving the index for later use. The indexed file allows browsing the drives as if browsing normally. Files are not saved, only filenames & thumbnails are stored as a directory listing.",
-      "deepenKey": "46914",
+      "title": "LinkedIn is resorting to FRAUD to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "externalUrl": null,
+      "summary": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a request queue that you can view. Previously, you could see who requested which service in this queue. Recently, LinkedIn made this list available for only premium users. However, you still get notifications with the name of the person and what service they requested from you.",
+      "deepenKey": "50968901",
+      "via": null,
       "signal": {
-        "score": 1,
-        "views": 535,
-        "answers": 3,
-        "unanswered": true
+        "points": 3,
+        "comments": 0
       },
-      "publishedAt": "2017-11-06T18:52:10.000Z"
+      "publishedAt": "2026-12-19T19:18:21Z"
     },
     {
-      "id": "880d91faf4",
-      "normUrl": "https://softwarerecs.stackexchange.com/questions/90411/seeking-insights-on-pyflink-vs-java-api-for-apache-flink",
-      "sourceId": "softwarerecs",
-      "source": "Software Recommendations",
-      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "id": "dbac23fc74",
+      "normUrl": "https://news.ycombinator.com/item?id=50968353",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
       "side": "demand",
       "pool": true,
-      "title": "Seeking Insights on PyFlink vs Java API for Apache Flink",
-      "url": "https://softwarerecs.stackexchange.com/questions/90411/seeking-insights-on-pyflink-vs-java-api-for-apache-flink",
-      "summary": "I'm currently exploring different options for stream processing and am particularly interested in Apache Flink. I've noticed that Flink supports both PyFlink (Python API) and the Java API, and I'm trying to decide which to use for my upcoming projects. Could anyone who has used these APIs share their experiences? I'm particularly interested in: Performance: How do PyFlink and Java API compare in terms of speed and resource management? API Availability: Is there a significant difference in what both APIs provide?",
-      "deepenKey": "90411",
+      "title": "Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "externalUrl": null,
+      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though.",
+      "deepenKey": "50968353",
+      "via": null,
       "signal": {
-        "score": 0,
-        "views": 1254,
-        "answers": 1,
-        "unanswered": true
+        "points": 240,
+        "comments": 84
       },
-      "publishedAt": "2024-04-30T07:42:48.000Z"
+      "publishedAt": "2026-12-19T18:29:30Z"
     },
     {
-      "id": "06c1b71c2a",
-      "normUrl": "https://softwarerecs.stackexchange.com/questions/38140/what-structure-topology-optimization-software-generates-truss-like-structures",
-      "sourceId": "softwarerecs",
-      "source": "Software Recommendations",
-      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "id": "1dfcfc69a6",
+      "normUrl": "https://news.ycombinator.com/item?id=50962809",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
       "side": "demand",
       "pool": true,
-      "title": "What structure topology optimization software generates truss-like structures?",
-      "url": "https://softwarerecs.stackexchange.com/questions/38140/what-structure-topology-optimization-software-generates-truss-like-structures",
-      "summary": "In short words I'm trying to perform a topology optimization for an aircraft engine pylon. Here you can find the context of my problem and the goal I'm perusing. But the results I'm obtaining are too raw. For an instance here's what I'm trying to obtain. And what I'm actually obtaining. I've not clarified lot's of boundary conditions and non-design areas to save time иut anyway I think I need to have more control over the algorythm of topology optimization to get more truss-like structure. What soft could you suggest as a most tunable & feachured structure topology optimization soft?",
-      "deepenKey": "38140",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "externalUrl": null,
+      "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code).",
+      "deepenKey": "50962809",
+      "via": null,
       "signal": {
-        "score": 1,
-        "views": 559,
-        "answers": 1,
-        "unanswered": true
+        "points": 903,
+        "comments": 276
       },
-      "publishedAt": "2016-12-14T16:52:24.000Z"
+      "publishedAt": "2026-12-19T08:04:59Z"
+    },
+    {
+      "id": "823a701aae",
+      "normUrl": "https://news.ycombinator.com/item?id=50962027",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why doesn't HN have an option for Dark-Mode?",
+      "url": "https://news.ycombinator.com/item?id=50962027",
+      "externalUrl": null,
+      "summary": "Love the website / am on here daily, but it’d be really great to have the ability to toggle / choose a Dark-Mode version (especially for reading at night) Just curious",
+      "deepenKey": "50962027",
+      "via": null,
+      "signal": {
+        "points": 11,
+        "comments": 16
+      },
+      "publishedAt": "2026-12-19T06:02:31Z"
+    },
+    {
+      "id": "550f5b152a",
+      "normUrl": "https://news.ycombinator.com/item?id=50960937",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "externalUrl": null,
+      "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?",
+      "deepenKey": "50960937",
+      "via": null,
+      "signal": {
+        "points": 389,
+        "comments": 148
+      },
+      "publishedAt": "2026-12-19T03:07:18Z"
+    },
+    {
+      "id": "9a0222e7d7",
+      "normUrl": "https://news.ycombinator.com/item?id=50958895",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Do frontier labs make their AI more stupid before relaeses? If yes how?",
+      "url": "https://news.ycombinator.com/item?id=50958895",
+      "externalUrl": null,
+      "summary": "I am a masters student in Data Science currently working on my thesis. I use LLMs during the whole process. Meaning I plan experiments to evaluate my methods and also let the AI write analysis tools in order to analyze it. The model I mostly used in the last 6 weeks was Opis 5.5. From my perspective it was really on point in the first weeks of usage while it recently dropped significantly in ability (understanding tasks, understand research direction, setup of experiments). Further it was misunderstanding certain results of my experiments which never happened before.",
+      "deepenKey": "50958895",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-18T23:23:35Z"
+    },
+    {
+      "id": "5b947b3273",
+      "normUrl": "https://news.ycombinator.com/item?id=50958206",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Youtubers using AI to generate videos",
+      "url": "https://news.ycombinator.com/item?id=50958206",
+      "externalUrl": null,
+      "summary": "Has anyone else noticed that big-name YouTube creators are taking an avatar of themselves and cloning their voice, then feeding AI a script and a few prompts to generate a whole video and drop it on their channel like they actually went out and filmed it? It's getting really bad in the fishing niche—a bunch of the big fishing channels have been doing this for awhile now.",
+      "deepenKey": "50958206",
+      "via": null,
+      "signal": {
+        "points": 21,
+        "comments": 33
+      },
+      "publishedAt": "2026-12-18T22:23:26Z"
+    },
+    {
+      "id": "aa3cb9c018",
+      "normUrl": "https://news.ycombinator.com/item?id=50957745",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Claude Code is killing the Clean Code star",
+      "url": "https://news.ycombinator.com/item?id=50957745",
+      "externalUrl": null,
+      "summary": "I have not seen anyone here say they are still reading books on clean code, code quality, software engineering principles or talk about their favorite architectural patterns that they use to build robust high quality software. That is now a prompt; done by an agent. If you have made this specific topic your entire career and livelihood to go by, you might need to reconsider focusing on other things. The authors of some of those books have moved on. For example, Robert C. Martin (author of Clean Code) is now going fully \"agentic\", and has admitted to never reading the code at all.",
+      "deepenKey": "50957745",
+      "via": null,
+      "signal": {
+        "points": 10,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-18T21:42:52Z"
+    },
+    {
+      "id": "7589f70a86",
+      "normUrl": "https://news.ycombinator.com/item?id=50957706",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What's the best $20/month AI plan out there?",
+      "url": "https://news.ycombinator.com/item?id=50957706",
+      "externalUrl": null,
+      "summary": "For personal use, I barely hit the usage limits on ChatGPT Plus ($20/month) plan for general productivity work. This Christmas I'll have more time for side projects and I'm curious if folks have a perspective on the best $20/month plan out there right now? People on Twitter/X seem to have unlimited budget and constantly oscillate between various providers AND also burst budget on tokens with OpenCode, OpenRouter, etc. for open models. ...for my situation, I just want to experiment with a few ideas.",
+      "deepenKey": "50957706",
+      "via": null,
+      "signal": {
+        "points": 9,
+        "comments": 10
+      },
+      "publishedAt": "2026-12-18T21:39:36Z"
+    },
+    {
+      "id": "075a7f13a5",
+      "normUrl": "https://news.ycombinator.com/item?id=50957475",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "On Holiday Break, what books or websites are on the read list",
+      "url": "https://news.ycombinator.com/item?id=50957475",
+      "externalUrl": null,
+      "summary": "In exchange for 4 days of PTO I get a clear shot at 12 days off (12 Days of Christmas in this case). I'm looking for your favorite books or your favorite website/blog that would make good holiday reading. Fiction, non-fiction, but I'd like to stay away from politics for the break. In prior years there has been year end lists of books that HN has read. I've not seen one for 2026. One of the things that is on my list is to convert a text game to Inkl/Ink (https://www.inklestudios.com/ink/) Hope you have a great holiday break!",
+      "deepenKey": "50957475",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-18T21:22:07Z"
+    },
+    {
+      "id": "53b9810cfa",
+      "normUrl": "https://news.ycombinator.com/item?id=50956558",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Which models are you using lately?",
+      "url": "https://news.ycombinator.com/item?id=50956558",
+      "externalUrl": null,
+      "summary": "There've been so many models out there and many capable ones. What are you guys using? Why? What is the best model currently according to you?",
+      "deepenKey": "50956558",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 12
+      },
+      "publishedAt": "2026-12-18T19:59:51Z"
+    },
+    {
+      "id": "727ff27bdb",
+      "normUrl": "https://news.ycombinator.com/item?id=50955918",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item?id=50955918",
+      "externalUrl": null,
+      "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code).",
+      "deepenKey": "50955918",
+      "via": null,
+      "signal": {
+        "points": 6,
+        "comments": 15
+      },
+      "publishedAt": "2026-12-18T19:07:33Z"
     },
     {
       "id": "2c83879fe6",
@@ -638,15 +878,15 @@
       "sourceHome": "https://news.ycombinator.com/ask",
       "side": "demand",
       "pool": true,
-      "title": "What is the point of LICENCE in AI age?",
+      "title": "What is the point of LICENCE in the AI age?",
       "url": "https://news.ycombinator.com/item?id=50954030",
       "externalUrl": null,
       "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more?",
       "deepenKey": "50954030",
       "via": null,
       "signal": {
-        "points": 82,
-        "comments": 123
+        "points": 187,
+        "comments": 268
       },
       "publishedAt": "2026-12-18T16:59:32Z"
     },
@@ -685,8 +925,8 @@
       "deepenKey": "50953555",
       "via": null,
       "signal": {
-        "points": 18,
-        "comments": 48
+        "points": 93,
+        "comments": 178
       },
       "publishedAt": "2026-12-18T16:31:04Z"
     },
@@ -705,10 +945,30 @@
       "deepenKey": "50953552",
       "via": null,
       "signal": {
-        "points": 6,
-        "comments": 13
+        "points": 10,
+        "comments": 17
       },
       "publishedAt": "2026-12-18T16:30:54Z"
+    },
+    {
+      "id": "17739bf2eb",
+      "normUrl": "https://news.ycombinator.com/item?id=50953524",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Reddit seems to have dropped the multireddit feature?",
+      "url": "https://news.ycombinator.com/item?id=50953524",
+      "externalUrl": null,
+      "summary": "Hello! So, as many of you, I've been drifting away from reddit as time goes by. Over time there's no improvement, enshittification takes over completely and they're taking away features everyone loved piece by piece. But I still put up with it for a handful of subreddits for which I had no alternative to. What I'd do was rely on old.reddit.com and a multireddit URL for those subreddits I'm interested in. And obviously I'd do this anonymously and just lurk. First old.reddit.com was gone. And now it seems that multireddit is gone too.",
+      "deepenKey": "50953524",
+      "via": null,
+      "signal": {
+        "points": 6,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-18T16:28:34Z"
     },
     {
       "id": "c77f4fc015",
@@ -745,7 +1005,7 @@
       "deepenKey": "50952282",
       "via": null,
       "signal": {
-        "points": 3,
+        "points": 6,
         "comments": 3
       },
       "publishedAt": "2026-12-18T14:51:37Z"
@@ -785,10 +1045,30 @@
       "deepenKey": "50950472",
       "via": null,
       "signal": {
-        "points": 261,
-        "comments": 124
+        "points": 366,
+        "comments": 166
       },
       "publishedAt": "2026-12-18T12:25:18Z"
+    },
+    {
+      "id": "c168443692",
+      "normUrl": "https://news.ycombinator.com/item?id=50949568",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item?id=50949568",
+      "externalUrl": null,
+      "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code).",
+      "deepenKey": "50949568",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-18T10:38:48Z"
     },
     {
       "id": "c985bd4843",
@@ -825,290 +1105,10 @@
       "deepenKey": "50948807",
       "via": null,
       "signal": {
-        "points": 4,
-        "comments": 15
+        "points": 7,
+        "comments": 19
       },
       "publishedAt": "2026-12-18T09:04:18Z"
-    },
-    {
-      "id": "9397aa5601",
-      "normUrl": "https://news.ycombinator.com/item?id=50947925",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "Roast my workflow: I force my frontier models to work with local models",
-      "url": "https://news.ycombinator.com/item?id=50947925",
-      "externalUrl": null,
-      "summary": "As the title suggests, Yes I force my frontier models (GPT and Claude) to work with the local models installed on my device. for the context, I have a device with 8gb VRAM (RTX 5070), so there aren't many (heavy) models which I can install and use locally.",
-      "deepenKey": "50947925",
-      "via": null,
-      "signal": {
-        "points": 3,
-        "comments": 0
-      },
-      "publishedAt": "2026-12-18T07:06:31Z"
-    },
-    {
-      "id": "7ff1deb0fc",
-      "normUrl": "https://news.ycombinator.com/item?id=50947345",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "What diagrams are good for TUI?",
-      "url": "https://news.ycombinator.com/item?id=50947345",
-      "externalUrl": null,
-      "summary": "I really love diagrams, specially in agents' output. Other than ASCII and mermaid format, what other diagrams agents are good at to explain any concept in TUI?",
-      "deepenKey": "50947345",
-      "via": null,
-      "signal": {
-        "points": 10,
-        "comments": 4
-      },
-      "publishedAt": "2026-12-18T05:27:43Z"
-    },
-    {
-      "id": "b07fd1187f",
-      "normUrl": "https://news.ycombinator.com/item?id=50947176",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "Prepping?",
-      "url": "https://news.ycombinator.com/item?id=50947176",
-      "externalUrl": null,
-      "summary": "So it looks like this cybersecurity thing is going to get pretty ugly. I’m not looking to buy a house in the woods, but there’s probably some things I should be doing now. What is your plan B?",
-      "deepenKey": "50947176",
-      "via": null,
-      "signal": {
-        "points": 5,
-        "comments": 7
-      },
-      "publishedAt": "2026-12-18T04:59:04Z"
-    },
-    {
-      "id": "d299350480",
-      "normUrl": "https://news.ycombinator.com/item?id=50947039",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "Halucination is still golden in SOTA LLMs",
-      "url": "https://news.ycombinator.com/item?id=50947039",
-      "externalUrl": null,
-      "summary": "Quite a few people keep telling me hallucination is a kind of solved problem when I keep pushing back, they said try latest version of XYZ but here is the reality, majority of the world is either on free version or on the basic plan. I ran a super simple experiment to see how LLMS are handling queries, I was originally looking to build a AIO/AEO optimization workflow that I can share with others.",
-      "deepenKey": "50947039",
-      "via": null,
-      "signal": {
-        "points": 3,
-        "comments": 1
-      },
-      "publishedAt": "2026-12-18T04:37:53Z"
-    },
-    {
-      "id": "249bea0b68",
-      "normUrl": "https://news.ycombinator.com/item?id=50946368",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "Reddit now forcing authentication on desktop browser",
-      "url": "https://news.ycombinator.com/item?id=50946368",
-      "externalUrl": null,
-      "summary": "When I pull up Reddit in my browser, I can move around for about fifteen seconds before I get a \"Join the most real place on the internet\" popover that prompts me to log in. I'm not surprised—Reddit has been doing this on mobile browsers for a while, and they sunsetted logged-out browsing on old.reddit.com months ago—but it is annoying to see \"the front page of the internet\" requiring a login.",
-      "deepenKey": "50946368",
-      "via": null,
-      "signal": {
-        "points": 6,
-        "comments": 7
-      },
-      "publishedAt": "2026-12-18T02:59:03Z"
-    },
-    {
-      "id": "80f4c199ff",
-      "normUrl": "https://news.ycombinator.com/item?id=50944201",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "How did you get your first 10 customers and how long did it take?",
-      "url": "https://news.ycombinator.com/item?id=50944201",
-      "externalUrl": null,
-      "summary": null,
-      "deepenKey": "50944201",
-      "via": null,
-      "signal": {
-        "points": 3,
-        "comments": 4
-      },
-      "publishedAt": "2026-12-17T22:54:47Z"
-    },
-    {
-      "id": "36924bb692",
-      "normUrl": "https://news.ycombinator.com/item?id=50943808",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "Pipedream Workflows will not be restored",
-      "url": "https://news.ycombinator.com/item?id=50943808",
-      "externalUrl": null,
-      "summary": "Received a few minutes ago in my email: ———————— Pipedream Workflows Deprecation Thank you for being a Pipedream customer and for your patience during the downtime of Workflows. We wanted to reach out to let you know that unfortunately, Pipedream Workflows will not be coming back online. We have been able to restore the Workflow export tool so you can transition your workflows. Pipedream Workflows was previously scheduled to sunset on March 31, 2027, and we know many of you were hoping for more time to migrate. We're very sorry for the disruption this causes.",
-      "deepenKey": "50943808",
-      "via": null,
-      "signal": {
-        "points": 3,
-        "comments": 0
-      },
-      "publishedAt": "2026-12-17T22:24:27Z"
-    },
-    {
-      "id": "9e60c79f6d",
-      "normUrl": "https://news.ycombinator.com/item?id=50943361",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "Is Cloudflare Broken?",
-      "url": "https://news.ycombinator.com/item?id=50943361",
-      "externalUrl": null,
-      "summary": "Probably all of you know that Cloudflare CAPTCHA with the white text on black background. It has a spinning wheel, does some checks and proof of work then redirects back at the page. Starting today this process is broken. After the spinning wheel, it presents me a checkbox with \"I'm not a robot\" text, however if I click it, the whole process just starts over in an endless loop. This basically stops me from visiting lots and lots of websites. Does anyone else experience the same issue?",
-      "deepenKey": "50943361",
-      "via": null,
-      "signal": {
-        "points": 4,
-        "comments": 10
-      },
-      "publishedAt": "2026-12-17T21:55:25Z"
-    },
-    {
-      "id": "d16f0e58ac",
-      "normUrl": "https://news.ycombinator.com/item?id=50942900",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "Can't get past the 3rd of page of Google search results without signing in",
-      "url": "https://news.ycombinator.com/item?id=50942900",
-      "externalUrl": null,
-      "summary": null,
-      "deepenKey": "50942900",
-      "via": null,
-      "signal": {
-        "points": 3,
-        "comments": 5
-      },
-      "publishedAt": "2026-12-17T21:20:54Z"
-    },
-    {
-      "id": "e0adc4a971",
-      "normUrl": "https://news.ycombinator.com/item?id=50941756",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "The Google lockout horror show continues. What's the answer?",
-      "url": "https://news.ycombinator.com/item?id=50941756",
-      "externalUrl": null,
-      "summary": "We're constantly hearing what people getting locked out of their Google account. People who have had one for over 10 years or more. Your Google login is needed for everything and it manages all of your devices and all of your email. What is the alternative? I really genuinely want to know given we are in the era of AI, surely there is a good solution. One that we can adopt widely as opposed to just in small numbers. I'm reminisced to think about the days of SSL certificates before let's encrypt.",
-      "deepenKey": "50941756",
-      "via": null,
-      "signal": {
-        "points": 8,
-        "comments": 10
-      },
-      "publishedAt": "2026-12-17T20:06:40Z"
-    },
-    {
-      "id": "36031afb4e",
-      "normUrl": "https://news.ycombinator.com/item?id=50939678",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "How should I securely shred documents now?",
-      "url": "https://news.ycombinator.com/item?id=50939678",
-      "externalUrl": null,
-      "summary": "Is there a straightforward way to shred or destroy documents at home now?",
-      "deepenKey": "50939678",
-      "via": null,
-      "signal": {
-        "points": 50,
-        "comments": 136
-      },
-      "publishedAt": "2026-12-17T17:58:11Z"
-    },
-    {
-      "id": "2dca75d021",
-      "normUrl": "https://news.ycombinator.com/item?id=50936177",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "Google disabled my company's billing mail out of the blue",
-      "url": "https://news.ycombinator.com/item?id=50936177",
-      "externalUrl": null,
-      "summary": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool. I cannot access multiple accounts that I accessed through oauth (foolish, I know, but I never expected a ban), can't cancel some very expensive subscription and can't receive any bills per mail.",
-      "deepenKey": "50936177",
-      "via": null,
-      "signal": {
-        "points": 754,
-        "comments": 315
-      },
-      "publishedAt": "2026-12-17T14:24:41Z"
-    },
-    {
-      "id": "323953da40",
-      "normUrl": "https://news.ycombinator.com/item?id=50936068",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
-      "url": "https://news.ycombinator.com/item?id=50936068",
-      "externalUrl": null,
-      "summary": "https://github.com/php/php-src/releases/tag/php-8.6.1 https://github.com/php/php-src/releases/tag/php-8.5.14 https://github.com/php/php-src/releases/tag/php-8.4.29 https://github.com/php/php-src/releases/tag/php-8.3.38 https://github.com/php/php-src/releases/tag/php-8.2.37 https://www.php.net/ChangeLog-8.php#PHP_8_6 https://www.php.net/ChangeLog-8.php#PHP_8_5 https://www.php.net/ChangeLog-8.php#PHP_8_4 https://www.php.net/ChangeLog-8.php#PHP_8_3 https://www.php.net/ChangeLog-8.php#PHP_8_2 == Critical CVEs == >CVE-2026-151113: PHP Apache module use-after-free during internal redirects…",
-      "deepenKey": "50936068",
-      "via": null,
-      "signal": {
-        "points": 126,
-        "comments": 40
-      },
-      "publishedAt": "2026-12-17T14:18:13Z"
-    },
-    {
-      "id": "67ec790240",
-      "normUrl": "https://news.ycombinator.com/item?id=50934887",
-      "sourceId": "hn-ask",
-      "source": "Ask HN",
-      "sourceHome": "https://news.ycombinator.com/ask",
-      "side": "demand",
-      "pool": true,
-      "title": "What should one do to take back the control of his life?",
-      "url": "https://news.ycombinator.com/item?id=50934887",
-      "externalUrl": null,
-      "summary": "Just turned 23 yo on 14th, didn't celebrate my birthday as I usually do, because a part of me felt something was missing, as if something has been taken out of me, as if my thoughts aren't even mine and its all somehow is the product of all the LLM interactions i have been having these days. I graduated from my engineering in this year(July), and I absolutely love programming, reading and writing. someone who used to love imagining and imagination to build something. but now, it feels like my mind is full of clutters, unnecessary stuff which i want to remove from my mind.",
-      "deepenKey": "50934887",
-      "via": null,
-      "signal": {
-        "points": 14,
-        "comments": 23
-      },
-      "publishedAt": "2026-12-17T12:40:55Z"
     },
     {
       "id": "024606c146",
@@ -1140,11 +1140,29 @@
       "url": "https://github.com/Koimsurai/Arke/issues/65",
       "summary": "Arke is Windows-only for now. This issue tracks interest in a Linux version. It isn't just a matter of compiling for Linux. A lot of what Arke does is built on Windows: the NTFS master file table behind whole-PC search, taking over File Explorer and Win+E, the isolated shell context menu, OneDrive status. Linux desktops also have their own conventions (GNOME, KDE and others), so a Linux version would need its own design to feel native there, not the Windows app moved over as is. `arke-core` stays platform-independent so this remains possible.",
       "signal": {
-        "thumbsUp": 43,
-        "comments": 17,
+        "thumbsUp": 45,
+        "comments": 18,
         "repo": "Koimsurai/Arke"
       },
       "publishedAt": "2026-11-14T15:12:40Z"
+    },
+    {
+      "id": "275d72b8d6",
+      "normUrl": "https://github.com/openai/codex/issues/62938",
+      "sourceId": "gh-requests",
+      "source": "GitHub 高赞功能请求",
+      "sourceHome": "https://github.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Stop the December shared ChatGPT/Codex limits: protect paying users and address rising usage costs",
+      "url": "https://github.com/openai/codex/issues/62938",
+      "summary": "## Enough is enough I am a paying ChatGPT Pro subscriber. I am opening this as a **separate customer-impact issue**, not just adding another comment to existing discussions. OpenAI plans to combine ChatGPT and Codex usage into one token-based allowance starting in December 2026. That means advanced ChatGPT conversations and Codex/Work tasks will draw on the same pool. OpenAI says Instant chat is excluded, but that does not resolve the concerns of subscribers who pay for advanced capabilities.",
+      "signal": {
+        "thumbsUp": 29,
+        "comments": 28,
+        "repo": "openai/codex"
+      },
+      "publishedAt": "2026-11-21T09:14:53Z"
     },
     {
       "id": "4a7afebb99",
@@ -1158,8 +1176,8 @@
       "url": "https://github.com/anthropics/claude-code/issues/112408",
       "summary": "Terminals such as Rex restart their server for updates. That ends every `claude` process, and each pane comes back as a plain shell. Rex supports the Program Resume Protocol (OSC 7577, rev 0.5): https://www.superlogical.com/rex/docs/build/program-resume. A program reports its resume command, and the terminal runs it after a restart. Claude Code already reports program status with OSC 7501. Please also report OSC 7577 when `OSC7577_TOKEN` is set: - On session start, on `/resume` and on `/clear`: `argv` = `claude --resume <session id>`, plus `cwd`.",
       "signal": {
-        "thumbsUp": 42,
-        "comments": 5,
+        "thumbsUp": 43,
+        "comments": 6,
         "repo": "anthropics/claude-code"
       },
       "publishedAt": "2026-11-26T05:31:53Z"
@@ -1178,82 +1196,186 @@
       "publishedAt": null
     },
     {
-      "id": "26adb6965c",
-      "normUrl": "https://producthunt.com/products/revternal",
+      "id": "4c5df94200",
+      "normUrl": "https://producthunt.com/products/botato-2",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Revternal",
-      "url": "https://www.producthunt.com/products/revternal",
-      "summary": "Turn your product demo into a list of potential customers",
-      "publishedAt": "2026-12-12T18:05:19.000Z"
+      "title": "Botato",
+      "url": "https://www.producthunt.com/products/botato-2",
+      "summary": "Bring your AI agent (Instinct, Hermes etc) to the meeting",
+      "publishedAt": "2026-11-04T06:57:55.000Z"
     },
     {
-      "id": "a8809108f7",
-      "normUrl": "https://producthunt.com/products/revolte",
+      "id": "ecfa65be2e",
+      "normUrl": "https://producthunt.com/products/polylane",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Revolte 2.0",
-      "url": "https://www.producthunt.com/products/revolte",
-      "summary": "Your always-on software factory. You approve what ships.",
-      "publishedAt": "2026-12-18T02:10:14.000Z"
+      "title": "polystatus.dev",
+      "url": "https://www.producthunt.com/products/polylane",
+      "summary": "A free status page for your site in seconds",
+      "publishedAt": "2026-12-15T19:34:56.000Z"
     },
     {
-      "id": "5975bc2162",
-      "normUrl": "https://producthunt.com/products/rtrvr-ai",
+      "id": "6be80834d5",
+      "normUrl": "https://producthunt.com/products/wring",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Habit Spatial",
-      "url": "https://www.producthunt.com/products/rtrvr-ai",
-      "summary": "RL environments that train AI on 3D CAD and real physics",
-      "publishedAt": "2026-12-16T22:02:53.000Z"
+      "title": "Wring 2.0",
+      "url": "https://www.producthunt.com/products/wring",
+      "summary": "Redact secrets before you paste into AI, offline on your Mac",
+      "publishedAt": "2026-12-17T16:52:37.000Z"
     },
     {
-      "id": "317fc42b78",
-      "normUrl": "https://producthunt.com/products/copostr",
+      "id": "69da3d1e65",
+      "normUrl": "https://producthunt.com/products/once-ui-for-figma",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Copostr",
-      "url": "https://www.producthunt.com/products/copostr",
-      "summary": "Get a ton of content scheduled, from one AI interview",
-      "publishedAt": "2026-11-16T19:38:58.000Z"
+      "title": "Once UI 3.x",
+      "url": "https://www.producthunt.com/products/once-ui-for-figma",
+      "summary": "The design system your AI agent writes, checks and runs",
+      "publishedAt": "2026-12-07T22:52:51.000Z"
     },
     {
-      "id": "94d2e9545a",
-      "normUrl": "https://producthunt.com/products/snap-by-brila",
+      "id": "51012caef9",
+      "normUrl": "https://producthunt.com/products/abbyy-fineparser",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Snap by Brila",
-      "url": "https://www.producthunt.com/products/snap-by-brila",
-      "summary": "Build a website from a single video of your business",
-      "publishedAt": "2026-12-17T19:11:12.000Z"
+      "title": "ABBYY FineParser",
+      "url": "https://www.producthunt.com/products/abbyy-fineparser",
+      "summary": "Self-hosted document parsing that cuts LLM tokens by 40%",
+      "publishedAt": "2026-12-08T17:52:40.000Z"
     },
     {
-      "id": "de8f650b34",
-      "normUrl": "https://producthunt.com/products/wandeo",
+      "id": "dce7c54c27",
+      "normUrl": "https://producthunt.com/products/meta-ai",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Wandeo",
-      "url": "https://www.producthunt.com/products/wandeo",
-      "summary": "Your end-to-end AI director for product videos",
-      "publishedAt": "2026-12-15T02:46:41.000Z"
+      "title": "Muse Realtime Voice",
+      "url": "https://www.producthunt.com/products/meta-ai",
+      "summary": "Meta's real-time voice model with 200+ preset voices",
+      "publishedAt": "2026-12-17T18:09:01.000Z"
+    },
+    {
+      "id": "a5af1c44ba",
+      "normUrl": "https://producthunt.com/products/deepseek",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "DeepSeek-V4.1-Flash-1214",
+      "url": "https://www.producthunt.com/products/deepseek",
+      "summary": "Open-weight 1M-context model with parallel tool execution",
+      "publishedAt": "2026-12-14T12:34:12.000Z"
+    },
+    {
+      "id": "90fcdedd21",
+      "normUrl": "https://producthunt.com/products/agentrail-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Agentrail",
+      "url": "https://www.producthunt.com/products/agentrail-2",
+      "summary": "Analytics, Evals & Gateway for AI Agent Users",
+      "publishedAt": "2026-12-16T14:07:16.000Z"
+    },
+    {
+      "id": "1a063f6771",
+      "normUrl": "https://producthunt.com/products/helix-gtm",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Helix GTM",
+      "url": "https://www.producthunt.com/products/helix-gtm",
+      "summary": "Each GTM task as an AI tool",
+      "publishedAt": "2026-12-07T16:16:25.000Z"
+    },
+    {
+      "id": "5244891eca",
+      "normUrl": "https://producthunt.com/products/elevenlabs",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "ElevenLabs Voice Changer v2",
+      "url": "https://www.producthunt.com/products/elevenlabs",
+      "summary": "Swap your voice but keep your emotion and timing",
+      "publishedAt": "2026-12-17T11:50:31.000Z"
+    },
+    {
+      "id": "da0c945328",
+      "normUrl": "https://producthunt.com/products/heygen",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "HeyGen Identity Vault",
+      "url": "https://www.producthunt.com/products/heygen",
+      "summary": "Protect your likeness from unauthorized AI avatar creation",
+      "publishedAt": "2026-12-18T14:53:02.000Z"
+    },
+    {
+      "id": "4554f452f1",
+      "normUrl": "https://producthunt.com/products/ginnel",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Ginnel",
+      "url": "https://www.producthunt.com/products/ginnel",
+      "summary": "A taskbar, Start menu and PC keys for your Mac",
+      "publishedAt": "2026-12-10T09:42:49.000Z"
+    },
+    {
+      "id": "63bd30ec7a",
+      "normUrl": "https://producthunt.com/products/perplexity-ai",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Perplexity for Engineering",
+      "url": "https://www.producthunt.com/products/perplexity-ai",
+      "summary": "The coding agent that switches models mid-task",
+      "publishedAt": "2026-12-17T19:49:16.000Z"
+    },
+    {
+      "id": "a7100d58bc",
+      "normUrl": "https://producthunt.com/products/needlevox",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "NeedleVox",
+      "url": "https://www.producthunt.com/products/needlevox",
+      "summary": "4 MB offline Mac voice input for Vibe Coding",
+      "publishedAt": "2026-12-10T21:29:44.000Z"
     },
     {
       "id": "a8e6c53283",
@@ -1269,17 +1391,30 @@
       "publishedAt": "2026-12-11T08:59:36.000Z"
     },
     {
-      "id": "3f0b998b45",
-      "normUrl": "https://producthunt.com/products/meridian-16",
+      "id": "a8809108f7",
+      "normUrl": "https://producthunt.com/products/revolte",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "Inflow AI",
-      "url": "https://www.producthunt.com/products/meridian-16",
-      "summary": "Bring AI to every text field for context aware output",
-      "publishedAt": "2026-12-17T13:48:13.000Z"
+      "title": "Revolte 2.0",
+      "url": "https://www.producthunt.com/products/revolte",
+      "summary": "Your always-on software factory. You approve what ships.",
+      "publishedAt": "2026-12-18T02:10:14.000Z"
+    },
+    {
+      "id": "66b42f5bb1",
+      "normUrl": "https://producthunt.com/products/radiq",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Radiq",
+      "url": "https://www.producthunt.com/products/radiq",
+      "summary": "Radiq spots the work you repeat and builds the automation",
+      "publishedAt": "2026-12-18T04:11:10.000Z"
     },
     {
       "id": "bf21db0de1",
@@ -1295,108 +1430,17 @@
       "publishedAt": "2026-12-18T05:44:34.000Z"
     },
     {
-      "id": "a75685739a",
-      "normUrl": "https://producthunt.com/products/findmeprofit",
+      "id": "93fc62bbfb",
+      "normUrl": "https://producthunt.com/products/hebbian-rua",
       "sourceId": "producthunt",
       "source": "Product Hunt",
       "sourceHome": "https://www.producthunt.com/",
       "side": "supply",
       "pool": true,
-      "title": "FindMeProfit",
-      "url": "https://www.producthunt.com/products/findmeprofit",
-      "summary": "Your second set of eyes at every garage sale.",
-      "publishedAt": "2026-12-18T03:03:11.000Z"
-    },
-    {
-      "id": "7f98b9bc31",
-      "normUrl": "https://producthunt.com/products/yakatale",
-      "sourceId": "producthunt",
-      "source": "Product Hunt",
-      "sourceHome": "https://www.producthunt.com/",
-      "side": "supply",
-      "pool": true,
-      "title": "Yakatale",
-      "url": "https://www.producthunt.com/products/yakatale",
-      "summary": "Build-A-Bear for your kid's Yoto card icons",
-      "publishedAt": "2026-12-17T20:56:12.000Z"
-    },
-    {
-      "id": "7a2c7a8b91",
-      "normUrl": "https://producthunt.com/products/heedeo",
-      "sourceId": "producthunt",
-      "source": "Product Hunt",
-      "sourceHome": "https://www.producthunt.com/",
-      "side": "supply",
-      "pool": true,
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "summary": "Stop free trial abuse without asking users for a card",
-      "publishedAt": "2026-12-03T06:36:02.000Z"
-    },
-    {
-      "id": "60a80f8ead",
-      "normUrl": "https://producthunt.com/products/stepinside",
-      "sourceId": "producthunt",
-      "source": "Product Hunt",
-      "sourceHome": "https://www.producthunt.com/",
-      "side": "supply",
-      "pool": true,
-      "title": "stepinside",
-      "url": "https://www.producthunt.com/products/stepinside",
-      "summary": "Turn a real estate listing into a walkable 3D home tour",
-      "publishedAt": "2026-12-17T19:22:40.000Z"
-    },
-    {
-      "id": "d8be237bcd",
-      "normUrl": "https://producthunt.com/products/sprocket-2",
-      "sourceId": "producthunt",
-      "source": "Product Hunt",
-      "sourceHome": "https://www.producthunt.com/",
-      "side": "supply",
-      "pool": true,
-      "title": "Sprocket",
-      "url": "https://www.producthunt.com/products/sprocket-2",
-      "summary": "AI agent for building hardware products",
-      "publishedAt": "2026-12-17T16:57:41.000Z"
-    },
-    {
-      "id": "d157d9656e",
-      "normUrl": "https://producthunt.com/products/purrsuit-2",
-      "sourceId": "producthunt",
-      "source": "Product Hunt",
-      "sourceHome": "https://www.producthunt.com/",
-      "side": "supply",
-      "pool": true,
-      "title": "Purrsuit",
-      "url": "https://www.producthunt.com/products/purrsuit-2",
-      "summary": "A cozy 3D cat-petting game you can play with friends",
-      "publishedAt": "2026-12-18T07:42:38.000Z"
-    },
-    {
-      "id": "0ede3506f5",
-      "normUrl": "https://producthunt.com/products/b8grid",
-      "sourceId": "producthunt",
-      "source": "Product Hunt",
-      "sourceHome": "https://www.producthunt.com/",
-      "side": "supply",
-      "pool": true,
-      "title": "B8Grid",
-      "url": "https://www.producthunt.com/products/b8grid",
-      "summary": "Source control for parallel AI coding agents",
-      "publishedAt": "2026-12-16T04:57:09.000Z"
-    },
-    {
-      "id": "6821cd0f9f",
-      "normUrl": "https://producthunt.com/products/murshid-browser",
-      "sourceId": "producthunt",
-      "source": "Product Hunt",
-      "sourceHome": "https://www.producthunt.com/",
-      "side": "supply",
-      "pool": true,
-      "title": "Murshid Browser",
-      "url": "https://www.producthunt.com/products/murshid-browser",
-      "summary": "An open-source Arc alternative with WebBrain AI in ⌘T",
-      "publishedAt": "2026-12-17T08:47:04.000Z"
+      "title": "Hebbian RUA",
+      "url": "https://www.producthunt.com/products/hebbian-rua",
+      "summary": "The fastest, simplest way to control robots with AI",
+      "publishedAt": "2026-12-17T15:17:01.000Z"
     },
     {
       "id": "4da83c7cb8",
@@ -1412,45 +1456,39 @@
       "publishedAt": "2026-12-17T07:37:07.000Z"
     },
     {
-      "id": "52fb0e1068",
-      "normUrl": "https://producthunt.com/products/tinytoken",
-      "sourceId": "producthunt",
-      "source": "Product Hunt",
-      "sourceHome": "https://www.producthunt.com/",
+      "id": "9a6b1adf49",
+      "normUrl": "https://news.ycombinator.com/item?id=50968089",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
       "side": "supply",
       "pool": true,
-      "title": "tinytoken",
-      "url": "https://www.producthunt.com/products/tinytoken",
-      "summary": "Track AI agent usage & resume chats from your Mac menu bar",
-      "publishedAt": "2026-12-18T00:45:21.000Z"
+      "title": "Bigboard.games – Turn phones into one game board",
+      "url": "https://news.ycombinator.com/item?id=50968089",
+      "externalUrl": "https://bigboard.games/",
+      "summary": null,
+      "deepenKey": "50968089",
+      "via": null,
+      "signal": {
+        "points": 10,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-19T18:05:57Z"
     },
     {
-      "id": "79ddfe3fc4",
-      "normUrl": "https://producthunt.com/products/tandem-for-mac",
-      "sourceId": "producthunt",
-      "source": "Product Hunt",
-      "sourceHome": "https://www.producthunt.com/",
-      "side": "supply",
-      "pool": true,
-      "title": "Tandem for Mac",
-      "url": "https://www.producthunt.com/products/tandem-for-mac",
-      "summary": "Open-source Skydive alternative: a voice agent for your Mac",
-      "publishedAt": "2026-12-16T14:28:30.000Z"
-    },
-    {
-      "id": "76608378b6",
-      "normUrl": "https://github.com/mattpocock/skills",
+      "id": "3203b1a7de",
+      "normUrl": "https://github.com/google/GNM",
       "sourceId": "github-trending",
       "source": "GitHub Trending",
       "sourceHome": "https://github.com/trending",
       "side": "supply",
       "pool": true,
-      "title": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "title": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "signal": {
-        "language": "Shell",
-        "points": 1242
+        "language": "Python",
+        "points": 329
       },
       "publishedAt": null
     },
@@ -1467,58 +1505,58 @@
       "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "signal": {
         "language": "TypeScript",
-        "points": 768
+        "points": 1319
       },
       "publishedAt": null
     },
     {
-      "id": "1936484a24",
-      "normUrl": "https://github.com/openai/plugins",
+      "id": "909786c769",
+      "normUrl": "https://github.com/sickn33/agentic-awesome-skills",
       "sourceId": "github-trending",
       "source": "GitHub Trending",
       "sourceHome": "https://github.com/trending",
       "side": "supply",
       "pool": true,
-      "title": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "summary": "OpenAI Plugins",
-      "signal": {
-        "language": "JavaScript",
-        "points": 1117
-      },
-      "publishedAt": null
-    },
-    {
-      "id": "e03273627d",
-      "normUrl": "https://github.com/php/php-src",
-      "sourceId": "github-trending",
-      "source": "GitHub Trending",
-      "sourceHome": "https://github.com/trending",
-      "side": "supply",
-      "pool": true,
-      "title": "php/php-src",
-      "url": "https://github.com/php/php-src",
-      "summary": "The PHP Interpreter",
-      "signal": {
-        "language": "C",
-        "points": 41
-      },
-      "publishedAt": null
-    },
-    {
-      "id": "9846d6d6f7",
-      "normUrl": "https://github.com/google-gemini/gemini-skills",
-      "sourceId": "github-trending",
-      "source": "GitHub Trending",
-      "sourceHome": "https://github.com/trending",
-      "side": "supply",
-      "pool": true,
-      "title": "google-gemini/gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "summary": "Skills for the Gemini API, SDK and model/agent interactions",
+      "title": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "signal": {
         "language": "Python",
-        "points": 711
+        "points": 83
+      },
+      "publishedAt": null
+    },
+    {
+      "id": "fd0b5ad667",
+      "normUrl": "https://github.com/HiveForensics-AI/knolo-core",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "summary": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "signal": {
+        "language": "JavaScript",
+        "points": 12
+      },
+      "publishedAt": null
+    },
+    {
+      "id": "76608378b6",
+      "normUrl": "https://github.com/mattpocock/skills",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "signal": {
+        "language": "Shell",
+        "points": 1170
       },
       "publishedAt": null
     },
@@ -1535,58 +1573,7 @@
       "summary": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "signal": {
         "language": "Python",
-        "points": 715
-      },
-      "publishedAt": null
-    },
-    {
-      "id": "dd219ead61",
-      "normUrl": "https://github.com/shanraisshan/claude-code-best-practice",
-      "sourceId": "github-trending",
-      "source": "GitHub Trending",
-      "sourceHome": "https://github.com/trending",
-      "side": "supply",
-      "pool": true,
-      "title": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "summary": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "signal": {
-        "language": "HTML",
-        "points": 1179
-      },
-      "publishedAt": null
-    },
-    {
-      "id": "2046f5e50f",
-      "normUrl": "https://github.com/obra/superpowers",
-      "sourceId": "github-trending",
-      "source": "GitHub Trending",
-      "sourceHome": "https://github.com/trending",
-      "side": "supply",
-      "pool": true,
-      "title": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "summary": "An agentic skills framework & software development methodology that works.",
-      "signal": {
-        "language": "Shell",
-        "points": 715
-      },
-      "publishedAt": null
-    },
-    {
-      "id": "6505bcb40f",
-      "normUrl": "https://github.com/unitycatalog/unitycatalog",
-      "sourceId": "github-trending",
-      "source": "GitHub Trending",
-      "sourceHome": "https://github.com/trending",
-      "side": "supply",
-      "pool": true,
-      "title": "unitycatalog/unitycatalog",
-      "url": "https://github.com/unitycatalog/unitycatalog",
-      "summary": "Open, Multi-modal Catalog for Data & AI",
-      "signal": {
-        "language": "Java",
-        "points": 112
+        "points": 383
       },
       "publishedAt": null
     },
@@ -1603,41 +1590,7 @@
       "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "signal": {
         "language": "Rust",
-        "points": 16
-      },
-      "publishedAt": null
-    },
-    {
-      "id": "369731e9ec",
-      "normUrl": "https://github.com/aquasecurity/trivy",
-      "sourceId": "github-trending",
-      "source": "GitHub Trending",
-      "sourceHome": "https://github.com/trending",
-      "side": "supply",
-      "pool": true,
-      "title": "aquasecurity/trivy",
-      "url": "https://github.com/aquasecurity/trivy",
-      "summary": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "signal": {
-        "language": "Go",
-        "points": 320
-      },
-      "publishedAt": null
-    },
-    {
-      "id": "341b0d6fbc",
-      "normUrl": "https://github.com/vllm-project/vllm-ascend",
-      "sourceId": "github-trending",
-      "source": "GitHub Trending",
-      "sourceHome": "https://github.com/trending",
-      "side": "supply",
-      "pool": true,
-      "title": "vllm-project/vllm-ascend",
-      "url": "https://github.com/vllm-project/vllm-ascend",
-      "summary": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "signal": {
-        "language": "Python",
-        "points": 30
+        "points": 598
       },
       "publishedAt": null
     },
@@ -1654,7 +1607,109 @@
       "summary": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
       "signal": {
         "language": "Python",
-        "points": 37
+        "points": 305
+      },
+      "publishedAt": null
+    },
+    {
+      "id": "5b3937b836",
+      "normUrl": "https://github.com/antirez/ds4",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "summary": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "signal": {
+        "language": "C",
+        "points": 95
+      },
+      "publishedAt": null
+    },
+    {
+      "id": "519ff9d3fa",
+      "normUrl": "https://github.com/0x4m4/hexstrike-ai",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "summary": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "signal": {
+        "language": "Python",
+        "points": 334
+      },
+      "publishedAt": null
+    },
+    {
+      "id": "4e7167cb2a",
+      "normUrl": "https://github.com/seemoo-lab/openhaystack",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "seemoo-lab/openhaystack",
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "summary": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "signal": {
+        "language": "Swift",
+        "points": 189
+      },
+      "publishedAt": null
+    },
+    {
+      "id": "d7e9d48e24",
+      "normUrl": "https://github.com/immich-app/immich",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "summary": "High performance self-hosted photo and video management solution.",
+      "signal": {
+        "language": "TypeScript",
+        "points": 197
+      },
+      "publishedAt": null
+    },
+    {
+      "id": "9846d6d6f7",
+      "normUrl": "https://github.com/google-gemini/gemini-skills",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "summary": "Skills for the Gemini API, SDK and model/agent interactions",
+      "signal": {
+        "language": "Python",
+        "points": 464
+      },
+      "publishedAt": null
+    },
+    {
+      "id": "4541bab6d9",
+      "normUrl": "https://github.com/HKUDS/Vibe-Trading",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "signal": {
+        "language": "Python",
+        "points": 241
       },
       "publishedAt": null
     },

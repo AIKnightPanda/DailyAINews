@@ -1,0 +1,1695 @@
+{
+  "issue": "2026-12-20",
+  "builtAt": "2026-12-19T19:58:24.552Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 100,
+    "added": 39,
+    "kept": 39,
+    "dropped": 61,
+    "pool": 39,
+    "screened": 37,
+    "candidates": 25,
+    "demandCandidates": 5,
+    "supplyCandidates": 20
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-19T19:47:10Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-19T19:48:20Z https://rs）；is there a tool that（HTTP 404：2026-12-19T19:49:05Z https://rs）；someone should build（HTTP 404：2026-12-19T19:50:16Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-19T19:51:01Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 4,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-19T19:52:12Z https://rs）；we are paying for（HTTP 404：2026-12-19T19:53:22Z https://rs）；quoted us（HTTP 404：2026-12-19T19:54:07Z https://rs）；per seat per month（HTTP 404：2026-12-19T19:55:18Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-19T19:56:03Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-19T19:57:13Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-19T19:58:24Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 0,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 1,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 14,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 10,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "b5ebb3cc38",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/83344/usb-driver-for-asus-rog-strix-x570-f-gaming-motherboard",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "USB Driver for ASUS ROG Strix X570-F Gaming motherboard",
+      "url": "https://softwarerecs.stackexchange.com/questions/83344/usb-driver-for-asus-rog-strix-x570-f-gaming-motherboard",
+      "summary": "I'd like to use USB 3.0 drivers on a Windows 7 install onto an ASUS ROG Strix X570-F Gaming motherboard. But, ASUS doesn't provide USB 3.0 drivers for this motherboard, and I don't find any information telling what is the chipset/controller that is in use. I found some drivers that works, from Riolin Limited (never heard of them), but these come from \"strange\" sources and I don't find the original source of these drivers. Could you tell me where I can find USB 3.0 drivers that are designed for this motherboard, from a secured genuine source ?",
+      "deepenKey": "83344",
+      "signal": {
+        "score": 0,
+        "views": 850,
+        "answers": 1,
+        "unanswered": true
+      },
+      "publishedAt": "2022-06-26T02:48:13.000Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 6,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I'd like to use USB 3.0 drivers on a Windows 7 install onto an ASUS ROG Strix X570-F Gaming motherboard. But, ASUS doesn't provide USB 3.0 drivers for this motherboard, and I don't find any information telling what is the chipset/controller that is in use. I found some drivers that works, from Riolin Limited (never heard of them), but these come from \"strange\" sources and I don't find the original source of these drivers. Could you tell me where I can find USB 3.0 drivers that are designed for this motherboard, from a secured genuine source ? If not, where I can find the Riolin Limited website, to download their latest USB 3.0 drivers ? And if not, what is the controller/chipset that drives the USB 3.0 ports on this motherboard ? Thank you.",
+        "comments": [
+          {
+            "text": "Latest drivers, signed by Riolin Limited: https://winraid.level1techs.com/t/solution-win7-8-1-drivers-for-usb-3-0-3-1-controllers-of-new-amd-chipset-systems/33603 You have two USB 3 controllers. \"First\" USB 3 controller is built into AMD X570 chipset. \"Second\" USB 3 controller is built into AMD Ryzen CPU. Microsoft is extremely powerful company, that is why AMD \"can not\" provide W7 drivers for chipsets newer than AMD X470 and processors newer than AMD Ryzen 3000 series.",
+            "score": 0
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [],
+        "fetchedAt": "2026-12-19T19:58:27.545Z"
+      }
+    },
+    {
+      "id": "0d5d9bd160",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/88915/how-do-i-download-audio-from-instagram-reels",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "How do I download audio from Instagram Reels?",
+      "url": "https://softwarerecs.stackexchange.com/questions/88915/how-do-i-download-audio-from-instagram-reels",
+      "summary": "How can I efficiently download audio tracks from Instagram Reels for various purposes, such as creating content, personal projects, or simply for entertainment? I'm interested in exploring ways to extract audio clips from Reels without violating any copyright regulations. Are there any reputable third-party apps or online tools that offer this functionality while ensuring compliance with Instagram's terms of service? Additionally, I'm curious about any step-by-step guides or tutorials that can assist me in navigating this process effectively.",
+      "deepenKey": "88915",
+      "signal": {
+        "score": 3,
+        "views": 2037,
+        "answers": 2,
+        "unanswered": true
+      },
+      "publishedAt": "2024-02-18T10:29:00.000Z",
+      "ref": "I2",
+      "screen": {
+        "keep": true,
+        "score": 10,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 7,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "How can I efficiently download audio tracks from Instagram Reels for various purposes, such as creating content, personal projects, or simply for entertainment? I'm interested in exploring ways to extract audio clips from Reels without violating any copyright regulations. Are there any reputable third-party apps or online tools that offer this functionality while ensuring compliance with Instagram's terms of service? Additionally, I'm curious about any step-by-step guides or tutorials that can assist me in navigating this process effectively. Any insights or recommendations would be highly appreciated, as I aim to responsibly utilize these audio resources for my creative endeavors.",
+        "comments": [
+          {
+            "text": "gallery-dl If you are looking for a way to download media from Instagram Reels, you might want to try gallery-dl . This is a command-line tool that can download any Instagram posts, including stories, highlights, and reels. To use gallery-dl , you need to have Python installed on your computer, or you can download the standalone executable file . Once you have gallery-dl installed, you can open the command prompt and enter the following command: gallery-dl --dest \"%USERPROFILE%\\Downloads\" --cookies-from-browser \"Firefox\" https://www.instagram.com/p/exampleURL/ This will download the media from the given Instagram post URL and, will save it in the “Downloads” folder on your computer (on Windows). You can change the destination folder by editing the --dest option in the command. It will use the cookies from your Firefox browser to access the profile.",
+            "score": 0
+          },
+          {
+            "text": "VidWipe (iOS/Android) Disclosure: I am affiliated with VidWipe. VidWipe is a mobile video/image saving app. For this use case, the workflow is two steps: paste the Reel's shared link into the app to save the Reel, then use its built-in audio-extraction tool on the saved video. How it matches your requirements: Instagram Reels: its feature list explicitly includes saving Instagram videos, photos, Reels and Stories from a pasted link, rather than screen-recording. Audio only: audio extraction is one of its editing tools, so you can keep the audio track without keeping the video. No desktop/command line needed: it runs on iOS and Android and saves to the phone gallery. If you have several Reels, you can also paste multiple links one after another and it queues them for batch saving.",
+            "score": -2
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [],
+        "fetchedAt": "2026-12-19T19:58:26.778Z"
+      }
+    },
+    {
+      "id": "f30b6a751b",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/54685/open-source-audio-visualization",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Open-source audio visualization?",
+      "url": "https://softwarerecs.stackexchange.com/questions/54685/open-source-audio-visualization",
+      "summary": "Is there some open-source (or simply free) solution to add audio visualization (frequency bands/fourier viz/generic scripting) to music in order to produce a simple music video from mp3? Linux/Windows would be preferable. Since there are quite a few JNI bindings for OpenGL/video stuff in Java, I'm thinking about writing something in Java and using OpenGL shaders.",
+      "deepenKey": "54685",
+      "signal": {
+        "score": 2,
+        "views": 85,
+        "answers": 0,
+        "unanswered": true
+      },
+      "publishedAt": "2019-01-12T19:10:53.000Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": 1,
+        "hits": [
+          "要的是库不是产品"
+        ],
+        "detail": {
+          "signal": -5,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d28a5b66f5",
+      "normUrl": "https://news.ycombinator.com/item?id=50968901",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "LinkedIn is resorting to FRAUD to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "externalUrl": null,
+      "summary": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a request queue that you can view. Previously, you could see who requested which service in this queue. Recently, LinkedIn made this list available for only premium users. However, you still get notifications with the name of the person and what service they requested from you.",
+      "deepenKey": "50968901",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-19T19:18:21Z",
+      "ref": "I4",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "dbac23fc74",
+      "normUrl": "https://news.ycombinator.com/item?id=50968353",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "externalUrl": null,
+      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though.",
+      "deepenKey": "50968353",
+      "via": null,
+      "signal": {
+        "points": 240,
+        "comments": 84
+      },
+      "publishedAt": "2026-12-19T18:29:30Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool. What's surprising is that Fable 5.2 continues to work (for now). There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time. tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.",
+        "comments": [
+          {
+            "text": "Known. Anthropics models just hard deny anything bio related. My best bet is that it's the easiest way for them to get public perception points since (my guess) is that the overwhelming % of their userbase purely uses Claude for coding and thus wouldn't get hit by these safeguards."
+          },
+          {
+            "text": "Do you have an example transcript you could share?"
+          },
+          {
+            "text": "Gemini is the only place where you can do anything \"biology-adjacent\""
+          },
+          {
+            "text": "yeah it's gotten pretty useless for anything more than an assistant. Brain the size of a planet and it's only good for misleading you."
+          },
+          {
+            "text": "Opus 5.5 won't work on any code besides webapps now. I wouldn't think too hard about it."
+          },
+          {
+            "text": "Anthropic is playing dirty, I would not be doing any real research on their models for fear they take your research, crunch it with model 7 and reroute you to 2 year old model."
+          },
+          {
+            "text": "I work AI IT at an R1 and help our researchers with AI tooling. Claude has been unusable for our bio or chem folks since Fable 5. It's random, sometimes it works sometimes it doesn't, and depends on the field, but the unreliability is the real issue. Technically there's a certified researcher thing that's supposed to lift bio/chem safeguards, but it's for show and is practically a black hole. OpenAI mostly works unless it's literally CBRN weapon related. Some like Gemini, but it's a taste thing. A few protest and only use weights available/open weights. Edit: funny anecdote, I was baffled when Claude Code would trigger bio safeguards on literally any prompts, even like \"hi\". Turned out the commit messages were included in the system prompt and a message containing \"oncolytic virus\" triggered it every time on any input."
+          },
+          {
+            "text": "It's like a genie that will grant any wish but only if its writing your CSS."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+            "points": 280,
+            "url": "https://news.ycombinator.com/item?id=50968353"
+          },
+          {
+            "title": "Ask HN: cybersecurity refusal for turning a jailbroken kindle into a monitor",
+            "points": 10,
+            "url": "https://news.ycombinator.com/item?id=48940976"
+          }
+        ],
+        "fetchedAt": "2026-12-19T19:58:25.352Z"
+      }
+    },
+    {
+      "id": "1dfcfc69a6",
+      "normUrl": "https://news.ycombinator.com/item?id=50962809",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "externalUrl": null,
+      "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code).",
+      "deepenKey": "50962809",
+      "via": null,
+      "signal": {
+        "points": 903,
+        "comments": 276
+      },
+      "publishedAt": "2026-12-19T08:04:59Z",
+      "alsoFrom": [
+        {
+          "source": "Ask HN",
+          "url": "https://news.ycombinator.com/item?id=50955918"
+        },
+        {
+          "source": "Ask HN",
+          "url": "https://news.ycombinator.com/item?id=50949568"
+        }
+      ],
+      "ref": "I6",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [
+          "要牌照或合规"
+        ],
+        "detail": {
+          "signal": -6,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "823a701aae",
+      "normUrl": "https://news.ycombinator.com/item?id=50962027",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why doesn't HN have an option for Dark-Mode?",
+      "url": "https://news.ycombinator.com/item?id=50962027",
+      "externalUrl": null,
+      "summary": "Love the website / am on here daily, but it’d be really great to have the ability to toggle / choose a Dark-Mode version (especially for reading at night) Just curious",
+      "deepenKey": "50962027",
+      "via": null,
+      "signal": {
+        "points": 11,
+        "comments": 16
+      },
+      "publishedAt": "2026-12-19T06:02:31Z",
+      "ref": "I7",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "550f5b152a",
+      "normUrl": "https://news.ycombinator.com/item?id=50960937",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "externalUrl": null,
+      "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?",
+      "deepenKey": "50960937",
+      "via": null,
+      "signal": {
+        "points": 389,
+        "comments": 148
+      },
+      "publishedAt": "2026-12-19T03:07:18Z",
+      "ref": "I8",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9a0222e7d7",
+      "normUrl": "https://news.ycombinator.com/item?id=50958895",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Do frontier labs make their AI more stupid before relaeses? If yes how?",
+      "url": "https://news.ycombinator.com/item?id=50958895",
+      "externalUrl": null,
+      "summary": "I am a masters student in Data Science currently working on my thesis. I use LLMs during the whole process. Meaning I plan experiments to evaluate my methods and also let the AI write analysis tools in order to analyze it. The model I mostly used in the last 6 weeks was Opis 5.5. From my perspective it was really on point in the first weeks of usage while it recently dropped significantly in ability (understanding tasks, understand research direction, setup of experiments). Further it was misunderstanding certain results of my experiments which never happened before.",
+      "deepenKey": "50958895",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-18T23:23:35Z",
+      "ref": "I9",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "5b947b3273",
+      "normUrl": "https://news.ycombinator.com/item?id=50958206",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Youtubers using AI to generate videos",
+      "url": "https://news.ycombinator.com/item?id=50958206",
+      "externalUrl": null,
+      "summary": "Has anyone else noticed that big-name YouTube creators are taking an avatar of themselves and cloning their voice, then feeding AI a script and a few prompts to generate a whole video and drop it on their channel like they actually went out and filmed it? It's getting really bad in the fishing niche—a bunch of the big fishing channels have been doing this for awhile now.",
+      "deepenKey": "50958206",
+      "via": null,
+      "signal": {
+        "points": 21,
+        "comments": 33
+      },
+      "publishedAt": "2026-12-18T22:23:26Z",
+      "ref": "I10",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Has anyone else noticed that big-name YouTube creators are taking an avatar of themselves and cloning their voice, then feeding AI a script and a few prompts to generate a whole video and drop it on their channel like they actually went out and filmed it? It's getting really bad in the fishing niche—a bunch of the big fishing channels have been doing this for awhile now.",
+        "comments": [
+          {
+            "text": "There are also hour-long story-telling videos that use only still photographs. Often, the back story is made up, such as the tale of Eric Clapton going undercover to a small music club outside of Boston. As it happens, the unknown band that was going to play lacks a guitar player, because he had to go to hospital with appendicitis, and the desperate lead singer asks the audience \"any guitar players around\" - and he jumps in to help (still without saying who he is) & nails it, of course. Lovely story, and told with a lot of pathos, except that apparently, at the alleged date when this all happened at the East coast, the real Eric Clapton was actually giving a concern in California, as one commenter pointed out. Imagine all the kids wasting their time and learning wrong stuff."
+          },
+          {
+            "text": "That's too bad. My youtube feed is full of AI generated videos now. I didn't realize that stablished youtubers were generating AI videos to replace themselves. What's the point of watching them, if all of it is fake? Is there a fix?"
+          },
+          {
+            "text": "No I haven't. The Human Experience of looking at AI as if it is what a Creator intended, without that Creator having overtly said that \"this is AI generated,\" is a confusing and disappointing experience tantamount to abandonment."
+          },
+          {
+            "text": "I wouldn't care that much about people using AI to get their point across if the scripts themselves didn't take so long to make a point that could be made on a couple of slides with some bulleted lists. I don't have a great speaking voice, so I don't mind if people use AI to sound better than they do, but write your own damn scripts. AI scripts are also so profoundly voiced that you would think that this video on strengthening tendons was delivered from God Himself."
+          },
+          {
+            "text": "I cannot say that I have noticed established Youtubers making fully AI videos, but I have seen many now use AI heavily in their thumbnails due to it being a feature in youtube studio now. Honestly with Youtube I think the biggest AI abuse is in the form of shorts, this is largely in part of there being entire no-skill content mill as a service platforms that target shorts on every major social media site. Platforms like faceless or autoshorts, will allow you to select a topic from a drop down menu and it will do the entire workflow including uploading to multiple social media sites for you on a schedule. Which is why shorts are overflowing with garbage."
+          },
+          {
+            "text": "I've definitely noticed claude-speak leaking into the scripts of some of my favourite tech youtubers. I'm stuck with Claude in $DAYJOB and youtube is the last place I want to see more of that gibberish. It makes me sad, as any other time, I'd love an uptick in quality content on youtube. But I guess if those youtubers gotta pay their own bills, then needs must."
+          },
+          {
+            "text": "I stopped using YouTube. I use this now: https://hackertube.org/"
+          },
+          {
+            "text": "LLM-generated thumbnails also seem to be getting REALLY common, and I've noticed plenty of people who clearly had an LLM write their script. Personally, I block every channel that takes sponsors, uses clickbait/llm thumbnails/titles, or uses TTS voice over (not the translations stuff YT automatically adds, though that's dogshit as well, but not the creators fault). As you can expect, my feed tends to be all hobby creators who aren't doing YT full-time, or musicians. Probably too aggressive for most folks, though. I wish there was a real alternative platform, but until one exists where hobbyists and musicians _actually_ post, I make due with the heavy-handed curation!"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Youtubers using AI to generate videos",
+            "points": 21,
+            "url": "https://news.ycombinator.com/item?id=50958206"
+          },
+          {
+            "title": "Tell HN: Discord is obviating my need to use StackOverflow",
+            "points": 32,
+            "url": "https://news.ycombinator.com/item?id=34746262"
+          }
+        ],
+        "fetchedAt": "2026-12-19T19:58:25.953Z"
+      }
+    },
+    {
+      "id": "aa3cb9c018",
+      "normUrl": "https://news.ycombinator.com/item?id=50957745",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Claude Code is killing the Clean Code star",
+      "url": "https://news.ycombinator.com/item?id=50957745",
+      "externalUrl": null,
+      "summary": "I have not seen anyone here say they are still reading books on clean code, code quality, software engineering principles or talk about their favorite architectural patterns that they use to build robust high quality software. That is now a prompt; done by an agent. If you have made this specific topic your entire career and livelihood to go by, you might need to reconsider focusing on other things. The authors of some of those books have moved on. For example, Robert C. Martin (author of Clean Code) is now going fully \"agentic\", and has admitted to never reading the code at all.",
+      "deepenKey": "50957745",
+      "via": null,
+      "signal": {
+        "points": 10,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-18T21:42:52Z",
+      "ref": "I11",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "7589f70a86",
+      "normUrl": "https://news.ycombinator.com/item?id=50957706",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What's the best $20/month AI plan out there?",
+      "url": "https://news.ycombinator.com/item?id=50957706",
+      "externalUrl": null,
+      "summary": "For personal use, I barely hit the usage limits on ChatGPT Plus ($20/month) plan for general productivity work. This Christmas I'll have more time for side projects and I'm curious if folks have a perspective on the best $20/month plan out there right now? People on Twitter/X seem to have unlimited budget and constantly oscillate between various providers AND also burst budget on tokens with OpenCode, OpenRouter, etc. for open models. ...for my situation, I just want to experiment with a few ideas.",
+      "deepenKey": "50957706",
+      "via": null,
+      "signal": {
+        "points": 9,
+        "comments": 10
+      },
+      "publishedAt": "2026-12-18T21:39:36Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [
+          "提到了具体金额"
+        ],
+        "detail": {
+          "signal": 5,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "For personal use, I barely hit the usage limits on ChatGPT Plus ($20/month) plan for general productivity work. This Christmas I'll have more time for side projects and I'm curious if folks have a perspective on the best $20/month plan out there right now? People on Twitter/X seem to have unlimited budget and constantly oscillate between various providers AND also burst budget on tokens with OpenCode, OpenRouter, etc. for open models. ...for my situation, I just want to experiment with a few ideas. For context I have a large token budget at work and my daily driver is Opus 5.5, which seems to be an all around great model for both writing and coding for my needs. What do you folks recommend?",
+        "comments": [
+          {
+            "text": "I would argue that for general experimenting with coding projects, a Claude and ChatGPT plan (and also Gemini plan) are essentially interchangeable if you have the coding tool (Claude Code, Codex, etc.). Any front-tier model will likely meet your requirements and most differences come down to preferences in style. Personally, I would recommend Claude, I prefer the CLI, the style and I agree that Opus 5.5 is a great daily model. However, if your ideas go more into animation / videos, I have found Astra 6.3 to be considerably better at that than Claude models. Usage will be essentially the same in ChatGPT and Claude plans, I think with a Gemini plan it might take you longer to hit the limits."
+          },
+          {
+            "text": "Minimax and MiMo have the best value in my experience."
+          },
+          {
+            "text": "(imo) OpenCode Go at $10 or $40 depending on how much you want. Generous quotas to both open and closed models on a single plan."
+          },
+          {
+            "text": "Anthropic for me. With Sonnet 5.5"
+          },
+          {
+            "text": "I'd start using opencode's free offerings to see what you can get to, then upgrade."
+          },
+          {
+            "text": "I've had mixed experience with Google AI Pro. On the one hand, the model access n Antigravity is great, but you dont get some of those models in the regular Gemini app, so its a bit harder to use the top of the line. But you get access to both Gemini and Claude models in Antigravity which is nice, and really most of the new model families are all really good."
+          },
+          {
+            "text": "$20 ChatGPT Plus and $10 opencode go for build-heavy months (somehow all months recently) as an add-on. I tell Codex to use opencode go with DS 4.1 Flash max for a lot of the implementation and verification work. This allows me to run parallel implementations within the 5h limits."
+          },
+          {
+            "text": "I usually just pay for Grok these days because I support Elon Musk and want him to win the AI race."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Launch HN: Infisical (YC W23) – Open-source secrets manager for developers",
+            "points": 231,
+            "url": "https://news.ycombinator.com/item?id=34955699"
+          }
+        ],
+        "fetchedAt": "2026-12-19T19:58:26.433Z"
+      }
+    },
+    {
+      "id": "075a7f13a5",
+      "normUrl": "https://news.ycombinator.com/item?id=50957475",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "On Holiday Break, what books or websites are on the read list",
+      "url": "https://news.ycombinator.com/item?id=50957475",
+      "externalUrl": null,
+      "summary": "In exchange for 4 days of PTO I get a clear shot at 12 days off (12 Days of Christmas in this case). I'm looking for your favorite books or your favorite website/blog that would make good holiday reading. Fiction, non-fiction, but I'd like to stay away from politics for the break. In prior years there has been year end lists of books that HN has read. I've not seen one for 2026. One of the things that is on my list is to convert a text game to Inkl/Ink (https://www.inklestudios.com/ink/) Hope you have a great holiday break!",
+      "deepenKey": "50957475",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-18T21:22:07Z",
+      "ref": "I13",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "53b9810cfa",
+      "normUrl": "https://news.ycombinator.com/item?id=50956558",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Which models are you using lately?",
+      "url": "https://news.ycombinator.com/item?id=50956558",
+      "externalUrl": null,
+      "summary": "There've been so many models out there and many capable ones. What are you guys using? Why? What is the best model currently according to you?",
+      "deepenKey": "50956558",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 12
+      },
+      "publishedAt": "2026-12-18T19:59:51Z",
+      "ref": "I14",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "17739bf2eb",
+      "normUrl": "https://news.ycombinator.com/item?id=50953524",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Reddit seems to have dropped the multireddit feature?",
+      "url": "https://news.ycombinator.com/item?id=50953524",
+      "externalUrl": null,
+      "summary": "Hello! So, as many of you, I've been drifting away from reddit as time goes by. Over time there's no improvement, enshittification takes over completely and they're taking away features everyone loved piece by piece. But I still put up with it for a handful of subreddits for which I had no alternative to. What I'd do was rely on old.reddit.com and a multireddit URL for those subreddits I'm interested in. And obviously I'd do this anonymously and just lurk. First old.reddit.com was gone. And now it seems that multireddit is gone too.",
+      "deepenKey": "50953524",
+      "via": null,
+      "signal": {
+        "points": 6,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-18T16:28:34Z",
+      "ref": "I15",
+      "screen": {
+        "keep": true,
+        "score": 8,
+        "hits": [
+          "在换掉现有方案"
+        ],
+        "detail": {
+          "signal": 3,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "275d72b8d6",
+      "normUrl": "https://github.com/openai/codex/issues/62938",
+      "sourceId": "gh-requests",
+      "source": "GitHub 高赞功能请求",
+      "sourceHome": "https://github.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Stop the December shared ChatGPT/Codex limits: protect paying users and address rising usage costs",
+      "url": "https://github.com/openai/codex/issues/62938",
+      "summary": "## Enough is enough I am a paying ChatGPT Pro subscriber. I am opening this as a **separate customer-impact issue**, not just adding another comment to existing discussions. OpenAI plans to combine ChatGPT and Codex usage into one token-based allowance starting in December 2026. That means advanced ChatGPT conversations and Codex/Work tasks will draw on the same pool. OpenAI says Instant chat is excluded, but that does not resolve the concerns of subscribers who pay for advanced capabilities.",
+      "signal": {
+        "thumbsUp": 29,
+        "comments": 28,
+        "repo": "openai/codex"
+      },
+      "publishedAt": "2026-11-21T09:14:53Z",
+      "ref": "I16",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "加密货币",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "4c5df94200",
+      "normUrl": "https://producthunt.com/products/botato-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Botato",
+      "url": "https://www.producthunt.com/products/botato-2",
+      "summary": "Bring your AI agent (Instinct, Hermes etc) to the meeting",
+      "publishedAt": "2026-11-04T06:57:55.000Z",
+      "ref": "I17",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Bring your AI agent (Instinct, Hermes etc) to the meeting",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-19T19:58:27.587Z"
+      }
+    },
+    {
+      "id": "ecfa65be2e",
+      "normUrl": "https://producthunt.com/products/polylane",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "polystatus.dev",
+      "url": "https://www.producthunt.com/products/polylane",
+      "summary": "A free status page for your site in seconds",
+      "publishedAt": "2026-12-15T19:34:56.000Z",
+      "ref": "I18",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A free status page for your site in seconds",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-19T19:58:47.592Z"
+      }
+    },
+    {
+      "id": "6be80834d5",
+      "normUrl": "https://producthunt.com/products/wring",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Wring 2.0",
+      "url": "https://www.producthunt.com/products/wring",
+      "summary": "Redact secrets before you paste into AI, offline on your Mac",
+      "publishedAt": "2026-12-17T16:52:37.000Z",
+      "ref": "I19",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Redact secrets before you paste into AI, offline on your Mac",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-19T19:59:07.606Z"
+      }
+    },
+    {
+      "id": "69da3d1e65",
+      "normUrl": "https://producthunt.com/products/once-ui-for-figma",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Once UI 3.x",
+      "url": "https://www.producthunt.com/products/once-ui-for-figma",
+      "summary": "The design system your AI agent writes, checks and runs",
+      "publishedAt": "2026-12-07T22:52:51.000Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The design system your AI agent writes, checks and runs",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-19T19:59:27.621Z"
+      }
+    },
+    {
+      "id": "51012caef9",
+      "normUrl": "https://producthunt.com/products/abbyy-fineparser",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "ABBYY FineParser",
+      "url": "https://www.producthunt.com/products/abbyy-fineparser",
+      "summary": "Self-hosted document parsing that cuts LLM tokens by 40%",
+      "publishedAt": "2026-12-08T17:52:40.000Z",
+      "ref": "I21",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Self-hosted document parsing that cuts LLM tokens by 40%",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-19T19:59:47.973Z"
+      }
+    },
+    {
+      "id": "dce7c54c27",
+      "normUrl": "https://producthunt.com/products/meta-ai",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Muse Realtime Voice",
+      "url": "https://www.producthunt.com/products/meta-ai",
+      "summary": "Meta's real-time voice model with 200+ preset voices",
+      "publishedAt": "2026-12-17T18:09:01.000Z",
+      "ref": "I22",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Meta's real-time voice model with 200+ preset voices",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-19T20:00:09.758Z"
+      }
+    },
+    {
+      "id": "a5af1c44ba",
+      "normUrl": "https://producthunt.com/products/deepseek",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "DeepSeek-V4.1-Flash-1214",
+      "url": "https://www.producthunt.com/products/deepseek",
+      "summary": "Open-weight 1M-context model with parallel tool execution",
+      "publishedAt": "2026-12-14T12:34:12.000Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Open-weight 1M-context model with parallel tool execution",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+            "points": 238,
+            "url": "https://news.ycombinator.com/item?id=50922254"
+          }
+        ],
+        "fetchedAt": "2026-12-19T20:00:35.589Z"
+      }
+    },
+    {
+      "id": "90fcdedd21",
+      "normUrl": "https://producthunt.com/products/agentrail-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Agentrail",
+      "url": "https://www.producthunt.com/products/agentrail-2",
+      "summary": "Analytics, Evals & Gateway for AI Agent Users",
+      "publishedAt": "2026-12-16T14:07:16.000Z",
+      "ref": "I24",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Analytics, Evals & Gateway for AI Agent Users",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-19T20:00:47.675Z"
+      }
+    },
+    {
+      "id": "1a063f6771",
+      "normUrl": "https://producthunt.com/products/helix-gtm",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Helix GTM",
+      "url": "https://www.producthunt.com/products/helix-gtm",
+      "summary": "Each GTM task as an AI tool",
+      "publishedAt": "2026-12-07T16:16:25.000Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Each GTM task as an AI tool",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-19T20:01:07.697Z"
+      }
+    },
+    {
+      "id": "4554f452f1",
+      "normUrl": "https://producthunt.com/products/ginnel",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Ginnel",
+      "url": "https://www.producthunt.com/products/ginnel",
+      "summary": "A taskbar, Start menu and PC keys for your Mac",
+      "publishedAt": "2026-12-10T09:42:49.000Z",
+      "ref": "I26",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A taskbar, Start menu and PC keys for your Mac",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-19T20:01:27.716Z"
+      }
+    },
+    {
+      "id": "63bd30ec7a",
+      "normUrl": "https://producthunt.com/products/perplexity-ai",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Perplexity for Engineering",
+      "url": "https://www.producthunt.com/products/perplexity-ai",
+      "summary": "The coding agent that switches models mid-task",
+      "publishedAt": "2026-12-17T19:49:16.000Z",
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The coding agent that switches models mid-task",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-19T20:01:49.764Z"
+      }
+    },
+    {
+      "id": "a7100d58bc",
+      "normUrl": "https://producthunt.com/products/needlevox",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "NeedleVox",
+      "url": "https://www.producthunt.com/products/needlevox",
+      "summary": "4 MB offline Mac voice input for Vibe Coding",
+      "publishedAt": "2026-12-10T21:29:44.000Z",
+      "ref": "I28",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "4 MB offline Mac voice input for Vibe Coding",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-19T20:02:07.756Z"
+      }
+    },
+    {
+      "id": "66b42f5bb1",
+      "normUrl": "https://producthunt.com/products/radiq",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Radiq",
+      "url": "https://www.producthunt.com/products/radiq",
+      "summary": "Radiq spots the work you repeat and builds the automation",
+      "publishedAt": "2026-12-18T04:11:10.000Z",
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "93fc62bbfb",
+      "normUrl": "https://producthunt.com/products/hebbian-rua",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Hebbian RUA",
+      "url": "https://www.producthunt.com/products/hebbian-rua",
+      "summary": "The fastest, simplest way to control robots with AI",
+      "publishedAt": "2026-12-17T15:17:01.000Z",
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9a6b1adf49",
+      "normUrl": "https://news.ycombinator.com/item?id=50968089",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Bigboard.games – Turn phones into one game board",
+      "url": "https://news.ycombinator.com/item?id=50968089",
+      "externalUrl": "https://bigboard.games/",
+      "summary": null,
+      "deepenKey": "50968089",
+      "via": null,
+      "signal": {
+        "points": 10,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-19T18:05:57Z",
+      "ref": "I31",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "3203b1a7de",
+      "normUrl": "https://github.com/google/GNM",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "signal": {
+        "language": "Python",
+        "points": 329
+      },
+      "publishedAt": null,
+      "ref": "I32",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-19T20:02:07.756Z"
+      }
+    },
+    {
+      "id": "909786c769",
+      "normUrl": "https://github.com/sickn33/agentic-awesome-skills",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "signal": {
+        "language": "Python",
+        "points": 83
+      },
+      "publishedAt": null,
+      "ref": "I33",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-19T20:02:15.683Z"
+      }
+    },
+    {
+      "id": "fd0b5ad667",
+      "normUrl": "https://github.com/HiveForensics-AI/knolo-core",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "summary": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "signal": {
+        "language": "JavaScript",
+        "points": 12
+      },
+      "publishedAt": null,
+      "ref": "I34",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-19T20:02:23.325Z"
+      }
+    },
+    {
+      "id": "5b3937b836",
+      "normUrl": "https://github.com/antirez/ds4",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "summary": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "signal": {
+        "language": "C",
+        "points": 95
+      },
+      "publishedAt": null,
+      "ref": "I35",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-19T20:02:15.683Z"
+      }
+    },
+    {
+      "id": "519ff9d3fa",
+      "normUrl": "https://github.com/0x4m4/hexstrike-ai",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "summary": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "signal": {
+        "language": "Python",
+        "points": 334
+      },
+      "publishedAt": null,
+      "ref": "I36",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-19T20:02:17.686Z"
+      }
+    },
+    {
+      "id": "4e7167cb2a",
+      "normUrl": "https://github.com/seemoo-lab/openhaystack",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "seemoo-lab/openhaystack",
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "summary": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "signal": {
+        "language": "Swift",
+        "points": 189
+      },
+      "publishedAt": null,
+      "ref": "I37",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Openhaystack: Build 'AirTags' – track Bluetooth devices via Apple's network",
+            "points": 459,
+            "url": "https://news.ycombinator.com/item?id=42835772"
+          },
+          {
+            "title": "OpenHaystack: Tracking Personal 'AirTags' via Apple's Find My Network",
+            "points": 94,
+            "url": "https://news.ycombinator.com/item?id=26342504"
+          }
+        ],
+        "fetchedAt": "2026-12-19T20:02:18.388Z"
+      }
+    },
+    {
+      "id": "d7e9d48e24",
+      "normUrl": "https://github.com/immich-app/immich",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "summary": "High performance self-hosted photo and video management solution.",
+      "signal": {
+        "language": "TypeScript",
+        "points": 197
+      },
+      "publishedAt": null,
+      "ref": "I38",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "High performance self-hosted photo and video management solution.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "DietPi v10.8 has been released",
+            "points": 19,
+            "url": "https://news.ycombinator.com/item?id=50260146"
+          },
+          {
+            "title": "Self-hosted photo and video backups directly from your mobile phone",
+            "points": 757,
+            "url": "https://news.ycombinator.com/item?id=36673224"
+          },
+          {
+            "title": "Immich 3.0",
+            "points": 650,
+            "url": "https://news.ycombinator.com/item?id=48761944"
+          }
+        ],
+        "fetchedAt": "2026-12-19T20:02:21.038Z"
+      }
+    },
+    {
+      "id": "4541bab6d9",
+      "normUrl": "https://github.com/HKUDS/Vibe-Trading",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "signal": {
+        "language": "Python",
+        "points": 241
+      },
+      "publishedAt": null,
+      "ref": "I39",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-19T20:02:22.182Z"
+      }
+    }
+  ],
+  "deepenedAt": "2026-12-19T20:02:23.325Z"
+}

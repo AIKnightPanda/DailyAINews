@@ -1,0 +1,1647 @@
+{
+  "issue": "2026-12-21",
+  "builtAt": "2026-12-20T20:09:07.517Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 98,
+    "added": 40,
+    "kept": 40,
+    "dropped": 58,
+    "pool": 40,
+    "screened": 36,
+    "candidates": 19,
+    "demandCandidates": 3,
+    "supplyCandidates": 16
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-20T19:58:20Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-20T19:59:05Z https://rs）；is there a tool that（HTTP 404：2026-12-20T20:00:16Z https://rs）；someone should build（HTTP 404：2026-12-20T20:01:01Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-20T20:02:11Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 21,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 5,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-20T20:03:21Z https://rs）；we are paying for（HTTP 404：2026-12-20T20:04:06Z https://rs）；quoted us（HTTP 404：2026-12-20T20:05:16Z https://rs）；per seat per month（HTTP 404：2026-12-20T20:06:01Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-20T20:07:11Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-20T20:08:21Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-20T20:09:07Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 0,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 3,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 13,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 10,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "78a2b998d4",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/41831/pdf-parsing-library-compatible-with-net-core",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "PDF parsing library compatible with .NET Core",
+      "url": "https://softwarerecs.stackexchange.com/questions/41831/pdf-parsing-library-compatible-with-net-core",
+      "summary": "I'm looking to parse some PDF (extract paragraph from them). I used iTextSharp in the past, but it doesn't support .NET Core. I also tried this lib: https://github.com/VahidN/iTextSharp.LGPLv2.Core but the text extraction doesn't work very nicely. It just writes random words, not in the correct order, with a lot of incorrect symbols, really not usable.",
+      "deepenKey": "41831",
+      "signal": {
+        "score": 1,
+        "views": 5196,
+        "answers": 3,
+        "unanswered": true
+      },
+      "publishedAt": "2017-04-19T17:54:10.000Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [
+          "要的是库不是产品"
+        ],
+        "detail": {
+          "signal": -5,
+          "engagement": 7,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "1c101c038c",
+      "normUrl": "https://news.ycombinator.com/item?id=50978937",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How Do I train my no GPU model from scratch",
+      "url": "https://news.ycombinator.com/item?id=50978937",
+      "externalUrl": null,
+      "summary": "I am building a model that lives completly on internet and never uses any GPU. I have configured the basic setup and it responses but now i need datasets to train it on so can anyone please help me figure it out. My plan is to train it first on languages and literature then simple facts and api knowledge so that it can find new content itself and train itself on it and then I will give it basics of coding. Thought it is still training itself by fetching articles from internet and nothing is downloaded no where.",
+      "deepenKey": "50978937",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-20T17:08:59Z",
+      "ref": "I2",
+      "screen": {
+        "keep": true,
+        "score": 0,
+        "hits": [
+          "工程量过大"
+        ],
+        "detail": {
+          "signal": -4,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "8bb62a1bcd",
+      "normUrl": "https://news.ycombinator.com/item?id=50977135",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Future of AI?",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "externalUrl": null,
+      "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?",
+      "deepenKey": "50977135",
+      "via": null,
+      "signal": {
+        "points": 98,
+        "comments": 194
+      },
+      "publishedAt": "2026-12-20T14:12:38Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?",
+        "comments": [
+          {
+            "text": "Competative advantage between humans or between companies? Between humans, what AI will still not change (before everyone starts implanting Neuralink) is the number of different details you can hold in your mind simultaneously, and how you prioritize among them and implement them for execution. It's an inate biological attribute. This is the sole differentiating factor relative to other humans. In other words, human intelligence remains a factor in a human controlled environment. Between companies, the access to capital and the competative advantages of the humans the run them (not different than before)."
+          },
+          {
+            "text": "That's a good question for everyone. Programming as we have known it for the last few decades is dead. In the short term, those who really know how to orchestrate AIs and automate the hell out of everything will survive—until AI reaches a point where it automates the entire software development pipeline just by reading specs. Heck, we're even pretty close to not being the ones writing the specs anymore :)."
+          },
+          {
+            "text": "what are you actually worrying about? Your job? I don't think it's necessary. Human beings worked hard for hundreds of years, and we invented the steam engine Which increased productivity to pull people out of non-stop labor and eventually gave rise to the service industry. IMHO this AI wave is just another industrial revolution. I think it is aimed at office work instead of manual labor. If machines can handle more of the production and create higher output, we get more time back. If productivity gets high enough that machines can cover basic living needs for everyone, the whole point of being human shifts towards enjoying life rather than just grinding away. Personal opinion only."
+          },
+          {
+            "text": "I'm basically optimistic. I've been through a lot of upheavals, and seen humans end up figuring out how to ride the tiger. The difference, here, is that the jobs being affected, are the jobs held by folks on this forum. As long as our \"disruption\" affected other fields, techies have been remarkably casual about brushing off the impact; often just saying \"train them to code,\" or somesuch. I wonder what they are saying about us?"
+          },
+          {
+            "text": "In case you hadn't already seen it: https://ai-2027.com/"
+          },
+          {
+            "text": "Low end SaaS is dead. I’ve replaced hundreds of dollars a month in software subscriptions this year with stuff I’ve vibe coded that works better for me and is basically free. The high end B2B software is fine for now, no business is going to replace their SAP products this way, but a lot of businesses selling subscriptions at $20-100/mo are going to die."
+          },
+          {
+            "text": "Save money, have a B plan. In hindsight software developer jobs were the anomaly not the norm in human history. Plenty of other ways to be useful to society."
+          },
+          {
+            "text": "Sports, arts, hospitality, care"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [],
+        "fetchedAt": "2026-12-20T20:09:08.251Z"
+      }
+    },
+    {
+      "id": "2c7144123f",
+      "normUrl": "https://news.ycombinator.com/item?id=50976023",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How has the ability to create games changed your gaming habits?",
+      "url": "https://news.ycombinator.com/item?id=50976023",
+      "externalUrl": null,
+      "summary": "The latest crop of models is clearly really good at creating the building blocks of great games, but it remains to be seen whether that’s enough to create fun experiences. A likely scenario is that the fun is not necessarily in the end product’s quality as a game, but in the building process itself. Similar to how legos are fun mostly when you build, less so once they are already built. To validate / disprove this, I’m curious if any of you have changed their gaming habits since you’ve started building your own games?",
+      "deepenKey": "50976023",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-20T12:10:00Z",
+      "ref": "I4",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "c1d9ddb877",
+      "normUrl": "https://news.ycombinator.com/item?id=50976013",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What are the most pressing scientific issues facing the world today?",
+      "url": "https://news.ycombinator.com/item?id=50976013",
+      "externalUrl": null,
+      "summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on [edge.org](https://www.edge.org/annual-question/what-are-the-pressing-scientific-issues-for-the-nation-and-the-world-and-what-is) Intro: Imagine yourself invited to address the leaders of the world on the scientific matters. What problems would you want to bring to evenryone's attention? Which areas of scientific research deserve significantly more funding, talent and institutional support than they currently receive?",
+      "deepenKey": "50976013",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-20T12:09:21Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "c60417616b",
+      "normUrl": "https://news.ycombinator.com/item?id=50975670",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Is x.com currently a bubble of AI hype?",
+      "url": "https://news.ycombinator.com/item?id=50975670",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50975670",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-20T11:19:03Z",
+      "ref": "I6",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "36aa5b7d8c",
+      "normUrl": "https://news.ycombinator.com/item?id=50975400",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Quantum Computing as a Future Career",
+      "url": "https://news.ycombinator.com/item?id=50975400",
+      "externalUrl": null,
+      "summary": "Hello! I was thinking of doing Masters in QST. But I am not sure if the future for it is good enough, although the job trends show increase. I am not sure if it would be sustained. I have genuine interest in the field, although I come from a SWE background and have intermediate level of exposure to physics. But interest doesn't qualify something to be a career path in these days. Hence I wanted to ask what people think about it?",
+      "deepenKey": "50975400",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-20T10:36:39Z",
+      "ref": "I7",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "1ad10ec5ce",
+      "normUrl": "https://news.ycombinator.com/item?id=50975324",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "AI 10x acceleration in 2027. Why all that hype?",
+      "url": "https://news.ycombinator.com/item?id=50975324",
+      "externalUrl": null,
+      "summary": "Why is this article so suddenly everywhere now? AI influencers posting it continuously. I don’t see the full picture",
+      "deepenKey": "50975324",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-20T10:26:03Z",
+      "ref": "I8",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "ac87312813",
+      "normUrl": "https://news.ycombinator.com/item?id=50974991",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "ArXiv has suspended my account",
+      "url": "https://news.ycombinator.com/item?id=50974991",
+      "externalUrl": null,
+      "summary": "Apparently, they found some errors in the references of a paper we submitted in the fall of 2025 that could suggest AI hallucinations (the errors were there but arxiv hallucinated the hallucinations I think it’s great that we can now use AI to automatically review published papers looking for potentially fake results (e.g. the reecent papers using random generators as real data). But let’s be careful with starting a witch hunt. I went back and checked some of my old papers (well before ChatGPT). ALL of them had errors in the references.",
+      "deepenKey": "50974991",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-20T09:23:58Z",
+      "ref": "I9",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "103da30e95",
+      "normUrl": "https://news.ycombinator.com/item?id=50974475",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Shoud softwares go headless now?",
+      "url": "https://news.ycombinator.com/item?id=50974475",
+      "externalUrl": null,
+      "summary": "Been thinking whether rise in agents will push interfaces to go headless. I mean in a time when your agent can connect to every software you use, would you still login to that software any more? Interfaces are being limited to a review layer. Execution happens at the headless layer. Humans only make demands, and review execution and the results. But then chat interfaces are linear and requires clear articulation. Without clarity, words cost more than clicking. Each cost point earns a frustration point. Several frustration points lead to churn.",
+      "deepenKey": "50974475",
+      "via": null,
+      "signal": {
+        "points": 8,
+        "comments": 8
+      },
+      "publishedAt": "2026-12-20T07:53:51Z",
+      "ref": "I10",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Been thinking whether rise in agents will push interfaces to go headless. I mean in a time when your agent can connect to every software you use, would you still login to that software any more? Interfaces are being limited to a review layer. Execution happens at the headless layer. Humans only make demands, and review execution and the results. But then chat interfaces are linear and requires clear articulation. Without clarity, words cost more than clicking. Each cost point earns a frustration point. Several frustration points lead to churn. I've noticed it's faster, easier, and convenient to recognize than recall. If the info you are looking for is in front of you, picking a direction is faster than articulating a prompt from memory. That favours visible interfaces. If reviewing the agent work takes longer (and requires corrections) than doing it yourself, people will go back to doing it. Over time, this pattern will surface as clear distinction between huamn-work and agent-work.",
+        "comments": [
+          {
+            "text": "Headless should always be possible, but consider it as an addition. The traditional UI ought to carry value as the introduction, fallback and statement of capabilities. If the LLM can be asked to do tasks through the same API as the UI, the user can ask for things they understand from the UI."
+          },
+          {
+            "text": "Yes I think so. I think the most successful AI company is going to be the one that develops the best UI, not necessarily the best model. I was a slow and skeptical adoptee of MCP for connecting things to my agent of choice but now that I've dipped my toe into it, it's obvious that this is the future. Your AI conversation becomes a workbench where you pull everything in from the various sources and then play with it. So the company that creates the best tools for playing with that data will win out. These AI apps are the new desktops. Everything will happen within them. Everything else is just a data layer. This is obviously just a prediction, but I've been amazed about how much you can achieve when you \"let go\" of the traditional way of working and embrace agents."
+          },
+          {
+            "text": "Reinventing the wheel, aren't we? This already exists, and have been around ~70 years. It's called CLI (command line interface)."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Show HN: Voltpeek – Vim-inspired oscilloscope software",
+            "points": 14,
+            "url": "https://news.ycombinator.com/item?id=44772997"
+          }
+        ],
+        "fetchedAt": "2026-12-20T20:09:09.409Z"
+      }
+    },
+    {
+      "id": "f6e89bc421",
+      "normUrl": "https://news.ycombinator.com/item?id=50974067",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Replacing Lost State of Flow",
+      "url": "https://news.ycombinator.com/item?id=50974067",
+      "externalUrl": null,
+      "summary": "I am sure like many others, almost all of my dev has transitioned from hand writing code to driving agents and as such my day to day has me regularly occupied at a much higher level in which I weigh up decisions, architecture, trade-offs, design, etc. One of the lost aspects of this which I am finding (and i'm sure others are as well) was the hours of actual code implementation where I would easily find myself in a state of flow with music blaring and effortless manoeuvring around and churning out code in a IDE.",
+      "deepenKey": "50974067",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-20T06:38:59Z",
+      "ref": "I11",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "e6f33f3138",
+      "normUrl": "https://news.ycombinator.com/item?id=50972402",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "New programming language that beats Python and C",
+      "url": "https://news.ycombinator.com/item?id=50972402",
+      "externalUrl": null,
+      "summary": "Kex is a programming language written in rust thats where it gets the real speed you can scale and make apps in seconds with Kex with its minnimal syntax and simple structure and a fast package manager and compiler its a dream for developers who want to change and stop using bloated packages or programming languages to make a simple app you can do in minutes with Kex programming language. Check it out at www.github.com/obsidian-technologies/kex",
+      "deepenKey": "50972402",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-20T01:29:09Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "0bb20e5fe3",
+      "normUrl": "https://news.ycombinator.com/item?id=50971546",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Experiment in untokenized models –. looking for volunteers",
+      "url": "https://news.ycombinator.com/item?id=50971546",
+      "externalUrl": null,
+      "summary": "We're looking for people interested in researching tokenizer-free models and latent reasoning. Models today divide information into predefined vocabulary units (tokens) and compute there. existing models extrapolate \"embeddings\" from their higher-level \"thinking\" space into tokens, so we can read them. imagine how long model thinking sequences have gotten. this is mainly an artifact of models thinking in \"our space\" - that is, tokenized latent space. Models natively don't tokenize their outputs if we don't ask them to. This is inefficient.",
+      "deepenKey": "50971546",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-19T23:36:36Z",
+      "ref": "I13",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "7242abba2b",
+      "normUrl": "https://news.ycombinator.com/item?id=50970960",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Are we seeing a decline in em-dashes in AI generated text?",
+      "url": "https://news.ycombinator.com/item?id=50970960",
+      "externalUrl": null,
+      "summary": "Overall, I feel like I see less em-dashes than before. Or is it because people explicitly tell Llms to not use em-dash?",
+      "deepenKey": "50970960",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-19T22:31:43Z",
+      "ref": "I14",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "16481617eb",
+      "normUrl": "https://news.ycombinator.com/item?id=50970720",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Improve HN: Hide all AI-related posts (including this one)",
+      "url": "https://news.ycombinator.com/item?id=50970720",
+      "externalUrl": null,
+      "summary": "I've been reading HN since around 2009 and watched it survive numerous epochs, this one is obviously very different. Accordingly, quality has fallen off a cliff in a seemingly structural way. Everything epoch-relevant is being posted and ends up on the front page, regardless of whether it is genuinely novel, and each of these posts acts like a magnet for the least perceptive, most mundane commentary imaginable.",
+      "deepenKey": "50970720",
+      "via": null,
+      "signal": {
+        "points": 23,
+        "comments": 15
+      },
+      "publishedAt": "2026-12-19T22:07:12Z",
+      "ref": "I15",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 6,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I've been reading HN since around 2009 and watched it survive numerous epochs, this one is obviously very different. Accordingly, quality has fallen off a cliff in a seemingly structural way. Everything epoch-relevant is being posted and ends up on the front page, regardless of whether it is genuinely novel, and each of these posts acts like a magnet for the least perceptive, most mundane commentary imaginable. It's not that these stories don't have some informative value, but they consistently attract a huge amount of noise that detracts hugely from the general experience associated with reading HN. I've found that simply hiding all AI stories returns the site almost to a pre-epoch state. Of course every other news outlet is just as saturated, and it's still possible and likely to learn about important news through other means. But in the meantime, you are not exposed to the torrent of woefully low quality commentary that is currently strangling the site. Hope this helps",
+        "comments": [
+          {
+            "text": "You really can just solve this yourself so easily nowadays. \"Help me design a beautiful desktop Hacker News reader app I can run on my computer. Have it tag posts based on topic and allow me to filter based on tags. Ask me lots of questions about how it should work. Make the app really slick, like Apple created it. You're Steve frickin' Jerbz.\""
+          },
+          {
+            "text": "Hey! I am with you on the broad intent. I will give you a few scattered thoughts: - I don't believe AI posts on their own are a problem; it's when they dominate discussion, or when they are spamming services; a good example was when a significant chunk of HN posts were about Jev. - I have noticed big improvement regarding this topic in the past week. I don't know the root cause, but suspect a change/increase in moderation happened - Try this? https://elijahpotter.dev/hnsansai - I believe the internet will be moving towards a personal or group filtering system, as used as a Sci-Fi plot device in *Fall or; Dodge in Hell*. This is because of an increase in AI-related spam, and AI enabling the use of personal tools. So, HN will not filter the AI, but you can. (You can do it right now using a browser plugin)"
+          },
+          {
+            "text": "You can try https://unslop.news , it does exactly what you want"
+          },
+          {
+            "text": "I'm sorry but Hacker News is for better or worse an AI forum now, simply because tech is an AI industry. It's inescapable. Hiding all AI related posts would mean hiding most of what's here, and that is only going to increase with time. King Canute had better luck commanding the tide. Find a userscript or plugin, use an alternative frontend, or build one yourself. I dusted off my old Godot HN project and I'm going to use it to filter out the nonsense. But HN itself can't really do much about it and remain at all relevant."
+          },
+          {
+            "text": "Not just here this should be everywhere as a transparent choice"
+          },
+          {
+            "text": "It think the bigger problem is that a huge proportion of the readers here are using AI themselves, which makes them less interesting people. Everything has to do with AI, even if it doesn't. This place used to be like hanging out with a bunch of programmers. Now it's like hanging out with a bunch of managers who believe their product is gold when it isn't."
+          },
+          {
+            "text": "On a tangent, you should look into this site: https://lobste.rs I discovered it the other day. The first thing that caught my attention was that it's IT/tech oriented, but it seems to be frozen in time. Curious. (AI posts do occur, but at levels akin to the pre-AI mainstream era.) (Unfortunately, it's invite only and the diversity of content seems low as a result.)"
+          },
+          {
+            "text": "I used to visit this website daily, it reminded me of the slashdot days. I made it through the crypto/blockchain craze and enjoyed seeing the quality increase again. Sadly the LLM mania (comments included) made me quit the site for a long while. I'm 100% in favour of a filter as you suggest. I don' think the the discussion will improve but I'd love to be proven wrong!"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Improve HN: Hide all AI-related posts (including this one)",
+            "points": 23,
+            "url": "https://news.ycombinator.com/item?id=50970720"
+          },
+          {
+            "title": "Review my startup: CodeSnipr.com Learning is easy",
+            "points": 10,
+            "url": "https://news.ycombinator.com/item?id=1616447"
+          }
+        ],
+        "fetchedAt": "2026-12-20T20:09:08.791Z"
+      }
+    },
+    {
+      "id": "2ba5b991f4",
+      "normUrl": "https://news.ycombinator.com/item?id=50963622",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "In a future where content could be \"perfectly\" AI generated, how would we cope?",
+      "url": "https://news.ycombinator.com/item?id=50963622",
+      "externalUrl": null,
+      "summary": "We are not quite there yet. But AI is coming for everything digital. For some stuff, in a sense it matter s little. Code written by AI can still be judged on its fitness for purpose. But how would we cope if every image, video, writing, online comment, music, etc. could plausibly be AI generated, and it was virtually impossible to tell those from human generated content? Would we kind of revert to an oral sub-culture, where live talks, performances, etc become much more valued? Would remote work take a hit? This future bears thinking about and maybe preparing for.",
+      "deepenKey": "50963622",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 10
+      },
+      "publishedAt": "2026-12-19T10:23:34Z",
+      "ref": "I16",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "3c70c0d847",
+      "normUrl": "https://github.com/LadybirdBrowser/ladybird/issues/15497",
+      "sourceId": "gh-requests",
+      "source": "GitHub 高赞功能请求",
+      "sourceHome": "https://github.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "ContentBlocker: Bring built-in adblocker closer to uBlock Origin / AdGuard parity",
+      "url": "https://github.com/LadybirdBrowser/ladybird/issues/15497",
+      "summary": "Ladybird's built-in content blocker currently misses a lot of real-world ads and anti-adblock scripts, even with EasyList, EasyPrivacy, and custom lists enabled. Without extension support, the built-in blocker is the only option. Looking at `Libraries/LibWeb/ContentBlocker/Rust/src/lib.rs`, the `adblock-rust` integration currently only uses boolean network blocking and plain CSS hiding.",
+      "signal": {
+        "thumbsUp": 38,
+        "comments": 13,
+        "repo": "LadybirdBrowser/ladybird"
+      },
+      "publishedAt": "2026-11-23T20:12:58Z",
+      "ref": "I17",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [
+          "要的是库不是产品"
+        ],
+        "detail": {
+          "signal": -5,
+          "engagement": 5,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "718b2ec6ae",
+      "normUrl": "https://producthunt.com/products/rebound-mixtape",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Rebound Mixtape",
+      "url": "https://www.producthunt.com/products/rebound-mixtape",
+      "summary": "Make a mixtape for someone, or for the whole world",
+      "publishedAt": "2026-12-01T12:49:47.000Z",
+      "ref": "I18",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Make a mixtape for someone, or for the whole world",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "We are unable to refund mistaken purchases, and/or if you don't like the game",
+            "points": 132,
+            "url": "https://news.ycombinator.com/item?id=31927930"
+          },
+          {
+            "title": "Crypto.com mistakenly sent a customer $7.2M instead of a $68 refund",
+            "points": 14,
+            "url": "https://news.ycombinator.com/item?id=32669616"
+          },
+          {
+            "title": "Launch HN: Certainly Health (YC S23) – Book doctors without surprise bills",
+            "points": 186,
+            "url": "https://news.ycombinator.com/item?id=36970135"
+          }
+        ],
+        "fetchedAt": "2026-12-20T20:09:09.670Z"
+      }
+    },
+    {
+      "id": "e8a65ccb18",
+      "normUrl": "https://producthunt.com/products/morgen",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Morgen MCP",
+      "url": "https://www.producthunt.com/products/morgen",
+      "summary": "Plan your day by asking Claude or ChatGPT",
+      "publishedAt": "2026-12-10T09:50:29.000Z",
+      "ref": "I19",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Plan your day by asking Claude or ChatGPT",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-20T20:09:29.445Z"
+      }
+    },
+    {
+      "id": "8bf0024373",
+      "normUrl": "https://producthunt.com/products/fish-speech",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Fish Audio Realtime1-Mini",
+      "url": "https://www.producthunt.com/products/fish-speech",
+      "summary": "Open-weight full-duplex voice agent with 77 ms latency",
+      "publishedAt": "2026-12-14T17:04:11.000Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Open-weight full-duplex voice agent with 77 ms latency",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-20T20:09:49.659Z"
+      }
+    },
+    {
+      "id": "d67b1465f3",
+      "normUrl": "https://producthunt.com/products/aureum-3",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Aureum",
+      "url": "https://www.producthunt.com/products/aureum-3",
+      "summary": "Talk to satellites. Track what’s really happening on Earth.",
+      "publishedAt": "2026-12-18T15:05:40.000Z",
+      "ref": "I21",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Talk to satellites. Track what’s really happening on Earth.",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-20T20:10:09.459Z"
+      }
+    },
+    {
+      "id": "4a5774a9de",
+      "normUrl": "https://producthunt.com/products/folderklick",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "FolderKlick",
+      "url": "https://www.producthunt.com/products/folderklick",
+      "summary": "Click a Finder window and your save dialog jumps there",
+      "publishedAt": "2026-12-17T20:06:11.000Z",
+      "ref": "I22",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Click a Finder window and your save dialog jumps there",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-20T20:10:29.467Z"
+      }
+    },
+    {
+      "id": "e09796afa7",
+      "normUrl": "https://producthunt.com/products/zizka-ai",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "ZizkaDB",
+      "url": "https://www.producthunt.com/products/zizka-ai",
+      "summary": "Open-source compliance database for AI agents",
+      "publishedAt": "2026-12-07T14:09:32.000Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Open-source compliance database for AI agents",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-20T20:10:49.484Z"
+      }
+    },
+    {
+      "id": "20991dbfcd",
+      "normUrl": "https://producthunt.com/products/hue-5",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Hue",
+      "url": "https://www.producthunt.com/products/hue-5",
+      "summary": "Test your AI agent in simulated Gmail, Slack and more",
+      "publishedAt": "2026-12-17T20:33:13.000Z",
+      "ref": "I24",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Test your AI agent in simulated Gmail, Slack and more",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-20T20:11:09.499Z"
+      }
+    },
+    {
+      "id": "b031b21883",
+      "normUrl": "https://producthunt.com/products/awake-6",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Awake",
+      "url": "https://www.producthunt.com/products/awake-6",
+      "summary": "Keep your Mac awake when you need it",
+      "publishedAt": "2026-12-15T13:07:48.000Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Keep your Mac awake when you need it",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-20T20:11:29.514Z"
+      }
+    },
+    {
+      "id": "7ec006fb8d",
+      "normUrl": "https://producthunt.com/products/helmo",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Helmo",
+      "url": "https://www.producthunt.com/products/helmo",
+      "summary": "Your coding agents, in the MacBook notch",
+      "publishedAt": "2026-12-14T09:28:13.000Z",
+      "ref": "I26",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Your coding agents, in the MacBook notch",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-20T20:11:49.528Z"
+      }
+    },
+    {
+      "id": "8c84f5a3ff",
+      "normUrl": "https://producthunt.com/products/perch-15",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Perch",
+      "url": "https://www.producthunt.com/products/perch-15",
+      "summary": "Your AI coding agents, in the Mac notch",
+      "publishedAt": "2026-12-13T09:17:06.000Z",
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Your AI coding agents, in the Mac notch",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-20T20:12:09.543Z"
+      }
+    },
+    {
+      "id": "d73e765c0a",
+      "normUrl": "https://producthunt.com/products/tarry",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Tarry",
+      "url": "https://www.producthunt.com/products/tarry",
+      "summary": "A personal assistant that runs the AI on your own PC",
+      "publishedAt": "2026-12-20T06:19:19.000Z",
+      "ref": "I28",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A personal assistant that runs the AI on your own PC",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-20T20:12:29.564Z"
+      }
+    },
+    {
+      "id": "486f6aad5b",
+      "normUrl": "https://producthunt.com/products/boop-diary",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Boop Diary",
+      "url": "https://www.producthunt.com/products/boop-diary",
+      "summary": "A doodle diary that draws your days for you",
+      "publishedAt": "2026-12-11T14:54:29.000Z",
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A doodle diary that draws your days for you",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-20T20:12:49.762Z"
+      }
+    },
+    {
+      "id": "802c660306",
+      "normUrl": "https://producthunt.com/products/upwind",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Upwind",
+      "url": "https://www.producthunt.com/products/upwind",
+      "summary": "Open-source Next.js runtime for Cloudflare Workers",
+      "publishedAt": "2026-12-16T07:25:39.000Z",
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "f2e4e9f971",
+      "normUrl": "https://producthunt.com/products/codetik",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Codetik",
+      "url": "https://www.producthunt.com/products/codetik",
+      "summary": "Small apps for big ideas",
+      "publishedAt": "2026-11-06T16:50:11.000Z",
+      "ref": "I31",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "83ea508d00",
+      "normUrl": "https://producthunt.com/products/rocky-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Rocky",
+      "url": "https://www.producthunt.com/products/rocky-2",
+      "summary": "AI Code Review With Your Own Models & Cloud",
+      "publishedAt": "2026-12-18T07:54:06.000Z",
+      "ref": "I32",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "185ee2e8fc",
+      "normUrl": "https://producthunt.com/products/circul",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Circul",
+      "url": "https://www.producthunt.com/products/circul",
+      "summary": "Garbage collection days for 1,600+ cities in Japan",
+      "publishedAt": "2026-12-14T14:41:28.000Z",
+      "ref": "I33",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "7e5f041a7f",
+      "normUrl": "https://news.ycombinator.com/item?id=50978303",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Vespin – a Slack style workspace for coding agents",
+      "url": "https://news.ycombinator.com/item?id=50978303",
+      "externalUrl": "https://vespin.dev/",
+      "summary": "Hey HN, we’re Charles and Dean. We’re building Vespin, an open-source Slack style app for working with your coding agents. Demo: https://www.tella.com/video/vespin-demo-video-h1dia49f Playground: https://vespin.dev/demo Repo (Apache 2.0): https://github.com/ReviewStage/vespin When we worked on our last projects, we found it mentally tiring to work with multiple coding agents at once. The tools we tried all had the same problems: a never-ending sidebar of chats and agent transcripts that were too dense to read.",
+      "deepenKey": "50978303",
+      "via": null,
+      "signal": {
+        "points": 9,
+        "comments": 12
+      },
+      "publishedAt": "2026-12-20T16:06:19Z",
+      "ref": "I34",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Hey HN, we’re Charles and Dean. We’re building Vespin, an open-source Slack style app for working with your coding agents. Demo: https://www.tella.com/video/vespin-demo-video-h1dia49f Playground: https://vespin.dev/demo Repo (Apache 2.0): https://github.com/ReviewStage/vespin When we worked on our last projects, we found it mentally tiring to work with multiple coding agents at once. The tools we tried all had the same problems: a never-ending sidebar of chats and agent transcripts that were too dense to read. Whenever we ran more than 3 agents at a time, we got burnt out just trying to keep up. So we started building Vespin to find something that worked for us. After a lot of tinkering and failed designs (from a voice agent to a TikTok feed), we landed on an interface we think is fun and effective to work with. Here’s how it works: - Every user gets a persistent agent called their “Chief of Staff.” It coordinates your work, delegates tasks to other agents, and monitors their progress. - When something needs your attention, your Chief of Staff posts it to your Vespin inbox. The main reasons people use Vespin over similar tools: 1. Your Chief of Staff handles the “admin” work around agents, so you can focus on the big picture and stay in a flow state. 2. It keeps context across your work, so you don’t have to repeat yourself to different agents. 3. It learns your work style and preferences over time, like a real human chief of staff. 4. Unlike a typical chat interface, the Slack-style threads keep conversations organized as you discuss multiple topics. Some ways we’re seeing devs use Vespin: 1. Breaking up 1000-line PRs: the Chief of Staff splits large tasks into small incremental PRs and kicks off an agent for each one. 2. EM agents: long-lived agents that each own an area of the codebase (like infra, iOS, or docs) and have their own guardrails. 3. Automations: setting up triggers like Sentry alerts and having the Chief of Staff dispatch an agent to pull the logs and put up a fix. Under the hood, Vespin runs the native Claude Code, Codex, and Antigravity harnesses, so you can bring your own subscriptions or API keys.",
+        "comments": [
+          {
+            "text": "Nice work this is cool! I really like your UX take here, excited to try it out."
+          },
+          {
+            "text": "I've had early access to Vespin as a way for my non-technical teammates to help write code. We have a bunch of internal tools that need to be collaborated on that we drop into our monorepo, and especially for changes to those products + UIs to make their workflows better, this is still the smoothest way I've been able to get scoped agents added into Slack so our team can start using it"
+          },
+          {
+            "text": "This is nice, I've been doing something similar but this seems a bit easier to setup than just a bunch of random skills. How do the agents communicate with each other?"
+          },
+          {
+            "text": "this tool has been rlly useful for me. previously i was just using claude agents but felt so overwhelmed by the output responses. vespin does a good job of telling me what i need to know and then letting me respond fast to keep the work moving fast"
+          },
+          {
+            "text": "Hey, very cool. I am using something similar but I use Claude Code Channels. Curious if you could share your experiences with using the Agent SDK instead of Channels, and what trade-offs you encountered supporting four different harnesses."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [],
+        "fetchedAt": "2026-12-20T20:12:50.292Z"
+      }
+    },
+    {
+      "id": "73e8655747",
+      "normUrl": "https://news.ycombinator.com/item?id=50977377",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Open list of 51 direct cancellation links and refund dispute scripts",
+      "url": "https://news.ycombinator.com/item?id=50977377",
+      "externalUrl": "https://github.com/hitxueliang/cancel-without-pain",
+      "summary": null,
+      "deepenKey": "50977377",
+      "via": null,
+      "signal": {
+        "points": 96,
+        "comments": 8
+      },
+      "publishedAt": "2026-12-20T14:40:15Z",
+      "ref": "I35",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "9f630e6247",
+      "normUrl": "https://news.ycombinator.com/item?id=50977137",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "A City Builder Game",
+      "url": "https://news.ycombinator.com/item?id=50977137",
+      "externalUrl": "https://tiberava.online/",
+      "summary": null,
+      "deepenKey": "50977137",
+      "via": null,
+      "signal": {
+        "points": 8,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-20T14:13:01Z",
+      "ref": "I36",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "f33d1256ee",
+      "normUrl": "https://github.com/1jehuang/jcode",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "summary": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "signal": {
+        "language": "Rust",
+        "points": 180
+      },
+      "publishedAt": null,
+      "ref": "I37",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-20T20:12:50.483Z"
+      }
+    },
+    {
+      "id": "a6f637d138",
+      "normUrl": "https://github.com/google-research/harness2",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "summary": null,
+      "signal": {
+        "language": "Python",
+        "points": 357
+      },
+      "publishedAt": null,
+      "ref": "I38",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "983f23e993",
+      "normUrl": "https://github.com/SnailSploit/Claude-Red",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "SnailSploit/Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "summary": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "signal": {
+        "language": "Python",
+        "points": 191
+      },
+      "publishedAt": null,
+      "ref": "I39",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-20T20:12:50.724Z"
+      }
+    },
+    {
+      "id": "0a77f3f82f",
+      "normUrl": "https://github.com/openhackai/OpenHack",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "summary": "The #1 Open Source Pentest Harness",
+      "signal": {
+        "language": "TypeScript",
+        "points": 512
+      },
+      "publishedAt": null,
+      "ref": "I40",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The #1 Open Source Pentest Harness",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Show HN: OpenHack – OSS security scanner, 40x cheaper, on par with Opus 4.6",
+            "points": 12,
+            "url": "https://news.ycombinator.com/item?id=48404357"
+          },
+          {
+            "title": "OpenHack: 17 cities strong and counting",
+            "points": 36,
+            "url": "https://news.ycombinator.com/item?id=4756084"
+          }
+        ],
+        "fetchedAt": "2026-12-20T20:12:50.935Z"
+      }
+    }
+  ],
+  "deepenedAt": "2026-12-20T20:12:50.935Z"
+}

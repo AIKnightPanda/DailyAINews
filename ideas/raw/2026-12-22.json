@@ -1,0 +1,2037 @@
+{
+  "issue": "2026-12-22",
+  "builtAt": "2026-12-21T23:09:14.838Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 101,
+    "added": 50,
+    "kept": 50,
+    "dropped": 51,
+    "pool": 50,
+    "screened": 48,
+    "candidates": 24,
+    "demandCandidates": 6,
+    "supplyCandidates": 18
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-21T22:58:25Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-21T22:59:11Z https://rs）；is there a tool that（HTTP 404：2026-12-21T23:00:21Z https://rs）；someone should build（HTTP 404：2026-12-21T23:01:06Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-21T23:02:17Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 5,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-21T23:03:02Z https://rs）；we are paying for（HTTP 404：2026-12-21T23:04:12Z https://rs）；quoted us（HTTP 404：2026-12-21T23:05:23Z https://rs）；per seat per month（HTTP 404：2026-12-21T23:06:08Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-21T23:07:18Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-21T23:08:04Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-21T23:09:14Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 0,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 0,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 15,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 10,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "67612d2412",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/95026/lightweight-local-first-markdown-editor-with-obsidian-like-backlinks",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Lightweight, local-first Markdown editor with Obsidian-like Backlinks",
+      "url": "https://softwarerecs.stackexchange.com/questions/95026/lightweight-local-first-markdown-editor-with-obsidian-like-backlinks",
+      "summary": "I need a recommendation for a lightweight Markdown note-taking tool. I find Obsidian too heavy and complex for my simple daily workflow. Core Requirements: Local-first: Data must be stored as local .md files (no forced cloud sync). Backlinks: Must support wikilinks and show a \"backlinks\" pane. Platform: Windows 11. Budget: Free or Open Source.",
+      "deepenKey": "95026",
+      "signal": {
+        "score": 0,
+        "views": 124,
+        "answers": 1,
+        "unanswered": true
+      },
+      "publishedAt": "2025-12-19T09:00:36.000Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I need a recommendation for a lightweight Markdown note-taking tool. I find Obsidian too heavy and complex for my simple daily workflow. Core Requirements: Local-first: Data must be stored as local .md files (no forced cloud sync). Backlinks: Must support wikilinks and show a \"backlinks\" pane. Platform: Windows 11. Budget: Free or Open Source.",
+        "comments": [
+          {
+            "text": "Look at QOwnNotes ( https://www.qownnotes.org/ ) first if speed matters. It is a native Qt app instead of Electron, so it opens fast and uses very little RAM on Windows 11. Everything sits in a normal folder as plain .md files with no cloud sync forced on you. It handles [[wikilinks]] and shows linked/incoming notes through the note relations and scripting setup. The interface feels a bit old-school next to Obsidian, which is the main trade-off. If you want a cleaner editor and don't mind Electron, Zettlr ( https://www.zettlr.com/ ) is worth trying. It works directly on local folders of .md files, supports [[wikilinks]], and shows backlinks in the sidebar without installing a pile of plugins. Memory usage is closer to Obsidian than QOwnNotes, just with much less setup clutter.",
+            "score": 0
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [
+          {
+            "title": "Show HN: Kedge – Full-stack cloud with forkable VM snapshots and global SQLite",
+            "points": 141,
+            "url": "https://news.ycombinator.com/item?id=49099434"
+          }
+        ],
+        "fetchedAt": "2026-12-21T23:09:17.739Z"
+      }
+    },
+    {
+      "id": "29049f6d7c",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/42123/open-source-quizzes-self-hosted",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Open Source Quizzes Self-Hosted",
+      "url": "https://softwarerecs.stackexchange.com/questions/42123/open-source-quizzes-self-hosted",
+      "summary": "I'm looking for a web-based Open Source quizzes software for take multiple choice examinations. I don't want to install something like Moodle. I need only quizzes: Make question using web GUI Get the results of every student Notify to students their qualifications by mail",
+      "deepenKey": "42123",
+      "signal": {
+        "score": 4,
+        "views": 776,
+        "answers": 1,
+        "unanswered": true
+      },
+      "publishedAt": "2017-05-03T14:56:56.000Z",
+      "ref": "I2",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 6,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I'm looking for a web-based Open Source quizzes software for take multiple choice examinations. I don't want to install something like Moodle. I need only quizzes: Make question using web GUI Get the results of every student Notify to students their qualifications by mail",
+        "comments": [
+          {
+            "text": "Old question, but in case of interest I have solved similar by using drupal with its quiz module. You can create multiple-choice questions via the GUI or even import from text file. You also have the option of other question types The admin or any user with right permissions can see results of all students. Students can be notified by email. You can also show them the results immediately after the test, depending on configuration settings for the quiz. The module has many more features, but you can use only what is required.",
+            "score": 0
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [],
+        "fetchedAt": "2026-12-21T23:09:17.386Z"
+      }
+    },
+    {
+      "id": "cc7dc14f7b",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/95938/which-software-is-recommended-for-migrating-multiple-mbox-files-to-office-365",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Which Software Is Recommended for Migrating Multiple MBOX Files to Office 365?",
+      "url": "https://softwarerecs.stackexchange.com/questions/95938/which-software-is-recommended-for-migrating-multiple-mbox-files-to-office-365",
+      "summary": "I have several MBOX files exported from different email clients, including Thunderbird and Apple Mail, that I need to migrate to Microsoft 365. I am looking for a reliable solution that can handle multiple MBOX files and transfer emails with attachments while maintaining the original folder structure. I would prefer something that doesn't require manually importing each mailbox or installing Outlook. Has anyone tried a good MBOX to Office 365 migration tool? I'd appreciate suggestions based on actual experience. Thanks!",
+      "deepenKey": "95938",
+      "signal": {
+        "score": 0,
+        "views": 7,
+        "answers": 0,
+        "unanswered": true
+      },
+      "publishedAt": "2026-12-21T06:56:58.000Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": 10,
+        "hits": [
+          "在用笨办法凑合"
+        ],
+        "detail": {
+          "signal": 4,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I have several MBOX files exported from different email clients, including Thunderbird and Apple Mail, that I need to migrate to Microsoft 365. I am looking for a reliable solution that can handle multiple MBOX files and transfer emails with attachments while maintaining the original folder structure. I would prefer something that doesn't require manually importing each mailbox or installing Outlook. Has anyone tried a good MBOX to Office 365 migration tool? I'd appreciate suggestions based on actual experience. Thanks!",
+        "comments": [],
+        "source": "stackexchange",
+        "priorArt": [
+          {
+            "title": "Payload 2.0 released, TypeScript headless CMS and app framework",
+            "points": 24,
+            "url": "https://news.ycombinator.com/item?id=37819539"
+          }
+        ],
+        "fetchedAt": "2026-12-21T23:09:16.461Z"
+      }
+    },
+    {
+      "id": "a812711db1",
+      "normUrl": "https://news.ycombinator.com/item?id=50997356",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Google Search syndication hearing is on live now",
+      "url": "https://news.ycombinator.com/item?id=50997356",
+      "externalUrl": null,
+      "summary": "Started at 2pm (ET). Still happening. Dial: 833-990-9400 Meeting ID: 707542903 https://www.dcd.uscourts.gov/public-access-teleconference-information",
+      "deepenKey": "50997356",
+      "via": null,
+      "signal": {
+        "points": 28,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-21T21:03:46Z",
+      "ref": "I4",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 6,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "fbd1d667e6",
+      "normUrl": "https://news.ycombinator.com/item?id=50997196",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Are developers becoming too dependent on AI tools?",
+      "url": "https://news.ycombinator.com/item?id=50997196",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50997196",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-21T20:51:46Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "07d0577e44",
+      "normUrl": "https://news.ycombinator.com/item?id=50995296",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Should we open source our prompts instead of code at this point?",
+      "url": "https://news.ycombinator.com/item?id=50995296",
+      "externalUrl": null,
+      "summary": "If a project is truly open source, shouldn't they also publish the prompts they used to make it?",
+      "deepenKey": "50995296",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-21T19:13:17Z",
+      "ref": "I6",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "909a2b20bf",
+      "normUrl": "https://news.ycombinator.com/item?id=50994834",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Death Throes of the IDE",
+      "url": "https://news.ycombinator.com/item?id=50994834",
+      "externalUrl": null,
+      "summary": "The LLM-driven obsolescence of the IDE is becoming clearer everyday. If you're not convinced, read the blog posts from top-tier IDE tooling company JetBrains [1]. This should serve as a grim indicator for developers and their employers (and their users). Essentially, meta-software is a telltale for software: as AI continues to consume more of the development process, it will consume more of the use-side of developed software, a cycle driving software design to suit LLM use until the software is no longer human-facing or becomes unnecessary. 1.",
+      "deepenKey": "50994834",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-21T18:46:36Z",
+      "ref": "I7",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9bda9612ba",
+      "normUrl": "https://news.ycombinator.com/item?id=50994778",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What Companies Are Explicitly Anti-Vibe-Coding?",
+      "url": "https://news.ycombinator.com/item?id=50994778",
+      "externalUrl": null,
+      "summary": "Definition of anti-vibe-coding is that they explicitly do not allow claude/gemini/etc. any ai code on their dev teams? You must read/write your own code. I personally do not like it and don't want to even interview at a company that is doing ai coding.",
+      "deepenKey": "50994778",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-21T18:43:26Z",
+      "ref": "I8",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "0c1d170f62",
+      "normUrl": "https://news.ycombinator.com/item?id=50994369",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Are you entitled to unrestricted AI models?",
+      "url": "https://news.ycombinator.com/item?id=50994369",
+      "externalUrl": null,
+      "summary": "Everyone is upset that Anthropic is limiting use of their newer models for AI pre training research. I can understand why this would make people upset, but Anthropic’s models aren’t a public utility, they can serve them in the manner that best fits their overall business goals. In the broader safetyist lens, they seem to genuinely believe AI is an existential threat when in the wrong hands. As such it fits their philosophy to limit their own models capacity to enable the training of misaligned AI models.",
+      "deepenKey": "50994369",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-21T18:13:59Z",
+      "ref": "I9",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "4360dd8480",
+      "normUrl": "https://news.ycombinator.com/item?id=50993690",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "So, where is all the improvement?",
+      "url": "https://news.ycombinator.com/item?id=50993690",
+      "externalUrl": null,
+      "summary": "Good coding AI has been around for a little more than a year. In my company, we've been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, redesigned a lot of old ones. Things have changed significantly for our users. So the question is: why is nothing else changing at all? In the wild, we mostly see things ported to Rust, and vibe coded games that really aren't that great. In the meantime, none of the products I use have changed at all.",
+      "deepenKey": "50993690",
+      "via": null,
+      "signal": {
+        "points": 278,
+        "comments": 354
+      },
+      "publishedAt": "2026-12-21T17:27:26Z",
+      "ref": "I10",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Good coding AI has been around for a little more than a year. In my company, we've been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, redesigned a lot of old ones. Things have changed significantly for our users. So the question is: why is nothing else changing at all? In the wild, we mostly see things ported to Rust, and vibe coded games that really aren't that great. In the meantime, none of the products I use have changed at all. At best, there is a \"ask AI\" button that's been added, at worst, it's the same buggy app I've been using for years. I kind of get why my banking apps are still horrible, banks are very cautious because security is critical. But everything else? I can't come up with any big tech company product that has been significantly improved in the last year. I can think of a few reasons for that: 1. Maybe companies have a lot in the pipes and we're not yet seeing what new stuff is going to come out. 2. Legacy compatibility is slowing everything down as in: \"we'd like to change the app, but this requires migrating the DB, and we're too scared to do that\". Or maybe I'm just blind to new features. But mostly I think the main reason is: 3. Why should anyone change a product that works? And I think that kind of changes the paradigm about how I think about products. Coding was never the bottleneck. Aversion to change and lack of good ideas are. That begs the question: Is everything THAT solved that we actually don't want to make things that are already stable any better? Or are we stuck in local minima and too stupid to figure the way out? What does everybody think?",
+        "comments": [
+          {
+            "text": "What are the economic rationales for the kind of changes you envision that would appeal to the organizations who would have to necessarily implement them?"
+          },
+          {
+            "text": "Because the hardest part is understanding what problem needs to be solved. Your banking app is horrible, why? 99% because of legacy business process or bank org structure - AI cannot help there. But AI can rewrite it to Rust so you'll get the same horrible experience, but much-much faster."
+          },
+          {
+            "text": "My guess is that it’s harder for legacy codebases to move forward due to old processes. Clean slate software has an advantage here. They can leverage AI from the start and move way faster. Personally, I have built a few[0] things[1] that are already better in many aspects than any existing software that came before. But it’s hard to get visibility because they’re being dismissed as “vibecoded”. [0]: Rebit (React drop-in, in WebAssembly, 4x faster than React) https://rebitjs.com/ [1]: Quack (free, open-source code editor, 4x faster than Sublime) https://quackeditor.github.io/Quack/"
+          },
+          {
+            "text": "I wondered about it as well, and even with our own projects. I think a part of it is things are being held back by constraints like internal processes, compliance, an unwillingness to change old UI patterns for fear of alienating users (a legitimate concern all of them). But even so many apps have perhaps nearly reached their perfect form. It's difficult to imagine Figma evolving much more as is without making it a different project. And add to that, decreasing return on investment - at the beginning 100% of what you do, the customer sees. A few years into the product nearly all improvements are internal: integration with accounting, webhooks, management improvements, etc."
+          },
+          {
+            "text": "I think for all major softwares, currently all AI credits are going to security. We don't know how many critical security issues are being solved by internal AI bug bashing. Once the security layer is taken care of we will see new features and improvements coming too."
+          },
+          {
+            "text": "There isn't really. I am working on manually coding a vibe-coded product. I think the value was that the vibe-coded thing helped confirm the product market fit at a lower cost and faster? However, now coding it manually, the whole thing is extremely fragile and breaks the whole time. Also I tried re-factoring it with codex/astra 6.3 and the whole experience is frustrating as the model keeps making really bad decisions. I do use the model (Astra 6.3) to quickly and magically debug CSS/style things. It's visual inspection is excellent and it can align things neatly. Other than that, wouldn't trust it at all."
+          },
+          {
+            "text": "Well... AI produce only slop."
+          },
+          {
+            "text": "It may be too early to tell - 1 year is not that long in world of corporate bureaucracy. This is a fair question though; if another year passes and the impact is not obvious, I have to imagine a major market correction will occur."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [],
+        "fetchedAt": "2026-12-21T23:09:15.444Z"
+      }
+    },
+    {
+      "id": "42566d5ffe",
+      "normUrl": "https://news.ycombinator.com/item?id=50991552",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Olivares AI, a Linux server for all your AI",
+      "url": "https://news.ycombinator.com/item?id=50991552",
+      "externalUrl": null,
+      "summary": "I built Olivares AI, a single Go binary with an embedded web console that runs unmodified official AI coding tools (Claude Code, Codex, Antigravity, OpenCode, Grok Build, Cursor CLI, ACP Registry agents) and local models (Ollama, vLLM, llama.cpp) on one Linux server you own, accessed from any browser on port 8443. I'm Fran, a Linux sysadmin from Spain. Keeping coding CLIs scattered across laptops, with API keys in `.env` files and sessions dying when a lid closed, felt backwards, so I built a server that runs them like a normal LAN service.",
+      "deepenKey": "50991552",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-21T14:59:58Z",
+      "ref": "I11",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "自推",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "a682730cf9",
+      "normUrl": "https://news.ycombinator.com/item?id=50991365",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "AI-Made Predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50991365",
+      "externalUrl": null,
+      "summary": "There's the usual \"Predictions For 2027\" thread (at https://news.ycombinator.com/item?id=50977627). Well, those are made by us - by humans. What if we asked AI to make predictions for 2027? Would they make better or worse predictions than humans? I'd like stuff from as many different models as we can get. The real trick is going to be, at the end of 2027, evaluating the sets of predictions to see who did better...",
+      "deepenKey": "50991365",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-21T14:48:37Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9683730fee",
+      "normUrl": "https://news.ycombinator.com/item?id=50990965",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How do you security-test AI-generated apps before deployment?",
+      "url": "https://news.ycombinator.com/item?id=50990965",
+      "externalUrl": null,
+      "summary": "- Which tools does your team use for penetration testing before each release? - How does your team validate authentication, access control, business logic and API security in AI-generated applications?",
+      "deepenKey": "50990965",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-21T14:21:13Z",
+      "ref": "I13",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "5bb42fb159",
+      "normUrl": "https://news.ycombinator.com/item?id=50990373",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why don't humans have soap-glands?",
+      "url": "https://news.ycombinator.com/item?id=50990373",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50990373",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-21T13:34:08Z",
+      "ref": "I14",
+      "screen": {
+        "keep": true,
+        "score": 0,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "06aa70d329",
+      "normUrl": "https://news.ycombinator.com/item?id=50989239",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Can we filter out newer accounts?",
+      "url": "https://news.ycombinator.com/item?id=50989239",
+      "externalUrl": null,
+      "summary": "I find a whole lot of completely uninteresting comments, and when I click through the user, the user is often recent >= 2019. It's to the point where I'm wondering if some bots are just deliberately turning HN into a hell hole. Could we, if possible, have a flag to skip newer accounts and just read comments and see posts from older accounts? Whether a query flag or a user setting would be super dandy.",
+      "deepenKey": "50989239",
+      "via": null,
+      "signal": {
+        "points": 17,
+        "comments": 22
+      },
+      "publishedAt": "2026-12-21T11:44:03Z",
+      "ref": "I15",
+      "screen": {
+        "keep": true,
+        "score": 10,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 7,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I find a whole lot of completely uninteresting comments, and when I click through the user, the user is often recent >= 2019. It's to the point where I'm wondering if some bots are just deliberately turning HN into a hell hole. Could we, if possible, have a flag to skip newer accounts and just read comments and see posts from older accounts? Whether a query flag or a user setting would be super dandy.",
+        "comments": [
+          {
+            "text": "You can make an user script and install in Greasemonkey. I don't think many people would be interested in that functionality."
+          },
+          {
+            "text": "> user is often recent >= 2019 2019 was 7 years ago. How in the world is that recent?"
+          },
+          {
+            "text": "dude, if you don't like comments its your problem not a hackernews problem and in modern world with power of ai and other technologies you can write your own extension for your favorite browser. jeez"
+          },
+          {
+            "text": "old accounts are bought and sold for bot handles, so even that doesn't work. that being said... > That's his sexc face keyle, 10 days ago even you don't pass audit dude"
+          },
+          {
+            "text": "You have been a young account at some point, too. Would you be happy if someone would ask for a filter to filter out you? For the fairness, the measures for blocking bots should be priority. Yes. But suspecting accounts <6y to be bots or similar is an accusation, I don't agree on with you."
+          },
+          {
+            "text": "I agree. It’s like we need a web of trust, where we as the consumer have more control over whose content is worth reaching our eyeballs."
+          },
+          {
+            "text": "Wikipedia has Don't bite the newbies as a policy."
+          },
+          {
+            "text": "2019 is recent? Are you serious?"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: Can we filter out newer accounts?",
+            "points": 17,
+            "url": "https://news.ycombinator.com/item?id=50989239"
+          },
+          {
+            "title": "Show HN: Zigzag, a native Mac browser for people leaving Arc",
+            "points": 123,
+            "url": "https://news.ycombinator.com/item?id=50496787"
+          },
+          {
+            "title": "Launch HN: 1Flow (YC W22) – In-product user feedback for web/mobile apps",
+            "points": 91,
+            "url": "https://news.ycombinator.com/item?id=30375206"
+          }
+        ],
+        "fetchedAt": "2026-12-21T23:09:16.886Z"
+      }
+    },
+    {
+      "id": "faa101bfcb",
+      "normUrl": "https://news.ycombinator.com/item?id=50988827",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Describe the computer you would like to have",
+      "url": "https://news.ycombinator.com/item?id=50988827",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50988827",
+      "via": null,
+      "signal": {
+        "points": 6,
+        "comments": 7
+      },
+      "publishedAt": "2026-12-21T11:00:24Z",
+      "ref": "I16",
+      "screen": {
+        "keep": true,
+        "score": 0,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9857c5a19e",
+      "normUrl": "https://news.ycombinator.com/item?id=50988195",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How Long Until Humanity Reaches the \"Singularity\"?",
+      "url": "https://news.ycombinator.com/item?id=50988195",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50988195",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-21T09:42:39Z",
+      "ref": "I17",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "4ff2e4017e",
+      "normUrl": "https://news.ycombinator.com/item?id=50986675",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What will historians of the future judge us for?",
+      "url": "https://news.ycombinator.com/item?id=50986675",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "50986675",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 7
+      },
+      "publishedAt": "2026-12-21T06:37:05Z",
+      "ref": "I18",
+      "screen": {
+        "keep": true,
+        "score": 0,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "0e34f6c3c4",
+      "normUrl": "https://news.ycombinator.com/item?id=50984099",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "I though AI could build anything and I was happy to be wrong",
+      "url": "https://news.ycombinator.com/item?id=50984099",
+      "externalUrl": null,
+      "summary": "I work at an tech entreprise and we are about to start piloting a new product. The idea is pretty simple, knowledge is spread out around docs, slack, support tickets, etc. and we build a product to centralize all the information and keep your documentation up to date. While I can't really go into the in depth details of how it works, we have a entity system with a pretty deep retrieval algorithm.",
+      "deepenKey": "50984099",
+      "via": null,
+      "signal": {
+        "points": 18,
+        "comments": 17
+      },
+      "publishedAt": "2026-12-21T01:39:26Z",
+      "ref": "I19",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 6,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "efa04a3b73",
+      "normUrl": "https://news.ycombinator.com/item?id=50983558",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "url": "https://news.ycombinator.com/item?id=50983558",
+      "externalUrl": null,
+      "summary": "Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes. See it in action (GIF): https://i.imgur.com/lMyhlc7.gif To trigger it, play an AVI file in MCI's default playback window (e.g., mplay32.exe, File>Open>[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2: click click ... click click click click ...",
+      "deepenKey": "50983558",
+      "via": null,
+      "signal": {
+        "points": 118,
+        "comments": 45
+      },
+      "publishedAt": "2026-12-21T00:30:04Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes. See it in action (GIF): https://i.imgur.com/lMyhlc7.gif To trigger it, play an AVI file in MCI's default playback window (e.g., mplay32.exe, File>Open>[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2: click click ... click click click click ... click click Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out \"AVI\" (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don't matter. The video stops, then the credits scroll up over a black background with rainbow-coloured text. Tested on Windows NT 4.0 Build 1381, service pack 6. mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes SHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1 Resource MMSCR/MMS is 1,100 bytes in the build I have Arrays are at file offsets 0x108C0 / 0x108E0 Click check is at file offset 0xCB1E (VA 0x7641CB1E) To test this on your own copy: 1. Locate the DLL. On an installed system, it's %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it's compressed as \\I386\\MCIAVI32.DL_ (use command \"expand MCIAVI32.DL_ mciavi32.dll\" to decompress). 2. Check the resource (no disassembler needed). The credits sit in a custom resource of type \"MMSCR\", name \"MMS\", XOR-encrypted with a running key, 0x80 | (i & 0x7f).",
+        "comments": [
+          {
+            "text": "How did you find this? It's very cool"
+          },
+          {
+            "text": "love this. i too spent hundreds of dollars searching through old software and windows drivers for easter eggs. lol. great job!"
+          },
+          {
+            "text": "> This spells out \"AVI\" (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don't matter. The gaps /are/ the dashes, assuming you hold the button down longer."
+          },
+          {
+            "text": "What ever happened to credits screens in software? I used to see them sometimes. Most software has an 'open source licenses' screen, so its not like dev teams are not capable of keeping a list of names around."
+          },
+          {
+            "text": "> left-click the viewport 8 times Only 7 clicks are necessary according to the code?"
+          },
+          {
+            "text": "My favourite easter egg one from gVisor (you can get it in prod even today, just read a syslog (dmesg?)) https://github.com/google/gvisor/blob/d4d3e28027b4b6c94848a9..."
+          },
+          {
+            "text": "Love that it only checks the pause timing between the 2-4-2 clicks instead of full Morse dot/dash lengths. Kind of miss when shipping software had room for quirky hidden credits like this instead of just an auto-generated open source licenses page."
+          },
+          {
+            "text": "I wonder if we'll start seeing LLMs adding easter eggs. It's in the training data, so why not? An AI-generated family photo or fake coworker names appearing out of the blue in a major product would be a \"Wired\" moment!"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+            "points": 118,
+            "url": "https://news.ycombinator.com/item?id=50983558"
+          }
+        ],
+        "fetchedAt": "2026-12-21T23:09:16.056Z"
+      }
+    },
+    {
+      "id": "b09a608dfb",
+      "normUrl": "https://news.ycombinator.com/item?id=50982395",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Memoria – An agent-native second brain, stored in Git",
+      "url": "https://news.ycombinator.com/item?id=50982395",
+      "externalUrl": null,
+      "summary": "https://github.com/DecapodLabs/memoria Memoria grew out of a conversation I had on X with a member of Databricks / Neon’s technical staff about how much knowledge we lose to bookmarks, unread emails, Slack messages and browser tabs we swear we’ll revisit. I’ve wanted this for years. The ability to throw everything I find interesting into a personal knowledge database without having to organize any of it myself. Twenty years from now, I’ll probably remember why an idea mattered to me. I doubt I’ll remember who wrote it, what they called it or where I read it.",
+      "deepenKey": "50982395",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-20T22:11:14Z",
+      "ref": "I21",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "4521ce3d44",
+      "normUrl": "https://news.ycombinator.com/item?id=50982371",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Let the Agent Work",
+      "url": "https://news.ycombinator.com/item?id=50982371",
+      "externalUrl": null,
+      "summary": "https://www.decapodlabs.ai/ltaw One question I’ve been wrestling with is whether we should be benchmarking agent infrastructure against successive generations of models with progressively less infrastructure. Take a representative engineering workload, hold the acceptance criteria constant, and systematically remove orchestration components as model capabilities improve. At what point does the scaffolding become a performance regression? How would we distinguish a model’s inability to coordinate from our own failure to expose sufficient shared state?",
+      "deepenKey": "50982371",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-20T22:08:44Z",
+      "ref": "I22",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "5ae9264742",
+      "normUrl": "https://news.ycombinator.com/item?id=50981684",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Is there any organization working on ensuring open intelligence?",
+      "url": "https://news.ycombinator.com/item?id=50981684",
+      "externalUrl": null,
+      "summary": "I'm a nervous optimist. On the one side, we have huge trillion dollar+ corporations like Anthropic, OpenAI, and Google, hoovering up as much intelligence as possible and building whatever walls they can around it. Right now, the local community is 6 months behind, but it's clear that is a side-effect of political and economic conditions of the US and China race - I am nervous about relying on those in the future. This is obviously a one way road - if the elite (social, economic etc) can sequester access to committed intelligence, disparity will grow.",
+      "deepenKey": "50981684",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-20T21:03:49Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "f9299ad823",
+      "normUrl": "https://news.ycombinator.com/item?id=50978406",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Anyone else losing track of projects across multiple accounts?",
+      "url": "https://news.ycombinator.com/item?id=50978406",
+      "externalUrl": null,
+      "summary": "Hey everyone! While experimenting with free tiers of Codex, Antigravity, Railway, Render and other platforms, I ended up using multiple Google and GitHub accounts. Recently, after resetting my PC, I wanted to revisit an old project but couldn't remember which account I used, where the repository was or its deployment URL. I'm thinking of building a platform that automatically discovers and organizes projects across connected accounts, links repositories with deployments, databases and domains, preserves recovery information and optionally generates a public portfolio to showcase projects.",
+      "deepenKey": "50978406",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-20T16:17:31Z",
+      "ref": "I24",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "个人设备问题",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "166cc51bd8",
+      "normUrl": "https://producthunt.com/products/a1152-mouse-performance",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "A1152 Mouse Performance",
+      "url": "https://www.producthunt.com/products/a1152-mouse-performance",
+      "summary": "Bring your 20-year-old wired Apple Mouse up to speed",
+      "publishedAt": "2026-12-21T04:19:55.000Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Bring your 20-year-old wired Apple Mouse up to speed",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-21T23:09:18.120Z"
+      }
+    },
+    {
+      "id": "8efc609414",
+      "normUrl": "https://producthunt.com/products/agentweb-3",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "AgentWeb",
+      "url": "https://www.producthunt.com/products/agentweb-3",
+      "summary": "The action layer for agents across the signed-in web",
+      "publishedAt": "2026-12-19T14:15:11.000Z",
+      "ref": "I26",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The action layer for agents across the signed-in web",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-21T23:09:37.776Z"
+      }
+    },
+    {
+      "id": "14f2417497",
+      "normUrl": "https://producthunt.com/products/boski",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Boski",
+      "url": "https://www.producthunt.com/products/boski",
+      "summary": "Text a shopper that buys, tracks and handles your returns",
+      "publishedAt": "2026-12-15T14:00:11.000Z",
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Text a shopper that buys, tracks and handles your returns",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-21T23:09:57.787Z"
+      }
+    },
+    {
+      "id": "2e5409e7c7",
+      "normUrl": "https://producthunt.com/products/screpy",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "SEO MCP by Screpy",
+      "url": "https://www.producthunt.com/products/screpy",
+      "summary": "Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
+      "publishedAt": "2026-12-20T14:19:48.000Z",
+      "ref": "I28",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-21T23:10:17.798Z"
+      }
+    },
+    {
+      "id": "444b872f69",
+      "normUrl": "https://producthunt.com/products/elyx-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Elyx",
+      "url": "https://www.producthunt.com/products/elyx-2",
+      "summary": "Design in your repo, by hand or with any AI agent",
+      "publishedAt": "2026-12-17T19:05:13.000Z",
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Design in your repo, by hand or with any AI agent",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-21T23:10:37.816Z"
+      }
+    },
+    {
+      "id": "c8b73f2189",
+      "normUrl": "https://producthunt.com/products/pitch",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Pitch MCP",
+      "url": "https://www.producthunt.com/products/pitch",
+      "summary": "Pull context from your tools and generate on-brand decks",
+      "publishedAt": "2026-11-20T12:07:42.000Z",
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Pull context from your tools and generate on-brand decks",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-21T23:10:57.828Z"
+      }
+    },
+    {
+      "id": "be428652fc",
+      "normUrl": "https://producthunt.com/products/tembo-bots",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Tembo Bots",
+      "url": "https://www.producthunt.com/products/tembo-bots",
+      "summary": "Hire AI teammates that own whole jobs, like QA or on-call",
+      "publishedAt": "2026-12-15T18:10:22.000Z",
+      "ref": "I31",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Hire AI teammates that own whole jobs, like QA or on-call",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Launch HN: Relace (YC W23) – Models for fast and reliable codegen",
+            "points": 111,
+            "url": "https://news.ycombinator.com/item?id=44108206"
+          }
+        ],
+        "fetchedAt": "2026-12-21T23:11:18.663Z"
+      }
+    },
+    {
+      "id": "f8958a0795",
+      "normUrl": "https://producthunt.com/products/year-of-travel",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Year of Travel",
+      "url": "https://www.producthunt.com/products/year-of-travel",
+      "summary": "Your year of travel, drawn on a globe",
+      "publishedAt": "2026-12-20T02:30:17.000Z",
+      "ref": "I32",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Your year of travel, drawn on a globe",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "50 Years of Travel Tips",
+            "points": 295,
+            "url": "https://news.ycombinator.com/item?id=43066720"
+          },
+          {
+            "title": "Remote Year: Travel with interesting people while working remotely",
+            "points": 72,
+            "url": "https://news.ycombinator.com/item?id=8304190"
+          },
+          {
+            "title": "For years, Guatemalans traveled thousands of miles for jobs in Mt Pleasant, Iowa",
+            "points": 54,
+            "url": "https://news.ycombinator.com/item?id=18800808"
+          }
+        ],
+        "fetchedAt": "2026-12-21T23:11:38.326Z"
+      }
+    },
+    {
+      "id": "b47cc8621b",
+      "normUrl": "https://producthunt.com/products/raycast",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Raycast Agents",
+      "url": "https://www.producthunt.com/products/raycast",
+      "summary": "Run Claude Code and Codex in one Mac app",
+      "publishedAt": "2026-12-20T18:44:55.000Z",
+      "ref": "I33",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Run Claude Code and Codex in one Mac app",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-21T23:11:58.282Z"
+      }
+    },
+    {
+      "id": "1c15f5b532",
+      "normUrl": "https://producthunt.com/products/google",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Gemini Helium",
+      "url": "https://www.producthunt.com/products/google",
+      "summary": "Faster AI for everyday tasks and parallel agents",
+      "publishedAt": "2026-12-18T16:08:47.000Z",
+      "ref": "I34",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Faster AI for everyday tasks and parallel agents",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Gemini Helium",
+            "points": 828,
+            "url": "https://news.ycombinator.com/item?id=50953587"
+          },
+          {
+            "title": "Gemini Helium",
+            "points": 92,
+            "url": "https://news.ycombinator.com/item?id=50953462"
+          },
+          {
+            "title": "Gemini Helium",
+            "points": 16,
+            "url": "https://news.ycombinator.com/item?id=50953138"
+          }
+        ],
+        "fetchedAt": "2026-12-21T23:12:18.496Z"
+      }
+    },
+    {
+      "id": "6f16298fbd",
+      "normUrl": "https://producthunt.com/products/openwaka",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "OpenWaka",
+      "url": "https://www.producthunt.com/products/openwaka",
+      "summary": "An open-source AI employee for your whole team",
+      "publishedAt": "2026-12-16T07:33:33.000Z",
+      "ref": "I35",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "An open-source AI employee for your whole team",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-21T23:12:37.889Z"
+      }
+    },
+    {
+      "id": "9ac0d0175d",
+      "normUrl": "https://producthunt.com/products/take-take-take",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Take Take Take",
+      "url": "https://www.producthunt.com/products/take-take-take",
+      "summary": "Play chess, improve your game, and share your journey",
+      "publishedAt": "2026-12-07T13:24:00.000Z",
+      "ref": "I36",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Play chess, improve your game, and share your journey",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Lichess and Take Take Take Sign Cooperation Agreement",
+            "points": 195,
+            "url": "https://news.ycombinator.com/item?id=47702499"
+          },
+          {
+            "title": "Ask HN: I'm giving away my startup taketake.com for free - who wants it?",
+            "points": 73,
+            "url": "https://news.ycombinator.com/item?id=2395782"
+          },
+          {
+            "title": "Show HN: Taketake Pre-Launch",
+            "points": 11,
+            "url": "https://news.ycombinator.com/item?id=2065107"
+          }
+        ],
+        "fetchedAt": "2026-12-21T23:12:58.526Z"
+      }
+    },
+    {
+      "id": "3d163563e1",
+      "normUrl": "https://producthunt.com/products/koji-ai-native-research-platform",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Koji",
+      "url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
+      "summary": "Talk to 100 customers this week without booking one call",
+      "publishedAt": "2026-12-08T07:37:47.000Z",
+      "ref": "I37",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "99dc492ff5",
+      "normUrl": "https://producthunt.com/products/suno",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Suno Spin",
+      "url": "https://www.producthunt.com/products/suno",
+      "summary": "Slide on any ingredient of your song to reshape it live",
+      "publishedAt": "2026-12-21T03:57:32.000Z",
+      "ref": "I38",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "42052783a0",
+      "normUrl": "https://producthunt.com/products/readwise",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Readwise Books",
+      "url": "https://www.producthunt.com/products/readwise",
+      "summary": "Buy, read, and track all your books in one beautiful place",
+      "publishedAt": "2026-12-21T02:53:07.000Z",
+      "ref": "I39",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "945fed9df9",
+      "normUrl": "https://producthunt.com/products/add-to-sheets",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Add to Sheets for Chrome",
+      "url": "https://www.producthunt.com/products/add-to-sheets",
+      "summary": "Save to Google Sheets without switching tabs",
+      "publishedAt": "2026-12-20T15:19:18.000Z",
+      "ref": "I40",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "99c07ae978",
+      "normUrl": "https://producthunt.com/products/coderabbit",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "CodeRabbit Secure",
+      "url": "https://www.producthunt.com/products/coderabbit",
+      "summary": "Agentic security to fix hidden risks in your code",
+      "publishedAt": "2026-11-03T17:12:56.000Z",
+      "ref": "I41",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "860366554e",
+      "normUrl": "https://producthunt.com/products/lomra",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Lomra",
+      "url": "https://www.producthunt.com/products/lomra",
+      "summary": "Local-first AI canvas for image, video, and 3D workflows",
+      "publishedAt": "2026-12-20T19:49:21.000Z",
+      "ref": "I42",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "5c5f09913b",
+      "normUrl": "https://producthunt.com/products/foremerge",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Foremerge",
+      "url": "https://www.producthunt.com/products/foremerge",
+      "summary": "Like Git before your agents write code - prevent conflicts",
+      "publishedAt": "2026-10-19T21:42:00.000Z",
+      "ref": "I43",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "dfaa9ff1c5",
+      "normUrl": "https://producthunt.com/products/lake-browser",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Lake Browser",
+      "url": "https://www.producthunt.com/products/lake-browser",
+      "summary": "Private iPhone browser where your data + AI stays on device",
+      "publishedAt": "2026-12-17T05:21:22.000Z",
+      "ref": "I44",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "e32dbc6036",
+      "normUrl": "https://github.com/NVIDIA/garak",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "summary": "the LLM vulnerability scanner",
+      "signal": {
+        "language": "Python",
+        "points": 647
+      },
+      "publishedAt": null,
+      "ref": "I45",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "the LLM vulnerability scanner",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Garak, LLM Vulnerability Scanner",
+            "points": 211,
+            "url": "https://news.ycombinator.com/item?id=42163591"
+          }
+        ],
+        "fetchedAt": "2026-12-21T23:12:59.059Z"
+      }
+    },
+    {
+      "id": "1f03c87007",
+      "normUrl": "https://github.com/scenario-labs/skills",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "scenario-labs/skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "summary": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "signal": {
+        "language": "Python",
+        "points": 102
+      },
+      "publishedAt": null,
+      "ref": "I46",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Show HN: Master SSH tunneling in an interactive lab",
+            "points": 13,
+            "url": "https://news.ycombinator.com/item?id=23284469"
+          }
+        ],
+        "fetchedAt": "2026-12-21T23:12:59.663Z"
+      }
+    },
+    {
+      "id": "39957c66ec",
+      "normUrl": "https://github.com/HuskerMinion/techo5",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "HuskerMinion/techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "summary": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "signal": {
+        "language": "Go",
+        "points": 158
+      },
+      "publishedAt": null,
+      "ref": "I47",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-21T23:12:59.859Z"
+      }
+    },
+    {
+      "id": "a3ec553640",
+      "normUrl": "https://github.com/deepseek-ai/3FS",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "signal": {
+        "language": "C++",
+        "points": 482
+      },
+      "publishedAt": null,
+      "ref": "I48",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-21T23:12:59.859Z"
+      }
+    },
+    {
+      "id": "ca7dd68b4c",
+      "normUrl": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "signal": {
+        "language": "Python",
+        "points": 110
+      },
+      "publishedAt": null,
+      "ref": "I49",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-21T23:13:00.261Z"
+      }
+    },
+    {
+      "id": "2f388cfb0c",
+      "normUrl": "https://github.com/MengTo/Skills",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "summary": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "signal": {
+        "language": "HTML",
+        "points": 550
+      },
+      "publishedAt": null,
+      "ref": "I50",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-21T23:13:00.605Z"
+      }
+    }
+  ],
+  "deepenedAt": "2026-12-21T23:13:00.605Z"
+}

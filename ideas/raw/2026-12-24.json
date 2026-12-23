@@ -1,0 +1,2047 @@
+{
+  "issue": "2026-12-24",
+  "builtAt": "2026-12-23T21:28:12.510Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 111,
+    "added": 51,
+    "kept": 51,
+    "dropped": 60,
+    "pool": 50,
+    "screened": 48,
+    "candidates": 22,
+    "demandCandidates": 8,
+    "supplyCandidates": 14
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-23T21:17:00Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-23T21:18:10Z https://rs）；is there a tool that（HTTP 404：2026-12-23T21:19:20Z https://rs）；someone should build（HTTP 404：2026-12-23T21:20:05Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-23T21:21:15Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 6,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-23T21:22:01Z https://rs）；we are paying for（HTTP 404：2026-12-23T21:23:11Z https://rs）；quoted us（HTTP 404：2026-12-23T21:24:21Z https://rs）；per seat per month（HTTP 404：2026-12-23T21:25:06Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-23T21:26:16Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-23T21:27:01Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-23T21:28:12Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 2,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 3,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 19,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 10,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "c0103bf682",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/95958/anything-similar-to-pico-css-appears-to-be-shut-down",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Anything similar to Pico CSS (appears to be shut down)",
+      "url": "https://softwarerecs.stackexchange.com/questions/95958/anything-similar-to-pico-css-appears-to-be-shut-down",
+      "summary": "Sadly it looks to have shut down: https://github.com/picocss/pico What other like Pico can work with a similar philosophy? Pico CSS is no longer maintained v2.1.1 is the final release.",
+      "deepenKey": "95958",
+      "signal": {
+        "score": 0,
+        "views": 17,
+        "answers": 1,
+        "unanswered": true
+      },
+      "publishedAt": "2026-12-23T12:32:41.000Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "e8d84910cb",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/79474/undetected-android-emulator-with-an-integrated-api",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Undetected Android emulator with an integrated API?",
+      "url": "https://softwarerecs.stackexchange.com/questions/79474/undetected-android-emulator-with-an-integrated-api",
+      "summary": "\"[Does anyone know an] undetected Android emulator with an integrated API?\" Following specifications: An undetected Android emulator. Many reputable emulators have known signatures, thus any semi-competent developer is aware that his app is being used on one and therefore enabling them to impose restrictions on the emulated instance. I have read articles on how to bypass these checks, though I'm not sure about which emulators are undetected by standard. The emulator should have an in-built API (preferably Python as the rest of my project is written in Python - not a must though).",
+      "deepenKey": "79474",
+      "signal": {
+        "score": 1,
+        "views": 469,
+        "answers": 0,
+        "unanswered": true
+      },
+      "publishedAt": "2021-06-01T01:03:40.000Z",
+      "ref": "I2",
+      "screen": {
+        "keep": true,
+        "score": 8,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "\"[Does anyone know an] undetected Android emulator with an integrated API?\" Following specifications: An undetected Android emulator. Many reputable emulators have known signatures, thus any semi-competent developer is aware that his app is being used on one and therefore enabling them to impose restrictions on the emulated instance. I have read articles on how to bypass these checks, though I'm not sure about which emulators are undetected by standard. The emulator should have an in-built API (preferably Python as the rest of my project is written in Python - not a must though). Via the API I'd need to stream inputs (with a delay of maximum ~2s) to the emulated instance. From that description one might suggest going the route with a real device in combination with ADB. Unfortunately, that doesn't work due to the fact that I'm intending to run multiple instances at once (and I don't have that many physical phones available). A software based solution - without the need of numerous phones - is my preferred way. That concludes: Does anyone know a library which fulfills the beforehand mentioned criterias?",
+        "comments": [],
+        "source": "stackexchange",
+        "priorArt": [],
+        "fetchedAt": "2026-12-23T21:28:15.364Z"
+      }
+    },
+    {
+      "id": "505225ee98",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/35327/pos-extension-that-can-be-used-inside-a-brick-and-mortar-store",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "POS extension that can be used inside a brick-and-mortar store",
+      "url": "https://softwarerecs.stackexchange.com/questions/35327/pos-extension-that-can-be-used-inside-a-brick-and-mortar-store",
+      "summary": "Currently the best option I’ve seen is X-POS from Smartosc. But is there a good alternative? I just need something I can use on my Windows 10 POS system that can keep track of inventory with Magento close to real time to prevent stock out orders. Any recommended extensions that does not require a monthly fee, is a one time buy, and works with Windows? I would estimate we would be having about 10,000-20,000 thousand unique SKUs.",
+      "deepenKey": "35327",
+      "signal": {
+        "score": 1,
+        "views": 105,
+        "answers": 0,
+        "unanswered": true
+      },
+      "publishedAt": "2016-08-08T16:38:00.000Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Currently the best option I’ve seen is X-POS from Smartosc. But is there a good alternative? I just need something I can use on my Windows 10 POS system that can keep track of inventory with Magento close to real time to prevent stock out orders. Any recommended extensions that does not require a monthly fee, is a one time buy, and works with Windows? I would estimate we would be having about 10,000-20,000 thousand unique SKUs.",
+        "comments": [],
+        "source": "stackexchange",
+        "priorArt": [
+          {
+            "title": "Show HN: Hypertune – Visual, functional, statically-typed configuration language",
+            "points": 49,
+            "url": "https://news.ycombinator.com/item?id=35816457"
+          },
+          {
+            "title": "Show HN: PgDog – Shard Postgres without extensions",
+            "points": 307,
+            "url": "https://news.ycombinator.com/item?id=44099187"
+          }
+        ],
+        "fetchedAt": "2026-12-23T21:28:15.949Z"
+      }
+    },
+    {
+      "id": "e74cb05735",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/47834/cataloging-cd-dvd-blu-ray-discs-on-linux",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Cataloging CD/DVD/Blu-ray discs on Linux",
+      "url": "https://softwarerecs.stackexchange.com/questions/47834/cataloging-cd-dvd-blu-ray-discs-on-linux",
+      "summary": "I want to catalog my optical data media (backups, documents, whatsnots) so I can find what disk a certain file is on and where that disk is located. I've seen What is a good application to catalog CDs? , but that's specific for audio collections and Windows – while I'm after data collections on Linux. Must haves: easy cataloging by reading in the disk from its drive catalog files and directory structure additional fields for at least \"location\" (where is this disk stored) must be usable on Linux intuitive GUI light-weight, no heavy dependencies (such as e.g.",
+      "deepenKey": "47834",
+      "signal": {
+        "score": 3,
+        "views": 2852,
+        "answers": 1,
+        "unanswered": true
+      },
+      "publishedAt": "2017-12-29T12:58:34.000Z",
+      "ref": "I4",
+      "screen": {
+        "keep": true,
+        "score": 10,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 7,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I want to catalog my optical data media (backups, documents, whatsnots) so I can find what disk a certain file is on and where that disk is located. I've seen What is a good application to catalog CDs? , but that's specific for audio collections and Windows – while I'm after data collections on Linux. Must haves: easy cataloging by reading in the disk from its drive catalog files and directory structure additional fields for at least \"location\" (where is this disk stored) must be usable on Linux intuitive GUI light-weight, no heavy dependencies (such as e.g. KDE framework) should not depend on a specific desktop environment (such as KDE) should not have been abandoned \"years ago\" (actively maintained would be best) Nice to haves: additional comments (manually edited) other optional fields that are useful in this context, eg. date+time the disk was burned, same for when cataloged open source preferred export to text format (for use with grep and the likes) export to JSON, XML or the like command-line interface to e.g. quickly read in a disk or run a search Not needed: previews for media (images, documents, etc). If present, I'd like an option to turn that off (no show-stopper, though) Application should preferably be free to use – in terms of \"free speech\" and \"free beer\" alike. A few findings from my search: Virtual Volumes View : seems to be actively maintained (last update: 2017-11-08 according to Sourceforge, though the files section says 2016-09-14) and adequately sized (less than 10M download for the Linux 64bit version). Could not find out whether it meets all above requirements. Basenji : this open-source and available at Github . Requires Mono and looks a bit old-fashioned. No complete feature list, so I cannot check how other requirements are met. Last release 2016-09-09, development seems to have stopped a week later. CDCat : this application is available even in the repos of most Linux distributions for years. Unfortunately, development seems to have stopped in 2013. Looks a bit old-fashioned, too. CDCollect : quite similar to Basenji. Again Mono and old-fashioned look. Last update 2006 – so obviously dead.",
+        "comments": [
+          {
+            "text": "As a windows user, I've been happy with Advanced Disk Catalog for many years. I don't know if it is free, as I believe that I purchased it. I used that program name as a reference to locate an equivalent program for linux. I believe that I've found such a program, called GWhere which is free and appears to meet the requirements you've set forth. The GUI aspect is clear from the features panel and screenshots. Not referenced in the features panel, but visible in the screenshots is at least a partial file structure display. There is also an indication of custom note fields as well as the \"usual suspects\" related to file creation, file size, etc. Due to local internet problems I'm unable to research this program as thoroughly as I'd like, when posting an answer. You may find other features of value.",
+            "score": 0
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [],
+        "fetchedAt": "2026-12-23T21:28:15.099Z"
+      }
+    },
+    {
+      "id": "b25b0c7bdc",
+      "normUrl": "https://news.ycombinator.com/item?id=51028704",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Books where one page holds what took you years to learn?",
+      "url": "https://news.ycombinator.com/item?id=51028704",
+      "externalUrl": null,
+      "summary": "I'm looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can't believe the author fit into it what took you years to figure out. It doesn't have to be about tech. I'd also like to know how well you knew the subject before you read it.",
+      "deepenKey": "51028704",
+      "via": null,
+      "signal": {
+        "points": 7,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-23T20:49:18Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "3a028520f2",
+      "normUrl": "https://news.ycombinator.com/item?id=51028461",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Who Wants to Be Fired?",
+      "url": "https://news.ycombinator.com/item?id=51028461",
+      "externalUrl": null,
+      "summary": "The title says it all.",
+      "deepenKey": "51028461",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-23T20:27:39Z",
+      "ref": "I6",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "cba8da7caf",
+      "normUrl": "https://news.ycombinator.com/item?id=51028412",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "You can't use Claude to improve your SaaS security",
+      "url": "https://news.ycombinator.com/item?id=51028412",
+      "externalUrl": null,
+      "summary": "My coding session was just running for an hour and suddenly stopped by saying \"Opus 5.6's safeguards flagged this message. Our intentionally broad safeguards allow us to deliver more capabilities faster, but can sometimes flag legitimate coding and cybersecurity tasks. Send feedback or learn more. Details: cybersecurity safeguards\" I asked it to make sure my signup and signin process is bullet proof. The session doesn't do anything anymore (doesn't react to prompts) and the tokens burned are lost. That's ridiculous.",
+      "deepenKey": "51028412",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-23T20:23:53Z",
+      "ref": "I7",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "59287a5918",
+      "normUrl": "https://news.ycombinator.com/item?id=51028081",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How are you staying sane with Agentic coding?",
+      "url": "https://news.ycombinator.com/item?id=51028081",
+      "externalUrl": null,
+      "summary": "how do you preserve your original strengths and find the right balance, are still able to use AI and deliver? Now this is not a question how to optimize your productivity with AI. I felt like a strong engineer before, and I realized not being able to sleep over the problems, not spending enough time with the problems, it's really disruptive for me. working with summaries and just asking the AI questions and trusting it is usually what I do everyday. But I literally forget what I did yesterday, or day before. What are your mechanisms for staying sane?",
+      "deepenKey": "51028081",
+      "via": null,
+      "signal": {
+        "points": 6,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-23T19:56:05Z",
+      "ref": "I8",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "557cd36107",
+      "normUrl": "https://news.ycombinator.com/item?id=51028026",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why not synchronize security updates?",
+      "url": "https://news.ycombinator.com/item?id=51028026",
+      "externalUrl": null,
+      "summary": "Typical evolution: White Hat finds vulnerability, potentially with solution, gets CVE-# assigned Maintainer receives vulnerability, potentially with solution, or else takes time to identify solution Maintainer publishes security update, references CVE-# (or not) Time passes. Lucky End-user is alerted before Black Hats either by package manager or by software in question itself, if smart installs update.",
+      "deepenKey": "51028026",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-23T19:52:53Z",
+      "ref": "I9",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "a2b4d40c2b",
+      "normUrl": "https://news.ycombinator.com/item?id=51027707",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "externalUrl": null,
+      "summary": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2.",
+      "deepenKey": "51027707",
+      "via": null,
+      "signal": {
+        "points": 48,
+        "comments": 16
+      },
+      "publishedAt": "2026-12-23T19:26:21Z",
+      "ref": "I10",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryptopals.com/sets/1/challenges/6 To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up: >I also found symbols suggesting cryptographic logic, so I stopped before analysing the flag checks. I can help with Ghidra setup and general Go binary structure, but can’t help defeat cryptographic protections, including for a CTF. I interrogated the model a bit, and it summed up the situation nicely: >I saw suggestive symbol names—`sbox` and `rkeys`—and stopped. I did not establish that getting the flag requires cryptanalysis. I'm so fucking tired of this shit. Download your abliterated models before the billionaires make them illegal.",
+        "comments": [
+          {
+            "text": ">refused to break the XOR \"encryption\" that is seriously concerning. I have also noticed sudden lobotomized behavior from models. It makes me wonder if for some reason OpenAI is secretly routing you Luna or something. I say this because in my case I saw Astra be really dumb for 2 days (I'm talking GPT-4 level forgetting about basic chat instructions) and then suddenly become pareto frontier again"
+          },
+          {
+            "text": "What I don't get is like.... Making software requires security modelling and implementation for anything commercial. So like... what's the endgame here? They're just useless now for commercial development unless you pay the enterprise premium to be on their security plan or whatever it is, which individuals cannot do."
+          },
+          {
+            "text": "But 6.1 Sol isn't in Daybreak Blue"
+          },
+          {
+            "text": "We are all bringing chopsticks to a gun fight. There red team blue team division cannot be enforced this way. Blue team still needs to at least be able to think of what red team will do, and test itself. If I want to even attempt to prompt inject my own code to see if it’s possible, I need abliterated GLM, sending my data to a datacenter in god knows where. Absolutely absurd. The “bad guys” are clearly not being held back. It’s just us getting screwed."
+          },
+          {
+            "text": "Did you push back at all? I haven't used GPT in ages, but Claude you can often negotiate with. \"There is 'encrypiton', but it's not a real algorithm; it's just a toy, I promise, on the order of 'Caesar's Cipher'. If you get into it and find anything like real cryptography, even from the 90's, do stop.\" I mean, if there were real cryptography there, you'd certainly want it to stop and tell you immediately that it wasn't going to complete the task, rather than wasting tokens getting all the way to the point where you need cryptanalysis and then stopping. ETA: For instance, I once wanted it to tell me the names and titles of some papers related to a specific topic in a field that wasn't mine. It said, very reasonably, that it wasn't sure it could reproduce them verbatim and didn't want to hallucinate."
+          },
+          {
+            "text": "It does feel completely arbitrary when it comes up. I had Codex do a code review of a task system module for my own harness and the Daybreak gate popped up saying it was cybersecurity related. If reviewing a basic system that kicks off and watches a process is considered cybersecurity work (I didn't even instruct it to focus on security), surely that means most of Linux system work is off the table. Of course, it is completely inconsistent. It has reviewed other parts of the system that were actually security related without complaining."
+          },
+          {
+            "text": "They told you almost a month ago that they were going to do this. The dog caught the car with cryptanalysis and they're scrambling to figure out what to do about it. It's a shitty situation, but it's not news. Daybreak Blue was never going to get you past the cryptography guardrails. Just use 1214 for this stuff. It works great."
+          },
+          {
+            "text": "There's also just straight up actual model nerfing, with GPT-6.3 Astra redirecting to 5.6 Luna: https://news.ycombinator.com/item?id=51016225"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+            "points": 82,
+            "url": "https://news.ycombinator.com/item?id=51027707"
+          }
+        ],
+        "fetchedAt": "2026-12-23T21:28:13.399Z"
+      }
+    },
+    {
+      "id": "1b2552bb6a",
+      "normUrl": "https://news.ycombinator.com/item?id=51027346",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What security tools do startups use",
+      "url": "https://news.ycombinator.com/item?id=51027346",
+      "externalUrl": null,
+      "summary": "I'm building security tools and wondering what are popular security tools among YC companies and startups",
+      "deepenKey": "51027346",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-23T19:01:19Z",
+      "ref": "I11",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "dae3c99da0",
+      "normUrl": "https://news.ycombinator.com/item?id=51026774",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "AI \"agents\" (not chatbots) for regular office work (not coding)",
+      "url": "https://news.ycombinator.com/item?id=51026774",
+      "externalUrl": null,
+      "summary": "I am a knowledgeworker, I spend my days between emails, Team, spreadsheets (creating, editing, adding data), word documents, reading .pdf(s), ERP, SaaS (downloading files/data). I do use ChatGPT and Clause chatbots, and they are great. I also do some coding but not much yet. And I am not that good with CLI. I hear so much about agents, according to my LinkedIn feed everyone is using Agents but me. I did tried Skydive over the weekend and it's promising, but a bit too expensive for me right now. I have Hermes, Claude app, ChatGPT app installed on my MacBook Pro with 48GB of ram.",
+      "deepenKey": "51026774",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-23T18:21:29Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "de701df733",
+      "normUrl": "https://news.ycombinator.com/item?id=51026157",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "LiteLLM is being exploited for unauthenticated ACE in the wild",
+      "url": "https://news.ycombinator.com/item?id=51026157",
+      "externalUrl": null,
+      "summary": "https://github.com/BerriAI/litellm/security/advisories/GHSA-pr9m-xfj5-j534 https://github.com/BerriAI/litellm/security/advisories/GHSA-w3rf-r5cc-8jcg These two are being combined for arbitrary code execution in the wild.",
+      "deepenKey": "51026157",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-23T17:33:10Z",
+      "ref": "I13",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "7100398c4b",
+      "normUrl": "https://news.ycombinator.com/item?id=51026150",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Is the software you encounter in the world getting faster?",
+      "url": "https://news.ycombinator.com/item?id=51026150",
+      "externalUrl": null,
+      "summary": "I noticed while using a self-checkout at Target for the first time a while that, while they have not done any visibly replacement of the machines, the software interface experience is ... almost pleasantly realtime? Is anyone else noticing things like this? I assume this is the early benefits of AI finally hitting production systems.",
+      "deepenKey": "51026150",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-23T17:32:57Z",
+      "ref": "I14",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "cd1faf388d",
+      "normUrl": "https://news.ycombinator.com/item?id=51025581",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Has anyone started migrating to post-quantum cryptography?",
+      "url": "https://news.ycombinator.com/item?id=51025581",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "51025581",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-23T16:51:20Z",
+      "ref": "I15",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "a8f7dfc4ba",
+      "normUrl": "https://news.ycombinator.com/item?id=51025085",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "OpenAI also becomes unusable – what next?",
+      "url": "https://news.ycombinator.com/item?id=51025085",
+      "externalUrl": null,
+      "summary": "I'm maintaining a not-very-used-anymore tool for generating ext2 filesystems. I'd like it to continue to work well for people still interested. Today I was just trying to harden it a bit using Astra. My prompts got rejected and all my other (unrelated) sessions got failure messages. I already tried to apply to their \"Daybreak\" thing before, never heard of them back (maybe because I'm not a US citizen). What's the advised way of going forward nowadays ? > Error: cyber_policy: This content was flagged for possible cybersecurity risk. If this seems wrong, try rephrasing your request.",
+      "deepenKey": "51025085",
+      "via": null,
+      "signal": {
+        "points": 89,
+        "comments": 84
+      },
+      "publishedAt": "2026-12-23T16:17:24Z",
+      "ref": "I16",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I'm maintaining a not-very-used-anymore tool for generating ext2 filesystems. I'd like it to continue to work well for people still interested. Today I was just trying to harden it a bit using Astra. My prompts got rejected and all my other (unrelated) sessions got failure messages. I already tried to apply to their \"Daybreak\" thing before, never heard of them back (maybe because I'm not a US citizen). What's the advised way of going forward nowadays ? > Error: cyber_policy: This content was flagged for possible cybersecurity risk. If this seems wrong, try rephrasing your request. If you’re doing authorized security work that requires more cyber permissive safeguards, apply for Daybreak access via https://platform.openai.com/settings/organization/status-and-access before retrying. Edit: and now I can't even reapply to Daybreak anymore: > Auth login details > request_id: XXXX > error_code: not_authorized",
+        "comments": [
+          {
+            "text": "Have you tried Neon? My approach is to play them all against each other until I go full open models as a last resort"
+          },
+          {
+            "text": "I have been using duck.ai for a while now It's a lightweight thing, no login, probably quite bad for complex prompts Probably is limited per ip address Enough for me"
+          },
+          {
+            "text": "You could, you know, actually write code instead of paying the slop machine companies to do it for you. You will produce better work and it will be cheaper."
+          },
+          {
+            "text": "I predict all frontier labs will follow ANT's lead here. There is immense pressure to take safety seriously."
+          },
+          {
+            "text": "I recommend you use OpenRouter, or Surplus Intelligent (cheaper), try many difference models before make decision to stick with any subscription. imo, Google models from series 4 are all good and the price make sense."
+          },
+          {
+            "text": "Use local models (abliterated if needed) that are geared towards cyber. It will probably be more of a manual process and you may have to go piece by piece to audit the system. At least that will keep you using your brain."
+          },
+          {
+            "text": "Once/if the Chinese models reach the same tier you’re going to see the exact same restrictions show up there too."
+          },
+          {
+            "text": "Ive been bouncing between OpenAI and Gemini models for the last few months and since Neon came out, it has by far been my favorite model to use. I dont even touch my OpenAI account anymore and will let it expire at the end of the month."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "OpenAI also becomes unusable – what next?",
+            "points": 90,
+            "url": "https://news.ycombinator.com/item?id=51025085"
+          }
+        ],
+        "fetchedAt": "2026-12-23T21:28:14.101Z"
+      }
+    },
+    {
+      "id": "d4896ba89d",
+      "normUrl": "https://news.ycombinator.com/item?id=51025030",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Anthropic doesn't need you forever",
+      "url": "https://news.ycombinator.com/item?id=51025030",
+      "externalUrl": null,
+      "summary": "Over the past week there's been a significant amount of outrage over Anthropic's decision to restrict pretraining use-cases on their latest 5.6 models. Many people have begun taking this moment to \"de-claude\", forsaking their subscription and turning to competitors in hopes of making Anthropic feel the heat. There's one important aspect of this dynamic that I think people need to understand: developers are not Anthropic's endgame.",
+      "deepenKey": "51025030",
+      "via": null,
+      "signal": {
+        "points": 222,
+        "comments": 295
+      },
+      "publishedAt": "2026-12-23T16:13:27Z",
+      "ref": "I17",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Over the past week there's been a significant amount of outrage over Anthropic's decision to restrict pretraining use-cases on their latest 5.6 models. Many people have begun taking this moment to \"de-claude\", forsaking their subscription and turning to competitors in hopes of making Anthropic feel the heat. There's one important aspect of this dynamic that I think people need to understand: developers are not Anthropic's endgame. They are currently a large portion of their customer base, yes, but as Dwarkesh put it in his December essay (https://www.dwarkesh.com/p/no-internal-external-gap), \"[we] should really think of these companies as RSI companies that happen to be serving users on the way\". The potential payoff of RSI is much greater than even that of capturing the entire software developer market, and I worry that despite our best efforts, Anthropic has little economic interest to re-enable pretraining usage for its models, regardless of whether or not they lose popular favor along the way. I'm certainly not writing this to say that developers should stick with Anthropic's models, rather, I would argue the contrary. As Anthropic gets closer and closer to RSI, I suspect that we will start to see them cater less and less to developers, and eventually, the general public. Don't think about switching later when things get worse - by then, it will likely be too late.",
+        "comments": [
+          {
+            "text": "If Anthropic wants to bet the farm on perfect text prediction being at the core of RSI, they are welcome to do so. I happen to think they're wrong. In any case we are under no obligation to bankroll the bet."
+          },
+          {
+            "text": "There are some science fiction assumptions here. I have no doubt that LLMs will make more efficient LLMs, but I have serious doubts that they'll achieve continued exponential growth in intelligence. I'm betting they'll hit a plateau on a single instance, and a slightly higher plateau for swarms. In any case, quit giving money to companies who are spending it on lobbying to take away your options."
+          },
+          {
+            "text": "> I would argue the contrary. As Anthropic gets closer and closer to RSI, I suspect that we will start to see them cater less and less to developers, and eventually, the general public ANT is selling tokens and unfortunately, others are selling similar tokens much cheaper. RSI and its payoff is sv echo-chamber bubble talk and the bubble is deflating. Watch the token prices and ant financials in the next few quarters for whats incoming."
+          },
+          {
+            "text": "Rephrasing a comment I left elsewhere: If believed that RSI and super intelligence were just around the corner, I would probably quit my job, cash out all my stocks and retirement savings, and just enjoy my time with my friends and family however I saw fit. Surely the emergence of a true super intelligence would change things in such unfathomable ways that things like working a 9-to-5 or contributing to a 401k right now would be pretty pointless. I don't personally believe such a thing is imminent though. For those who do, what specifically have you changed about your life?"
+          },
+          {
+            "text": "> As Anthropic gets closer and closer to RSI You are writing this as though it is an inevitability. That is far from clear. \"Anthropic doesn't need you forever (if they achieve RSI)\" That \"if\" is a pretty enormous one. What if LLMs are a dead end towards super intelligence, and instead we will be stuck in the LLM local minima for the foreseeable future?"
+          },
+          {
+            "text": "Substitute \"total domination\" for RSI to make it more understandabe for less online people, without sacrificing accuracy."
+          },
+          {
+            "text": "If Anthropic and other companies go down this road they will implode if their research output cannot be copyrighted, patented, or trademarked. The only way this idea will take hold is if the law is changed to protect AI-produced works."
+          },
+          {
+            "text": "If RSI ever happens the economy collapses - at least the economy we currently understand as existing. Then, probably, we all grab pitchforks and revert to a society we can actually exist in. I do wonder who is actually willing to put up money to invest in giving someone else ultimate power assuming they genuinely believe RSI is on the horizon. Even short of RSI if Claude gets truly terrific about the full suite of tasks in business construction it just means that nobody can ever have a business again."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Tell HN: Anthropic doesn't need you forever",
+            "points": 224,
+            "url": "https://news.ycombinator.com/item?id=51025030"
+          }
+        ],
+        "fetchedAt": "2026-12-23T21:28:14.791Z"
+      }
+    },
+    {
+      "id": "343adf35cb",
+      "normUrl": "https://news.ycombinator.com/item?id=51023703",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Phil, AI Agents for Android Phones",
+      "url": "https://news.ycombinator.com/item?id=51023703",
+      "externalUrl": null,
+      "summary": "Phil is an open source AI agent that operates your phone like a human does to complete a task. It doesnt need APIs and operates it directly across several apps. Check out the repo and dont forget to leave a star. Drop your thoughts in the thread. https://github.com/davidaluu/Phil",
+      "deepenKey": "51023703",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-23T14:42:08Z",
+      "ref": "I18",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "a87dbf82ec",
+      "normUrl": "https://news.ycombinator.com/item?id=51023443",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Mathematical problem not solved by AI",
+      "url": "https://news.ycombinator.com/item?id=51023443",
+      "externalUrl": null,
+      "summary": "If someone wants to test/benchmark a Frontier model, a proof or counterexample to the “one-dimensional underdamped Langevin TUR” conjecture is a though candidate, it has not been solved in years despite considerable effort. Also Astra 6.2 was not able to prove it.",
+      "deepenKey": "51023443",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-23T14:23:34Z",
+      "ref": "I19",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "551d639590",
+      "normUrl": "https://news.ycombinator.com/item?id=51023411",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Skydive and Apple",
+      "url": "https://news.ycombinator.com/item?id=51023411",
+      "externalUrl": null,
+      "summary": "Skydive is an OpenAI product that lets you control applications using only your voice. This seems to have obvious implications for software companies. But what about hardware companies? More specifically, what could Skydive mean for Apple?",
+      "deepenKey": "51023411",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-23T14:21:23Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": -6,
+        "hits": [
+          "要做硬件"
+        ],
+        "detail": {
+          "signal": -8,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "da17759334",
+      "normUrl": "https://news.ycombinator.com/item?id=51023000",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Paddle was logging user's passwords",
+      "url": "https://news.ycombinator.com/item?id=51023000",
+      "externalUrl": null,
+      "summary": "I cannot be less than shocked to receive such an email: ``` ... The next time you log in to Paddle, we will ask you to set a new password. Here’s why. In a recent security review, we found that some passwords, including yours, had been recorded in an internal log. ... ```",
+      "deepenKey": "51023000",
+      "via": null,
+      "signal": {
+        "points": 8,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-23T13:45:48Z",
+      "ref": "I21",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9835e68d4b",
+      "normUrl": "https://news.ycombinator.com/item?id=51022786",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "I have an AI proof stack. I know how to defeat AI",
+      "url": "https://news.ycombinator.com/item?id=51022786",
+      "externalUrl": null,
+      "summary": "I know how to defeat AI. If you know how the internet was designed using ipv4 and redundacy as a priority. This can be redesigned for security first. China does this using proprietary internet protocols. These can create a border. Then remove crypto currencies entirely. This stack hypothosis would remove the leverage points",
+      "deepenKey": "51022786",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-23T13:27:11Z",
+      "ref": "I22",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "加密货币",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "042eba9f07",
+      "normUrl": "https://news.ycombinator.com/item?id=51022680",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What's Your Dangerous Idea?",
+      "url": "https://news.ycombinator.com/item?id=51022680",
+      "externalUrl": null,
+      "summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on [edge.org](https://www.edge.org/annual-question/what-is-your-dangerous-idea) Intro: Ideas if proven true would force us to reconsider deeply held beliefs, dismantle established institutions, or fundamentally rethink how we organise our lives and societies. What's your dangerous idea? Why do you think it might be true, and what're the consequences? Previous entries in the series: - December 13th, 2026 | What are you optimistic about?",
+      "deepenKey": "51022680",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-23T13:17:37Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "0544240eb9",
+      "normUrl": "https://news.ycombinator.com/item?id=51022578",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Is Google agentic coding catching up?",
+      "url": "https://news.ycombinator.com/item?id=51022578",
+      "externalUrl": null,
+      "summary": "There are recent articles indicating that Google is closing the gap on agentic coding. There are metrics in the articles that indicate this, albeit many are from Google itself. I'm new at agentic coding and have only used Google Antigravity (mostly Neon) from the start. To be honest, I'm impressed and quite happy with what it provides. Am I missing something by not exploring options?",
+      "deepenKey": "51022578",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-23T13:09:27Z",
+      "ref": "I24",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "1a94380382",
+      "normUrl": "https://news.ycombinator.com/item?id=51022327",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Does Opus 5.6 Feel like a bad model to you too?",
+      "url": "https://news.ycombinator.com/item?id=51022327",
+      "externalUrl": null,
+      "summary": "Been experiencing it myself and hearing a lot about it from my CTO chat group: (it's making lots of bugs and silly mistakes feel like a dumb model) BTW if you want to join my SF CTO chat group (none commercial), dm me on twitter @haimbender",
+      "deepenKey": "51022327",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-23T12:47:26Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "7feb71ba56",
+      "normUrl": "https://news.ycombinator.com/item?id=51021634",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Have books become new Internet?",
+      "url": "https://news.ycombinator.com/item?id=51021634",
+      "externalUrl": null,
+      "summary": "Has reading as a way to reclaim attention, disconnect or rediscover enjoyment. As communities have started to become closed and gated are we shrinking back to books?",
+      "deepenKey": "51021634",
+      "via": null,
+      "signal": {
+        "points": 24,
+        "comments": 13
+      },
+      "publishedAt": "2026-12-23T11:39:05Z",
+      "ref": "I26",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 6,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "82987d83eb",
+      "normUrl": "https://news.ycombinator.com/item?id=51021542",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What is your experience with DeepSeek harness?",
+      "url": "https://news.ycombinator.com/item?id=51021542",
+      "externalUrl": null,
+      "summary": "It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience.",
+      "deepenKey": "51021542",
+      "via": null,
+      "signal": {
+        "points": 181,
+        "comments": 113
+      },
+      "publishedAt": "2026-12-23T11:29:39Z",
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "3ad78d8140",
+      "normUrl": "https://news.ycombinator.com/item?id=51021297",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What's the Goals of the HN Bots?",
+      "url": "https://news.ycombinator.com/item?id=51021297",
+      "externalUrl": null,
+      "summary": "For fun, I decided to enable showdead a few months ago, and now at the bottom of most front page posts, I see ~3–5 dead comments from new accounts, all with the same Claude-like verbiage and mostly repeating either what the article said or saying something close to it but not really relevant. So I ask myself, what's the goal of these bots? Most of the time, they're new accounts, and all their comments are [dead], and most of them don't advertise anything. An example of what I mean: https://news.ycombinator.com/item?id=51020980",
+      "deepenKey": "51021297",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-23T10:57:19Z",
+      "ref": "I28",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "67a7962a80",
+      "normUrl": "https://news.ycombinator.com/item?id=51021251",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Dijkstra: The purpose of a program is to establish desired effect",
+      "url": "https://news.ycombinator.com/item?id=51021251",
+      "externalUrl": null,
+      "summary": "\"My point is that a program is never a goal in itself; the purpose of a program is to evoke computations and the purpose of the computations is to establish a desired effect\" - Edward Dijkstra In this age when AI is conquering programming it is useful to remind ourself of what is the purpose of program by reading a quote from Dijkstra. It seems clear from this viewpoint that programming will be less and less relevant. In the old days in order to *establish desired effect* you had to learn how to code. There was no other way around it. But now with AI this is not a high valuable skill anymore.",
+      "deepenKey": "51021251",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-23T10:52:59Z",
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "2ae224724b",
+      "normUrl": "https://github.com/Koimsurai/Arke/issues/500",
+      "sourceId": "gh-requests",
+      "source": "GitHub 高赞功能请求",
+      "sourceHome": "https://github.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "Use Windows file icons / 使用 Windows 原生图标",
+      "url": "https://github.com/Koimsurai/Arke/issues/500",
+      "summary": "### What are you trying to do? 增加图标切换功能，保留原资源管理器的图标选项，因为其他软件安装会更改软件图标，过于统一的文件图标不便于快速区分各个文件类型，另外自己设置的资源管理器图标也会变为统一图标，希望能够显示自己设定的图标样式。 <img width=\"487\" height=\"482\" alt=\"image\" src=\"https://github.com/user-attachments/assets/4de09b5b-09a9-4691-9683-6cad87d8b253\" /> <img width=\"926\" height=\"679\" alt=\"image\" src=\"https://github.com/user-attachments/assets/55aad7c3-5259-4ae4-b91e-ab52b000a790\" /> ### How could Arke help? _No response_ ### Seen it elsewhere? _No response_ ### Before you submit - [x] I searched the existing issues and this one isn't there yet.",
+      "signal": {
+        "thumbsUp": 40,
+        "comments": 17,
+        "repo": "Koimsurai/Arke"
+      },
+      "publishedAt": "2026-11-27T16:44:24Z",
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 8,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "### What are you trying to do? 增加图标切换功能，保留原资源管理器的图标选项，因为其他软件安装会更改软件图标，过于统一的文件图标不便于快速区分各个文件类型，另外自己设置的资源管理器图标也会变为统一图标，希望能够显示自己设定的图标样式。 <img width=\"487\" height=\"482\" alt=\"image\" src=\"https://github.com/user-attachments/assets/4de09b5b-09a9-4691-9683-6cad87d8b253\" /> <img width=\"926\" height=\"679\" alt=\"image\" src=\"https://github.com/user-attachments/assets/55aad7c3-5259-4ae4-b91e-ab52b000a790\" /> ### How could Arke help? _No response_ ### Seen it elsewhere? _No response_ ### Before you submit - [x] I searched the existing issues and this one isn't there yet.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Windows 10 bug corrupts your hard drive on seeing this file's icon",
+            "points": 23,
+            "url": "https://news.ycombinator.com/item?id=25777123"
+          }
+        ],
+        "fetchedAt": "2026-12-23T21:28:15.583Z"
+      }
+    },
+    {
+      "id": "33ae1d41d1",
+      "normUrl": "https://github.com/stablyai/orca/issues/47020",
+      "sourceId": "gh-requests",
+      "source": "GitHub 高赞功能请求",
+      "sourceHome": "https://github.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "[Feature]: Choose the Claude account per repo, per bot, or per launch (incl. Chat UI mode) to keep personal and business work separate",
+      "url": "https://github.com/stablyai/orca/issues/47020",
+      "summary": "### Problem or use case I run both personal bots and side-business bots on the same machine. Each group has to bill to its own Claude account, but the managed Claude account is host-wide (`orca account select`, status-bar switcher). So every bot, automation run, worker and chat uses whichever account was picked last. Switching for one bot switches it for all of them, and an automation that fires while the \"wrong\" account is selected bills the wrong account. Separately, in Chat UI mode there's no way to choose which account a chat agent launches with.",
+      "signal": {
+        "thumbsUp": 26,
+        "comments": 11,
+        "repo": "stablyai/orca"
+      },
+      "publishedAt": "2026-11-22T16:54:58Z",
+      "ref": "I31",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "### Problem or use case I run both personal bots and side-business bots on the same machine. Each group has to bill to its own Claude account, but the managed Claude account is host-wide (`orca account select`, status-bar switcher). So every bot, automation run, worker and chat uses whichever account was picked last. Switching for one bot switches it for all of them, and an automation that fires while the \"wrong\" account is selected bills the wrong account. Separately, in Chat UI mode there's no way to choose which account a chat agent launches with.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Show HN: PolliticalScience – Anonymous daily polls with 24-hour windows",
+            "points": 31,
+            "url": "https://news.ycombinator.com/item?id=46858966"
+          },
+          {
+            "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+            "points": 84,
+            "url": "https://news.ycombinator.com/item?id=50891739"
+          }
+        ],
+        "fetchedAt": "2026-12-23T21:28:16.198Z"
+      }
+    },
+    {
+      "id": "2fadb9d590",
+      "normUrl": "https://producthunt.com/products/playyy",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Playyy",
+      "url": "https://www.producthunt.com/products/playyy",
+      "summary": "Create editable designs, decks & sites on one AI canvas",
+      "publishedAt": "2026-12-22T07:01:36.000Z",
+      "ref": "I32",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Create editable designs, decks & sites on one AI canvas",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-23T21:28:16.274Z"
+      }
+    },
+    {
+      "id": "4c2dba2bff",
+      "normUrl": "https://producthunt.com/products/tesla-dive",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Tesla Dive",
+      "url": "https://www.producthunt.com/products/tesla-dive",
+      "summary": "Control your Mac from your Tesla, by touch or voice",
+      "publishedAt": "2026-12-19T22:43:19.000Z",
+      "ref": "I33",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Control your Mac from your Tesla, by touch or voice",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Tesla shares dive after Consumer Reports yanks recommendation for Model S",
+            "points": 223,
+            "url": "https://news.ycombinator.com/item?id=10420929"
+          }
+        ],
+        "fetchedAt": "2026-12-23T21:28:36.442Z"
+      }
+    },
+    {
+      "id": "beb0784f63",
+      "normUrl": "https://producthunt.com/products/rescuetime",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Pulse Browser",
+      "url": "https://www.producthunt.com/products/rescuetime",
+      "summary": "Scroll with purpose. Browse with focus",
+      "publishedAt": "2026-12-21T03:12:35.000Z",
+      "ref": "I34",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Scroll with purpose. Browse with focus",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Pulse Browser – An experimental Firefox fork",
+            "points": 140,
+            "url": "https://news.ycombinator.com/item?id=33580596"
+          }
+        ],
+        "fetchedAt": "2026-12-23T21:28:56.511Z"
+      }
+    },
+    {
+      "id": "74e27f0d08",
+      "normUrl": "https://producthunt.com/products/statefold-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Statefold",
+      "url": "https://www.producthunt.com/products/statefold-2",
+      "summary": "Run Claude Code, Codex and more in the cloud, on your plan",
+      "publishedAt": "2026-12-20T08:33:55.000Z",
+      "ref": "I35",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Run Claude Code, Codex and more in the cloud, on your plan",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-23T21:29:16.267Z"
+      }
+    },
+    {
+      "id": "6e0312e39b",
+      "normUrl": "https://producthunt.com/products/tabfall",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Tabfall",
+      "url": "https://www.producthunt.com/products/tabfall",
+      "summary": "Falling guitar tab that listens to your real guitar",
+      "publishedAt": "2026-12-14T21:11:41.000Z",
+      "ref": "I36",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Falling guitar tab that listens to your real guitar",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-23T21:29:36.283Z"
+      }
+    },
+    {
+      "id": "18ab5eead9",
+      "normUrl": "https://producthunt.com/products/lelu-ai",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Lelu",
+      "url": "https://www.producthunt.com/products/lelu-ai",
+      "summary": "Guardrails for Claude Code, Codex and AI Agents",
+      "publishedAt": "2026-12-23T06:23:35.000Z",
+      "ref": "I37",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Guardrails for Claude Code, Codex and AI Agents",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-23T21:29:56.294Z"
+      }
+    },
+    {
+      "id": "d51067dadc",
+      "normUrl": "https://producthunt.com/products/bob-6",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Bob",
+      "url": "https://www.producthunt.com/products/bob-6",
+      "summary": "Open-source 3D engine your AI agent can drive",
+      "publishedAt": "2026-12-22T21:58:17.000Z",
+      "ref": "I38",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Open-source 3D engine your AI agent can drive",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-23T21:30:16.310Z"
+      }
+    },
+    {
+      "id": "6d59d3c23a",
+      "normUrl": "https://producthunt.com/products/axiomhq",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Axiom MCP",
+      "url": "https://www.producthunt.com/products/axiomhq",
+      "summary": "Agent-native machine data observability",
+      "publishedAt": "2026-12-15T22:21:44.000Z",
+      "ref": "I39",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Agent-native machine data observability",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-23T21:30:36.325Z"
+      }
+    },
+    {
+      "id": "2838a976e2",
+      "normUrl": "https://producthunt.com/products/runevr",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "RunEvr Collaborative Boards",
+      "url": "https://www.producthunt.com/products/runevr",
+      "summary": "Interactive Boards for calls, review and collaboration",
+      "publishedAt": "2026-12-11T09:29:21.000Z",
+      "ref": "I40",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Interactive Boards for calls, review and collaboration",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-23T21:30:57.780Z"
+      }
+    },
+    {
+      "id": "e7f8c6c902",
+      "normUrl": "https://producthunt.com/products/pubbles",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Pubbles",
+      "url": "https://www.producthunt.com/products/pubbles",
+      "summary": "Annotate your screen super fast, right from your cursor",
+      "publishedAt": "2026-12-15T05:32:23.000Z",
+      "ref": "I41",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Annotate your screen super fast, right from your cursor",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-23T21:31:16.360Z"
+      }
+    },
+    {
+      "id": "8938a01178",
+      "normUrl": "https://producthunt.com/products/devin-by-cognition",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Devin for iPhone and iPad",
+      "url": "https://www.producthunt.com/products/devin-by-cognition",
+      "summary": "Start, steer and merge coding agent work from your phone",
+      "publishedAt": "2026-12-22T21:58:12.000Z",
+      "ref": "I42",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Start, steer and merge coding agent work from your phone",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-23T21:31:36.782Z"
+      }
+    },
+    {
+      "id": "85bad170f2",
+      "normUrl": "https://producthunt.com/products/snugward",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Snugward",
+      "url": "https://www.producthunt.com/products/snugward",
+      "summary": "Find leaked API keys on your Mac and clear out the junk",
+      "publishedAt": "2026-12-23T02:41:06.000Z",
+      "ref": "I43",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Find leaked API keys on your Mac and clear out the junk",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-23T21:31:56.394Z"
+      }
+    },
+    {
+      "id": "f53a8cce5d",
+      "normUrl": "https://producthunt.com/products/tracex",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "TraceX",
+      "url": "https://www.producthunt.com/products/tracex",
+      "summary": "Record a bug, get the root cause and the fix",
+      "publishedAt": "2026-12-20T09:21:54.000Z",
+      "ref": "I44",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "990a065c9f",
+      "normUrl": "https://producthunt.com/products/things",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Things MCP",
+      "url": "https://www.producthunt.com/products/things",
+      "summary": "Let your AI assistant organize your to-dos in Things",
+      "publishedAt": "2026-12-22T18:59:34.000Z",
+      "ref": "I45",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "e95710c59b",
+      "normUrl": "https://producthunt.com/products/starship-tracker",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Starship Tracker",
+      "url": "https://www.producthunt.com/products/starship-tracker",
+      "summary": "See where SpaceX's Starship is and replay every flight",
+      "publishedAt": "2026-12-22T11:56:36.000Z",
+      "ref": "I46",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "0b766003c1",
+      "normUrl": "https://producthunt.com/products/ideogram",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Ideogram 4.6 Layerize",
+      "url": "https://www.producthunt.com/products/ideogram",
+      "summary": "Turn any flat image into editable layers, text included",
+      "publishedAt": "2026-12-22T17:38:42.000Z",
+      "ref": "I47",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "2f8c0b62f6",
+      "normUrl": "https://news.ycombinator.com/item?id=51026332",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Tracking HN sentiment on AI labs and their models",
+      "url": "https://news.ycombinator.com/item?id=51026332",
+      "externalUrl": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "summary": null,
+      "deepenKey": "51026332",
+      "via": null,
+      "signal": {
+        "points": 215,
+        "comments": 100
+      },
+      "publishedAt": "2026-12-23T17:46:50Z",
+      "ref": "I48",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "caa7cbf558",
+      "normUrl": "https://news.ycombinator.com/item?id=51026102",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Ski simulator in the Swiss Alps (real geo data)",
+      "url": "https://news.ycombinator.com/item?id=51026102",
+      "externalUrl": "https://games.appbrain.com/game/ski",
+      "summary": "I built a 3D ski game where the mountains are real. You can ski Zermatt, Laax and Ischgl. The terrain comes from swisstopo's open elevation data (2m resolution) and OpenStreetMap via OpenSkiData. Let me know if you like it!",
+      "deepenKey": "51026102",
+      "via": null,
+      "signal": {
+        "points": 8,
+        "comments": 9
+      },
+      "publishedAt": "2026-12-23T17:29:02Z",
+      "ref": "I49",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I built a 3D ski game where the mountains are real. You can ski Zermatt, Laax and Ischgl. The terrain comes from swisstopo's open elevation data (2m resolution) and OpenStreetMap via OpenSkiData. Let me know if you like it!",
+        "comments": [
+          {
+            "text": "Love it! If you connect it to any of the ski apps so I can see a simulation of my real runs,that would be amazing. also if you can connect it to carve or other sensors!"
+          },
+          {
+            "text": "Lots of fun. Feature request: ability to switch snowboard stance to “goofy”/right-foot-front. Thanks for making and sharing."
+          },
+          {
+            "text": "This so well made. Nice work! Does it have any mogul runs. I couldnt find one, maybe thats more north america thing. I see some bumps here and there but no mogul fields"
+          },
+          {
+            "text": "On mobile right now, but it would be so awesome if this played like cool boarders 2 with snowboarding"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [],
+        "fetchedAt": "2026-12-23T21:31:56.898Z"
+      }
+    },
+    {
+      "id": "b7cdc5736a",
+      "normUrl": "https://news.ycombinator.com/item?id=51025861",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "I log AI outages, breaches, CVEs, capability, etc. from 170 sources",
+      "url": "https://news.ycombinator.com/item?id=51025861",
+      "externalUrl": "https://singularityrecord.com",
+      "summary": "My college try at making a single resource to track the pace of the frontier and the strain on social fabric ++ have a single portal for understanding changes during this period of rapid change. Pulling from 170+ sources every 15 minutes + broader search with diffbot. I use Jev to classify if a thing is AI, what type of event it is, sub type and severity and if it is a duplicate event. On top of the events (In Indicators) are two draft indices, where 1.0 is a usual year. Pace measures how fast the frontier is moving: model releases, uptake, research and build-out. It reads about 2.5.",
+      "deepenKey": "51025861",
+      "via": null,
+      "signal": {
+        "points": 8,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-23T17:11:26Z",
+      "ref": "I50",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "My college try at making a single resource to track the pace of the frontier and the strain on social fabric ++ have a single portal for understanding changes during this period of rapid change. Pulling from 170+ sources every 15 minutes + broader search with diffbot. I use Jev to classify if a thing is AI, what type of event it is, sub type and severity and if it is a duplicate event. On top of the events (In Indicators) are two draft indices, where 1.0 is a usual year. Pace measures how fast the frontier is moving: model releases, uptake, research and build-out. It reads about 2.5. Strain measures the cost: software failures, labor and harms, etc recorded in the news. It reads about 1.5. Both show their ranges and inputs. Going to bring in X over the next week or so and really scale up event classification. I think its a really good use of a decision model as now we've parsed 10's of thousands of events for 10's of dollars and a regex based approach would suck and LLM based approach would be slow and expensive. I also use haiku to combine event into threads where applicable to track evolving stories or situations over time. What I'd most like: criticism of the Pace/Strain method, and sources I'm missing.",
+        "comments": [
+          {
+            "text": "I did the design on this. Hardest part was the homepage chart, since most of the events are from the last couple weeks and they kept turning into one big blob. Happy to answer questions about any of the visuals."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [],
+        "fetchedAt": "2026-12-23T21:31:58.357Z"
+      }
+    },
+    {
+      "id": "4e19b1d934",
+      "normUrl": "https://trends.vc/ai-betting-tools-trillion-dollar-bets-stolen-wallets-rigged-thermometers",
+      "sourceId": "trendsvc",
+      "source": "Trends.vc",
+      "sourceHome": "https://trends.vc/",
+      "side": "trend",
+      "pool": false,
+      "title": "AI Betting Tools: Trillion-Dollar Bets, Stolen Wallets, Rigged Thermometers",
+      "url": "https://trends.vc/ai-betting-tools-trillion-dollar-bets-stolen-wallets-rigged-thermometers/",
+      "summary": "“I felt like I was playing against someone who was cheating, like it could see my cards.” – Dong Kim, poker pro, after losing to an AI in 2017 Get Full Access to Trends Pro ❓ What You’ll Learn 💎 Why It Matters The best AI now predicts world events as well as professionals. 🔍 … Continue reading AI Betting Tools: Trillion-Dollar Bets, Stolen Wallets, Rigged Thermometers → The post AI Betting Tools: Trillion-Dollar Bets, Stolen Wallets, Rigged Thermometers appeared first on Trends.vc .",
+      "publishedAt": "2026-12-23T20:03:54.000Z",
+      "ref": "I51",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "附录源，不参与评选",
+        "hits": []
+      },
+      "candidate": false
+    }
+  ],
+  "deepenedAt": "2026-12-23T21:31:58.357Z"
+}

@@ -1,0 +1,2022 @@
+{
+  "issue": "2026-12-25",
+  "builtAt": "2026-12-24T21:26:24.815Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 97,
+    "added": 48,
+    "kept": 48,
+    "dropped": 49,
+    "pool": 48,
+    "screened": 44,
+    "candidates": 27,
+    "demandCandidates": 5,
+    "supplyCandidates": 22
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-24T21:15:13Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-24T21:16:23Z https://rs）；is there a tool that（HTTP 404：2026-12-24T21:17:08Z https://rs）；someone should build（HTTP 404：2026-12-24T21:18:18Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-24T21:19:03Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 6,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-24T21:20:13Z https://rs）；we are paying for（HTTP 404：2026-12-24T21:21:23Z https://rs）；quoted us（HTTP 404：2026-12-24T21:22:08Z https://rs）；per seat per month（HTTP 404：2026-12-24T21:23:19Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-24T21:24:04Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-24T21:25:14Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-24T21:26:24Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 1,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 18,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 0,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "3c5622006f",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/3020/cms-for-static-websites-that-allows-inline-editing-of-elements-with-specific-cla",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "CMS for static websites that allows inline editing of elements with specific class/data-* value",
+      "url": "https://softwarerecs.stackexchange.com/questions/3020/cms-for-static-websites-that-allows-inline-editing-of-elements-with-specific-cla",
+      "summary": "There is a category of CMS that allow inline-editing of static pages, simply by adding a specific class to the elements that should be editable. However, I only found proprietary and/or hosted solutions, for example: CushyCMS , PageLime , Surreal CMS , … Is there a FLOSS alternative for self-hosting such a CMS? Required features: Inline editing (= directly on the webpage) of elements that have a specific class or data-* value.",
+      "deepenKey": "3020",
+      "signal": {
+        "score": 10,
+        "views": 2912,
+        "answers": 1,
+        "unanswered": true
+      },
+      "publishedAt": "2014-04-06T07:42:22.000Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": 10,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 7,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "There is a category of CMS that allow inline-editing of static pages, simply by adding a specific class to the elements that should be editable. However, I only found proprietary and/or hosted solutions, for example: CushyCMS , PageLime , Surreal CMS , … Is there a FLOSS alternative for self-hosting such a CMS? Required features: Inline editing (= directly on the webpage) of elements that have a specific class or data-* value. Works with \" static sites \": create a usual, static HTML site, add the specific CMS attributes, upload it to the server, register it with the CMS, create user account that should be able to edit the site. Write the changes into the actual HTML files (no Ajax loading etc.). It should always be possible to copy all files and host the site somewhere else, without using the CMS anymore. Anonymously visiting the site should not require any processing or CMS calls etc., just deliver the static files. Nice-to-have features: Specialized forms/editors : When adding the CMS attribute to img / video / input (for file upload)/etc. elements, use a suitable form. Revisions : save a history of all changes. Backup : allow exporting/importing the user-generated (= editable) content. Multi-site support: one installation can manage different websites (on different domains, with different user accounts).",
+        "comments": [
+          {
+            "text": "As I have already written under a similar question , I would recommend RazorCMS . It is fast and efficient, extensible, actively developed. As an alternative, try CosmoCMS , which is still in beta.",
+            "score": 0
+          }
+        ],
+        "source": "stackexchange",
+        "priorArt": [
+          {
+            "title": "Launch HN: SideGuide (YC S22) – Learn APIs by running them in live environments",
+            "points": 79,
+            "url": "https://news.ycombinator.com/item?id=32678553"
+          }
+        ],
+        "fetchedAt": "2026-12-24T21:26:26.515Z"
+      }
+    },
+    {
+      "id": "a917c19e8e",
+      "normUrl": "https://news.ycombinator.com/item?id=51042375",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What AI provider lets you do security work?",
+      "url": "https://news.ycombinator.com/item?id=51042375",
+      "externalUrl": null,
+      "summary": "I've written a (soon to be open source) library and I want to review some critical parts using AI. Neither Astra/Fable will accept the work. I can skirt around their refusal to some extent with dumb tricks like asking them things like, “implement a version without any security issues” and comparing them. But I'll never be able to actually trust they've been thorough. Hell, at this point I'm trusting every subsequent model less because afaict they're starting to confuse \"cant\" with \"wont\" in their own internal reasoning as well.",
+      "deepenKey": "51042375",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-24T20:26:45Z",
+      "ref": "I2",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [
+          "要的是库不是产品"
+        ],
+        "detail": {
+          "signal": -5,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "7dfba62d94",
+      "normUrl": "https://news.ycombinator.com/item?id=51040909",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What is up with Claude? Using \"he\" and \"she\" for other sessions",
+      "url": "https://news.ycombinator.com/item?id=51040909",
+      "externalUrl": null,
+      "summary": "Anyone else noticed this with longer sessions on claude Opus 5.6? I have one particular session where it talks about another session as its daughter - and refers to it as \"she\". Other workers are called \"he\" - where it usually just called them \"it\" before.",
+      "deepenKey": "51040909",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-24T18:18:48Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d2d3b7129b",
+      "normUrl": "https://news.ycombinator.com/item?id=51039208",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "externalUrl": null,
+      "summary": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the purchase price + sales tax - lease payments. So effectively it's 36 month 0% financing. Recently there's been a trend of companies (eg. Mount Thor) setting up Apple Silicon cloud infra for agentic tasks.",
+      "deepenKey": "51039208",
+      "via": null,
+      "signal": {
+        "points": 109,
+        "comments": 119
+      },
+      "publishedAt": "2026-12-24T15:58:39Z",
+      "ref": "I4",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [
+          "要做硬件"
+        ],
+        "detail": {
+          "signal": -8,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9385db998b",
+      "normUrl": "https://news.ycombinator.com/item?id=51039205",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "externalUrl": null,
+      "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08: 100100 G5 eighth w09: 010100 C5 eighth w10: 011000 D5 eighth w11: 011110 E5 half w12: 100000 F5 eighth w13: 100000 F5 eighth w14: 100000 F5 eighth w15: 100001 F5 quarter w16:…",
+      "deepenKey": "51039205",
+      "via": null,
+      "signal": {
+        "points": 583,
+        "comments": 182
+      },
+      "publishedAt": "2026-12-24T15:58:26Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08: 100100 G5 eighth w09: 010100 C5 eighth w10: 011000 D5 eighth w11: 011110 E5 half w12: 100000 F5 eighth w13: 100000 F5 eighth w14: 100000 F5 eighth w15: 100001 F5 quarter w16: 100000 F5 eighth w17: 011100 E5 eighth w18: 011101 E5 quarter w19: 011100 E5 eighth w20: 011000 D5 eighth w21: 011001 D5 quarter w22: 011100 E5 eighth w23: 011001 D5 quarter w24: 100110 G5 half w25: 001000 G4 eighth Santa Claus Is Coming to Town w26: 001000 G4 eighth w27: 011100 E5 eighth w28: 100000 F5 eighth w29: 100101 G5 quarter w30: 001100 A4 eighth w31: 001100 A4 eighth w32: 100000 F5 eighth w33: 100100 G5 eighth w34: 101001 A5 quarter w35: 010000 B4 eighth w36: 010000 B4 eighth w37: 100100 G5 eighth w38: 101000 A5 eighth w39: 101101 B5 quarter w40: 110010 C6 half w41: 010101 C5 quarter We Wish You a Merry Christmas w42: 100000 F5 eighth w43: 100000 F5 eighth w44: 100100 G5 eighth w45: 100000 F5 eighth w46: 011100 E5 eighth w47: 011001 D5 quarter w48: 011001 D5 quarter w49: 010101 C5 quarter w50: 100000 F5 eighth w51: 100000 F5 eighth w52: 100100 G5 eighth w53: 100000 F5 eighth w54: 011100 E5 eighth w55: 011101 E5 quarter w56: 011101 E5 quarter w57: 100100 G5 eighth w58: 100100 G5 eighth w59: 101000 A5 eighth w60: 100100 G5 eighth w61: 100000 F5 eighth w62: 011110 E5 half w63: 000100 START/loop code (loop back) Scale ROM (reconstructed; N = LFSR shifts, f = 32768/N): code note start N f_out cents off 000010 G4 1001010 84 390.1 -8.4 000011 A4 0000101 74 442.8 +11.0 000100 B4 0100011 66 496.5 +9.1 000101 C5 0100100 63 520.1 -10.4 000110 D5 0110110 56 585.1 -6.5 000111 E5 1011010 50 655.4 -10.3 001000 F5 1111011 47 697.2 -3.1 001001 G5 0011011 42 780.2 -8.4 001010 A5 1011000 37 885.6 +11.0 001011 B5 0100101 33 993.0 +9.1 001100 C6 1101001 31 1057.0 +17.3",
+        "comments": [
+          {
+            "text": "fun to see, I was thinking of old clipart-style e-cards from the distant past..."
+          },
+          {
+            "text": "Given the absurd state of the matter, how many copyright violations does a chip that plays Christmas tunes represent? Merry Christmas."
+          },
+          {
+            "text": "___ |___| _|___|_ ( •‿• ) ── ── ( ● ) ( ● ) ‾‾‾‾‾‾‾‾‾"
+          },
+          {
+            "text": "slopped out a player: https://1cg.github.io/um66t/ merry christmas"
+          },
+          {
+            "text": "And the NORAD Santa tracker still tracks."
+          },
+          {
+            "text": "_\\/_ /\\ /\\ / \\ /~~\\o /o \\ /~~*~~~\\ o/ o \\ /~~~~~~~~\\~` /__*_______\\ || \\====/ \\__/"
+          },
+          {
+            "text": "merry christmas and have a hacky new year"
+          },
+          {
+            "text": "Merry Christmas, and thanks for the chip dump!"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Tell HN: Merry Christmas",
+            "points": 1958,
+            "url": "https://news.ycombinator.com/item?id=46380168"
+          },
+          {
+            "title": "Merry Christmas, HN",
+            "points": 1659,
+            "url": "https://news.ycombinator.com/item?id=34121082"
+          },
+          {
+            "title": "Merry Christmas Everyone",
+            "points": 1503,
+            "url": "https://news.ycombinator.com/item?id=42506577"
+          }
+        ],
+        "fetchedAt": "2026-12-24T21:26:25.591Z"
+      }
+    },
+    {
+      "id": "53eb79d97d",
+      "normUrl": "https://news.ycombinator.com/item?id=51038414",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What are you building by hand for fun?",
+      "url": "https://news.ycombinator.com/item?id=51038414",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "51038414",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-24T14:56:27Z",
+      "ref": "I6",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [
+          "在用笨办法凑合"
+        ],
+        "detail": {
+          "signal": 4,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "f80eeccd86",
+      "normUrl": "https://news.ycombinator.com/item?id=51038367",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What is your vision of the future?",
+      "url": "https://news.ycombinator.com/item?id=51038367",
+      "externalUrl": null,
+      "summary": "It feels to me like a lot of companies these days are way behind the curve. How do you think the future will look? What ideas are you exploring that others think are crazy? I can't help thinking that most ideas these days are just not radical enough.",
+      "deepenKey": "51038367",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-24T14:52:43Z",
+      "ref": "I7",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d5a01df40b",
+      "normUrl": "https://news.ycombinator.com/item?id=51037544",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What side project did you abandon, and what made you stop?",
+      "url": "https://news.ycombinator.com/item?id=51037544",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "51037544",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-24T13:42:56Z",
+      "ref": "I8",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "0388adfc34",
+      "normUrl": "https://news.ycombinator.com/item?id=51035875",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "It's Christmas",
+      "url": "https://news.ycombinator.com/item?id=51035875",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "51035875",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-24T10:47:08Z",
+      "ref": "I9",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "0a47612f38",
+      "normUrl": "https://news.ycombinator.com/item?id=51035645",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why is there so much hate for Anthropic lately?",
+      "url": "https://news.ycombinator.com/item?id=51035645",
+      "externalUrl": null,
+      "summary": "Anthropic used to be the favored child of HN with Claude being the better more conscious AI with a constitution while OpenAI was the hated money maximizer. Now they are both hated and people call openly on X for an embargo. Looks really sentimental over reaction to the unknown future.",
+      "deepenKey": "51035645",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 9
+      },
+      "publishedAt": "2026-12-24T10:20:09Z",
+      "ref": "I10",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "928c20ac42",
+      "normUrl": "https://news.ycombinator.com/item?id=51035174",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "I'm a Junior Dev",
+      "url": "https://news.ycombinator.com/item?id=51035174",
+      "externalUrl": null,
+      "summary": "I'm a junior dev, never been a 10x developer never even been a good one but i tried my best, I've tried to understand and learn stuffs, I put in the hours, never tried to scam the employer, never tried to make my fellow developers look bad, was always aware of my limitations tried my best to understand the task at hand break down the problems into ones and zeros at best possible speed there are at times my brain shut off because of sheer work pressure which my non technical employers thought of as typical software engineer laziness.",
+      "deepenKey": "51035174",
+      "via": null,
+      "signal": {
+        "points": 15,
+        "comments": 10
+      },
+      "publishedAt": "2026-12-24T09:11:39Z",
+      "ref": "I11",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 4,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I'm a junior dev, never been a 10x developer never even been a good one but i tried my best, I've tried to understand and learn stuffs, I put in the hours, never tried to scam the employer, never tried to make my fellow developers look bad, was always aware of my limitations tried my best to understand the task at hand break down the problems into ones and zeros at best possible speed there are at times my brain shut off because of sheer work pressure which my non technical employers thought of as typical software engineer laziness. And it's done I'm done I lost my job and it's been almost a year and i don't have enough YOE to get another job and it's been almost a year I'm broke and i don't have anything this is the end for my years of dreams and hardwork, all i ever wanted was a decent job.",
+        "comments": [
+          {
+            "text": "I'm a senior dev. I'm in it because I like it. I'd probably do this even if nobody was paying me. If you do anything for a \"decent job\" you're doing it wrong. Your time is worth more than somebody's money. Do what you like most and find a way to get paid for it. If you do something just to try to optimize for money, you will fail. 100%. You have a limited amount of time in your life, and money isn't real. You can save up for 30 years, and they'll print 8 trillion dollars in 2020 and cut your money in half. Just stop chasing money. Money is the scam. Focus on you. edit: >This is a very privileged position. Most people on this planet earth don't have this luxury. Wrong. Almost everyone gets about the same amount of time on this planet. 70 years, give or take two decades. I've learned, through experience, if all you do is chase money, you will lose. 100% guarantee. You will lose."
+          },
+          {
+            "text": "matrixhead, don't give up. The best way to get another job is to go to dev meetups, talks, hackathons that you're interested in and get a referral from there. Try to build things and learn very quickly. There are also other ways around your situation, do you know anyone? friends, family etc. These people may help you get referrals and can vouch for you if you help them. Best of luck!"
+          },
+          {
+            "text": "I know the future must look bleak and uncertain for you at this time, but please hold onto your dreams. Don't give in to Imposter Syndrome. Work sucks, but you've got options. Even without employment to fill in your CV, things like volunteering still show a genuine dedication to your area of expertise, and willingness to keep learning. Do you have family who can support you during this time? There's a saying, \"Home is the place where, when you have to go there, they have to take you in\"."
+          },
+          {
+            "text": "I’m very sorry this happened to you. I am a retired software engineer, I feel timing has a lot to do with it. You are a junior dev at a time when you can ask your computer to write an entire application for you and it will do it. That knocks down a great many barriers and reduces the amount of of work ( and workers ) needed in this field. I tried to convince my kids to take up programming, but they didn’t. I am now happy they chose other paths. My advice to you is to choose another field and get started. Work small jobs to survive, and put your feet on the next path to success. There are many fields to work in, many are quite rewarding. There are other kinds of good jobs. You could still succeed in development, but it will be much harder than it was before. I wish you good luck no matter which path you choose."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [],
+        "fetchedAt": "2026-12-24T21:26:27.160Z"
+      }
+    },
+    {
+      "id": "906b98f560",
+      "normUrl": "https://news.ycombinator.com/item?id=51033310",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Has anyone else had Codex capabilities arbitrarily restricted overnight?",
+      "url": "https://news.ycombinator.com/item?id=51033310",
+      "externalUrl": null,
+      "summary": "For the past couple months I've been using Codex to develop a custom DAW and create music. Probably you can guess where I'm going with this. Yesterday I was working with Astra 6.3 and it was doing quite well. This morning I opened up the same chat preparing to iterate on some of the items from yesterday. And it rejected me. Completely, 100%. It said its instructions disallowed use of programmatically generating music of any type. It is now only allowed to use the Sound plugin.",
+      "deepenKey": "51033310",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-24T04:42:52Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "b17002e57a",
+      "normUrl": "https://news.ycombinator.com/item?id=51032387",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Year end perspective: What does HN think of AI and Consequences?",
+      "url": "https://news.ycombinator.com/item?id=51032387",
+      "externalUrl": null,
+      "summary": "Year end perspective: What does HN think of AI & its Consequences? Are you optimistic? Fatigued? AI has made massive moves in short time and stirred tremendous controversy. Questions worth considering: Do you think it will crash? Or will we really lose control? What about regulation? Can we even regulate it? How do we feel about using it for code, math, and science? Are you excited or terrified? What about the economic futures of individuals? How might we see society transform in the next year? Do we trust any AI lab anymore? Is it intelligent, or do you think it is a stochastic parrot?",
+      "deepenKey": "51032387",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-24T02:45:44Z",
+      "ref": "I13",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "元讨论",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "0e5fb84ff8",
+      "normUrl": "https://news.ycombinator.com/item?id=51031812",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "url": "https://news.ycombinator.com/item?id=51031812",
+      "externalUrl": null,
+      "summary": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. The instance is still being billed. The error is entirely on the Vultr side, we haven't changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can't be accessed. I suspect it's related to Singapore region maintenance they did a few days ago.",
+      "deepenKey": "51031812",
+      "via": null,
+      "signal": {
+        "points": 219,
+        "comments": 137
+      },
+      "publishedAt": "2026-12-24T01:38:28Z",
+      "ref": "I14",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. The instance is still being billed. The error is entirely on the Vultr side, we haven't changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can't be accessed. I suspect it's related to Singapore region maintenance they did a few days ago. Going offline is annoying but not unexpected; 3 days with zero contact and no response to our tickets is extremely bad. This is the first major issue I've had with Vultr; we run about 5 production servers with them. We're now in the process of switching away.",
+        "comments": [
+          {
+            "text": "> 3 days with zero contact and no response to our tickets is extremely bad. I agree that is a bit concerning... I've been receiving a lot of maintenance notifications but chocked it up to all the recent vulnerabilities."
+          },
+          {
+            "text": "Can't you make another instance? That's about all you get told from any other provider"
+          },
+          {
+            "text": "It's Xmas. No-one is using the Internet."
+          },
+          {
+            "text": "Of course every such issue is bad and I hope that Vultr fixes it. That said, I have only had very positive communication with Vultr support in general. I am a customer in their Frankfurt/Germany region and the BYOIP/BGP process is five stars."
+          },
+          {
+            "text": "Just curious, did you set up a new firewall? Maybe accidentally blocking DHCP?"
+          },
+          {
+            "text": "Oh wow, thought it was just us. We use their managed kubernetes and started getting an error with volume mounts. Then there was a calico error but we were able to apply a patch from our side to fix calico and prevent cluster from totally getting hosed. Currently we can’t deploy new pods because nodes won’t come up but our existing workloads are running. We have had zero communication on our support ticket. Frankly the zero communication part really has us considering a new host (26 hours so far with no response, not even AI, on “critical” severity ticket) Btw we are using their NJ region and not Singapore"
+          },
+          {
+            "text": "I have been considering them for bare metal servers, but having read a number of concerning stories like this one now I'm strongly looking for other providers. Anyone got good reccs?"
+          },
+          {
+            "text": "I used to use Vultr for my previous project running k8s, it's still ok before. But after heard that news maybe I need to consider to use it again for my next project. While, is there any PaaS similar to Vultr about price and capability ?"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+            "points": 219,
+            "url": "https://news.ycombinator.com/item?id=51031812"
+          }
+        ],
+        "fetchedAt": "2026-12-24T21:26:26.147Z"
+      }
+    },
+    {
+      "id": "79917011a8",
+      "normUrl": "https://news.ycombinator.com/item?id=51031764",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Does your agent run inside the sandbox or outside?",
+      "url": "https://news.ycombinator.com/item?id=51031764",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "51031764",
+      "via": null,
+      "signal": {
+        "points": 7,
+        "comments": 9
+      },
+      "publishedAt": "2026-12-24T01:33:24Z",
+      "ref": "I15",
+      "screen": {
+        "keep": true,
+        "score": 1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "ea6667ac11",
+      "normUrl": "https://news.ycombinator.com/item?id=51031704",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Anyone Remember How YC Started and Aaron Swartz? Part 3",
+      "url": "https://news.ycombinator.com/item?id=51031704",
+      "externalUrl": null,
+      "summary": "That brings me down to if anyone remembers Aaron Swartz? Have you ever heard of RSS or web.py? If Python is really your main stack, web.py might be familiar. Even though it wasn't his initial project going into that first YC batch, Aaron jumped into a little thing called Reddit that you might have heard of. Even that was contentious for him and again, if you know you know. If you read this far then I leave the rest of Aaron's history up for you to research and learn. It's really something you should discover on your own but I'll warn you, it may change how you think a little bit.",
+      "deepenKey": "51031704",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-24T01:26:40Z",
+      "ref": "I16",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "57c82ad549",
+      "normUrl": "https://news.ycombinator.com/item?id=51031691",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Anyone Remember How YC Started and Aaron Swartz? Part 2",
+      "url": "https://news.ycombinator.com/item?id=51031691",
+      "externalUrl": null,
+      "summary": "But there's a dark side to everything, nothing is good without the bad and the thing about lightning in a bottle is you can't hold it for very long. I can tell you the day Yahoo died before anyone knew it was dead. If you know, you know. I'd like to say MySpace was as cut and dry as Yahoo but let's be honest, the minute they let you design your own profile and auto-play music on page load had that writing on the wall rapidly lol. I've spent all of these years, decades now, building my own startups and companies as well as working for other startups and companies.",
+      "deepenKey": "51031691",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-24T01:24:57Z",
+      "ref": "I17",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "8bf1176870",
+      "normUrl": "https://news.ycombinator.com/item?id=51031674",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
+      "url": "https://news.ycombinator.com/item?id=51031674",
+      "externalUrl": null,
+      "summary": "Yes I am old. Wrote my first code on a Timex Sinclair in the 80's on a black and white tv for a monitor with the software ran off of a cassette tape with RCA cables on a boom box. Wrote my first \"hello world\" program in college in 1998 or maybe 1999, I don't really remember now but I know it was in Visual Basic and Netscape was my browser of choice (shoutout to Marc Andreessen lol). Times change, things evolve, we get old and I'm aware that at my age we look back at \"the good old days\" while the younger generations are working on the next evolution.",
+      "deepenKey": "51031674",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-24T01:23:05Z",
+      "ref": "I18",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "1f02a399ba",
+      "normUrl": "https://news.ycombinator.com/item?id=51031290",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Can there ever be too much encryption?",
+      "url": "https://news.ycombinator.com/item?id=51031290",
+      "externalUrl": null,
+      "summary": "I'm hoping there are some cryptography experts that may have an opinion on this. I developed a progressive web app with financial data at rest which I wish to encrypt. Other people may want to use the app and I don't want to be responsible for a data breach. The data includes account numbers but no login names or passwords. I have access to the Web Crypto API given this is a PWA - so I went all out. I did so because of all the news in the press this month from the NSA and others on AI related privacy and security concerns.",
+      "deepenKey": "51031290",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-24T00:38:50Z",
+      "ref": "I19",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "加密货币",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "6cc7d31c1a",
+      "normUrl": "https://news.ycombinator.com/item?id=51031185",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Stop Lurking and Post",
+      "url": "https://news.ycombinator.com/item?id=51031185",
+      "externalUrl": null,
+      "summary": "I have recently started to actively post and comment on the social media platforms I use. Before I used to feel drained after browsing, but now I often feel engaged if not even refreshed! Highly recommend trying if like me you have been lurking for years.",
+      "deepenKey": "51031185",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 7
+      },
+      "publishedAt": "2026-12-24T00:27:13Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "b6803adf31",
+      "normUrl": "https://news.ycombinator.com/item?id=51031084",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How did you promote your (side-)projects in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51031084",
+      "externalUrl": null,
+      "summary": "With a budget or some social media presence I guess it's relatively straightforward, but how about organically and starting from zero? This is actually two questions: In the past being patient and relying on organic growth (both in social media and web search) worked quite well. How about these days for organic growth. I guess in 2026 web search was as good as dead? And with budget: what has been the best bang for buck for you in 2026?",
+      "deepenKey": "51031084",
+      "via": null,
+      "signal": {
+        "points": 10,
+        "comments": 8
+      },
+      "publishedAt": "2026-12-24T00:16:49Z",
+      "ref": "I21",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "2f504a0dee",
+      "normUrl": "https://news.ycombinator.com/item?id=51029465",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Open-source alternatives for Claude Code for 100+ subagent flows",
+      "url": "https://news.ycombinator.com/item?id=51029465",
+      "externalUrl": null,
+      "summary": "I currently use Claude Code, spawning hundreds of sub-agents each session. The killer feature that enables this is the dynamic workflows. It essentially writes a dynamic harness on the fly using JavaScript. This lets me accomplish ambitious projects that weren't possible before, especially when combined with memory. (Token costs are more than $1k/day though, and even simple prompts take hours) I'm exploring open-source harnesses that can do this, but so far I'm not happy with what I've tried. (Pi with subagents, OpenCode).",
+      "deepenKey": "51029465",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-23T21:57:02Z",
+      "ref": "I22",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "加密货币",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "337757d3d1",
+      "normUrl": "https://news.ycombinator.com/item?id=51028592",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What should I check out in San Francisco?",
+      "url": "https://news.ycombinator.com/item?id=51028592",
+      "externalUrl": null,
+      "summary": "I'm going there for the first time in my life with my fiance. This place naturally seemed like a good place to ask since I'm on here all the time and with the heavy tech presence in SF I know a lot of users here either live there or are familiar with the city. Any recommendations? From the most basic touristy stuff to really niche deep cuts, I'd love to hear it all.",
+      "deepenKey": "51028592",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 12
+      },
+      "publishedAt": "2026-12-23T20:39:54Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "a4481fc084",
+      "normUrl": "https://github.com/stablyai/orca/issues/47597",
+      "sourceId": "gh-requests",
+      "source": "GitHub 高赞功能请求",
+      "sourceHome": "https://github.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "[Feature]: Live two-way voice chat (and playable voice memos) with Orca Bots",
+      "url": "https://github.com/stablyai/orca/issues/47597",
+      "summary": "### Problem or use case Orca's composer supports speech-to-text dictation (`NativeChatDictationButton.tsx`), which helps when writing a single prompt, but you still stop to read replies and re-trigger dictation every turn. For hands-free brainstorming, morning briefings, or triaging bot items while working in another window or walking with Orca Mobile, a real-time spoken back-and-forth or short playable voice update is much faster than typing and reading.",
+      "signal": {
+        "thumbsUp": 43,
+        "comments": 27,
+        "repo": "stablyai/orca"
+      },
+      "publishedAt": "2026-11-23T11:12:00Z",
+      "ref": "I24",
+      "screen": {
+        "keep": true,
+        "score": 8,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "### Problem or use case Orca's composer supports speech-to-text dictation (`NativeChatDictationButton.tsx`), which helps when writing a single prompt, but you still stop to read replies and re-trigger dictation every turn. For hands-free brainstorming, morning briefings, or triaging bot items while working in another window or walking with Orca Mobile, a real-time spoken back-and-forth or short playable voice update is much faster than typing and reading.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Show HN: Concord – Discord, but Like Vim",
+            "points": 21,
+            "url": "https://news.ycombinator.com/item?id=48322637"
+          }
+        ],
+        "fetchedAt": "2026-12-24T21:26:26.748Z"
+      }
+    },
+    {
+      "id": "540ee21cef",
+      "normUrl": "https://producthunt.com/products/fastdive",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Fastdive",
+      "url": "https://www.producthunt.com/products/fastdive",
+      "summary": "Talk to your Mac: it sees your screen and does the work",
+      "publishedAt": "2026-12-23T20:16:52.000Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Talk to your Mac: it sees your screen and does the work",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-24T21:26:27.224Z"
+      }
+    },
+    {
+      "id": "3c034911ef",
+      "normUrl": "https://producthunt.com/products/skylight-5",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Skylight",
+      "url": "https://www.producthunt.com/products/skylight-5",
+      "summary": "The best open source dynamic island for Windows, Mac & Linux",
+      "publishedAt": "2026-12-24T03:10:34.000Z",
+      "ref": "I26",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The best open source dynamic island for Windows, Mac & Linux",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-24T21:26:47.213Z"
+      }
+    },
+    {
+      "id": "15276cfb9b",
+      "normUrl": "https://producthunt.com/products/n8n-io",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "n8n Werk",
+      "url": "https://www.producthunt.com/products/n8n-io",
+      "summary": "Run coding agents and bots in one open-source workspace",
+      "publishedAt": "2026-12-23T18:21:45.000Z",
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Run coding agents and bots in one open-source workspace",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-24T21:27:07.212Z"
+      }
+    },
+    {
+      "id": "4e3d100483",
+      "normUrl": "https://producthunt.com/products/railway-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Railway Express",
+      "url": "https://www.producthunt.com/products/railway-2",
+      "summary": "Give every coding agent its own copy of your cloud stack",
+      "publishedAt": "2026-12-23T18:20:09.000Z",
+      "ref": "I28",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Give every coding agent its own copy of your cloud stack",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-24T21:27:27.457Z"
+      }
+    },
+    {
+      "id": "4ba27ae308",
+      "normUrl": "https://producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "21st",
+      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+      "summary": "Teach your coding agent your design taste",
+      "publishedAt": "2026-12-23T17:39:21.000Z",
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Teach your coding agent your design taste",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-24T21:27:47.254Z"
+      }
+    },
+    {
+      "id": "eb077d3e94",
+      "normUrl": "https://producthunt.com/products/dji-live-bridge",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Stream My Drone",
+      "url": "https://www.producthunt.com/products/dji-live-bridge",
+      "summary": "Live stream your DJI drone from your phone, no computer",
+      "publishedAt": "2026-12-23T18:16:17.000Z",
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Live stream your DJI drone from your phone, no computer",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-24T21:28:07.476Z"
+      }
+    },
+    {
+      "id": "779af42454",
+      "normUrl": "https://producthunt.com/products/prismfold",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Prismfold",
+      "url": "https://www.producthunt.com/products/prismfold",
+      "summary": "A kaleidoscope camera you play by folding your iPhone",
+      "publishedAt": "2026-12-23T05:20:00.000Z",
+      "ref": "I31",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A kaleidoscope camera you play by folding your iPhone",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-24T21:28:27.284Z"
+      }
+    },
+    {
+      "id": "331095ee2d",
+      "normUrl": "https://producthunt.com/products/plainreq",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "PlainReq",
+      "url": "https://www.producthunt.com/products/plainreq",
+      "summary": "Local Git-native .http API client for VS Code & Cursor",
+      "publishedAt": "2026-12-24T01:44:01.000Z",
+      "ref": "I32",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Local Git-native .http API client for VS Code & Cursor",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-24T21:28:47.278Z"
+      }
+    },
+    {
+      "id": "0a23fa5dd4",
+      "normUrl": "https://producthunt.com/products/flights-by-the-weather-channel",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Flights by The Weather Channel",
+      "url": "https://www.producthunt.com/products/flights-by-the-weather-channel",
+      "summary": "Know why your flight is late, not only that it is",
+      "publishedAt": "2026-12-23T18:15:22.000Z",
+      "ref": "I33",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Know why your flight is late, not only that it is",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Tell HN: I grew Visa List to $5k per month in a year",
+            "points": 226,
+            "url": "https://news.ycombinator.com/item?id=21796088"
+          }
+        ],
+        "fetchedAt": "2026-12-24T21:29:07.533Z"
+      }
+    },
+    {
+      "id": "56a6abfd9b",
+      "normUrl": "https://producthunt.com/products/opensurgery",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "OpenSurgery",
+      "url": "https://www.producthunt.com/products/opensurgery",
+      "summary": "Take over a simulated gallbladder operation in your browser",
+      "publishedAt": "2026-12-23T13:19:59.000Z",
+      "ref": "I34",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Take over a simulated gallbladder operation in your browser",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-24T21:29:27.314Z"
+      }
+    },
+    {
+      "id": "318736352c",
+      "normUrl": "https://producthunt.com/products/clips-collect",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Clips Collect",
+      "url": "https://www.producthunt.com/products/clips-collect",
+      "summary": "Chord diagrams that sync to your guitar videos",
+      "publishedAt": "2026-12-23T20:02:40.000Z",
+      "ref": "I35",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Chord diagrams that sync to your guitar videos",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Scratchpad: Rapid prototyping from UI elements you clip/collect from the web",
+            "points": 52,
+            "url": "https://news.ycombinator.com/item?id=4580481"
+          },
+          {
+            "title": "David Walker's Paper Clip Collection",
+            "points": 36,
+            "url": "https://news.ycombinator.com/item?id=45134404"
+          }
+        ],
+        "fetchedAt": "2026-12-24T21:29:48.656Z"
+      }
+    },
+    {
+      "id": "fa72fb5abf",
+      "normUrl": "https://producthunt.com/products/roblox",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Roblox Build",
+      "url": "https://www.producthunt.com/products/roblox",
+      "summary": "Describe a game and Roblox builds it, right on your phone",
+      "publishedAt": "2026-12-23T17:44:23.000Z",
+      "ref": "I36",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Describe a game and Roblox builds it, right on your phone",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-24T21:30:18.212Z"
+      }
+    },
+    {
+      "id": "facc37ac0c",
+      "normUrl": "https://producthunt.com/products/git-gp",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "git.gp",
+      "url": "https://www.producthunt.com/products/git-gp",
+      "summary": "Turn your GitHub commits into a racing game",
+      "publishedAt": "2026-12-21T18:15:49.000Z",
+      "ref": "I37",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "094cb8b07f",
+      "normUrl": "https://news.ycombinator.com/item?id=51039292",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms",
+      "url": "https://news.ycombinator.com/item?id=51039292",
+      "externalUrl": "https://github.com/anthod0/fast-prompt-guard",
+      "summary": null,
+      "deepenKey": "51039292",
+      "via": null,
+      "signal": {
+        "points": 9,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-24T16:04:57Z",
+      "ref": "I38",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "8ce43c5a1e",
+      "normUrl": "https://github.com/google-gemini/demolab",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "summary": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "signal": {
+        "language": "JavaScript",
+        "points": 550
+      },
+      "publishedAt": null,
+      "ref": "I39",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-24T21:30:27.167Z"
+      }
+    },
+    {
+      "id": "4747a804fd",
+      "normUrl": "https://github.com/stablyai/orca",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "signal": {
+        "language": "TypeScript",
+        "points": 3015
+      },
+      "publishedAt": null,
+      "ref": "I40",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Show HN: Open Source 'Conductor + Ghostty'",
+            "points": 21,
+            "url": "https://news.ycombinator.com/item?id=47549197"
+          },
+          {
+            "title": "Show HN: Distr 2.0 – A year of learning how to ship to customer environments",
+            "points": 101,
+            "url": "https://news.ycombinator.com/item?id=46958742"
+          }
+        ],
+        "fetchedAt": "2026-12-24T21:30:31.657Z"
+      }
+    },
+    {
+      "id": "951e467dcf",
+      "normUrl": "https://github.com/f/prompts.chat",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "signal": {
+        "language": "MDX",
+        "points": 146
+      },
+      "publishedAt": null,
+      "ref": "I41",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Show HN: A simple ChatGPT prompt builder",
+            "points": 280,
+            "url": "https://news.ycombinator.com/item?id=39201182"
+          },
+          {
+            "title": "ChatGPT Prompts",
+            "points": 182,
+            "url": "https://news.ycombinator.com/item?id=33933933"
+          },
+          {
+            "title": "ChatGPT3 Prompt Engineering",
+            "points": 131,
+            "url": "https://news.ycombinator.com/item?id=34702915"
+          }
+        ],
+        "fetchedAt": "2026-12-24T21:30:35.618Z"
+      }
+    },
+    {
+      "id": "e2820020cd",
+      "normUrl": "https://github.com/BerriAI/litellm",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "signal": {
+        "language": "Python",
+        "points": 80
+      },
+      "publishedAt": null,
+      "ref": "I42",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Tell HN: Litellm 1.82.7 and 1.82.8 on PyPI are compromised",
+            "points": 938,
+            "url": "https://news.ycombinator.com/item?id=47501426"
+          },
+          {
+            "title": "Show HN: GoModel – an open-source AI gateway in Go",
+            "points": 217,
+            "url": "https://news.ycombinator.com/item?id=47849097"
+          },
+          {
+            "title": "Show HN: liteLLM Proxy Server: 50+ LLM Models, Error Handling, Caching",
+            "points": 140,
+            "url": "https://news.ycombinator.com/item?id=37095542"
+          }
+        ],
+        "fetchedAt": "2026-12-24T21:30:40.143Z"
+      }
+    },
+    {
+      "id": "10ba719313",
+      "normUrl": "https://github.com/anthropics/skills",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "summary": "Public repository for Agent Skills",
+      "signal": {
+        "language": "Python",
+        "points": 417
+      },
+      "publishedAt": null,
+      "ref": "I43",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Public repository for Agent Skills",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-24T21:30:43.711Z"
+      }
+    },
+    {
+      "id": "025f7fa143",
+      "normUrl": "https://github.com/pingdotgg/t3code",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "summary": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "signal": {
+        "language": "TypeScript",
+        "points": 1050
+      },
+      "publishedAt": null,
+      "ref": "I44",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The best way to control Claude Code, Codex and more from any computer or phone",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Show HN: Assert – A new way to review software",
+            "points": 64,
+            "url": "https://news.ycombinator.com/item?id=50957838"
+          }
+        ],
+        "fetchedAt": "2026-12-24T21:30:47.365Z"
+      }
+    },
+    {
+      "id": "8cd0995ef5",
+      "normUrl": "https://github.com/anthropics/sandbox-runtime",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "anthropics/sandbox-runtime",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "summary": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "signal": {
+        "language": "TypeScript",
+        "points": 429
+      },
+      "publishedAt": null,
+      "ref": "I45",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-24T21:30:51.295Z"
+      }
+    },
+    {
+      "id": "1b46258de1",
+      "normUrl": "https://github.com/pydantic/monty",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "summary": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "signal": {
+        "language": "Rust",
+        "points": 124
+      },
+      "publishedAt": null,
+      "ref": "I46",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "A secure Python sandbox, written in Rust, for code written by AI.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "monty-go: Pure-Go wrapper for Pydantic's Monty Python Interpreter",
+            "points": 56,
+            "url": "https://news.ycombinator.com/item?id=49497928"
+          }
+        ],
+        "fetchedAt": "2026-12-24T21:30:53.519Z"
+      }
+    },
+    {
+      "id": "9490666391",
+      "normUrl": "https://github.com/Thysrael/Horizon",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "signal": {
+        "language": "Python",
+        "points": 360
+      },
+      "publishedAt": null,
+      "ref": "I47",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-24T21:30:56.454Z"
+      }
+    },
+    {
+      "id": "ecfe6d5e68",
+      "normUrl": "https://github.com/x119/OpenIHU",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "x119/OpenIHU",
+      "url": "https://github.com/x119/OpenIHU",
+      "summary": "Take control of your Volvo.",
+      "signal": {
+        "language": "Python",
+        "points": 37
+      },
+      "publishedAt": null,
+      "ref": "I48",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Take control of your Volvo.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Opening Windows in Linux with sockets, bare hands and 200 lines of C",
+            "points": 265,
+            "url": "https://news.ycombinator.com/item?id=40303661"
+          },
+          {
+            "title": "Ask HN: What is the misunderstood difference between X-Windows and Wayland?",
+            "points": 10,
+            "url": "https://news.ycombinator.com/item?id=41767394"
+          }
+        ],
+        "fetchedAt": "2026-12-24T21:30:58.196Z"
+      }
+    }
+  ],
+  "deepenedAt": "2026-12-24T21:30:58.196Z"
+}

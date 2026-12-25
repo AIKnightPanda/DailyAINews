@@ -1,0 +1,2211 @@
+{
+  "issue": "2026-12-26",
+  "builtAt": "2026-12-25T21:27:16.219Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 100,
+    "added": 52,
+    "kept": 52,
+    "dropped": 48,
+    "pool": 52,
+    "screened": 48,
+    "candidates": 23,
+    "demandCandidates": 3,
+    "supplyCandidates": 20
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-25T21:16:47Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-25T21:17:12Z https://rs）；is there a tool that（HTTP 404：2026-12-25T21:18:23Z https://rs）；someone should build（HTTP 404：2026-12-25T21:19:08Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-25T21:20:18Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 6,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-25T21:21:03Z https://rs）；we are paying for（HTTP 404：2026-12-25T21:22:14Z https://rs）；quoted us（HTTP 404：2026-12-25T21:23:24Z https://rs）；per seat per month（HTTP 404：2026-12-25T21:24:09Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-25T21:25:20Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-25T21:26:05Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-25T21:27:15Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 0,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 8,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 15,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 0,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "b10eee39ed",
+      "normUrl": "https://news.ycombinator.com/item?id=51053147",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "externalUrl": null,
+      "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year? As for myself, I've finally read A Tale of Two Cities, by Charles Dickens. The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow.",
+      "deepenKey": "51053147",
+      "via": null,
+      "signal": {
+        "points": 11,
+        "comments": 26
+      },
+      "publishedAt": "2026-12-25T19:53:20Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 6,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year? As for myself, I've finally read A Tale of Two Cities, by Charles Dickens. The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow. It's the first thriller/crime series I've read in a long time and it made me want to read more of this sort of stories. I attempted James Joyce's Ulysses for the third time and at this point I'm ready to accept that it's not for me. The last book I've read this year that I'd recommend is The Red and the Black by Stendhal. I picked it up somewhat randomly at the bookstore and enjoyed it more than I thought I would.",
+        "comments": [
+          {
+            "text": "Project Hail Mary, but only after watching the movie."
+          },
+          {
+            "text": "Babel by rf kuang A tainted cup by robert bennet jackson, hard recomend"
+          },
+          {
+            "text": "Sun Eater series by Christopher Ruocchio. The first book is a slow burn, but after that it's a rocket ship"
+          },
+          {
+            "text": "Norwegian Wood was really readable. Murakami. Trying Pachinko now but not super engaged. Got the first ever sci-fi Booker prize winner book also on the go, by John Harrison. The Wake was a standout book from a few years back if you want something different. Give us your own reading list, and change this to Ask HN."
+          },
+          {
+            "text": "Agrippa, by Robert Harris The DS Cross mysteries, by Tim Sullivan Murderbot Diaries: Platform Decay, by Martha Wells"
+          },
+          {
+            "text": "1. The Road by Cormac McCarthy 2. Things Fall Apart by Chinua Achebe 3. Harry Potter and the Philosopher's Stone by J. K. Rowling 4. Harry Potter and the Chamber of Secrets by J. K. Rowling 5. The Metamorphosis by Franz Kafka"
+          },
+          {
+            "text": "I use up all my mental energies on whatever I am working on. So I mostly prefer light reading content. Currently reading British detective fiction from the first half of the 20th century. Discovered an author called John Bude ( https://www.fadedpage.com/csearch.php?author=Elmore%2C%20Ern... ). Will start with Freeman Wills Crofts next. I started reading a random volume of Clive Barker's Books of Blood but the first story itself is too damn dark. Someone suggested Iain M Bank's Culture series and I might pick that up some time. And this is stuff I can reread any number of times: - Nero Wolfe by Rex Stout - Perry Mason and Cool & Lam by Erle Stanley Gardner - anything by Agatha Christie - anything by PG Wodehouse"
+          },
+          {
+            "text": "East of Eden for the 3rd time, Triple by Ken Follett - fascinating story touching on Operation Plumbat, Atonement"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: What fiction books have you been reading in 2026?",
+            "points": 22,
+            "url": "https://news.ycombinator.com/item?id=51053147"
+          },
+          {
+            "title": "Ask HN: Which audiobooks did/do you like?",
+            "points": 22,
+            "url": "https://news.ycombinator.com/item?id=18783273"
+          },
+          {
+            "title": "Ask HN: What books have been worth your time?",
+            "points": 36,
+            "url": "https://news.ycombinator.com/item?id=43611474"
+          }
+        ],
+        "fetchedAt": "2026-12-25T21:27:17.981Z"
+      }
+    },
+    {
+      "id": "10f1a0bf58",
+      "normUrl": "https://news.ycombinator.com/item?id=51053043",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How to use left over tokens of LLM subscriptions",
+      "url": "https://news.ycombinator.com/item?id=51053043",
+      "externalUrl": null,
+      "summary": "Sometimes I still have larger amounts of tokens left over before the reset of my subscription plan. Sometimes I come up with interesting and explorative projects I then implement. But sometimes I do not really have the time or motivation to come up with new projects, so I am looking for a useful way to use my tokens. I thought about running a looped agents which improve my knowledge vault(verification of notes against sources), check my existing projects for bugs; does explorative work in fields I am interested, look for dead code, update documentations. Do you have more interesting ideas?",
+      "deepenKey": "51053043",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-25T19:42:37Z",
+      "ref": "I2",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "心理求助",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "9512a5ea18",
+      "normUrl": "https://news.ycombinator.com/item?id=51052999",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Am I the only one who finds today's HN difficult to look at?",
+      "url": "https://news.ycombinator.com/item?id=51052999",
+      "externalUrl": null,
+      "summary": "The alternating green and red green entry numbers, while festive, make it much more difficult for me to view HN.",
+      "deepenKey": "51052999",
+      "via": null,
+      "signal": {
+        "points": 7,
+        "comments": 12
+      },
+      "publishedAt": "2026-12-25T19:38:50Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": 1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d49bfca7e1",
+      "normUrl": "https://news.ycombinator.com/item?id=51052787",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Hey DigitalOcean, Vultr etc., we need to talk",
+      "url": "https://news.ycombinator.com/item?id=51052787",
+      "externalUrl": null,
+      "summary": "I think most of us will agree that a lot of script kiddies/AI scanners/Spammers are running on DigitalOcean/Vultr etc. I would argue that may be even 8/10 of them are using these severs. I am not talking about sophisticated attacks but the script kiddies. I almost never see an aws server in logs but DigitalOcean/Vultr are everywhere. Do they just not care or are they really this bad at stopping spam/abuse ? As the cyberattacks are going to get even worse, can someone please tell them to figure this out ?",
+      "deepenKey": "51052787",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-25T19:14:05Z",
+      "ref": "I4",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "c837646a23",
+      "normUrl": "https://news.ycombinator.com/item?id=51052260",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How much do you review AI code?",
+      "url": "https://news.ycombinator.com/item?id=51052260",
+      "externalUrl": null,
+      "summary": "I used to review every line of my own code and my peers’. With AI, I had to stop reading all code changes. It was exhausting. These days, I skim and look for incorrect assumptions. I settle for a high-level understanding of how the codebase works (at the level of a sequence diagram). It feels like all I can do to keep up with the rate of change. How do you navigate this?",
+      "deepenKey": "51052260",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-25T18:22:08Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "07df2d03d0",
+      "normUrl": "https://news.ycombinator.com/item?id=51052236",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "I need a web for file transfer a 200 GB game fast does anyone knows how?",
+      "url": "https://news.ycombinator.com/item?id=51052236",
+      "externalUrl": null,
+      "summary": "Pls Free of course fast and easyy",
+      "deepenKey": "51052236",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-25T18:20:03Z",
+      "ref": "I6",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "5ec047bb0c",
+      "normUrl": "https://news.ycombinator.com/item?id=51052232",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why Is Claude \"Lazy\"?",
+      "url": "https://news.ycombinator.com/item?id=51052232",
+      "externalUrl": null,
+      "summary": "Over and over again I hear about Claude picking the lazy fix over doing it properly. In my half year using various other models (Neon, DeepSeek v4, incl. various open models via local inference) I have never run into an issue where the model was \"lazy\". Certainly smaller local models would often have shorter attention windows and lack the depth of knowledge endemic to larger frontier models, but again, I've never had an issue where a shortcut was taken.",
+      "deepenKey": "51052232",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-25T18:19:12Z",
+      "ref": "I7",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "34fa612377",
+      "normUrl": "https://news.ycombinator.com/item?id=51052163",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "url": "https://news.ycombinator.com/item?id=51052163",
+      "externalUrl": null,
+      "summary": "Artificial Intelligence is supercharging cyberattacks, which are hitting the business world daily, shuttering everything from retirement accounts to assembly lines and refrigerators at a French supermarket chain. But while the number of incidents is multiplying, the tactics being used are very familiar. “The attacks are not so sophisticated,” said Lior Div, CEO of AI security startup 7AI. “They are just fast and furious.” Hackers are entering IT systems because humans remain susceptible to age-old mistakes, like phishing emails and weak passwords.",
+      "deepenKey": "51052163",
+      "via": null,
+      "signal": {
+        "points": 7,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-25T18:11:04Z",
+      "ref": "I8",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "7e3c76b63f",
+      "normUrl": "https://news.ycombinator.com/item?id=51051472",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Are we going to change how we interact with computers?",
+      "url": "https://news.ycombinator.com/item?id=51051472",
+      "externalUrl": null,
+      "summary": "Ever since ChatGPT came out in late 2022, the world has changed. We could finally talk with computers and get a useful response back. Ever since then we came to the point where Codex, Claude and alike can literally replace Software Developers and it goes even further. You don't have to manually interact with devices anymore to get things done. Are we going to see a complete evolution away from our current understanding of HCI or HIG to something completely different? Unimaginable yet until it hits the market?",
+      "deepenKey": "51051472",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-25T17:12:06Z",
+      "ref": "I9",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [
+          "在用笨办法凑合"
+        ],
+        "detail": {
+          "signal": 4,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "70d830cfca",
+      "normUrl": "https://news.ycombinator.com/item?id=51051232",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What would make you participate in an AI-at-home?",
+      "url": "https://news.ycombinator.com/item?id=51051232",
+      "externalUrl": null,
+      "summary": "I wonder about the motivations of participating in a collaborative AI inference project. The HN crowd is particularly interesting because visitors are AI literate and with various backgrounds (tech founders, AI power users, tinkerers, engineers, etc.). If there was a way you could contribute to a distributed inference project, what would make you point your agents to it ? The motivations and the goals, what you want to put into/get out of it, or anything else. Philosophical answers have a special place in my heart too. Thanks for participating!",
+      "deepenKey": "51051232",
+      "via": null,
+      "signal": {
+        "points": 11,
+        "comments": 8
+      },
+      "publishedAt": "2026-12-25T16:46:04Z",
+      "ref": "I10",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "2eec4e4e77",
+      "normUrl": "https://news.ycombinator.com/item?id=51051006",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "The oldest post on Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51051006",
+      "externalUrl": null,
+      "summary": "The oldest HN post is here: https://news.ycombinator.com/item?id=1",
+      "deepenKey": "51051006",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 6
+      },
+      "publishedAt": "2026-12-25T16:24:02Z",
+      "ref": "I11",
+      "screen": {
+        "keep": true,
+        "score": 0,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "577c38c995",
+      "normUrl": "https://news.ycombinator.com/item?id=51050983",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Christmas HN Edition?",
+      "url": "https://news.ycombinator.com/item?id=51050983",
+      "externalUrl": null,
+      "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things.",
+      "deepenKey": "51050983",
+      "via": null,
+      "signal": {
+        "points": 112,
+        "comments": 49
+      },
+      "publishedAt": "2026-12-25T16:21:43Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "7b37919292",
+      "normUrl": "https://news.ycombinator.com/item?id=51050933",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "SoftBank pauses SB Energy IPO, casting doubt on $500B Ohio AI data center",
+      "url": "https://news.ycombinator.com/item?id=51050933",
+      "externalUrl": null,
+      "summary": "Three AI infrastructure stories converged this week, and together they point to how circular some of the sector's capital backing has become. SoftBank paused the IPO of SB Energy, the unit developing what was billed as the world's largest AI data center: an 8-gigawatt, $500 billion complex in Ohio. That listing was central to financing the project. Without it, OpenAI's 20-year, $430 billion lease on the site and Nvidia's credit backstop of up to $105 billion are resting on financing that hasn't fully materialized, because SB Energy itself can't yet raise what it needs to build.",
+      "deepenKey": "51050933",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-25T16:17:03Z",
+      "ref": "I13",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "1449a57585",
+      "normUrl": "https://news.ycombinator.com/item?id=51050610",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Are you giving agents access to Mac keychain",
+      "url": "https://news.ycombinator.com/item?id=51050610",
+      "externalUrl": null,
+      "summary": "My agents interact with the keychain via `security ` command. If i \"allways allow\" security on a keychain entry, then any command calling security will have access to them, even malware installed via supply-chain attacks. How are you dealing with that?",
+      "deepenKey": "51050610",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-25T15:44:18Z",
+      "ref": "I14",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "4f2ac1f041",
+      "normUrl": "https://news.ycombinator.com/item?id=51050528",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "externalUrl": null,
+      "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine? That would explain these subsidized $20/$200 subscriptions.",
+      "deepenKey": "51050528",
+      "via": null,
+      "signal": {
+        "points": 206,
+        "comments": 141
+      },
+      "publishedAt": "2026-12-25T15:34:21Z",
+      "ref": "I15",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine? That would explain these subsidized $20/$200 subscriptions.",
+        "comments": [
+          {
+            "text": "I'd guess test and validation datasets are also made from \"not for training\" data. I have no actual insights though."
+          },
+          {
+            "text": "They are rushing to singularity. They literally pirated anything they can find. Why should they care about their own policy?"
+          },
+          {
+            "text": "Big AI always talk about privacy compliance for business and enterprise tier but I don't know how what they talk can be verified independently by a trusted 3rd party ? Any one know pls guide me?"
+          },
+          {
+            "text": "So a friend of mine who works for anthropic had a visceral reaction to my probing saying that they absolutely dont do that. I think the reality is that most of the good ideas have been permeating public code and repositories. If you have a good idea, odds are that someone has not only started building it, but already has a public repo. We may have reached the point where They don't need to"
+          },
+          {
+            "text": "No, if you opt out they are not using your data to solve problems that are alike to it. Two points: 1. They probably never train on the exact inputs that users submit even when they are opted-in. This is too risky given that users could upload maliciously crafted content. Everything gets rewritten and redacted before using it for training. But, this is only happening for people who they have permission to train on. 2. When they say improving services and conduct research they probably mean things other than model training. For example, they could do a study to see how much more or less users use the service when latency is improved or degraded and they might use your account for that even though you haven't opted in for your data to be used in model training."
+          },
+          {
+            "text": "They had no problem bulk for-profit piracy, which is a criminal offense. They dont care one whit about some check-box or slider saying \"I TOTALLY WONT USE ANY OF YOUR DATA\". Its at best a placebo."
+          },
+          {
+            "text": "Genuine question - Is there any evidence, other than pricing relative to API usage, to suggest that the subscription plans are subsidized/loss-leader? I see this being apparently taken as fact in a great many places, but I haven't seen any justification that doesn't boil down to speculation about inference costs vs API rates? To be clear, I could readily believe that they're running them as a loss-leader - I'm just not sure where the conviction that's the case is coming from."
+          },
+          {
+            "text": "Sounds unlikely. But Claude is showing me that \"How's Claude doing this session?\" ribbon quite often lately, and I wouldn't be surprised if by answering I consent to them doing something with the session data."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+            "points": 209,
+            "url": "https://news.ycombinator.com/item?id=51050528"
+          }
+        ],
+        "fetchedAt": "2026-12-25T21:27:16.987Z"
+      }
+    },
+    {
+      "id": "5b7690be3a",
+      "normUrl": "https://news.ycombinator.com/item?id=51050386",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Cyberattacks and data breaches – what do you do?",
+      "url": "https://news.ycombinator.com/item?id=51050386",
+      "externalUrl": null,
+      "summary": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity? Have you removed unused accounts/apps?",
+      "deepenKey": "51050386",
+      "via": null,
+      "signal": {
+        "points": 84,
+        "comments": 67
+      },
+      "publishedAt": "2026-12-25T15:19:36Z",
+      "ref": "I16",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9669fd3d81",
+      "normUrl": "https://news.ycombinator.com/item?id=51049713",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What's up with all the AI hate?",
+      "url": "https://news.ycombinator.com/item?id=51049713",
+      "externalUrl": null,
+      "summary": "Every day, someone or few people will appear on random social channels, hating AI and calling others’ work “slop” being derogatory and disrespectful of their effort and usage of the technology. Why is this happening in the industry? Anyone else experiencing this wave of negativity and toxicity?",
+      "deepenKey": "51049713",
+      "via": null,
+      "signal": {
+        "points": 22,
+        "comments": 37
+      },
+      "publishedAt": "2026-12-25T14:06:50Z",
+      "ref": "I17",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "3b39775d16",
+      "normUrl": "https://news.ycombinator.com/item?id=51049608",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What Will Change Everything?",
+      "url": "https://news.ycombinator.com/item?id=51049608",
+      "externalUrl": null,
+      "summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on [edge.org](https://www.edge.org/annual-question/what-will-change-everything) Intro: What game-changing scientific ideas and developments do you expect to live to see? - John Brockman Previous entries in the series: - December 13th, 2026 | What are you optimistic about? (https://news.ycombinator.com/item?id=50872798) - December 14th, 2026 | What questions are you asking yourself?",
+      "deepenKey": "51049608",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-25T13:54:29Z",
+      "ref": "I18",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "5e31cf1b44",
+      "normUrl": "https://news.ycombinator.com/item?id=51048950",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Bitbucket deleted my years old repositories without warning",
+      "url": "https://news.ycombinator.com/item?id=51048950",
+      "externalUrl": null,
+      "summary": "I have several hobby projects dating back few years ago in 2012. I didn't log in for few years I would say that's my fault but today, to my surprise, all my repositories were deleted and there's no communication in my email inbox warning me about my repositories being deleted. Support is of course useless and unreachable.",
+      "deepenKey": "51048950",
+      "via": null,
+      "signal": {
+        "points": 159,
+        "comments": 64
+      },
+      "publishedAt": "2026-12-25T12:47:03Z",
+      "ref": "I19",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I have several hobby projects dating back few years ago in 2012. I didn't log in for few years I would say that's my fault but today, to my surprise, all my repositories were deleted and there's no communication in my email inbox warning me about my repositories being deleted. Support is of course useless and unreachable.",
+        "comments": [
+          {
+            "text": "Same thing happened with me. Learned it the hard way. This is why i bought an external disk and i backup everything (even github repos)."
+          },
+          {
+            "text": "I suppose issues and other stuff wouldn't be recovered, but pushing from local back to another host would at least get you going again."
+          },
+          {
+            "text": "Sorry that happened and while I’m no fan of their tools I did get at least two warnings about the deletion in my email."
+          },
+          {
+            "text": "Yikes, this is how I find out. Oh well, I think I either have those projects on my machine or they weren't important."
+          },
+          {
+            "text": "It happened to me as well. Luckily, I don't need or care about whatever projects I had on there, but it still surprised me when I got an email on the 9th telling me they'd been deleted. There was no warning at all."
+          },
+          {
+            "text": "I definitely got warning emails that my old repo was getting deleted"
+          },
+          {
+            "text": "Same for me. They deleted my old account after sending only one email with the ambiguous title \"Upcoming changes to Free Bitbucket workspaces,\" which I completely overlooked. And then they sent me \"Your Bitbucket workspace was permanently deleted.\" Well, I understand they have limited resources, but they should've communicated much more clearly."
+          },
+          {
+            "text": "Data sovereignty and ownership is quite tricky these days with insane increase in cost of RAM, disk, and computing and hence computing devices. One option is to have more than one copy of data online (orginal —> some mirror) and too many backups, again, online – and it will be yet another kind of lock or dependency, not only the case that those prices also start increasingly significantly."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+            "points": 159,
+            "url": "https://news.ycombinator.com/item?id=51048950"
+          }
+        ],
+        "fetchedAt": "2026-12-25T21:27:17.562Z"
+      }
+    },
+    {
+      "id": "8769bb6e99",
+      "normUrl": "https://news.ycombinator.com/item?id=51048140",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Is it possible to rewrite legacy project with AI?",
+      "url": "https://news.ycombinator.com/item?id=51048140",
+      "externalUrl": null,
+      "summary": "I didn’t find too many topics about rewriting old legacy projects on HN. And I believe everyone has this pain. But who really did it and did successfully? I guess it should be done in many automated steps. One Claude session obviously is not enough for huge projects. How did you prove, what the final result do the same without bugs? Parity test are mandatory, but it’s probably not enough.",
+      "deepenKey": "51048140",
+      "via": null,
+      "signal": {
+        "points": 7,
+        "comments": 11
+      },
+      "publishedAt": "2026-12-25T10:41:41Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "8d1da0a472",
+      "normUrl": "https://news.ycombinator.com/item?id=51047992",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Code is now cheap, but our ideas are not, save them with your code",
+      "url": "https://news.ycombinator.com/item?id=51047992",
+      "externalUrl": null,
+      "summary": "Hi, I want to share with you a tool I vibed while vibe all my other projects. The name is Atrain (https://liyu1981.github.io/atrain), and it is a tool help to archive our conversations with agent in the same git repo (well, if you are vibing without even git it, you can close this post now :)). My idea is simple: I want to preserve my conversations with agent as those are now the precious ideas I have for guiding the project, so why not save them together with the code in same git repo.",
+      "deepenKey": "51047992",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-25T10:15:06Z",
+      "ref": "I21",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "6569df83df",
+      "normUrl": "https://news.ycombinator.com/item?id=51047479",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How to Deal with AI Anxiety",
+      "url": "https://news.ycombinator.com/item?id=51047479",
+      "externalUrl": null,
+      "summary": "Merry Christmas. I am pretty young and I am scared of the futur with ai, whats the job market look like. Will ai take over. I am the only one and how are you guys dealing with it? Looking for advice.",
+      "deepenKey": "51047479",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-25T08:38:57Z",
+      "ref": "I22",
+      "screen": {
+        "keep": true,
+        "score": 2,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "bbb9979258",
+      "normUrl": "https://news.ycombinator.com/item?id=51046999",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How do you run your AI agents?",
+      "url": "https://news.ycombinator.com/item?id=51046999",
+      "externalUrl": null,
+      "summary": "Just out of curiosity: - Are you running the agent as-is, or inside a microVM or a sandbox? - What kind of access control are you putting in place for your agent? Be it your local or a deployed one - And one final one, do you trust it with your credentials and session IDs?",
+      "deepenKey": "51046999",
+      "via": null,
+      "signal": {
+        "points": 7,
+        "comments": 4
+      },
+      "publishedAt": "2026-12-25T07:14:17Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d608348036",
+      "normUrl": "https://news.ycombinator.com/item?id=51046492",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How on Earth do you begin to study for staff interviews?",
+      "url": "https://news.ycombinator.com/item?id=51046492",
+      "externalUrl": null,
+      "summary": "This post is a combination of soliciting feedback and venting. I haven't seen a recent thread on complaining about interviewing, so I thought I'd start one. Long story short, I've been working for a FAANG for 7 years and want to find a new staff level job, but have no idea how to begin preparing for interviews. I'm trying to simultaneously get a large increase in compensation and change from low-level embedded/kernel drivers to doing something like inference optimization.",
+      "deepenKey": "51046492",
+      "via": null,
+      "signal": {
+        "points": 12,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-25T05:45:37Z",
+      "ref": "I24",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "74eaea7ff3",
+      "normUrl": "https://producthunt.com/products/comilla",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Comilla",
+      "url": "https://www.producthunt.com/products/comilla",
+      "summary": "Type on your Mac by moving your lips, no microphone",
+      "publishedAt": "2026-12-24T16:55:54.000Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Type on your Mac by moving your lips, no microphone",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-25T21:27:20.087Z"
+      }
+    },
+    {
+      "id": "516de625a9",
+      "normUrl": "https://producthunt.com/products/elevencreative-by-elevenlabs",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Apps in ElevenCreative",
+      "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+      "summary": "Turn the creative work you repeat into a one-click tool",
+      "publishedAt": "2026-12-24T13:52:45.000Z",
+      "ref": "I26",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Turn the creative work you repeat into a one-click tool",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-25T21:27:40.314Z"
+      }
+    },
+    {
+      "id": "4fac6d37bf",
+      "normUrl": "https://producthunt.com/products/hunted-space",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Hunted Space 3",
+      "url": "https://www.producthunt.com/products/hunted-space",
+      "summary": "Your Product Hunt HQ: early stats, insights and dashboards",
+      "publishedAt": "2026-12-15T15:10:23.000Z",
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Your Product Hunt HQ: early stats, insights and dashboards",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-25T21:28:00.434Z"
+      }
+    },
+    {
+      "id": "44d9746323",
+      "normUrl": "https://producthunt.com/products/pushary",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Pushary for Partners",
+      "url": "https://www.producthunt.com/products/pushary",
+      "summary": "Bring users back when your AI agent needs their OK",
+      "publishedAt": "2026-12-14T14:08:15.000Z",
+      "ref": "I28",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Bring users back when your AI agent needs their OK",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-25T21:28:20.328Z"
+      }
+    },
+    {
+      "id": "5e07d50d48",
+      "normUrl": "https://producthunt.com/products/bun-4",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Bun 1.5",
+      "url": "https://www.producthunt.com/products/bun-4",
+      "summary": "Compile TypeScript and JavaScript to native executables",
+      "publishedAt": "2026-12-24T16:59:58.000Z",
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Compile TypeScript and JavaScript to native executables",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-25T21:28:40.082Z"
+      }
+    },
+    {
+      "id": "e728c69b2b",
+      "normUrl": "https://producthunt.com/products/hey-mint",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Hey Mint",
+      "url": "https://www.producthunt.com/products/hey-mint",
+      "summary": "Open-source voice assistant that lives in your Mac's notch",
+      "publishedAt": "2026-12-24T21:16:34.000Z",
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Open-source voice assistant that lives in your Mac's notch",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-25T21:29:00.099Z"
+      }
+    },
+    {
+      "id": "95a871577b",
+      "normUrl": "https://producthunt.com/products/vercel",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Vercel Drives",
+      "url": "https://www.producthunt.com/products/vercel",
+      "summary": "Persistent file storage for AI agents without a sandbox",
+      "publishedAt": "2026-12-24T16:22:47.000Z",
+      "ref": "I31",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Persistent file storage for AI agents without a sandbox",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Show HN: Stop paying for Dropbox/Google Drive, use your own S3 bucket instead",
+            "points": 252,
+            "url": "https://news.ycombinator.com/item?id=47673394"
+          },
+          {
+            "title": "Show HN: Drive any macOS app in the background without stealing the cursor",
+            "points": 192,
+            "url": "https://news.ycombinator.com/item?id=47936312"
+          },
+          {
+            "title": "Show HN: Metorial (YC F25) – Vercel for MCP",
+            "points": 59,
+            "url": "https://news.ycombinator.com/item?id=45580771"
+          }
+        ],
+        "fetchedAt": "2026-12-25T21:29:20.435Z"
+      }
+    },
+    {
+      "id": "8b17db72d9",
+      "normUrl": "https://producthunt.com/products/airgen",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Airgen",
+      "url": "https://www.producthunt.com/products/airgen",
+      "summary": "Self-improving AI agent teams in your own cloud",
+      "publishedAt": "2026-12-23T10:49:38.000Z",
+      "ref": "I32",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Self-improving AI agent teams in your own cloud",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-25T21:29:40.134Z"
+      }
+    },
+    {
+      "id": "9df5df7720",
+      "normUrl": "https://producthunt.com/products/creature-lab",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Creature Lab",
+      "url": "https://www.producthunt.com/products/creature-lab",
+      "summary": "Turn a robot's fall into a regression test",
+      "publishedAt": "2026-12-08T08:01:47.000Z",
+      "ref": "I33",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Turn a robot's fall into a regression test",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-25T21:30:00.150Z"
+      }
+    },
+    {
+      "id": "83d657ab6a",
+      "normUrl": "https://producthunt.com/products/fixa-dev",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Fixa 2.0",
+      "url": "https://www.producthunt.com/products/fixa-dev",
+      "summary": "Assign it work like a teammate, get back a pull request",
+      "publishedAt": "2026-12-14T05:37:11.000Z",
+      "ref": "I34",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Assign it work like a teammate, get back a pull request",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-25T21:30:20.160Z"
+      }
+    },
+    {
+      "id": "25ee88c9a0",
+      "normUrl": "https://producthunt.com/products/langchain",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "LangChain raven-1",
+      "url": "https://www.producthunt.com/products/langchain",
+      "summary": "Evaluate agent trajectories with answers tied to evidence",
+      "publishedAt": "2026-12-16T17:46:47.000Z",
+      "ref": "I35",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "149e5e09a8",
+      "normUrl": "https://producthunt.com/products/diffkind",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Diffkind",
+      "url": "https://www.producthunt.com/products/diffkind",
+      "summary": "Catch broken API calls and get draft PRs when APIs change",
+      "publishedAt": "2026-12-21T15:35:16.000Z",
+      "ref": "I36",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "ad0ffedaa1",
+      "normUrl": "https://producthunt.com/products/key-weave",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Key Weave",
+      "url": "https://www.producthunt.com/products/key-weave",
+      "summary": "Offline two-hand piano accompaniment plugin (VST3/AU)",
+      "publishedAt": "2026-12-18T06:16:02.000Z",
+      "ref": "I37",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "de410de9cf",
+      "normUrl": "https://producthunt.com/products/neutrino-2",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Neutrino-2",
+      "url": "https://www.producthunt.com/products/neutrino-2",
+      "summary": "Frontier 26B reasoning in 4.8GB",
+      "publishedAt": "2026-12-25T03:25:06.000Z",
+      "ref": "I38",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "6e7ccd9707",
+      "normUrl": "https://news.ycombinator.com/item?id=51051890",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Rogue – Edit open-weight language models without using a refusal vector",
+      "url": "https://news.ycombinator.com/item?id=51051890",
+      "externalUrl": "https://github.com/italianconcerto/roguelm",
+      "summary": null,
+      "deepenKey": "51051890",
+      "via": null,
+      "signal": {
+        "points": 32,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-25T17:48:18Z",
+      "ref": "I39",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 4,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "f5e8593b11",
+      "normUrl": "https://news.ycombinator.com/item?id=51051509",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+      "url": "https://news.ycombinator.com/item?id=51051509",
+      "externalUrl": "https://github.com/ErikHellman/kiri/",
+      "summary": "I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make quick edits when necessary. I created Kiri with the help of Claude. It can open remote files over SSH, do fast search in huge log files, and it launches in half a second on my MacBook M1. It is macOS 26+ only, as I wanted an editor with a great native feel. Free and open source. Let me know what you think and if there's a feature you think is missing.",
+      "deepenKey": "51051509",
+      "via": null,
+      "signal": {
+        "points": 48,
+        "comments": 43
+      },
+      "publishedAt": "2026-12-25T17:15:56Z",
+      "ref": "I40",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make quick edits when necessary. I created Kiri with the help of Claude. It can open remote files over SSH, do fast search in huge log files, and it launches in half a second on my MacBook M1. It is macOS 26+ only, as I wanted an editor with a great native feel. Free and open source. Let me know what you think and if there's a feature you think is missing.",
+        "comments": [
+          {
+            "text": "You should lookup what this word means in Farsi"
+          },
+          {
+            "text": "Defining the best use of the app is good, but please always add a screenshot or two!"
+          },
+          {
+            "text": "I think you definitely should look at an alternative name so as to not be confused with this Kiri: https://runkiri.com/"
+          },
+          {
+            "text": "I was looking for an open that opens up CSVs quickly and that lets me see things in a table. Numbers is too slow and a beast. Would love markdown preview side by side with the text"
+          },
+          {
+            "text": "We need something cute like this on Linux, there are some and you can open files remotely but it could be better. If you produce Omarchy package, you will have one user/installer here. I would fork it, but I already run so many projects and programming language, I just don't have capacity."
+          },
+          {
+            "text": "Nice design! I like that it can read GB files quickly. Do you have benchmarks comparing it with other text editors (Zed, VSCode, etc)? And I'm also curious about Kiri's memory usage when it opens GB files."
+          },
+          {
+            "text": "fun! what data structures are you using for text?"
+          },
+          {
+            "text": "Why is it macOS Tahoe only? Which APIs are you using that aren't available on Sequoia or older versions of macOS? I'm still on Sequoia and don't want to upgrade just yet. How does your text editor compare with CotEditor, BBEdit, Smultron and other similar applications?"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+            "points": 48,
+            "url": "https://news.ycombinator.com/item?id=51051509"
+          }
+        ],
+        "fetchedAt": "2026-12-25T21:27:18.533Z"
+      }
+    },
+    {
+      "id": "a29219dc68",
+      "normUrl": "https://news.ycombinator.com/item?id=51051388",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "url": "https://news.ycombinator.com/item?id=51051388",
+      "externalUrl": "https://microsprite.com/",
+      "summary": null,
+      "deepenKey": "51051388",
+      "via": null,
+      "signal": {
+        "points": 35,
+        "comments": 10
+      },
+      "publishedAt": "2026-12-25T17:03:56Z",
+      "ref": "I41",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 6,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "dfcc798182",
+      "normUrl": "https://news.ycombinator.com/item?id=51051252",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Rejigged - New Designs from Technic sets you already own",
+      "url": "https://news.ycombinator.com/item?id=51051252",
+      "externalUrl": "https://rejigged.app/",
+      "summary": "I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started with the Yellow Front Loader set I got when I was a kid. It took about 2 days of prompting to get it reliably generating designs that were checked and verified to work. At that point, I thought, could I combine my other 2 sets: Supercar + Off-roader. That produced an amazing combine harvester. I've made this available now as Rejigged.",
+      "deepenKey": "51051252",
+      "via": null,
+      "signal": {
+        "points": 44,
+        "comments": 10
+      },
+      "publishedAt": "2026-12-25T16:49:28Z",
+      "ref": "I42",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 7,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started with the Yellow Front Loader set I got when I was a kid. It took about 2 days of prompting to get it reliably generating designs that were checked and verified to work. At that point, I thought, could I combine my other 2 sets: Supercar + Off-roader. That produced an amazing combine harvester. I've made this available now as Rejigged. There a some free designs available there, feedback welcome.",
+        "comments": [
+          {
+            "text": "I love the idea, particularly after downsizing my Lego collection to just one large, technic, supercar set. I hate to say it's not worth paying for. But I definitely want a better idea of the quality before paying. Maybe a single free sample model is a good balance?"
+          },
+          {
+            "text": "The constraint is what makes this interesting — generating a design is easy, but generating one that only uses the exact parts inventory from sets someone already owns, and that can actually be assembled in sequence, is a much harder problem. You mention the designs are checked and verified to work; what does that verification look like in practice — are you simulating the build step by step to catch parts that can't physically be placed in order, or mainly checking the final structure and parts count?"
+          },
+          {
+            "text": "Neat idea, but the pricing is bullshit. Especially because payment is up front without a preview, and you tell the customer they have no rights to the design."
+          },
+          {
+            "text": "This is called MOC. There are lots of good websites where you can download (often you pay the creator) high-quality instructions made by humans specifically so you can rebuild existing sets or combinations of sets."
+          },
+          {
+            "text": "What I don't get is how you can sell something like this prior to having verified that it actually works? Isn't that the whole thing? You expect your customers to find issues and report those to improve your designs?"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+            "points": 45,
+            "url": "https://news.ycombinator.com/item?id=51051252"
+          },
+          {
+            "title": "Ask HN: How do I leave a startup on philosophical grounds?",
+            "points": 13,
+            "url": "https://news.ycombinator.com/item?id=3119017"
+          }
+        ],
+        "fetchedAt": "2026-12-25T21:27:19.600Z"
+      }
+    },
+    {
+      "id": "3d02e2e2ac",
+      "normUrl": "https://news.ycombinator.com/item?id=51050915",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "\"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
+      "url": "https://news.ycombinator.com/item?id=51050915",
+      "externalUrl": "https://github.com/cr0sh/leo-public",
+      "summary": null,
+      "deepenKey": "51050915",
+      "via": null,
+      "signal": {
+        "points": 16,
+        "comments": 3
+      },
+      "publishedAt": "2026-12-25T16:15:17Z",
+      "ref": "I43",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "95f26c0236",
+      "normUrl": "https://news.ycombinator.com/item?id=51050450",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Pinterest for Sideprojects",
+      "url": "https://news.ycombinator.com/item?id=51050450",
+      "externalUrl": "https://hacklab.so",
+      "summary": "I wanted to have a place where I can see all the amazing things people are building over Christmas so here it is. I would love to see what u guys are working on and get any feedback about it. eventually I would like to have a single place where I can checkout the most mindblowing things that are happening when we enter singularity",
+      "deepenKey": "51050450",
+      "via": null,
+      "signal": {
+        "points": 14,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-25T15:27:18Z",
+      "ref": "I44",
+      "screen": {
+        "keep": true,
+        "score": 6,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "b910fec336",
+      "normUrl": "https://news.ycombinator.com/item?id=51049676",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Swift Native – iOS and Android apps in Swift with hot reload",
+      "url": "https://news.ycombinator.com/item?id=51049676",
+      "externalUrl": "https://github.com/cl3m/swift-native",
+      "summary": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity.",
+      "deepenKey": "51049676",
+      "via": null,
+      "signal": {
+        "points": 38,
+        "comments": 12
+      },
+      "publishedAt": "2026-12-25T14:02:29Z",
+      "ref": "I45",
+      "screen": {
+        "keep": true,
+        "score": 10,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 6,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity.",
+        "comments": [
+          {
+            "text": "Why do the Android apps look like iOS apps? It has its own UI system, the screenshots look super out of place."
+          },
+          {
+            "text": "I suspect that maintaining / guarding / guiding something nontrivial over time might (currently?) still have some value? Do you have your own use case for this?"
+          },
+          {
+            "text": "Will Apple and Google allow ota updates that don’t drastically change functionality the way they do for wasm and JavaScript for this?"
+          },
+          {
+            "text": "> Hot reload that keeps your state. About 2 seconds from saving to seeing it in your own iOS build, 8 to 10 in Expo Go and on Android. That's not hot enough for me. \"Hot\" means updating while I'm still releasing the keyboard key."
+          },
+          {
+            "text": "https://skip.dev/ is probably closer to what you want here. (But it doesn't do hot reload.)"
+          },
+          {
+            "text": "Or you know… just build a goddamned native app already. It’s astonishing the lengths people will go to avoid building apps the way they should be built."
+          },
+          {
+            "text": "Interesting. SwiftUI needs hot reload capabilities and views that are not tied to a type system and are performant at the same time."
+          },
+          {
+            "text": "The irony of wondering if it's worth building in the Al age right after using Claude Code to build a working cross- platform PoC is great lmao. If agents make stuff like this way faster, then might as well keep going and see how far it gets xD"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+            "points": 38,
+            "url": "https://news.ycombinator.com/item?id=51049676"
+          },
+          {
+            "title": "Native Cross-Platform Swift Apps",
+            "points": 12,
+            "url": "https://news.ycombinator.com/item?id=43799921"
+          },
+          {
+            "title": "Show HN: Artifact Keeper – Open-Source Artifactory/Nexus Alternative in Rust",
+            "points": 166,
+            "url": "https://news.ycombinator.com/item?id=46909037"
+          }
+        ],
+        "fetchedAt": "2026-12-25T21:27:20.033Z"
+      }
+    },
+    {
+      "id": "9d7493622e",
+      "normUrl": "https://news.ycombinator.com/item?id=51048456",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Open-source Pixel Art games harness",
+      "url": "https://news.ycombinator.com/item?id=51048456",
+      "externalUrl": "https://pixelart.studio/",
+      "summary": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness.",
+      "deepenKey": "51048456",
+      "via": null,
+      "signal": {
+        "points": 66,
+        "comments": 47
+      },
+      "publishedAt": "2026-12-25T11:34:31Z",
+      "ref": "I46",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness.",
+        "comments": [
+          {
+            "text": "> The AI is instructed to label the game and check if the game is a clone and mark it. \"Hey ChatGPT, remove watermarking and clone Metal Gear\""
+          },
+          {
+            "text": "Unfortunately \"pixel art\" style games or most other games is a dead end these days. There's just an avalanch of vibe coded games coming out, and it means that it's impossible to tell which ones are complete and utter AI slop and which ones have a little bit of soul in them. So good luck trying to have anyone play your game."
+          },
+          {
+            "text": "100,000 games per day and 99,500 are vibe-coded slop"
+          },
+          {
+            "text": "for a hobby project sure, but why reinvent almost every wheel? Bevy is right there, why vibe slop an engine"
+          },
+          {
+            "text": "It’s the same as with all AI coded software, looks great on the surface but play these even for a minute and they’re boring and unbalanced. It still takes a ton of work to make a great game, in a sense AI is nice because it allows more time for gameplay design and iteration."
+          },
+          {
+            "text": "Is this a tool to create consistent art for games, or something that will create a whole game for you? I'm very interested in something that will help me create what I want, but not really very interested in something that will create things for me."
+          },
+          {
+            "text": "I've yet to see good pixel animation, figure that out and maybe it's viable"
+          },
+          {
+            "text": "> Three cards, one game. My brain fries with this claudespeak, please take time to write some of your site content yourself! Your users will love that."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Show HN: Open-source Pixel Art games harness",
+            "points": 67,
+            "url": "https://news.ycombinator.com/item?id=51048456"
+          }
+        ],
+        "fetchedAt": "2026-12-25T21:27:19.035Z"
+      }
+    },
+    {
+      "id": "97c28dfefe",
+      "normUrl": "https://github.com/ccch1mneyyy/dsh-Go",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "signal": {
+        "language": "Dart",
+        "points": 2386
+      },
+      "publishedAt": null,
+      "ref": "I47",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-25T21:30:20.160Z"
+      }
+    },
+    {
+      "id": "76bc22047c",
+      "normUrl": "https://github.com/mlflow/mlflow",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "summary": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "signal": {
+        "language": "Python",
+        "points": 95
+      },
+      "publishedAt": null,
+      "ref": "I48",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-25T21:30:25.662Z"
+      }
+    },
+    {
+      "id": "2f12dfd6c1",
+      "normUrl": "https://github.com/Gamer92000/echo-dot-assist",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "summary": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "signal": {
+        "language": "C",
+        "points": 293
+      },
+      "publishedAt": null,
+      "ref": "I49",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-25T21:30:26.286Z"
+      }
+    },
+    {
+      "id": "2bfd1ae377",
+      "normUrl": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "ccch1mneyyy/dsh-TUI",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "summary": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+      "signal": {
+        "language": "TypeScript",
+        "points": 55
+      },
+      "publishedAt": null,
+      "ref": "I50",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 7,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-25T21:30:30.117Z"
+      }
+    },
+    {
+      "id": "590eb1c870",
+      "normUrl": "https://github.com/armanlife/arman-vpn-client",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "armanlife/arman-vpn-client",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "summary": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "signal": {
+        "language": "Go",
+        "points": 396
+      },
+      "publishedAt": null,
+      "ref": "I51",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-25T21:30:27.158Z"
+      }
+    },
+    {
+      "id": "89c956ab1b",
+      "normUrl": "https://github.com/0x0funky/agent-sprite-forge",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "signal": {
+        "language": "Python",
+        "points": 127
+      },
+      "publishedAt": null,
+      "ref": "I52",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-25T21:30:30.117Z"
+      }
+    }
+  ],
+  "deepenedAt": "2026-12-25T21:30:30.117Z"
+}

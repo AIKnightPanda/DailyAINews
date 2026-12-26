@@ -1,0 +1,1877 @@
+{
+  "issue": "2026-12-27",
+  "builtAt": "2026-12-26T20:15:00.569Z",
+  "from": {
+    "boards": "prefetched",
+    "inbox": "live"
+  },
+  "counts": {
+    "fetched": 94,
+    "added": 42,
+    "kept": 42,
+    "dropped": 52,
+    "pool": 42,
+    "screened": 38,
+    "candidates": 19,
+    "demandCandidates": 4,
+    "supplyCandidates": 15
+  },
+  "errors": [],
+  "notices": [
+    "缺少环境变量 GMAIL_CLIENT_ID、GMAIL_CLIENT_SECRET、GMAIL_REFRESH_TOKEN，见 ideas/README.md"
+  ],
+  "sources": [
+    {
+      "id": "somebodymakethis",
+      "name": "r/SomebodyMakeThis",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-26T20:04:56Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "reddit-search",
+      "name": "Reddit 需求短语",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：is there an app that（HTTP 404：2026-12-26T20:05:21Z https://rs）；is there a tool that（HTTP 404：2026-12-26T20:06:06Z https://rs）；someone should build（HTTP 404：2026-12-26T20:07:16Z https://rs）；we still use spreadsheets（HTTP 404：2026-12-26T20:08:02Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "softwarerecs",
+      "name": "Software Recommendations",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "hn-ask",
+      "name": "Ask HN",
+      "status": "ok",
+      "items": 25,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "gh-requests",
+      "name": "GitHub 高赞功能请求",
+      "status": "ok",
+      "items": 6,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "reddit-paying",
+      "name": "Reddit 付费信号",
+      "status": "error",
+      "pool": true,
+      "error": "全部短语失败：we currently pay（HTTP 404：2026-12-26T20:09:12Z https://rs）；we are paying for（HTTP 404：2026-12-26T20:10:22Z https://rs）；quoted us（HTTP 404：2026-12-26T20:11:08Z https://rs）；per seat per month（HTTP 404：2026-12-26T20:12:19Z https://rs）",
+      "group": "board"
+    },
+    {
+      "id": "msp",
+      "name": "r/msp",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-26T20:13:04Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "sysadmin",
+      "name": "r/sysadmin",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-26T20:14:14Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "microsaas",
+      "name": "r/microsaas",
+      "status": "error",
+      "pool": true,
+      "error": "HTTP 404：2026-12-26T20:15:00Z https://rss.reddit.com/ Not Found",
+      "group": "board"
+    },
+    {
+      "id": "ycrfs",
+      "name": "YC Requests for Startups",
+      "status": "ok",
+      "items": 1,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "trendsvc",
+      "name": "Trends.vc",
+      "status": "ok",
+      "items": 0,
+      "pool": false,
+      "group": "board"
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "items": 20,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "showhn",
+      "name": "Show HN",
+      "status": "ok",
+      "items": 2,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "status": "ok",
+      "items": 15,
+      "pool": true,
+      "group": "board"
+    },
+    {
+      "id": "consoledev",
+      "name": "Console.dev",
+      "status": "ok",
+      "items": 0,
+      "pool": true,
+      "group": "board"
+    }
+  ],
+  "items": [
+    {
+      "id": "e6b26290eb",
+      "normUrl": "https://softwarerecs.stackexchange.com/questions/95964/how-to-sell-protected-audio-books",
+      "sourceId": "softwarerecs",
+      "source": "Software Recommendations",
+      "sourceHome": "https://softwarerecs.stackexchange.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "How to sell ‘protected’ audio books?",
+      "url": "https://softwarerecs.stackexchange.com/questions/95964/how-to-sell-protected-audio-books",
+      "summary": "A client would like to sell audiobooks on her website and ensure they are not shared with people who did not purchase them. Can anyone recommend a solution? Thank you.",
+      "deepenKey": "95964",
+      "signal": {
+        "score": 0,
+        "views": 9,
+        "answers": 0,
+        "unanswered": true
+      },
+      "publishedAt": "2026-12-26T11:41:42.000Z",
+      "ref": "I1",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "a47ba72851",
+      "normUrl": "https://news.ycombinator.com/item?id=51065417",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Do you know anyone who got rich from slopshipping or slop ads?",
+      "url": "https://news.ycombinator.com/item?id=51065417",
+      "externalUrl": null,
+      "summary": "It occurred to me that we actually know very little about the people behind the ads and slop we see everywhere these days. The rhetoric around them is that anyone could use a few dollars in credits and create anything (sloppy) but I don't actually see a great variety in slop. That would indicate that there are just a few big actors? Unlike prior tech generations, we hear very little about the leaders in this business (probably because of the stigma).",
+      "deepenKey": "51065417",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-26T19:23:16Z",
+      "ref": "I2",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "cba9a4f4f7",
+      "normUrl": "https://news.ycombinator.com/item?id=51063812",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "externalUrl": null,
+      "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there?",
+      "deepenKey": "51063812",
+      "via": null,
+      "signal": {
+        "points": 60,
+        "comments": 48
+      },
+      "publishedAt": "2026-12-26T17:23:59Z",
+      "ref": "I3",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there?",
+        "comments": [
+          {
+            "text": "I believe that the true moat is data. Frontends and backends will come and go as we’re able to quickly create and mimic rival SaaS services, but data will remain the true key to success. Some examples would be: ad agencies, data brokers, etc. A data broker with an ageing dashboard, but with a sweet and ironclad data sharing agreement with 90% of the Internet, will absolutely crush the competition. You can create functionality, but you cannot create real data."
+          },
+          {
+            "text": "Novel cybersecurity tools that don’t just do what we’ve always done, but try to be creative in the ways we secure systems so that it doesn’t rely so much on humans in the loop to defend. Humans are the weakest link when it comes to security."
+          },
+          {
+            "text": "I don’t know but I do know that AI makes it extremely difficult to job hunt at startups. I have tentatively spoken with a few but it’s nearly impossible to shake the idea that “I could build your product in an afternoon with Claude, you will never have a moat” for most of them. Which I guess means I should found instead but, no thanks!"
+          },
+          {
+            "text": "I think people here on HN underestimate how tech-illiterate the majority of people are."
+          },
+          {
+            "text": "If there's any moat, people who get it would never share it, either because they are busy or greedy."
+          },
+          {
+            "text": "I think you have to realize that building something is the \"easy\" part. The hard part is doing the marketing work needed to reach out. Building used to be the hard part but the dynamics have changed. I suspect reaching out is the new grind which you have to spend a lot of time at. Also, creating something that someone else can do with a single prompt is not worth trying to sell. I think you need to build things that can not easily be replicated if you want someone to be willing to pay for it."
+          },
+          {
+            "text": "Has much changed? Before AI, I felt like ideas were free, and execution is hard. Now in the AI era, I feel like ideas are even more free, and execution is hard. People not using your software is the same hard problem that existed before, but now it's a lot easier to build software, so that hard problem is easier to run into. I'm trying to build an SMS marketing and loyalty company. It's a lot easier for me to build software, but it's just as hard to find people to use it. I email business owners, I find their number and text them, I have calls with them, I do a little bit of advertising, I try hiring sales people. Execution is the hard part. Getting customers is the hard part. It doesn't matter if someone spins up a clone of my software because building the software hasn't been the challenge."
+          },
+          {
+            "text": "I'm not anymore. I was starting a business engineering somewhat specialized hardware+developing their whole software stack (firmware, etc) for companies in my domain of work. Nothing that would make me rich but was fun and perhaps could bring in extra money. I have a few finalized but I have no desire to continue"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: How are you hoping to build a business in the AI era?",
+            "points": 65,
+            "url": "https://news.ycombinator.com/item?id=51063812"
+          },
+          {
+            "title": "Ask HN: I burnt out from software development. What now?",
+            "points": 13,
+            "url": "https://news.ycombinator.com/item?id=47591929"
+          }
+        ],
+        "fetchedAt": "2026-12-26T20:15:08.467Z"
+      }
+    },
+    {
+      "id": "8fa88aba7f",
+      "normUrl": "https://news.ycombinator.com/item?id=51063238",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What is with the whole stop reading code posts?",
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "externalUrl": null,
+      "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t read code”, “just prompt the LLM”, etc posts and speeches. However, I still cannot wrap my head around the idea of what is being proposed for 3 simple reasons: 1 - Reading code vs documentation takes roughly about the same amount of time for an expert in a familiar codebase (I know it does for me in most cases).",
+      "deepenKey": "51063238",
+      "via": null,
+      "signal": {
+        "points": 158,
+        "comments": 159
+      },
+      "publishedAt": "2026-12-26T16:42:17Z",
+      "ref": "I4",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t read code”, “just prompt the LLM”, etc posts and speeches. However, I still cannot wrap my head around the idea of what is being proposed for 3 simple reasons: 1 - Reading code vs documentation takes roughly about the same amount of time for an expert in a familiar codebase (I know it does for me in most cases). So why would I want to read paragraphs of ambiguous-natural-language descriptions of what the precise-programming-language version is already telling me? 2 - As programmers of “real” systems, which I thus define as systems built by a team (or person) upon which other teams (or people) depend, we need to have strong mental models of the systems we are responsible for. These mental models are best built by understanding the nuances and details of the decisions that culminate into the system. Said nuances, are thoroughly expressed in the code and often skimmed over in documentation. 3 - I enjoy the work I do. I like providing feedback to juniors (or colleagues) and see how their style and quality of decisions improves over time. How are we going to teach programmers (or LLM operators) to get better if we don’t review the output of their work? PS: Please don’t compare jumping from assembly to high-level programming languages, to going from high-level programming languages to LLM prompting. Compilation is fairly determininstic and does not embue undecided behavior in code. LLMs decide behavior. In one, we deletate tedious work in the other we delegate decision. PPS: I write 99% of my code with LLMs today. I still read in detail all the relevant portions of the code.",
+        "comments": [
+          {
+            "text": "> How are we going to teach programmers (or LLM operators) to get better if we don’t review the output of their work? Yeah, double/triple my pay and I'll start worrying about that. They are my competition, not my assets."
+          },
+          {
+            "text": "On Twitter: it’s marketing. Inside a company: it’s incentive mismatch. My company pays me to write code. Or they did. Now they pay me to prompt AI to code. They do not pay me to read code. So I do not, I do not get paid enough for that. Not reading the code can result in bugs or other issues. This is not ideal. However this is where the company’s goal and my goal divert. Companies goal is to create software for the lowest cost with least issues (AI, low human engineer count). They laid off many of my colleagues, and only kept those of us who went full AI-pilled (effectively the ones who stopped reading the code) My goal was to keep my job, so I stopped reading code to remain competitive. I also don’t want to be held accountable for bugs, so my coworkers and I created an agent only repo. Humans are only allowed to submit design docs, agents do 100% of code. Promotions for us who made it."
+          },
+          {
+            "text": "Many clients I work for have CTO's which have not read or written code, ever. Yet they are responsible for those systems of which they cannot read the code. If they had to, they would ask someone else to interpret it. It's very nice that we can read code. But, realistically; we're at the point where we don't have to. Assistants can read a literal thousand times faster than me, be that documentation or code."
+          },
+          {
+            "text": "It's because if you do read (and therefore also correct) the code generated by LLMs, then there's no productivity gain. So to fit people's fantasy that they are soooo productive since Claude Mega++ 7.9 came out, they need to skip most of the parts that LLMs do not contract, or they end up spending thousands on tokens with 0 output gain."
+          },
+          {
+            "text": "Code is the most precise behavior specification of a program. This is incorrect, so the entire discussion is off base. The most precise behavior specification exists somewhere way, way closer to bare metal."
+          },
+          {
+            "text": "I no longer read code. Not for any philosophical reasons or because I believe that it's the \"way of the future\". My reasons: 1. Reading code takes me longer than asking another AI agent to summarize the code into a flowchart. For most usecases, this is sufficient. Unless there's a bug I don't need to read the code. > same amount of time for an expert in a familiar codebase 2. Well, this is a no longer something I can rely on. Even if I hand wrote all the code I put into a system, the speed of change by everyone else working on the same codebase means that I can no longer be an expert in a familiar codebase. Every time I read the code, it's like coming to a new piece of code. 3. My work does not ensure I have the time to do so. To be fair, I'm not much of a hobby coder outside of work so perhaps this one does not resonate with others as much."
+          },
+          {
+            "text": "Why do we believe \"code\" should always be deterministic? Do we like that about code, or is it just a limitation we've lived with over the years and convinced ourselves we prefer? Because we spend a lot of our time managing edge cases and avoiding conflicts, a lot of which an LLM could navigate given proper parameters. Some code needs to be deterministic. Cryptography, for example. But for most business logic, we've been just fine (via humans) for the past few centuries. Any store employee or office worker is just following pre-defined business logic in realtime; what if we could do it faster with better checks and balances? I think we'll start to see a split in what we believe should be done by code (cryptography, deep tech, etc), and what should be done in realtime by LLMs (purchasing something online, booking an Uber, etc)."
+          },
+          {
+            "text": "HN exists within a pretty extreme bubble that's very unrepresentative of the software industry as a whole"
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Ask HN: What is with the whole stop reading code posts?",
+            "points": 163,
+            "url": "https://news.ycombinator.com/item?id=51063238"
+          },
+          {
+            "title": "Ask HN: How to break Claude Code addiction?",
+            "points": 17,
+            "url": "https://news.ycombinator.com/item?id=49491745"
+          },
+          {
+            "title": "Ask HN: learning Basic Math, Reading Math",
+            "points": 11,
+            "url": "https://news.ycombinator.com/item?id=681109"
+          }
+        ],
+        "fetchedAt": "2026-12-26T20:15:02.671Z"
+      }
+    },
+    {
+      "id": "9929e4b5f6",
+      "normUrl": "https://news.ycombinator.com/item?id=51062685",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Is the \"Lean Startup\" Approach Dead in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51062685",
+      "externalUrl": null,
+      "summary": "I was just wondering what the HN crowd thinks about this. The gist of the lean startup method is build a simple MVP, put it in front of customers, learn from their feedback, and improve it. Is this still the way to go after AI/LLMs?",
+      "deepenKey": "51062685",
+      "via": null,
+      "signal": {
+        "points": 11,
+        "comments": 6
+      },
+      "publishedAt": "2026-12-26T16:07:58Z",
+      "ref": "I5",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "338eef48c2",
+      "normUrl": "https://news.ycombinator.com/item?id=51062079",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Attack yourself using DeepSeek API",
+      "url": "https://news.ycombinator.com/item?id=51062079",
+      "externalUrl": null,
+      "summary": "I wanted to protect myself from AI driven attacks. So the simplest solution was to attack/pentest yourself. Claude and codex refused and I can't self-host. So I used DeepSeek harness with API key to attack our prod server. I gave it access to the codebase as well. It found a HIGH vulnerability and wrote an exploit to prove it. I had asked codex and claude multiple times to check the codebase for vulnerabilities. They found some low vulns but not this. But DeepSeek found it and I fixed it.",
+      "deepenKey": "51062079",
+      "via": null,
+      "signal": {
+        "points": 10,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-26T15:26:31Z",
+      "ref": "I6",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "76ae0a6247",
+      "normUrl": "https://news.ycombinator.com/item?id=51061881",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "externalUrl": null,
+      "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things.",
+      "deepenKey": "51061881",
+      "via": null,
+      "signal": {
+        "points": 801,
+        "comments": 573
+      },
+      "publishedAt": "2026-12-26T15:10:46Z",
+      "ref": "I7",
+      "screen": {
+        "keep": true,
+        "score": 11,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things. All this code needs direction we are drowning in it and no one is acting as any kind of ringleader, many of these agents would be better off giving people a multiple choice list of things they want their tokens going to and letting larger scale orgs define the tasks so we could at least get something of value out on the other side.",
+        "comments": [
+          {
+            "text": "This is basically the \"sausagefest\" problem, but, in software.-"
+          },
+          {
+            "text": "Sooner or later people will get bored with it. Right now everyone think they can get rich by prompting Claude but they will catch up to reality eventually. It’s like with crypto basically"
+          },
+          {
+            "text": "Good for them, I guess. At least they can build something they themselves are going to use. This is going to be bad for Indies or small SaaS companies that produce non-critical services/software -- now everyone can build their diary/todo/schedule/whatever, and every company can build their own internal software. This is going to be good for established names and critical software providers. As a bonus since people are using AI to pentest everything, cyber-defense (how about a fancy name?) companies are getting a boom."
+          },
+          {
+            "text": "Are we just in an awkward phase where we can spin up slop after a bit of prompting it works, but in the future it’s just the innate part of a computers interface?"
+          },
+          {
+            "text": "You called it, this needs a community but ai is advertised as the exact opposite, \"build one time use software\" \"code is cheap\" \"you better off being a vegetable\" and so forth"
+          },
+          {
+            "text": "I use my own stuff. https://evemon.technex.us/ for example is my daily driver for task management. I do maintain it. Other basic things. Everything is bespoke."
+          },
+          {
+            "text": "I did actually start building stuff for myself, and my friend sent me his video game. This is actually \"golden age\" stuff to me, where tinkering on a bunch of side projects and getting them to a \"usable for a little while\" state is feasible. And I'm a SWE, so it's not like Opus 5.5 democratized coding to me as a non-coder, it just sped up my learning on so many small hurdles that it became less like learning faster, and more like doing more stuff."
+          },
+          {
+            "text": "This isn’t new. There’s a reason that sales and marketing departments exist. You just get to experience the fact that building software is less important than validating the need for a solution in a given market much faster now. I guess it’s an old book now, not a new shiny one, but The Lean Startup covers this in depth."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Tell HN: Everyone is building something and no one is using anything",
+            "points": 815,
+            "url": "https://news.ycombinator.com/item?id=51061881"
+          }
+        ],
+        "fetchedAt": "2026-12-26T20:15:06.433Z"
+      }
+    },
+    {
+      "id": "3e08614775",
+      "normUrl": "https://news.ycombinator.com/item?id=51061446",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why do online retailers block AI access?",
+      "url": "https://news.ycombinator.com/item?id=51061446",
+      "externalUrl": null,
+      "summary": "I ask my LLM which product to buy and give a link and almost always it says that site is blocked. I would have thought retailers would welcome instead of block robots of all sorts?",
+      "deepenKey": "51061446",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 7
+      },
+      "publishedAt": "2026-12-26T14:32:16Z",
+      "ref": "I8",
+      "screen": {
+        "keep": true,
+        "score": 3,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "21b7aca2df",
+      "normUrl": "https://news.ycombinator.com/item?id=51061126",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Why are phone networks not compromised yet?",
+      "url": "https://news.ycombinator.com/item?id=51061126",
+      "externalUrl": null,
+      "summary": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet?",
+      "deepenKey": "51061126",
+      "via": null,
+      "signal": {
+        "points": 132,
+        "comments": 121
+      },
+      "publishedAt": "2026-12-26T14:04:54Z",
+      "ref": "I9",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "50a8c245c7",
+      "normUrl": "https://news.ycombinator.com/item?id=51060903",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "When was last time AI answered you honestly \"I Don't know\"",
+      "url": "https://news.ycombinator.com/item?id=51060903",
+      "externalUrl": null,
+      "summary": "And how critical is it in reality? Are we already used to the fact that AI can make things up? Or there is still hope that it will be fixed?",
+      "deepenKey": "51060903",
+      "via": null,
+      "signal": {
+        "points": 50,
+        "comments": 97
+      },
+      "publishedAt": "2026-12-26T13:37:46Z",
+      "ref": "I10",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "deeb024558",
+      "normUrl": "https://news.ycombinator.com/item?id=51060599",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Where is the balance between cheaper models and quality?",
+      "url": "https://news.ycombinator.com/item?id=51060599",
+      "externalUrl": null,
+      "summary": "Working on my own harness, and it works really good on high models, opus on plan and review steps, sonnet on implementation. But obviously, it's an expensive setup. Made an experiment, and downgraded all model by one level. Result? 2-3 times cheaper, not 10 times. And acceptable quality. More returns as 3 reviews, even on low model still catch problems. Total time per task is almost the same. However, some bugs still missed. Not critical, but missed. Where is this border for costs/quality balance? How did you measure it?",
+      "deepenKey": "51060599",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-26T13:03:41Z",
+      "ref": "I11",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "9b8cc82fdd",
+      "normUrl": "https://news.ycombinator.com/item?id=51059324",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "If agents can ship reliable software, why learn a programming language?",
+      "url": "https://news.ycombinator.com/item?id=51059324",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "51059324",
+      "via": null,
+      "signal": {
+        "points": 4,
+        "comments": 8
+      },
+      "publishedAt": "2026-12-26T09:49:52Z",
+      "ref": "I12",
+      "screen": {
+        "keep": true,
+        "score": 0,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "e8816dcbc5",
+      "normUrl": "https://news.ycombinator.com/item?id=51058664",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What mix of books do you read?",
+      "url": "https://news.ycombinator.com/item?id=51058664",
+      "externalUrl": null,
+      "summary": "Inspired by https://news.ycombinator.com/item?id=51053147, I'm curious about the ratio of fiction to non-fiction books that you read. Personally, I find that I get the most value (whether in terms of entertainment or knowledge) from good fiction across all genres. When it comes to non-fiction, I tend to get more value from drier, more technical books, such as textbooks on economics or computer science. An exception to this is IMO a couple of Taleb's books.",
+      "deepenKey": "51058664",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 5
+      },
+      "publishedAt": "2026-12-26T08:02:48Z",
+      "ref": "I13",
+      "screen": {
+        "keep": true,
+        "score": 5,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "5db52ea790",
+      "normUrl": "https://news.ycombinator.com/item?id=51058579",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Can you tell human code from AI code?",
+      "url": "https://news.ycombinator.com/item?id=51058579",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "51058579",
+      "via": null,
+      "signal": {
+        "points": 7,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-26T07:49:10Z",
+      "ref": "I14",
+      "screen": {
+        "keep": true,
+        "score": 0,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "ee9b5e8866",
+      "normUrl": "https://news.ycombinator.com/item?id=51058573",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What field of studywould best position you for the future what would it be?",
+      "url": "https://news.ycombinator.com/item?id=51058573",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "51058573",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-26T07:47:51Z",
+      "ref": "I15",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "63f5687233",
+      "normUrl": "https://news.ycombinator.com/item?id=51057847",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What are the disadvantages of LLMs or AI? Why so few people are talking them?",
+      "url": "https://news.ycombinator.com/item?id=51057847",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "51057847",
+      "via": null,
+      "signal": {
+        "points": 5,
+        "comments": 6
+      },
+      "publishedAt": "2026-12-26T05:48:57Z",
+      "ref": "I16",
+      "screen": {
+        "keep": true,
+        "score": 0,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "71b9ae3a4b",
+      "normUrl": "https://news.ycombinator.com/item?id=51057709",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Which is your favorite math topic and book(s) that taught you the topic?",
+      "url": "https://news.ycombinator.com/item?id=51057709",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "51057709",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-26T05:22:48Z",
+      "ref": "I17",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "口味投票",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "d016f7d6e8",
+      "normUrl": "https://news.ycombinator.com/item?id=51057259",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Non-AI YouTube creators focused on engineering, science, history, etc.",
+      "url": "https://news.ycombinator.com/item?id=51057259",
+      "externalUrl": null,
+      "summary": "My YouTube algorithm has always had a good smattering of engineering, science, and history content, but lately that genre of videos has been completely taken over by AI-generated slop: an AI script, voiced over by Elevenlabs AI voice, with Astra or Fable generated 3D visualizations. And inevitably these videos always have tons of filler to make them longer. If I wanted to learn about a topic from AI I'd just ask it and get a paragraph I could read in 3 minutes. It feels like a vampire draining my free time.",
+      "deepenKey": "51057259",
+      "via": null,
+      "signal": {
+        "points": 7,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-26T04:04:27Z",
+      "ref": "I18",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "bc0bb129ca",
+      "normUrl": "https://news.ycombinator.com/item?id=51057123",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Do you believe Anthropic is honoring opt-outs?",
+      "url": "https://news.ycombinator.com/item?id=51057123",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "51057123",
+      "via": null,
+      "signal": {
+        "points": 10,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-26T03:42:41Z",
+      "ref": "I19",
+      "screen": {
+        "keep": true,
+        "score": 0,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "97a966869b",
+      "normUrl": "https://news.ycombinator.com/item?id=51056936",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Christmas bar should be red and white",
+      "url": "https://news.ycombinator.com/item?id=51056936",
+      "externalUrl": null,
+      "summary": "Not red and black. Merry Christmas!",
+      "deepenKey": "51056936",
+      "via": null,
+      "signal": {
+        "points": 8,
+        "comments": 6
+      },
+      "publishedAt": "2026-12-26T03:16:29Z",
+      "ref": "I20",
+      "screen": {
+        "keep": true,
+        "score": 0,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 2,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "f277bd263e",
+      "normUrl": "https://news.ycombinator.com/item?id=51055881",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "Tesla is installing Grok in Tesla cars. I don't want that shit",
+      "url": "https://news.ycombinator.com/item?id=51055881",
+      "externalUrl": null,
+      "summary": "Why is Tesla allowed to install this Grok Bot stuff into my car during car software upgrades? They make it opt out also, with dark patterns to find out how to fully opt out. This should be illegal.",
+      "deepenKey": "51055881",
+      "via": null,
+      "signal": {
+        "points": 54,
+        "comments": 47
+      },
+      "publishedAt": "2026-12-26T00:55:47Z",
+      "ref": "I21",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "reason": "个人设备问题",
+        "hits": []
+      },
+      "candidate": false
+    },
+    {
+      "id": "3ddd6b8709",
+      "normUrl": "https://news.ycombinator.com/item?id=51055495",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "When frontier models become smarter than us, are more instructions a handicap?",
+      "url": "https://news.ycombinator.com/item?id=51055495",
+      "externalUrl": null,
+      "summary": "In my interactions with Astra, Neon, and Fable, I've reached a point where I feel like (given the same information I have access to) they're almost always going to come up with a better solution than me. If I picture the scope of what I am capable of imagining like a cone-of-vision, then these models cones is many times larger than my own. That being the case, if the prompt I hand a model specifies not just something within my limited cone-of-vision, but a specific narrow slice, what happens if the best answer(s) lie entirely outside of it?",
+      "deepenKey": "51055495",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 2
+      },
+      "publishedAt": "2026-12-26T00:14:19Z",
+      "ref": "I22",
+      "screen": {
+        "keep": true,
+        "score": 4,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "d617d4de8b",
+      "normUrl": "https://news.ycombinator.com/item?id=51055389",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "What 75 hard approved books do you recommend for 2027?",
+      "url": "https://news.ycombinator.com/item?id=51055389",
+      "externalUrl": null,
+      "summary": "I'm planning on trying 75 hard again Jan 1, I did it last year and loved it, but was re-reading some books from the past, looking for other suggestions. A few I read, Can't Hurt Me, and Extreme ownership, are two of the ones I recalled the names to. I also read about ultra running, and weight lifting.",
+      "deepenKey": "51055389",
+      "via": null,
+      "signal": {
+        "points": 12,
+        "comments": 18
+      },
+      "publishedAt": "2026-12-26T00:02:26Z",
+      "ref": "I23",
+      "screen": {
+        "keep": true,
+        "score": 8,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": 3
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "6992df2982",
+      "normUrl": "https://news.ycombinator.com/item?id=51053218",
+      "sourceId": "hn-ask",
+      "source": "Ask HN",
+      "sourceHome": "https://news.ycombinator.com/ask",
+      "side": "demand",
+      "pool": true,
+      "title": "LinkedIn strips emails, companies, job titles from connections exports",
+      "url": "https://news.ycombinator.com/item?id=51053218",
+      "externalUrl": null,
+      "summary": null,
+      "deepenKey": "51053218",
+      "via": null,
+      "signal": {
+        "points": 3,
+        "comments": 1
+      },
+      "publishedAt": "2026-12-25T20:00:39Z",
+      "ref": "I24",
+      "screen": {
+        "keep": true,
+        "score": -1,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 1,
+          "depth": -2
+        },
+        "reason": null
+      },
+      "candidate": false
+    },
+    {
+      "id": "2b8db859dd",
+      "normUrl": "https://github.com/BetterDiscord/BetterDiscord/issues/2335",
+      "sourceId": "gh-requests",
+      "source": "GitHub 高赞功能请求",
+      "sourceHome": "https://github.com/",
+      "side": "demand",
+      "pool": true,
+      "title": "[Feature] Discord Phoenix Support",
+      "url": "https://github.com/BetterDiscord/BetterDiscord/issues/2335",
+      "summary": "### Before Requesting - [x] I found no existing issue matching my feature request ### Describe the feature you'd like! Add support for discord phoenix ### Anything else? _No response_",
+      "signal": {
+        "thumbsUp": 44,
+        "comments": 3,
+        "repo": "BetterDiscord/BetterDiscord"
+      },
+      "publishedAt": "2026-12-11T07:40:34Z",
+      "ref": "I25",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [],
+        "detail": {
+          "signal": 0,
+          "engagement": 6,
+          "depth": 1
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "### Before Requesting - [x] I found no existing issue matching my feature request ### Describe the feature you'd like! Add support for discord phoenix ### Anything else? _No response_",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-26T20:15:09.267Z"
+      }
+    },
+    {
+      "id": "f9c5280d07",
+      "normUrl": "https://producthunt.com/products/thinkrail",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "ThinkRail",
+      "url": "https://www.producthunt.com/products/thinkrail",
+      "summary": "the agentic IDE that gets better every time you use it",
+      "publishedAt": "2026-10-26T10:28:19.000Z",
+      "ref": "I26",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "the agentic IDE that gets better every time you use it",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-26T20:15:16.728Z"
+      }
+    },
+    {
+      "id": "60a724a716",
+      "normUrl": "https://producthunt.com/products/stitch-by-google",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Google Stitch Skills",
+      "url": "https://www.producthunt.com/products/stitch-by-google",
+      "summary": "Give AI coding agents the power of Google Stitch",
+      "publishedAt": "2026-12-25T19:48:52.000Z",
+      "ref": "I27",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Give AI coding agents the power of Google Stitch",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Ask HN: Anyone struggling to get value out of coding LLMs?",
+            "points": 345,
+            "url": "https://news.ycombinator.com/item?id=44095189"
+          },
+          {
+            "title": "I'm 19 and I need advice",
+            "points": 52,
+            "url": "https://news.ycombinator.com/item?id=1434509"
+          },
+          {
+            "title": "Ask HN: Why do some the best devs create some of the worst UX/UI?",
+            "points": 38,
+            "url": "https://news.ycombinator.com/item?id=39398791"
+          }
+        ],
+        "fetchedAt": "2026-12-26T20:15:37.136Z"
+      }
+    },
+    {
+      "id": "c782f5ffac",
+      "normUrl": "https://producthunt.com/products/second-brain-cloudflare",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Second Brain for AI 4.2",
+      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+      "summary": "One open-source memory for Claude, ChatGPT and Cursor",
+      "publishedAt": "2026-12-23T04:26:12.000Z",
+      "ref": "I28",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "One open-source memory for Claude, ChatGPT and Cursor",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "I deleted my second brain",
+            "points": 598,
+            "url": "https://news.ycombinator.com/item?id=44402470"
+          },
+          {
+            "title": "Show HN: Khoj – Chat offline with your second brain using Llama 2",
+            "points": 565,
+            "url": "https://news.ycombinator.com/item?id=36933452"
+          },
+          {
+            "title": "How to build a second brain as a software developer",
+            "points": 386,
+            "url": "https://news.ycombinator.com/item?id=29188418"
+          }
+        ],
+        "fetchedAt": "2026-12-26T20:15:57.137Z"
+      }
+    },
+    {
+      "id": "4c376c3c80",
+      "normUrl": "https://producthunt.com/products/solidcraft",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "SolidCraft",
+      "url": "https://www.producthunt.com/products/solidcraft",
+      "summary": "Open-source 3D CAD for you and your coding agent",
+      "publishedAt": "2026-12-25T04:18:39.000Z",
+      "ref": "I29",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Open-source 3D CAD for you and your coding agent",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [],
+        "fetchedAt": "2026-12-26T20:16:16.757Z"
+      }
+    },
+    {
+      "id": "f8b8187942",
+      "normUrl": "https://producthunt.com/products/figma",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Figma for ChatGPT",
+      "url": "https://www.producthunt.com/products/figma",
+      "summary": "Design, spec and hand off to code without leaving ChatGPT",
+      "publishedAt": "2026-12-15T17:55:40.000Z",
+      "ref": "I30",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Design, spec and hand off to code without leaving ChatGPT",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Ask HN: Dev productivity tools you would pay for",
+            "points": 62,
+            "url": "https://news.ycombinator.com/item?id=36267563"
+          }
+        ],
+        "fetchedAt": "2026-12-26T20:16:37.232Z"
+      }
+    },
+    {
+      "id": "fdf92143ae",
+      "normUrl": "https://producthunt.com/products/google-flow",
+      "sourceId": "producthunt",
+      "source": "Product Hunt",
+      "sourceHome": "https://www.producthunt.com/",
+      "side": "supply",
+      "pool": true,
+      "title": "Google Flow Agent",
+      "url": "https://www.producthunt.com/products/google-flow",
+      "summary": "Make a 60-second video with voice and music in one chat",
+      "publishedAt": "2026-12-25T12:39:59.000Z",
+      "ref": "I31",
+      "screen": {
+        "keep": true,
+        "score": 7,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 3,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Make a 60-second video with voice and music in one chat",
+        "comments": [],
+        "source": "producthunt",
+        "priorArt": [
+          {
+            "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+            "points": 190,
+            "url": "https://news.ycombinator.com/item?id=50854572"
+          }
+        ],
+        "fetchedAt": "2026-12-26T20:16:57.090Z"
+      }
+    },
+    {
+      "id": "8ed02e6fb0",
+      "normUrl": "https://news.ycombinator.com/item?id=51061284",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Last Page",
+      "url": "https://news.ycombinator.com/item?id=51061284",
+      "externalUrl": "https://last-page-game.vercel.app",
+      "summary": "a stickman game set inside a school notebook",
+      "deepenKey": "51061284",
+      "via": null,
+      "signal": {
+        "points": 23,
+        "comments": 17
+      },
+      "publishedAt": "2026-12-26T14:18:15Z",
+      "ref": "I32",
+      "screen": {
+        "keep": true,
+        "score": 9,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 5,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "a stickman game set inside a school notebook",
+        "comments": [
+          {
+            "text": "Nice! The page-flipping animation is IMHO way to disruptive of game-playing flow, I gave up."
+          },
+          {
+            "text": "Fun game and what a fantastic idea! Thanks for making it. Flipping page to escape the pencil is genius (but requires practice to master)."
+          },
+          {
+            "text": "Great game, love the flip idea. Had some issues where tapping fire causes zoom on iOS and obscures movement controls."
+          },
+          {
+            "text": "Flip idea is good. First boss was funny! I Will replay later with a keyboard."
+          },
+          {
+            "text": "Appreciate that it's so easy to play on a phone!"
+          },
+          {
+            "text": "Flipping concept reminded me of a game I used to play and love, singularity."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Last Page of The Great Gatsby (1997)",
+            "points": 87,
+            "url": "https://news.ycombinator.com/item?id=13618654"
+          },
+          {
+            "title": "The Last Page of the Web (2011)",
+            "points": 69,
+            "url": "https://news.ycombinator.com/item?id=26939194"
+          },
+          {
+            "title": "Show HN: Last Page",
+            "points": 23,
+            "url": "https://news.ycombinator.com/item?id=51061284"
+          }
+        ],
+        "fetchedAt": "2026-12-26T20:15:16.677Z"
+      }
+    },
+    {
+      "id": "edcdecdbae",
+      "normUrl": "https://news.ycombinator.com/item?id=51059526",
+      "sourceId": "showhn",
+      "source": "Show HN",
+      "sourceHome": "https://news.ycombinator.com/show",
+      "side": "supply",
+      "pool": true,
+      "title": "Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://news.ycombinator.com/item?id=51059526",
+      "externalUrl": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution?",
+      "deepenKey": "51059526",
+      "via": null,
+      "signal": {
+        "points": 197,
+        "comments": 58
+      },
+      "publishedAt": "2026-12-26T10:26:18Z",
+      "ref": "I33",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution?",
+        "comments": [
+          {
+            "text": "I don't have Home Assistant myself - yet, but I did come across this repo. It looks really promising if you don't want to build everything from scratch. It also looks (at least to me) to be very stable - so I would definitely try it."
+          },
+          {
+            "text": "Some recommendations of other solutions: https://opendisplay.org/ https://github.com/jxlarrea/kiosk-satellite https://github.com/ygelfand/echolocal https://github.com/HuskerMinion/techo5 ... and specifically for SeeedStudio XIAO 7.5\" ESP32 ePaper panel: https://wiki.seeedstudio.com/xiao_075inch_epaper_panel_espho... plus, a Home Assistant app called Puppet to screenshot a dashboard and send image data to the device: https://github.com/balloob/home-assistant-addons"
+          },
+          {
+            "text": "I also did something like this in rust with a custom ui v1: https://youtube.com/shorts/tazKu_H0-7Y?feature=share v2: https://youtube.com/shorts/3bXyhDJQ7w8?feature=share"
+          },
+          {
+            "text": "Any decent reasonably priced hardware available for these projects?"
+          },
+          {
+            "text": "I got my Guition 4\" screen last week, printed a case and tried your (if you're the author) software. Nice work! One question - is there any documentation about plugin authoring available (I'd like to make my own clock face) and how stable is the current plugin API?"
+          },
+          {
+            "text": "What is the total cost? The crappiest Kindle Fire tablet will be less than $50 ($10 on ebay) and can run the Home Assistant mobile app always on if it's plugged in. That's what I use. You literally cannot make simpler and cheaper IMO."
+          },
+          {
+            "text": "I’ll admit that I’m lazy and have Home Assistant wired up to Apple’s HomeKit. Recently got a HomeView and it’s a great control panel for smart home functionality. But I adore that Home Assistant is a stable platform that allows this level of customisation."
+          },
+          {
+            "text": "I spent the last few days resurrecting an old Samsung tablet (S 8.4 Wifi, beautiful 2k screen) with the help of codex. Re-set a previously broken attempt to flash lineageos, got the last working image on there and then implemented a fully custom Home Assistant UI using LVGL. It's runs in kiosk mode, fully replacing the lineageos launcher. It even includes motion detection using the front camera to automatically dim the screen when no one is around. Now it hangs on my kitchen wall, controlling outdoor cameras, motion detection, my heat pump, my ventilation system, shows temperature sensors and all other data I have available in my HA setup. All at 60fps and buttery smooth."
+          }
+        ],
+        "source": "hn",
+        "priorArt": [
+          {
+            "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+            "points": 197,
+            "url": "https://news.ycombinator.com/item?id=51059526"
+          }
+        ],
+        "fetchedAt": "2026-12-26T20:15:11.937Z"
+      }
+    },
+    {
+      "id": "d4569617c6",
+      "normUrl": "https://github.com/google/or-tools",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "summary": "Google's Operations Research tools:",
+      "signal": {
+        "language": "C++",
+        "points": 247
+      },
+      "publishedAt": null,
+      "ref": "I34",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Google's Operations Research tools:",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Google Optimization Tools",
+            "points": 247,
+            "url": "https://news.ycombinator.com/item?id=9844889"
+          },
+          {
+            "title": "Funding Choices – Google’s new tool for GDPR compliance and content monetization",
+            "points": 233,
+            "url": "https://news.ycombinator.com/item?id=18004870"
+          },
+          {
+            "title": "Google introducing tool for under-18s to remove images of them from search",
+            "points": 207,
+            "url": "https://news.ycombinator.com/item?id=28234460"
+          }
+        ],
+        "fetchedAt": "2026-12-26T20:16:57.608Z"
+      }
+    },
+    {
+      "id": "7773ad4116",
+      "normUrl": "https://github.com/anthropics/claude-code-action",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "anthropics/claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "summary": null,
+      "signal": {
+        "language": "TypeScript",
+        "points": 251
+      },
+      "publishedAt": null,
+      "ref": "I35",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "f7cfdfd7bc",
+      "normUrl": "https://github.com/alibaba/open-code-review",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "signal": {
+        "language": "Go",
+        "points": 437
+      },
+      "publishedAt": null,
+      "ref": "I36",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Open Code Review – An AI-powered code review CLI tool",
+            "points": 284,
+            "url": "https://news.ycombinator.com/item?id=48406358"
+          }
+        ],
+        "fetchedAt": "2026-12-26T20:16:57.834Z"
+      }
+    },
+    {
+      "id": "4ff2ea8906",
+      "normUrl": "https://github.com/future-agi/future-agi",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "summary": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "signal": {
+        "language": "Python",
+        "points": 698
+      },
+      "publishedAt": null,
+      "ref": "I37",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Let futures be futures",
+            "points": 116,
+            "url": "https://news.ycombinator.com/item?id=39242962"
+          },
+          {
+            "title": "Review our webapp- The Uncertain Future (future world modeling)",
+            "points": 24,
+            "url": "https://news.ycombinator.com/item?id=980383"
+          }
+        ],
+        "fetchedAt": "2026-12-26T20:16:58.079Z"
+      }
+    },
+    {
+      "id": "59cf31811f",
+      "normUrl": "https://github.com/sergebulaev/linkedin-skills",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "summary": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "signal": {
+        "language": "Python",
+        "points": 214
+      },
+      "publishedAt": null,
+      "ref": "I38",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-26T20:16:58.331Z"
+      }
+    },
+    {
+      "id": "0d415288aa",
+      "normUrl": "https://github.com/meta/astryx",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "summary": "An open source design system that's fully customizable and agent ready",
+      "signal": {
+        "language": "TypeScript",
+        "points": 230
+      },
+      "publishedAt": null,
+      "ref": "I39",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "An open source design system that's fully customizable and agent ready",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-26T20:16:58.675Z"
+      }
+    },
+    {
+      "id": "6bbf57a993",
+      "normUrl": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "RxinnotRstar/Rxinns-video-museum",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "summary": "收录某些奇怪的视频。",
+      "signal": {
+        "language": "JavaScript",
+        "points": 851
+      },
+      "publishedAt": null,
+      "ref": "I40",
+      "screen": {
+        "keep": false,
+        "score": 0,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": -99
+        },
+        "reason": "只有名字没有描述，无法解释"
+      },
+      "candidate": false
+    },
+    {
+      "id": "86cd17b552",
+      "normUrl": "https://github.com/opendatalab/MinerU",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "signal": {
+        "language": "Python",
+        "points": 51
+      },
+      "publishedAt": null,
+      "ref": "I41",
+      "screen": {
+        "keep": true,
+        "score": 10,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 6,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "comments": [],
+        "source": "none",
+        "priorArt": [
+          {
+            "title": "Open-source tool helps you convert PDF documents, web pages, etc., into Markdown",
+            "points": 61,
+            "url": "https://news.ycombinator.com/item?id=41274578"
+          }
+        ],
+        "fetchedAt": "2026-12-26T20:16:58.863Z"
+      }
+    },
+    {
+      "id": "5169a99ac7",
+      "normUrl": "https://github.com/agegr/pi-web",
+      "sourceId": "github-trending",
+      "source": "GitHub Trending",
+      "sourceHome": "https://github.com/trending",
+      "side": "supply",
+      "pool": true,
+      "title": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "summary": "Web UI for the pi coding agent",
+      "signal": {
+        "language": "TypeScript",
+        "points": 126
+      },
+      "publishedAt": null,
+      "ref": "I42",
+      "screen": {
+        "keep": true,
+        "score": 12,
+        "hits": [
+          "上新"
+        ],
+        "detail": {
+          "signal": 0,
+          "engagement": 8,
+          "depth": 4
+        },
+        "reason": null
+      },
+      "candidate": true,
+      "deep": {
+        "body": "Web UI for the pi coding agent",
+        "comments": [],
+        "source": "none",
+        "priorArt": [],
+        "fetchedAt": "2026-12-26T20:16:58.675Z"
+      }
+    }
+  ],
+  "deepenedAt": "2026-12-26T20:16:58.863Z"
+}
